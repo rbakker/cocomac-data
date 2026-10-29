@@ -1,0 +1,176 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 241,
+  "TextID": "MLR85",
+  "Summary": "Matelli, M et al. (MLR85)",
+  "Title": "Patterns of cytochrome oxidase activity in the frontal agranular cortex of macaque monkey",
+  "Abstract": "\"The laminar pattern of cytochrome oxidase activity was studied in the agranular frontal cortex (area 4-6 complex) of the macaque monkey. The cortex, stained with this method, showed 6 stripes of different enzymatic activity. On the basis of their characteristics and of the presence of highly active cells, the agranular frontal cortex could be parcellated in 5 areas (F1-F5). F1 very likely corresponds to area FA of von Bonin and Bailey. Rostral to F1 two large regions could be distinguished, one located medial to the spur of the arcuate sulcus and its imaginary caudal extension, the other laterally. The superior region was formed by areas F2 and F3. The first was located on the dorsomedial cortical surface, the other on the mesial surface. F3 possibly corresponds to the supplementary motor area. The inferior region was formed by areas F4 and F5. The rostral area (F5) showed transition characteristics that rendered it somehow similar to the prefrontal areas. It may correspond to the cytoarchitectonic area FCBm. The cytocrome oxidase technique is a useful means of parcellating the agranular frontal cortex and may greatly help in physiological and behavioral experiments.\"",
+  "Year": 1985,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Matelli, M",
+    "Luppino, G",
+    "Rizzolatti, G"
+  ],
+  "JournalArticle": {
+    "ID": 232,
+    "PMID": 3006721,
+    "Journal": "Behav. Brain Res.",
+    "Volume": "18",
+    "Pages": "125-137"
+  },
+  "BrainMap": {
+    "ID": 241,
+    "BrainMap": "MLR85",
+    "Delineation_BrainSites": 5,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 165,
+      "Region_Parcellation": "Motor and premotor cortex",
+      "RelatedMaps": "Basis for MLR91"
+    },
+    "Methods": [
+      {
+        "ID": 255,
+        "Criterion": "Enzyme Distributions",
+        "MethodicalDetails": "cytochrome oxidase staining"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 4249,
+        "BrainSite": "MLR85-F1",
+        "Acronym": "F1 - AGRANULAR FRONTAL AREA 1 (= PRIMARY MOTOR ARE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4250,
+        "BrainSite": "MLR85-F2",
+        "Acronym": "F2 - AGRANULAR FRONTAL AREA 2 (= CAUDAL DORSOLATER",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4251,
+        "BrainSite": "MLR85-F3",
+        "Acronym": "F3 - AGRANULAR FRONTAL AREA 3 (= SMA-PROPER)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4252,
+        "BrainSite": "MLR85-F4",
+        "Acronym": "F4 - AGRANULAR FRONTAL AREA 4 (= CAUDAL VENTROLATE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4253,
+        "BrainSite": "MLR85-F5",
+        "Acronym": "F5 - AGRANULAR FRONTAL AREA 5 (= ROSTRAL VENTROLAT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5052,
+      "BrainSite_A": "MLR85-F1",
+      "BrainSite_B": "BB47-FA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 134",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 5053,
+      "BrainSite_A": "MLR85-F3",
+      "BrainSite_B": "PW51-SMA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 134",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5054,
+      "BrainSite_A": "MLR85-F3",
+      "BrainSite_B": "WSMSPT52-SMA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 134",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5055,
+      "BrainSite_A": "MLR85-F4",
+      "BrainSite_B": "BB47-FBA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 134",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5056,
+      "BrainSite_A": "BB47-FA",
+      "BrainSite_B": "B09-4",
+      "RelationCode": "S",
+      "Reference_Text": "p. 134",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 5057,
+      "BrainSite_A": "BB47-FBA",
+      "BrainSite_B": "B09-4",
+      "RelationCode": "S",
+      "Reference_Text": "p. 134",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5058,
+      "BrainSite_A": "MLR85-F1",
+      "BrainSite_B": "B09-4",
+      "RelationCode": "S",
+      "Reference_Text": "p. 134",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5059,
+      "BrainSite_A": "MLR85-F3",
+      "BrainSite_B": "BB47-FB",
+      "RelationCode": "S",
+      "Reference_Text": "p. 134",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5060,
+      "BrainSite_A": "MLR85-F5",
+      "BrainSite_B": "BB47-FCBm",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 134-135",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    }
+  ]
+}

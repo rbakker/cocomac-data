@@ -1,0 +1,186 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 187,
+  "TextID": "KCTEC95",
+  "Summary": "Krubitzer, LA et al. (KCTEC95)",
+  "Title": "A redefinition of somatosensory areas in the lateral sulcus of macaque monkeys.",
+  "Abstract": "The present investigation was designed to determine the organization of somatosensory fields in the lateral sulcus of macaque monkeys using standard microelectrode recording techniques. Our results provide evidence for two complete representations of the body surface. We term these fields the second somatosensory area (SII) and the parietal ventral area (PV) because of their similarities in position, internal organization, and relationship to anterior parietal fields, as described for SII and PV in other mammals. Areas SII and PV are mirror-symmetrical representations of the body surface, sharing a common boundary at the representations of the digits of the hand and foot, lips, and mouth. These fields are located adjacent to the face representations of anterior parietal fields (areas 3b, 1, and 2), and are bounded ventrally and caudally by other regions of cortex in which neurons are responsive to somatic or multimodal stimulation. The finding of a double representation of the body surface in the region of cortex traditionally designated as SII may explain conflicting descriptions of SII organization in macaque monkeys. In addition, the present study raises some questions regarding the designation of serial processing pathways in Old World monkeys, by suggesting that fields may have been confused in studies demonstrating such pathways. We propose that SII and PV are components of a common plan of organization, and are present in many eutherian mammals.",
+  "Year": 1995,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "This article contains mapping data only",
+  "Authors": [
+    "Krubitzer, LA",
+    "Clarey, J",
+    "Tweedale, R",
+    "Elston, G",
+    "Calford, M"
+  ],
+  "JournalArticle": {
+    "ID": 180,
+    "PMID": 7751949,
+    "Journal": "J. Neurosci.",
+    "Volume": "15",
+    "Pages": "3821-3839"
+  },
+  "BrainMap": {
+    "ID": 187,
+    "BrainMap": "KCTEC95",
+    "Delineation_BrainSites": 12,
+    "UnspecificAdoption_BrainSites": 0,
+    "Comments": "This article defines secondary somatosensory areas in the lateral sulcus.",
+    "Delineation": {
+      "ID": 133,
+      "Reference_Text": "pp.3823-3831",
+      "Reference_Figures": "Fig.2",
+      "Region_Parcellation": "lateral sulcus",
+      "Citation": "\"We term these fields the second somatosensory area (SII) and the parietal ventral area (PV) because of their similarities in position , internal organization, and relationship to anterior parietal fields, as described for SII and PV in other mammals\"..\"There was also evidence for another field lateral to SII and PV, which was located on the insula, fundus, and lower bank of the lateral sulcus. This field was termed VS, because its location and organization were similar to those of VS descibed in owl monkeys and flying foxes.\"",
+      "ImportantNewBrainSites": "PV, VS"
+    },
+    "Methods": [
+      {
+        "ID": 208,
+        "Criterion": "Electrophysiology",
+        "MethodicalDetails": "tungsten-in-glass electrode recordings",
+        "Reference_Text": "pp. 3822-3823"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 3566,
+        "BrainSite": "KCTEC95-1",
+        "Acronym": "1 - AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3567,
+        "BrainSite": "KCTEC95-2",
+        "Acronym": "2 - AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3568,
+        "BrainSite": "KCTEC95-SII",
+        "Acronym": "SII - SECONDARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3569,
+        "BrainSite": "KCTEC95-VS",
+        "Acronym": "VS - VENTRAL SOMATOSENSORY AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3570,
+        "BrainSite": "KCTEC95-3a",
+        "Acronym": "3A - POSTCENTRAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3571,
+        "BrainSite": "KCTEC95-3b",
+        "Acronym": "3B - POSTCENTRAL AREA 3B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3572,
+        "BrainSite": "KCTEC95-5",
+        "Acronym": "5 - AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3573,
+        "BrainSite": "KCTEC95-7a",
+        "Acronym": "7A - AREA 7A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3574,
+        "BrainSite": "KCTEC95-7b",
+        "Acronym": "7B - AREA 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3575,
+        "BrainSite": "KCTEC95-A",
+        "Acronym": "A - AUDITORY AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3576,
+        "BrainSite": "KCTEC95-PV",
+        "Acronym": "PV - PARIETAL VENTRAL AREA (SOMATOSENSORY)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3577,
+        "BrainSite": "KCTEC95-SI",
+        "Acronym": "SI - PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4526,
+      "BrainSite_A": "KCTEC95-PV",
+      "BrainSite_B": "RB80a-SII",
+      "RelationCode": "O",
+      "Reference_Text": "p. 3835",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"In two of these reports, it is likely that the proposed SII contained portions of both SII and PV of the present investigation (Whitsel et al.,1969; Robinson and Burton, 1980).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 4527,
+      "BrainSite_A": "KCTEC95-PV",
+      "BrainSite_B": "WPW69-SII",
+      "RelationCode": "O",
+      "Reference_Text": "p. 3835",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"In two of these reports, it is likely that the proposed SII contained portions of both SII and PV of the present investigation (Whitsel et al.,1969; Robinson and Burton, 1980).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 4528,
+      "BrainSite_A": "KCTEC95-SII",
+      "BrainSite_B": "RB80a-SII",
+      "RelationCode": "O",
+      "Reference_Text": "p. 3835",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"In two of these reports, it is likely that the proposed SII contained portions of both SII and PV of the present investigation (Whitsel et al.,1969; Robinson and Burton, 1980).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 4529,
+      "BrainSite_A": "KCTEC95-SII",
+      "BrainSite_B": "WPW69-SII",
+      "RelationCode": "O",
+      "Reference_Text": "p. 3835",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"In two of these reports, it is likely that the proposed SII contained portions of both SII and PV of the present investigation (Whitsel et al.,1969; Robinson and Burton, 1980).\"",
+      "Comments": "-"
+    }
+  ]
+}

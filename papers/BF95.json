@@ -1,0 +1,5547 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 39,
+  "TextID": "BF95",
+  "Summary": "Burton, H et al. (BF95)",
+  "Title": "Ipsilateral intracortical connections of physiologically defined cutaneous representations in areas 3b and 1 of\r\nmacaque monkeys: projections in the vicinity of the central sulcus.",
+  "Abstract": "",
+  "Year": 1995,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Burton, H",
+    "Fabri, M"
+  ],
+  "JournalArticle": {
+    "ID": 36,
+    "PMID": 7636029,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "355",
+    "Pages": "508-538"
+  },
+  "BrainMap": {
+    "ID": 39,
+    "BrainMap": "BF95",
+    "Delineation_BrainSites": 30,
+    "UnspecificAdoption_BrainSites": 24,
+    "Delineation": {
+      "ID": 29,
+      "Reference_Text": "p.510",
+      "Reference_Figures": "Figs. 1,4,6,9,12,15",
+      "Region_Parcellation": "Primary sensory cortex",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained in every case..\" (p.510)"
+    },
+    "UnspecificAdoption": {
+      "ID": 19,
+      "Comments": "No clear Reference is given in the article for the use of the acronyms 1,2,3a,3b,4,5,7b,Ri,AIP,Ig,VPM,VPL,VPLc,LD,CL,MD,LP,VMb,VPI,PLa,CM,SI,"
+    },
+    "Methods": [
+      {
+        "ID": 37,
+        "Criterion": "Electrophysiology",
+        "MethodicalDetails": "multi neuron recording",
+        "Reference_Text": "p.510"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 870,
+        "BrainSite": "BF95-SI_Arm",
+        "Acronym": "SI_ARM - ARM AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 871,
+        "BrainSite": "BF95-SI_D1",
+        "Acronym": "SI_D1 - DIGIT 1 AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 872,
+        "BrainSite": "BF95-SI_D3-5",
+        "Acronym": "SI_D3-5 - DIGIT 3,4 AND 5 AREA OF PRIMARY SENSORY ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 873,
+        "BrainSite": "BF95-SI_D3p",
+        "Acronym": "SI_D3P - PROXIMAL DIGIT 3 AREA OF PRIMARY SENSORY ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 874,
+        "BrainSite": "BF95-SI_D4",
+        "Acronym": "SI_D4 - DIGIT 4 AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 875,
+        "BrainSite": "BF95-SI_D4p",
+        "Acronym": "SI_D4P - PROXIMAL DIGIT 4 AREA OF PRIMARY SENSORY ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 876,
+        "BrainSite": "BF95-SI_D5",
+        "Acronym": "SI_D5 - DIGIT 5 AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 877,
+        "BrainSite": "BF95-SI_Hnd",
+        "Acronym": "SI_HND - HAND AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 878,
+        "BrainSite": "BF95-SI_Leg",
+        "Acronym": "SI_LEG - LEG AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 879,
+        "BrainSite": "BF95-SI_LL",
+        "Acronym": "SI_LL - LOWER LIP AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 880,
+        "BrainSite": "BF95-SI_Max",
+        "Acronym": "SI_MAX - MAXILLARY REGION OF FACE AREA OF PRIMARY ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 881,
+        "BrainSite": "BF95-SI_T1",
+        "Acronym": "SI_T1 - TOE 1 AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 882,
+        "BrainSite": "BF95-SI_D1p",
+        "Acronym": "SI_D1P - PROXIMAL DIGIT 1 AREA OF PRIMARY SENSORY ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 883,
+        "BrainSite": "BF95-SI_T2",
+        "Acronym": "SI_T2 - TOE 2 AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 884,
+        "BrainSite": "BF95-SI_T2-4",
+        "Acronym": "SI_T2-4 - TOES 2,3 AND 4 AREA OF PRIMARY SENSORY C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 885,
+        "BrainSite": "BF95-SI_T3",
+        "Acronym": "SI_T3 - TOE 3 AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 886,
+        "BrainSite": "BF95-SI_T3-4",
+        "Acronym": "SI_T3-4 - TOE 3 AND 4 AREA OF PRIMARY SENSORY CORT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 887,
+        "BrainSite": "BF95-SI_T4",
+        "Acronym": "SI_T4 - TOE 4 AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 888,
+        "BrainSite": "BF95-SI_T4-5",
+        "Acronym": "SI_T4-5 - TOE 4 AND 5 AREA OF PRIMARY SENSORY CORT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 889,
+        "BrainSite": "BF95-SI_T5",
+        "Acronym": "SI_T5 - TOE 5 AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 890,
+        "BrainSite": "BF95-SI_Trnk",
+        "Acronym": "SI_TRNK - TRUNK AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 891,
+        "BrainSite": "BF95-SI_UL",
+        "Acronym": "SI_UL - UPPER LIP AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 892,
+        "BrainSite": "BF95-SI_ULp",
+        "Acronym": "SI_ULP - PROXIMAL UPPER LIP AREA OF PRIMARY SENSOR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 893,
+        "BrainSite": "BF95-SI_D2",
+        "Acronym": "SI_D2 - DIGIT 2 AREA OF PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 894,
+        "BrainSite": "BF95-SI_D2-3",
+        "Acronym": "SI_D2-3 - DIGIT 2 AND 3 AREA OF PRIMARY SENSORY CO",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 895,
+        "BrainSite": "BF95-SI_D2-3p",
+        "Acronym": "SI_D2-3P - DIGIT 2 AND PROXIMAL DIGIT 3 AREA OF PR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 896,
+        "BrainSite": "BF95-SI_D2-4",
+        "Acronym": "SI_D2-4 - DIGIT 2,3 AND 4 AREA OF PRIMARY SENSORY ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 897,
+        "BrainSite": "BF95-SI_D3",
+        "Acronym": "SI_D3 - DIGIT 3 AREA OR PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 898,
+        "BrainSite": "BF95-SI_D3-4",
+        "Acronym": "SI_D3-4 - DIGIT 3 AND 4 AREA OF PRIMARY SENSORY CO",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 899,
+        "BrainSite": "BF95-SI_D3-4p",
+        "Acronym": "SI_D3-4P - DIGIT 3 AND PROXIMAL DIGIT 4 AREA OF PR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 900,
+        "BrainSite": "BF95-1",
+        "Acronym": "1 - AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 901,
+        "BrainSite": "BF95-2",
+        "Acronym": "2 - AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 902,
+        "BrainSite": "BF95-Ig",
+        "Acronym": "IG - GRANULAR INSULAR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 903,
+        "BrainSite": "BF95-LD",
+        "Acronym": "LD - LATERODORSAL NUCLEUS (THALAMUS)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 904,
+        "BrainSite": "BF95-LP",
+        "Acronym": "LP - NUCLEUS LATERALIS POSTERIOR THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 905,
+        "BrainSite": "BF95-MD",
+        "Acronym": "MD - NUCLEUS MEDIALIS DORSALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 906,
+        "BrainSite": "BF95-Pla",
+        "Acronym": "PLA - ANTERIOR PULVINAR NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 907,
+        "BrainSite": "BF95-Po",
+        "Acronym": "PO - POSTERIOR NUCLEUS OF THE THALAMUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 908,
+        "BrainSite": "BF95-Ri",
+        "Acronym": "RI - RETROINSULAR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 909,
+        "BrainSite": "BF95-SI",
+        "Acronym": "SI - PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 910,
+        "BrainSite": "BF95-SII",
+        "Acronym": "SII - SECONDARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 911,
+        "BrainSite": "BF95-VMb",
+        "Acronym": "VMB - VENTROMEDIAL NUCLEUS, PARS BASALIS (THALAMUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 912,
+        "BrainSite": "BF95-3a",
+        "Acronym": "3A - POSTCENTRAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 913,
+        "BrainSite": "BF95-VPI",
+        "Acronym": "VPI - NUCLEUS VENTRALIS POSTERIOR INFERIOR THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 914,
+        "BrainSite": "BF95-VPL",
+        "Acronym": "VPL - AENTRAL POSTERIOR LATERAL NUCLEUS (THALAMUS)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 915,
+        "BrainSite": "BF95-VPLc",
+        "Acronym": "VPLC - NUCLEUS VENTRALIS POSTERIOR LATERALIS THALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 916,
+        "BrainSite": "BF95-VPM",
+        "Acronym": "VPM - NUCLEUS VENTRALIS POSTERIOR MEDIALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 917,
+        "BrainSite": "BF95-3b",
+        "Acronym": "3B - POSTCENTRAL AREA 3B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 918,
+        "BrainSite": "BF95-4",
+        "Acronym": "4 - AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 919,
+        "BrainSite": "BF95-5",
+        "Acronym": "5 - AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 920,
+        "BrainSite": "BF95-7b",
+        "Acronym": "7B - AREA 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 921,
+        "BrainSite": "BF95-AIP",
+        "Acronym": "AIP - ANTERIOR INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 922,
+        "BrainSite": "BF95-Cl",
+        "Acronym": "CL - NUCLEUS CENTRALIS LATERALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 923,
+        "BrainSite": "BF95-CM",
+        "Acronym": "CM - NUCLEUS CENTRUM MEDIANUM (THALAMUS)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 1216,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_Arm",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1217,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_D2-4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1218,
+      "BrainSite_A": "BF95-3b",
+      "BrainSite_B": "BF95-SI_Leg",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1219,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_Trnk",
+      "RelationCode": "O",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1220,
+      "BrainSite_A": "BF95-3b",
+      "BrainSite_B": "BF95-SI_Trnk",
+      "RelationCode": "O",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1221,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_Hnd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1222,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_LL",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1223,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_T1",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1224,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_T2-4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1225,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_T4-5",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1226,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_UL",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1227,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_ULp",
+      "RelationCode": "L",
+      "BrainSite_B_text": "BF95-SI_Ulp",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1228,
+      "BrainSite_A": "BF95-2",
+      "BrainSite_B": "BF95-SI_D3-5",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1229,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_Arm",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1230,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_D1",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "A",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1231,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_Leg",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "A",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1232,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_LL",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1233,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_Max",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1234,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_T1",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "A",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1235,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_T2",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1236,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_T2-4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1237,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_T3",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1238,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_T3-4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1239,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_T4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1240,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_T4-5",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1241,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_D2",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "A",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1242,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_T5",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1243,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_Trnk",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "A",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1244,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_UL",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1245,
+      "BrainSite_A": "BF95-SI_D1",
+      "BrainSite_B": "BF95-SI_D1p",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1246,
+      "BrainSite_A": "BF95-SI_D2-3",
+      "BrainSite_B": "BF95-SI_D2-3p",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1247,
+      "BrainSite_A": "BF95-SI_D2-3",
+      "BrainSite_B": "BF95-SI_D3",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1248,
+      "BrainSite_A": "BF95-SI_D2-4",
+      "BrainSite_B": "BF95-SI_D3",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1249,
+      "BrainSite_A": "BF95-SI_D2-4",
+      "BrainSite_B": "BF95-SI_D4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1250,
+      "BrainSite_A": "BF95-SI_D3",
+      "BrainSite_B": "BF95-SI_D3p",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1251,
+      "BrainSite_A": "BF95-SI_D3-4",
+      "BrainSite_B": "BF95-SI_D3-4p",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1252,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_D2-3",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1253,
+      "BrainSite_A": "BF95-SI_D3-4",
+      "BrainSite_B": "BF95-SI_D4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1254,
+      "BrainSite_A": "BF95-SI_D3-5",
+      "BrainSite_B": "BF95-SI_D4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1255,
+      "BrainSite_A": "BF95-SI_D3-5",
+      "BrainSite_B": "BF95-SI_D5",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1256,
+      "BrainSite_A": "BF95-SI_D4",
+      "BrainSite_B": "BF95-SI_D4p",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1257,
+      "BrainSite_A": "BF95-SI_T2-4",
+      "BrainSite_B": "BF95-SI_T3",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1258,
+      "BrainSite_A": "BF95-SI_T2-4",
+      "BrainSite_B": "BF95-SI_T4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1259,
+      "BrainSite_A": "BF95-SI_T3-4",
+      "BrainSite_B": "BF95-SI_T4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1260,
+      "BrainSite_A": "BF95-SI_T4-5",
+      "BrainSite_B": "BF95-SI_T5",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1261,
+      "BrainSite_A": "BF95-SI_UL",
+      "BrainSite_B": "BF95-SI_ULp",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1262,
+      "BrainSite_A": "BF95-SI_D2",
+      "BrainSite_B": "BF95-SI_D2-3",
+      "RelationCode": "S",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1263,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_D2-4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1264,
+      "BrainSite_A": "BF95-SI_D2",
+      "BrainSite_B": "BF95-SI_D2-4",
+      "RelationCode": "S",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1265,
+      "BrainSite_A": "BF95-SI_D3",
+      "BrainSite_B": "BF95-SI_D3-4",
+      "RelationCode": "S",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1266,
+      "BrainSite_A": "BF95-SI_D3",
+      "BrainSite_B": "BF95-SI_D3-5",
+      "RelationCode": "S",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1267,
+      "BrainSite_A": "BF95-SI_T2",
+      "BrainSite_B": "BF95-SI_T2-4",
+      "RelationCode": "S",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1268,
+      "BrainSite_A": "BF95-SI_T3",
+      "BrainSite_B": "BF95-SI_T3-4",
+      "RelationCode": "S",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1269,
+      "BrainSite_A": "BF95-SI_T4",
+      "BrainSite_B": "BF95-SI_T4-5",
+      "RelationCode": "S",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1270,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_D3",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "A",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1271,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_D3-4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "A",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1272,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_D4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "A",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1273,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_D5",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "A",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1274,
+      "BrainSite_A": "BF95-SI",
+      "BrainSite_B": "BF95-SI_Hnd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510",
+      "Reference_Figures": "- / 1 / 4",
+      "PDC_Relation": "H",
+      "Citation": "\"Prior to injecting tracers, a partial physiological map of SI was obtained\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 1275,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_Max",
+      "RelationCode": "L",
+      "BrainSite_B_text": "BF95-SI_MAX",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1276,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_D2-4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1277,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_Trnk",
+      "RelationCode": "O",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1278,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_Leg",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1279,
+      "BrainSite_A": "BF95-2",
+      "BrainSite_B": "BF95-SI_D3-5",
+      "RelationCode": "O",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1280,
+      "BrainSite_A": "BF95-3b",
+      "BrainSite_B": "BF95-SI_Trnk",
+      "RelationCode": "O",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1281,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_Arm",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1282,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_Hnd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1283,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_LL",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1284,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_T1",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1285,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_T2-4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1286,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_T4-5",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1287,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_UL",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1288,
+      "BrainSite_A": "BF95-1",
+      "BrainSite_B": "BF95-SI_ULp",
+      "RelationCode": "L",
+      "Reference_Text": "p. 510,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 50,
+      "Reference_Text": "p.510",
+      "Reference_Figures": "Figs. 1,4,6,9,12,15",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "9-15 d",
+      "Thickness_Sections": "50",
+      "Comments": "Survival times: 1 animal 9d, 1 animal 13d, 13 animals 14d and 1 animal 15d",
+      "Animals": {
+        "ID": 50,
+        "Nbr_AllAnimals": "16",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 40,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "8"
+          },
+          {
+            "ID": 41,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "8"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 229,
+          "BrainSite": "BF95-SI_T4-5",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig. 9",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 286,
+              "Citation": "\"The cortical fields with labeled cells from the two tracer injections differed in MF 60.\"",
+              "Reference_Text": "pp.520-522",
+              "Reference_Figures": "Figs. 9,10,11",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4451,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4452,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4453,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4454,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4455,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4456,
+                  "BrainSite": "BF95-Pla",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4457,
+                  "BrainSite": "BF95-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4458,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4459,
+                  "BrainSite": "BF95-VPLc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4460,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4461,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4462,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4463,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4464,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4465,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 230,
+          "BrainSite": "BF95-SI_D4",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.6",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Comments": "Methodical Problems box is ticked, because Fig.7 clearly shows, that injection reached white matter.",
+          "Results": [
+            {
+              "ID": 287,
+              "Citation": "\"In comparison with area 1 injections, most of the same cortical fields contained labeled cells after injecting area 3b.\"",
+              "Reference_Text": "pp.516-519",
+              "Reference_Figures": "Figs.6,7,8",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4466,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4467,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4468,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4469,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "B",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4470,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4471,
+                  "BrainSite": "BF95-VPLc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4472,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4473,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4474,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4475,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4476,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4477,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 231,
+          "BrainSite": "BF95-SI_Hnd",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 288,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 232,
+          "BrainSite": "BF95-SI_T3-4",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.12",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 289,
+              "Citation": "\"IThe cortical fields labeled with FB and DY in MF 63 resembled the distributions observed in MF 60 in showing evidence of distinctions between the source of projections to areas 3b and 1-2.\"",
+              "Reference_Text": "pp.522-523",
+              "Reference_Figures": "Figs.11,12,13",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4478,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4479,
+                  "BrainSite": "BF95-Pla",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4480,
+                  "BrainSite": "BF95-Po",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4481,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4482,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4483,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4484,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4485,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4486,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4487,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4488,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4489,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4490,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4491,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4492,
+                  "BrainSite": "BF95-VPLc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 233,
+          "BrainSite": "BF95-SI_LL",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.15",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 290,
+              "Citation": "\"The labeled cell distribution in MF 64 also show possible overlap between connections associated with the trigeminal region and the rest of SI\"",
+              "Reference_Text": "pp.526-529",
+              "Reference_Figures": "Figs.15,16,17",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4493,
+                  "BrainSite": "BF95-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4494,
+                  "BrainSite": "BF95-Ig",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4495,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4496,
+                  "BrainSite": "BF95-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4497,
+                  "BrainSite": "BF95-SII",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4498,
+                  "BrainSite": "BF95-7b",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4499,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4500,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4501,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4502,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4503,
+                  "BrainSite": "BF95-Ri",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4504,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4505,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4506,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4507,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4508,
+                  "BrainSite": "BF95-AIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4509,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4510,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4511,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 234,
+          "BrainSite": "BF95-SI_D3",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.1",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Comments": "Methodical Problems box is ticked, because Fig.2 clearly shows, that injection reached white matter.",
+          "Results": [
+            {
+              "ID": 291,
+              "Citation": "\"The retrograde labeling distribution in MN1 showed projections from several cortical areas to the area 1 region representing the distal tips of digits 2 and 3.\"",
+              "Reference_Text": "pp. 513-515",
+              "Reference_Figures": "Figs. 2,3",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4512,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4513,
+                  "BrainSite": "BF95-Pla",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4514,
+                  "BrainSite": "BF95-Po",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4515,
+                  "BrainSite": "BF95-VPLc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4516,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4517,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4518,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4519,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4520,
+                  "BrainSite": "BF95-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4521,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4522,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4523,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4524,
+                  "BrainSite": "BF95-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4525,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4526,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4527,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4528,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 235,
+          "BrainSite": "BF95-SI_UL",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 292,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 236,
+          "BrainSite": "BF95-SI_LL",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 293,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 237,
+          "BrainSite": "BF95-SI_T1",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 294,
+              "Citation": "\"MN 12 also received an injection of DY into the area 1 region for toe 1. The connections labeled in the vicinity of this injections entirely resembled those described above for the cases MF 60 and MF 63.\"",
+              "Reference_Text": "p.526",
+              "Reference_Figures": "Fig.14",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4529,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4530,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4531,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4532,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4533,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4534,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 238,
+          "BrainSite": "BF95-SI_D1p",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.4",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "-",
+          "Results": [
+            {
+              "ID": 295,
+              "Citation": "\"The results from MN3 (Figs.3-5) shoe connections to the area 1 representation of proximal parts of digits (Fig.1).\"",
+              "Reference_Text": "pp. 515-516",
+              "Reference_Figures": "Figs. 3-5",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4535,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4536,
+                  "BrainSite": "BF95-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4537,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4538,
+                  "BrainSite": "BF95-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4539,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4540,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4541,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4542,
+                  "BrainSite": "BF95-Pla",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4543,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4544,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4545,
+                  "BrainSite": "BF95-Po",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4546,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4547,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4548,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4549,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4550,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4551,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 239,
+          "BrainSite": "BF95-SI_D2",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 296,
+              "Citation": "\"The retrogade labeling distribution in MN 1 showed projections from several corticl areas..A similar pattern of projections was seen in MN 4.\"",
+              "Reference_Text": "pp.513-514",
+              "Reference_Figures": "Fig.3",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4552,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4553,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4554,
+                  "BrainSite": "BF95-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4555,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4556,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4557,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4558,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4559,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4560,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4561,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4562,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4563,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4564,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4565,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 240,
+          "BrainSite": "BF95-SI_Arm",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 297,
+              "Citation": "\"Six cases ( MF 56, MF 61, MF 62, MN 5, MN 12 ) received injections outside the distal limb representations..We mainly describe the summary 2-D maps for a few of these cases to avoid duplication in documenting this findings.\"",
+              "Reference_Text": "p.525",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 241,
+          "BrainSite": "BF95-SI_Hnd",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 298,
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 242,
+          "BrainSite": "BF95-SI_D3-4",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 299,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 243,
+          "BrainSite": "BF95-SI_D2-3",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 300,
+              "Citation": "\"Thus, the combined results from cases MN 1, MN 4 and MN 8 show strong reciprocal connections between distal digit regions of Area 1 and all of the cortical areas around the central sulcus\"",
+              "Reference_Text": "p. 513",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4566,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4567,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4568,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4569,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4570,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4571,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 244,
+          "BrainSite": "BF95-SI_D2",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 301,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 51,
+      "Reference_Text": "p.510",
+      "Reference_Figures": "Figs. 1,4,6,9,12,15",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "9-15 d",
+      "Thickness_Sections": "50",
+      "Comments": "survival times: 2 animals 9d, 1 animal 13d, 11 animals 14d, 1 animal 15d.",
+      "Animals": {
+        "ID": 51,
+        "Nbr_AllAnimals": "15",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 42,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "6"
+          },
+          {
+            "ID": 43,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "9"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 245,
+          "BrainSite": "BF95-SI_D2-3",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.4",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 302,
+              "Citation": "\"The results from MN3 (Figs.3-5) show connections to the area 1 representation of proximal parts of digits (Fig.1).\"",
+              "Reference_Text": "pp.515-516",
+              "Reference_Figures": "Figs.3-5",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4572,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4573,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4574,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4575,
+                  "BrainSite": "BF95-Pla",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4576,
+                  "BrainSite": "BF95-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4577,
+                  "BrainSite": "BF95-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4578,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4579,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4580,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4581,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4582,
+                  "BrainSite": "BF95-Po",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4583,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4584,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4585,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4586,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4587,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4588,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 246,
+          "BrainSite": "BF95-SI_Trnk",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 303,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 247,
+          "BrainSite": "BF95-SI_T1",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.9",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Laminae": [
+            {
+              "ID": 247,
+              "Laminae": "XXXX00",
+              "PDC_Laminae": "A"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 304,
+              "Citation": "\"The cortical fields with labeled cells from the two tracer injections differed in MF 60..These differences,..,May have arisen from confiment of the FB injection to the supragranular layers.\"",
+              "Reference_Text": "pp.520-522",
+              "Reference_Figures": "Figs.9,10,11",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4589,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4590,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4591,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4592,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4593,
+                  "BrainSite": "BF95-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4594,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4595,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4596,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4597,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4598,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4599,
+                  "BrainSite": "BF95-VPLc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4600,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4601,
+                  "BrainSite": "BF95-Pla",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 248,
+          "BrainSite": "BF95-SI_D2",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.6",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Comments": "Methodical Problems box is ticked, because Fig.7 clearly shows, that injection reached white matter.",
+          "Results": [
+            {
+              "ID": 305,
+              "Citation": "\"In comparison with area 1 injections, most of the same cortical fields contained labeled cells after injecting area 3b.\"",
+              "Reference_Text": "pp.516-519",
+              "Reference_Figures": "Figs.6,7,8",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4602,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4603,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4604,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4605,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4606,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4607,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4608,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4609,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4610,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4611,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4612,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4613,
+                  "BrainSite": "BF95-VPLc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 249,
+          "BrainSite": "BF95-SI_D1",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 306,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 250,
+          "BrainSite": "BF95-SI_T3-4",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.12",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 307,
+              "Citation": "\"IThe cortical fields labeled with FB and DY in MF 63 resembled the distributions observed in MF 60 in showing evidence of distinctions between the source of projections to areas 3b and 1-2.\"",
+              "Reference_Text": "pp.522-523",
+              "Reference_Figures": "Figs.11,12,13",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4614,
+                  "BrainSite": "BF95-Po",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4615,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4616,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4617,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4618,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4619,
+                  "BrainSite": "BF95-Pla",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4620,
+                  "BrainSite": "BF95-VPLc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4621,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4622,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4623,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4624,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4625,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4626,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4627,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4628,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 251,
+          "BrainSite": "BF95-SI_Max",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.15",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 308,
+              "Citation": "\"The labeled cell distribution in MF 64 also show possible overlap between connections associated with the trigeminal region and the rest of SI\"",
+              "Reference_Text": "pp.526-529",
+              "Reference_Figures": "Figs.15,16,17",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4629,
+                  "BrainSite": "BF95-SII",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4630,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4631,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4632,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4633,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4634,
+                  "BrainSite": "BF95-AIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4635,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4636,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4637,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4638,
+                  "BrainSite": "BF95-7b",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4639,
+                  "BrainSite": "BF95-Ri",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4640,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4641,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4642,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4643,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4644,
+                  "BrainSite": "BF95-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4645,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 252,
+          "BrainSite": "BF95-SI_D2",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.1",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "150-300 nl",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Comments": "Methodical Problems box is ticked, because Fig.2 clearly shows, that injection reached white matter.",
+          "Results": [
+            {
+              "ID": 309,
+              "Citation": "\"The retrograde labeling distribution in MN1 showed projections from several cortical areas to the area 1 region representing the distal tips of digits 2 and 3.\"",
+              "Reference_Text": "pp.513-515",
+              "Reference_Figures": "Figs. 1,2,3",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4646,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4647,
+                  "BrainSite": "BF95-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4648,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4649,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4650,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4651,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4652,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4653,
+                  "BrainSite": "BF95-Pla",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4654,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4655,
+                  "BrainSite": "BF95-Po",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4656,
+                  "BrainSite": "BF95-VPLc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4657,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4658,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4659,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4660,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4661,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 253,
+          "BrainSite": "BF95-SI_Trnk",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 310,
+              "Citation": "\"These injections labeled cells throughout the A-P extend of areas 3a, 3b and 1 (Fig.14)..\"",
+              "Reference_Text": "p.526",
+              "Reference_Figures": "Fig.14",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4662,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4663,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4664,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4665,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4666,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4667,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 254,
+          "BrainSite": "BF95-SI_D3-4",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 311,
+              "Citation": "\"The retrograde labeling distribution in MN 1 showed projections from several cortcal areas ..A similar pattern of projections was seen in MN 4.\"",
+              "Reference_Text": "pp. 513-514",
+              "Reference_Figures": "Figs.3,4",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4668,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4669,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4670,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4671,
+                  "BrainSite": "BF95-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4672,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4673,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4674,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4675,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4676,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4677,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4678,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4679,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4680,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4681,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 255,
+          "BrainSite": "BF95-SI_ULp",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 312,
+              "Citation": "\"Six cases ( MF 56, MF 61, MF 62, MN 5, MN 12 ) received injections outside the distal limb representations..We mainly describe the summary 2-D maps for a few of these cases to avoid duplication in documenting this findings.\"",
+              "Reference_Text": "p.525",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 256,
+          "BrainSite": "BF95-SI_T2-4",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 313,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 257,
+          "BrainSite": "BF95-SI_D1",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 314,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 258,
+          "BrainSite": "BF95-SI_D1p",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 315,
+              "Citation": "\"THe M-L expansion around the FB injection site in area 3b of MN 8 resembled the retrograde labeling seen in MF 61.\"",
+              "Reference_Text": "pp.516-519",
+              "Reference_Figures": "Fig.8",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4682,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4683,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4684,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4685,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4686,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4687,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 259,
+          "BrainSite": "BF95-SI_D4",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 316,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 52,
+      "Reference_Text": "p.510",
+      "Reference_Figures": "Figs. 1,4,6,9,12,15",
+      "TracerSubstance": "RD",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "9-15 d",
+      "Thickness_Sections": "50",
+      "Comments": "survival times: 1 animal 13d, 7 animals 14d and 1 animal 15d.",
+      "Animals": {
+        "ID": 52,
+        "Nbr_AllAnimals": "9",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 44,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "4"
+          },
+          {
+            "ID": 45,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "5"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 260,
+          "BrainSite": "BF95-SI_Arm",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 317,
+              "Citation": "\"THe M-L spread of RD in MF 61 was wider than seen with anterograde tracer injections into regions representing the digits.\"",
+              "Reference_Text": "pp.525-526",
+              "Reference_Figures": "Figs.6,7,8",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4688,
+                  "BrainSite": "BF95-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4689,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4690,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4691,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4692,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4693,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4694,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4695,
+                  "BrainSite": "BF95-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4696,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4697,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4698,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4699,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4700,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 261,
+          "BrainSite": "BF95-SI_D3-4",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 318,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 262,
+          "BrainSite": "BF95-SI_Leg",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.12",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 319,
+              "Citation": "\"The anterograde projections in MF 63 further illustrate disjointdistributions of labeling..\"",
+              "Reference_Text": "p.526",
+              "Reference_Figures": "Fig.11",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4701,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4702,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4703,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4704,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4705,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4706,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 263,
+          "BrainSite": "BF95-SI_D2-3p",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "Fig.15",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 320,
+              "Citation": "\"MF 64 also received an injection of RD...The 2-D map (Fig.17) shows, that the distribution..\"",
+              "Reference_Text": "p.529",
+              "Reference_Figures": "Figs.15,17",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4707,
+                  "BrainSite": "BF95-AIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4708,
+                  "BrainSite": "BF95-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4709,
+                  "BrainSite": "BF95-VMb",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4710,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4711,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4712,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4713,
+                  "BrainSite": "BF95-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4714,
+                  "BrainSite": "BF95-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4715,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4716,
+                  "BrainSite": "BF95-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4717,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4718,
+                  "BrainSite": "BF95-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4719,
+                  "BrainSite": "BF95-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4720,
+                  "BrainSite": "BF95-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4721,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4722,
+                  "BrainSite": "BF95-7b",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 264,
+          "BrainSite": "BF95-SI_D2-4",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 321,
+              "Citation": "\"Six cases ( MF 56, MF 61, MF 62, MN 5, MN 12 ) received injections outside the distal limb representations..We mainly describe the summary 2-D maps for a few of these cases to avoid duplication in documenting this findings.\"",
+              "Reference_Text": "p.525",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 265,
+          "BrainSite": "BF95-SI_Trnk",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 322,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 266,
+          "BrainSite": "BF95-SI_D2",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 323,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        },
+        {
+          "ID": 267,
+          "BrainSite": "BF95-SI_D3-4p",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 324,
+              "Citation": "\"..as shown by the confined spread of RD labeling to the immediate digit regions in all areas..\"",
+              "Reference_Text": "pp.519-520",
+              "Reference_Figures": "Fig.8",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "-",
+              "LabelledSites": [
+                {
+                  "ID": 4723,
+                  "BrainSite": "BF95-3b",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4724,
+                  "BrainSite": "BF95-3a",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4725,
+                  "BrainSite": "BF95-5",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4726,
+                  "BrainSite": "BF95-4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4727,
+                  "BrainSite": "BF95-2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4728,
+                  "BrainSite": "BF95-1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 268,
+          "BrainSite": "BF95-SI_D3",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 509-510",
+          "Reference_Figures": "-",
+          "Citation": "\"The injections were started..determined by prior recording of responses activated from cutaneous receptive fields.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,15-0,3",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 325,
+              "Citation": "-",
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Though the injection in this case is described, no information about labeling is presented in the article ."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

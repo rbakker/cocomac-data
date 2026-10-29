@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 205,
+  "TextID": "LHGMG05",
+  "Summary": "Luppino, G et al. (LHGMG05)",
+  "Title": "Occipital (V6) and parietal (V6A) areas in the anterior wall of the parieto-occipital sulcus of the macaque: a cytoarchitectonic study",
+  "Abstract": "The anterior wall of the parieto-occipital sulcus (POs) of the macaque monkey, classically considered as part of Brodmann's area 19, contains two functionally distinct areas: a ventral, purely visual area, V6, and a dorsal area, V6A, containing visual neurons and neurons related to the control of arm movements. The aim of this study was to establish whether areas V6 and V6A, so far identified only on a functional basis, have a cytoarchitectonic counterpart. The cytoarchitectonic analysis of 13 hemispheres from ten macaque brains, cut along different planes of section, showed that the anterior wall of the POs contains three distinct areas. One is located in the ventralmost part of the wall, another in the dorsalmost part of the wall, and the third occupies an intermediate position. The ventralmost region displays architectonic features typical of the occipital cytoarchitectonic domain, whereas the two dorsal areas display architectonic features typical of the posterior parietal cortex. Analysis of myeloarchitecture and of the distribution of SMI-32 immunoreactivity confirmed the cytoarchitectonic parcellation. Correlation of cytoarchitectonic maps with functional and hodological data strongly suggests that the ventral region corresponds to area V6, whereas the other two regions correspond to different subsectors of V6A, here named V6Av and V6Ad, respectively. The present data are in line with electrophysiological and hodological data, which suggest that area V6 is a classic extrastriate area, whereas V6A is an area of the posterior parietal cortex. They also suggest that V6A includes two separate cortical subdivisions, a view supported by preliminary functional and hodological data that needs further confirmation.",
+  "Year": 2005,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Luppino, G",
+    "Hamed, SB",
+    "Gamberini, M",
+    "Matelli, M"
+  ],
+  "JournalArticle": {
+    "ID": 196,
+    "PMID": 15978016,
+    "Journal": "Eur. J. Neurosci.",
+    "Volume": "21",
+    "Number": "",
+    "Pages": "3056-3076"
+  },
+  "BrainMap": {
+    "ID": 205,
+    "BrainMap": "LHGMG05",
+    "Delineation_BrainSites": 6,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 142,
+      "Reference_Text": "p.3065-3058",
+      "Reference_Figures": "Fig. 1",
+      "Region_Parcellation": "Parietal-occipital sulcus",
+      "Citation": "\"The aim of the present work was to search for possible architectonic counterparts of areas V6 and V6A by using a combined cyto-, immuno-, and myeloarchitectonic approach. We found that V6 and V6A have different architectonic patterns; an occipital pattern for V6 and a parietal pattern for V6A. These results provide architectonic criteria useful in defining areas V6 and V6A, so far identified only on the basis of their functional properties (see Galletti et al., 1996, 1999a, 1999b). Preliminary data have been presented in abstract form (Ben Hamed et al., 2000; Gamberini et al., 2002; Luppino et al., 2003).\"",
+      "ImportantNewBrainSites": "",
+      "RelatedMaps": "",
+      "Comments": ""
+    },
+    "Methods": [
+      {
+        "ID": 218,
+        "Criterion": "Immunohistochemical",
+        "MethodicalDetails": "SMI32 ",
+        "Reference_Text": "p.3057"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 3709,
+        "BrainSite": "LHGMG05-V6",
+        "Acronym": "V6 - VISUAL AREA 6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3710,
+        "BrainSite": "LHGMG05-V3",
+        "Acronym": "V3 - VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3711,
+        "BrainSite": "LHGMG05-V6A",
+        "Acronym": "V6A - VISUAL AREA V6A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3712,
+        "BrainSite": "LHGMG05-V6Ad",
+        "Acronym": "V6AD - DORSAL PART OF AREA V6A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3713,
+        "BrainSite": "LHGMG05-V6Av",
+        "Acronym": "V6AV - VENTRAL PART OF AREA V6A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3714,
+        "BrainSite": "LHGMG05-PEc",
+        "Acronym": "PEC - PARIETAL AREA PEC AREA 5 (PART)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  }
+}

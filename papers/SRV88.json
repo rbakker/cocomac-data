@@ -1,0 +1,3519 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 373,
+  "TextID": "SRV88",
+  "Summary": "Saunders, RC et al. (SRV88)",
+  "Title": "Comparison of the efferents of the amygdala and the hippocampal formation in the rhesus monkey: II. Reciprocal and non-reciprocal connections",
+  "Abstract": "The pattern of direct connections between the amygdala and the hippocampal formation in the rhesus monkey (Macaca mulatta) was delineated by using both anterograde and retrograde tract-tracing techniques. From the amygdala the accessory basal, medial basal, and the cortical nuclei and the cortical amygdaloid transition area send projections to the hippocampal formation. The efferents from the magnocellular part of the accessory basal nucleus and the cortical nuclei terminate in the molecular layer of subfields CA3, CA2, and CA1', and to a lesser extent in the molecular layer and the superficial part of the pyramidal cell layers of the prosubiculum. In contrast, the projections from the medial basal nucleus and the cortical amygdaloid transition area terminate in the molecular layer and the superficial part of the pyramidal cell layers of the prosubiculum only. From the hippocampal formation, subfield CA1' and the prosubiculum send efferents that terminate in the medial basal nucleus, the cortical transition area, and the ventral part of the cortical nuclei. In addition, the CA1' subfield projects to the ventral, parvicellular part of the accessory basal nucleus. The present data emphasize an important role for the prosubiculum and the CA1' subfield in medial temporal lobe area connections. Both regions, in addition to supporting direct connections between the amygdala and the hippocampal formation, also have extensive connections with the entorhinal cortex. As for the amygdala, the accessory basal nucleus sends efferents to both the hippocampal formation and the entorhinal cortex. The data demonstrate an anatomical means by which the amygdala, hippocampal formation, and the entorhinal cortex may interact. It is proposed that these connections may be important in the limbic memory system.",
+  "Year": 1988,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Saunders, RC",
+    "Rosene, DL",
+    "Van Hoesen, GW"
+  ],
+  "JournalArticle": {
+    "ID": 350,
+    "PMID": 2454247,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "271",
+    "Pages": "185-207"
+  },
+  "BrainMap": {
+    "ID": 373,
+    "BrainMap": "SRV88",
+    "Delineation_BrainSites": 64,
+    "UnspecificAdoption_BrainSites": 1,
+    "Delineation": {
+      "ID": 260,
+      "Reference_Text": "pp. 188-189, 191",
+      "Reference_Figures": "Figs. 1-4, 11-13",
+      "Region_Parcellation": "Hippocampal formation, entorhinal cortex, prosubiculum, amygdala",
+      "Comments": "The authors explicitly state which parcellation scheme they follow, but they delineate the areas by their own cytoarchitectonic analyses."
+    },
+    "UnspecificAdoption": {
+      "ID": 175,
+      "Reference_Text": "p. 200",
+      "Comments": "Areas TF and TH have been used in this paper without any information in the text or figures whether these areas are delineated by the authors or whether theses areas are adopted by them."
+    },
+    "Methods": [
+      {
+        "ID": 390,
+        "Criterion": "Cytoarchitecture"
+      },
+      {
+        "ID": 391,
+        "Criterion": "Enzyme distributions",
+        "MethodicalDetails": "AChE staining",
+        "Reference_Text": "p. 189"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 7090,
+        "BrainSite": "SRV88-28i",
+        "Acronym": "28I - INTERMEDIATE ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7091,
+        "BrainSite": "SRV88-28L",
+        "Acronym": "28L - LATERAL ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7092,
+        "BrainSite": "SRV88-CA1´-SO",
+        "Acronym": "CA1´-SO - CA1´ SUBFIELD, STRATUM ORIENS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7093,
+        "BrainSite": "SRV88-CA1´-SP",
+        "Acronym": "CA1´-SP - CA1´ SUBFIELD, STRATUM PYRAMIDALE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7094,
+        "BrainSite": "SRV88-CA1´-SR",
+        "Acronym": "CA1´-SR - CA1´ SUBFIELD, STRATUM RADIATUM",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7095,
+        "BrainSite": "SRV88-CA1-SA",
+        "Acronym": "CA1-SA - CA1 SUBFIELD, (STRATUM) ALVEUS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7096,
+        "BrainSite": "SRV88-CA1-SM",
+        "Acronym": "CA1-SM - CA1 SUBFIELD, STRATUM MOLECULARE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7097,
+        "BrainSite": "SRV88-CA1-SO",
+        "Acronym": "CA1-SO - CA1 SUBFIELD, STRATUM ORIENS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7098,
+        "BrainSite": "SRV88-CA1-SP",
+        "Acronym": "CA1-SP - CA1 SUBFIELD, STRATUM PYRAMIDALE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7099,
+        "BrainSite": "SRV88-CA1-SR",
+        "Acronym": "CA1-SR - CA1 SUBFIELD, STRATUM RADIATUM",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7100,
+        "BrainSite": "SRV88-CA2",
+        "Acronym": "CA2 - CA2 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7101,
+        "BrainSite": "SRV88-CA2-SA",
+        "Acronym": "CA2-SA - CA2 SUBFIELD, (STRATUM) ALVEUS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7102,
+        "BrainSite": "SRV88-28m",
+        "Acronym": "28M - MEDIAL ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7103,
+        "BrainSite": "SRV88-CA2-SM",
+        "Acronym": "CA2-SM - CA2 SUBFIELD, STRATUM MOLECULARE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7104,
+        "BrainSite": "SRV88-CA2-SO",
+        "Acronym": "CA2-SO - CA2 SUBFIELD, STRATUM ORIENS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7105,
+        "BrainSite": "SRV88-CA2-SP",
+        "Acronym": "CA2-SP - CA2 SUBFIELD, STRATUM PYRAMIDALE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7106,
+        "BrainSite": "SRV88-CA2-SR",
+        "Acronym": "CA2-SR - CA2 SUBFIELD, STRATUM RADIATUM",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7107,
+        "BrainSite": "SRV88-CA3",
+        "Acronym": "CA3 - CA3 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7108,
+        "BrainSite": "SRV88-CA3-SA",
+        "Acronym": "CA3-SA - CA3 SUBFIELD, (STRATUM) ALVEUS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7109,
+        "BrainSite": "SRV88-CA3-SM",
+        "Acronym": "CA3-SM - CA3 SUBFIELD, STRATUM MOLECULARE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7110,
+        "BrainSite": "SRV88-CA3-SO",
+        "Acronym": "CA3-SO - CA3 SUBFIELD, STRATUM ORIENS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7111,
+        "BrainSite": "SRV88-CA3-SP",
+        "Acronym": "CA3-SP - CA3 SUBFIELD, STRATUM PYRAMIDALE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7112,
+        "BrainSite": "SRV88-CA3-SR",
+        "Acronym": "CA3-SR - CA3 SUBFIELD, STRATUM RADIATUM",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7113,
+        "BrainSite": "SRV88-28s",
+        "Acronym": "28S - SULCAL ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7114,
+        "BrainSite": "SRV88-CA4",
+        "Acronym": "CA4 - CA4 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7115,
+        "BrainSite": "SRV88-CE",
+        "Acronym": "CE - CENTRAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7116,
+        "BrainSite": "SRV88-CN",
+        "Acronym": "CN - CORTICAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7117,
+        "BrainSite": "SRV88-CTA",
+        "Acronym": "CTA - CORTICOAMYGDALAR TRANSITION AREA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7118,
+        "BrainSite": "SRV88-DG",
+        "Acronym": "DG - DENTATE GYRUS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7119,
+        "BrainSite": "SRV88-DGgc",
+        "Acronym": "DG-GC - DENTATE GYRUS-GRANULAR CELL LAYER",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7120,
+        "BrainSite": "SRV88-DGml",
+        "Acronym": "DG-ML - DENTATE GYRUS-MOLECULAR LAYER",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7121,
+        "BrainSite": "SRV88-DGpm",
+        "Acronym": "DG-PM - DENTATE GYRUS-POLYMORPHIC CELL LAYER",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7122,
+        "BrainSite": "SRV88-HATA",
+        "Acronym": "HATA - HIPPOCAMPAL-AMYGDALAR TRANSITION AREA",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7123,
+        "BrainSite": "SRV88-HATA-SA",
+        "Acronym": "HATA-SA - HIPPOCAMPAL-AMYGDALOID TRANSITION AREA- ",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7124,
+        "BrainSite": "SRV88-AAA",
+        "Acronym": "AAA - ANTERIOR AMYGDALOID AREA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7125,
+        "BrainSite": "SRV88-HATA-SM",
+        "Acronym": "HATA-SM - HIPPOCAMPAL-AMYGDALOID TRANSITION AREA- ",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7126,
+        "BrainSite": "SRV88-HATA-SO",
+        "Acronym": "HATA-SO - HIPPOCAMPAL-AMYGDALOID TRANSITION AREA- ",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7127,
+        "BrainSite": "SRV88-HATA-SP",
+        "Acronym": "HATA-SP - HIPPOCAMPAL-AMYGDALOID TRANSITION AREA- ",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7128,
+        "BrainSite": "SRV88-HATA-SR",
+        "Acronym": "HATA-SR - HIPPOCAMPAL-AMYGDALOID TRANSITION AREA- ",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7129,
+        "BrainSite": "SRV88-LB",
+        "Acronym": "LB - LATERAL BASAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7130,
+        "BrainSite": "SRV88-LT",
+        "Acronym": "LT - LATERAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7131,
+        "BrainSite": "SRV88-MB",
+        "Acronym": "MB - MEDIAL BASAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7132,
+        "BrainSite": "SRV88-ME",
+        "Acronym": "ME - MEDIAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7133,
+        "BrainSite": "SRV88-Pr1",
+        "Acronym": "PR1 - PRORHINAL CORTEX (ROSTROMEDIAL)",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7134,
+        "BrainSite": "SRV88-PreS",
+        "Acronym": "PRES - PRESUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7135,
+        "BrainSite": "SRV88-AB",
+        "Acronym": "AB - ACCESSORY BASAL NUCLEUS (AMYGDALA)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7136,
+        "BrainSite": "SRV88-PreS-Lpe",
+        "Acronym": "PRES-LPE - PRESUBICULUM-LAMINA PYRAMIDALE EXTERNA",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7137,
+        "BrainSite": "SRV88-PreS-Lpi",
+        "Acronym": "PRES-LPI - PRESUBICULUM-LAMINA PYRAMIDALE INTERNA",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7138,
+        "BrainSite": "SRV88-ProS",
+        "Acronym": "PROS - PROSUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7139,
+        "BrainSite": "SRV88-ProS-SA",
+        "Acronym": "PROS-SA - PROSUBICULUM, (STRATUM) ALVEUS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7140,
+        "BrainSite": "SRV88-ProS-SM",
+        "Acronym": "PROS-SM - PROSUBICULUM, STRATUM MOLECULARE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7141,
+        "BrainSite": "SRV88-ProS-SO",
+        "Acronym": "PROS-SO - PROSUBICULUM, STRATUM ORIENS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7142,
+        "BrainSite": "SRV88-ProS-SP",
+        "Acronym": "PROS-SP - PROSUBICULUM, STRATUM PYRAMIDALE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7143,
+        "BrainSite": "SRV88-ProS-SR",
+        "Acronym": "PROS-SR - PROSUBICULUM, STRATUM RADIATUM",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7144,
+        "BrainSite": "SRV88-Sub",
+        "Acronym": "SUB - SUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7145,
+        "BrainSite": "SRV88-Sub-SA",
+        "Acronym": "S-SA - SUBICULUM, (STRATUM) ALVEUS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7146,
+        "BrainSite": "SRV88-CA1",
+        "Acronym": "CA1 - CA1 SUBFIELD OF AMMON`S HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7147,
+        "BrainSite": "SRV88-Sub-SM",
+        "Acronym": "S-SM - SUBICULUM, STRATUM MOLECULARE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7148,
+        "BrainSite": "SRV88-Sub-SP",
+        "Acronym": "S-SP - SUBICULUM, STRATUM PYRAMIDALE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7149,
+        "BrainSite": "SRV88-TF",
+        "Acronym": "TF - TEMPORAL AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7150,
+        "BrainSite": "SRV88-TH",
+        "Acronym": "TH - TEMPORAL AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7151,
+        "BrainSite": "SRV88-CA1´",
+        "Acronym": "CA1´ - CA1´ SUBFIELD OF AMMON`S HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7152,
+        "BrainSite": "SRV88-CA1´-SA",
+        "Acronym": "CA1´-SA - CA1´ SUBFIELD, (STRATUM) ALVEUS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7153,
+        "BrainSite": "SRV88-CA1´-SM",
+        "Acronym": "CA1´-SM - CA1´ SUBFIELD, STRATUM MOLECULARE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7154,
+        "BrainSite": "SRV88-ParaS",
+        "Acronym": "PARAS - PARASUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 7903,
+      "BrainSite_A": "SRV88-CA1",
+      "BrainSite_B": "SRV88-CA1-SA",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7904,
+      "BrainSite_A": "SRV88-CA1",
+      "BrainSite_B": "SRV88-CA1-SM",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7905,
+      "BrainSite_A": "SRV88-CA2",
+      "BrainSite_B": "SRV88-CA2-SA",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7906,
+      "BrainSite_A": "SRV88-CA2",
+      "BrainSite_B": "SRV88-CA2-SM",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7907,
+      "BrainSite_A": "SRV88-CA2",
+      "BrainSite_B": "SRV88-CA2-SO",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7908,
+      "BrainSite_A": "SRV88-CA2",
+      "BrainSite_B": "SRV88-CA2-SP",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7909,
+      "BrainSite_A": "SRV88-CA2",
+      "BrainSite_B": "SRV88-CA2-SR",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7910,
+      "BrainSite_A": "SRV88-CA3",
+      "BrainSite_B": "SRV88-CA3-SA",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7911,
+      "BrainSite_A": "SRV88-CA3",
+      "BrainSite_B": "SRV88-CA3-SM",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7912,
+      "BrainSite_A": "SRV88-CA3",
+      "BrainSite_B": "SRV88-CA3-SO",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7913,
+      "BrainSite_A": "SRV88-CA3",
+      "BrainSite_B": "SRV88-CA3-SP",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7914,
+      "BrainSite_A": "SRV88-CA3",
+      "BrainSite_B": "SRV88-CA3-SR",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7915,
+      "BrainSite_A": "SRV88-CA1",
+      "BrainSite_B": "SRV88-CA1-SO",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7916,
+      "BrainSite_A": "SRV88-DG",
+      "BrainSite_B": "SRV88-DGgc",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7917,
+      "BrainSite_A": "SRV88-DG",
+      "BrainSite_B": "SRV88-DGml",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7918,
+      "BrainSite_A": "SRV88-DG",
+      "BrainSite_B": "SRV88-DGpm",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7919,
+      "BrainSite_A": "SRV88-HATA",
+      "BrainSite_B": "SRV88-HATA-SA",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7920,
+      "BrainSite_A": "SRV88-HATA",
+      "BrainSite_B": "SRV88-HATA-SM",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7921,
+      "BrainSite_A": "SRV88-HATA",
+      "BrainSite_B": "SRV88-HATA-SO",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7922,
+      "BrainSite_A": "SRV88-HATA",
+      "BrainSite_B": "SRV88-HATA-SP",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7923,
+      "BrainSite_A": "SRV88-HATA",
+      "BrainSite_B": "SRV88-HATA-SR",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7924,
+      "BrainSite_A": "SRV88-PreS",
+      "BrainSite_B": "SRV88-PreS-Lpe",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7925,
+      "BrainSite_A": "SRV88-PreS",
+      "BrainSite_B": "SRV88-PreS-Lpi",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7926,
+      "BrainSite_A": "SRV88-CA1",
+      "BrainSite_B": "SRV88-CA1-SP",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7927,
+      "BrainSite_A": "SRV88-ProS",
+      "BrainSite_B": "SRV88-ProS-SA",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7928,
+      "BrainSite_A": "SRV88-ProS",
+      "BrainSite_B": "SRV88-ProS-SM",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7929,
+      "BrainSite_A": "SRV88-ProS",
+      "BrainSite_B": "SRV88-ProS-SO",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7930,
+      "BrainSite_A": "SRV88-ProS",
+      "BrainSite_B": "SRV88-ProS-SP",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7931,
+      "BrainSite_A": "SRV88-ProS",
+      "BrainSite_B": "SRV88-ProS-SR",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7932,
+      "BrainSite_A": "SRV88-Sub",
+      "BrainSite_B": "SRV88-Sub-SA",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7933,
+      "BrainSite_A": "SRV88-Sub",
+      "BrainSite_B": "SRV88-Sub-SM",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7934,
+      "BrainSite_A": "SRV88-Sub",
+      "BrainSite_B": "SRV88-Sub-SP",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7935,
+      "BrainSite_A": "SRV88-CA1",
+      "BrainSite_B": "SRV88-CA1-SR",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7936,
+      "BrainSite_A": "SRV88-CA1´",
+      "BrainSite_B": "SRV88-CA1´-SA",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7937,
+      "BrainSite_A": "SRV88-CA1´",
+      "BrainSite_B": "SRV88-CA1´-SM",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7938,
+      "BrainSite_A": "SRV88-CA1´",
+      "BrainSite_B": "SRV88-CA1´-SO",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7939,
+      "BrainSite_A": "SRV88-CA1´",
+      "BrainSite_B": "SRV88-CA1´-SP",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7940,
+      "BrainSite_A": "SRV88-CA1´",
+      "BrainSite_B": "SRV88-CA1´-SR",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 188-191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7941,
+      "BrainSite_A": "SR88-28i",
+      "BrainSite_B": "SRV88-28i",
+      "RelationCode": "I",
+      "BrainSite_A_text": "SR88-28I",
+      "BrainSite_B_text": "SRV88-28I",
+      "Reference_Text": "-",
+      "Reference_Figures": "1,3",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "SRV88 and SR88 are companion papers, which are published in the same year, same journal, and have the same theme."
+    },
+    {
+      "ID": 7942,
+      "BrainSite_A": "SR88-28L",
+      "BrainSite_B": "SRV88-28L",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "1,3",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "SRV88 and SR88 are companion papers, which are published in the same year, same journal, and have the same theme."
+    },
+    {
+      "ID": 7943,
+      "BrainSite_A": "SR88-28m",
+      "BrainSite_B": "SRV88-28m",
+      "RelationCode": "I",
+      "BrainSite_A_text": "SR88-28M",
+      "BrainSite_B_text": "SRV88-28M",
+      "Reference_Text": "-",
+      "Reference_Figures": "1,3",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "SRV88 and SR88 are companion papers, which are published in the same year, same journal, and have the same theme."
+    },
+    {
+      "ID": 7944,
+      "BrainSite_A": "SR88-28s",
+      "BrainSite_B": "SRV88-28s",
+      "RelationCode": "I",
+      "BrainSite_A_text": "SR88-28S",
+      "BrainSite_B_text": "SRV88-28S",
+      "Reference_Text": "-",
+      "Reference_Figures": "1,3",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "SRV88 and SR88 are companion papers, which are published in the same year, same journal, and have the same theme."
+    },
+    {
+      "ID": 7945,
+      "BrainSite_A": "SR88-PreS",
+      "BrainSite_B": "SRV88-PreS",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "1,3",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "SRV88 and SR88 are companion papers, which are published in the same year, same journal, and have the same theme."
+    },
+    {
+      "ID": 7946,
+      "BrainSite_A": "SR88-AAA",
+      "BrainSite_B": "SRV88-AAA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "11-13",
+      "PDC_Relation": "H",
+      "Citation": "\"Amygdaloid complex. The nomenclature applied to the primate amygdala in this investigation was derived from the reports of Crosby and Humphrey ('41) and Lauer ('45). A detailed description was presented in the previous report (Saunders and Rosene, '88).\" (p. 188)"
+    },
+    {
+      "ID": 7947,
+      "BrainSite_A": "SR88-AB",
+      "BrainSite_B": "SRV88-AB",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "11-13",
+      "PDC_Relation": "H",
+      "Citation": "\"Amygdaloid complex. The nomenclature applied to the primate amygdala in this investigation was derived from the reports of Crosby and Humphrey ('41) and Lauer ('45). A detailed description was presented in the previous report (Saunders and Rosene, '88).\" (p. 188)"
+    },
+    {
+      "ID": 7948,
+      "BrainSite_A": "SR88-CE",
+      "BrainSite_B": "SRV88-CE",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "11-13",
+      "PDC_Relation": "H",
+      "Citation": "\"Amygdaloid complex. The nomenclature applied to the primate amygdala in this investigation was derived from the reports of Crosby and Humphrey ('41) and Lauer ('45). A detailed description was presented in the previous report (Saunders and Rosene, '88).\" (p. 188)"
+    },
+    {
+      "ID": 7949,
+      "BrainSite_A": "SR88-CN",
+      "BrainSite_B": "SRV88-CN",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "11-13",
+      "PDC_Relation": "H",
+      "Citation": "\"Amygdaloid complex. The nomenclature applied to the primate amygdala in this investigation was derived from the reports of Crosby and Humphrey ('41) and Lauer ('45). A detailed description was presented in the previous report (Saunders and Rosene, '88).\" (p. 188)"
+    },
+    {
+      "ID": 7950,
+      "BrainSite_A": "SR88-CTA",
+      "BrainSite_B": "SRV88-CTA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "11-13",
+      "PDC_Relation": "H",
+      "Citation": "\"Amygdaloid complex. The nomenclature applied to the primate amygdala in this investigation was derived from the reports of Crosby and Humphrey ('41) and Lauer ('45). A detailed description was presented in the previous report (Saunders and Rosene, '88).\" (p. 188)"
+    },
+    {
+      "ID": 7951,
+      "BrainSite_A": "SR88-HATA",
+      "BrainSite_B": "SRV88-HATA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "11-13",
+      "PDC_Relation": "H",
+      "Citation": "\"Amygdaloid complex. The nomenclature applied to the primate amygdala in this investigation was derived from the reports of Crosby and Humphrey ('41) and Lauer ('45). A detailed description was presented in the previous report (Saunders and Rosene, '88).\" (p. 188)"
+    },
+    {
+      "ID": 7952,
+      "BrainSite_A": "SR88-LB",
+      "BrainSite_B": "SRV88-LB",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "11-13",
+      "PDC_Relation": "H",
+      "Citation": "\"Amygdaloid complex. The nomenclature applied to the primate amygdala in this investigation was derived from the reports of Crosby and Humphrey ('41) and Lauer ('45). A detailed description was presented in the previous report (Saunders and Rosene, '88).\" (p. 188)"
+    },
+    {
+      "ID": 7953,
+      "BrainSite_A": "SR88-LT",
+      "BrainSite_B": "SRV88-LT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "11-13",
+      "PDC_Relation": "H",
+      "Citation": "\"Amygdaloid complex. The nomenclature applied to the primate amygdala in this investigation was derived from the reports of Crosby and Humphrey ('41) and Lauer ('45). A detailed description was presented in the previous report (Saunders and Rosene, '88).\" (p. 188)"
+    },
+    {
+      "ID": 7954,
+      "BrainSite_A": "SR88-MB",
+      "BrainSite_B": "SRV88-MB",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "11-13",
+      "PDC_Relation": "H",
+      "Citation": "\"Amygdaloid complex. The nomenclature applied to the primate amygdala in this investigation was derived from the reports of Crosby and Humphrey ('41) and Lauer ('45). A detailed description was presented in the previous report (Saunders and Rosene, '88).\" (p. 188)"
+    },
+    {
+      "ID": 7955,
+      "BrainSite_A": "SR88-ME",
+      "BrainSite_B": "SRV88-ME",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "11-13",
+      "PDC_Relation": "H",
+      "Citation": "\"Amygdaloid complex. The nomenclature applied to the primate amygdala in this investigation was derived from the reports of Crosby and Humphrey ('41) and Lauer ('45). A detailed description was presented in the previous report (Saunders and Rosene, '88).\" (p. 188)"
+    },
+    {
+      "ID": 7956,
+      "BrainSite_A": "SR88-CA1",
+      "BrainSite_B": "SRV88-CA1",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "1,3 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"Hippocampal formation. The nomenclature applied to the different subdivisions and levels of the primate hippocampal formation was derived from that of Lorente de No´ ('34), described in the previous report (Saunders and Rosene, '88), and is more fully illustrated elsewhere (Rosene and Van Hoesen, '87). The term \"hippocampal formation\" refers to the three- layered allocortex of the dentate gyrus, the Ammonic subfields CA1, CA2, CA3, and CA4, the prosubiculum, (ProS), and the subiculum (Sub). …Two subdivisions need further description because they figure prominently in the present results and have not been adequately described previously. These regions are the prosubiculum, and a region in the medial and dorsal part of the genu which we have termed CA1´.\" (p. 188)"
+    },
+    {
+      "ID": 7957,
+      "BrainSite_A": "SR88-CA1´",
+      "BrainSite_B": "SRV88-CA1´",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "1,3 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"Hippocampal formation. The nomenclature applied to the different subdivisions and levels of the primate hippocampal formation was derived from that of Lorente de No´ ('34), described in the previous report (Saunders and Rosene, '88), and is more fully illustrated elsewhere (Rosene and Van Hoesen, '87). The term \"hippocampal formation\" refers to the three- layered allocortex of the dentate gyrus, the Ammonic subfields CA1, CA2, CA3, and CA4, the prosubiculum, (ProS), and the subiculum (Sub). …Two subdivisions need further description because they figure prominently in the present results and have not been adequately described previously. These regions are the prosubiculum, and a region in the medial and dorsal part of the genu which we have termed CA1´.\" (p. 188)"
+    },
+    {
+      "ID": 7958,
+      "BrainSite_A": "SR88-CA2",
+      "BrainSite_B": "SRV88-CA2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "1,3 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"Hippocampal formation. The nomenclature applied to the different subdivisions and levels of the primate hippocampal formation was derived from that of Lorente de No´ ('34), described in the previous report (Saunders and Rosene, '88), and is more fully illustrated elsewhere (Rosene and Van Hoesen, '87). The term \"hippocampal formation\" refers to the three- layered allocortex of the dentate gyrus, the Ammonic subfields CA1, CA2, CA3, and CA4, the prosubiculum, (ProS), and the subiculum (Sub). …Two subdivisions need further description because they figure prominently in the present results and have not been adequately described previously. These regions are the prosubiculum, and a region in the medial and dorsal part of the genu which we have termed CA1´.\" (p. 188)"
+    },
+    {
+      "ID": 7959,
+      "BrainSite_A": "SR88-CA3",
+      "BrainSite_B": "SRV88-CA3",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "1,3 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"Hippocampal formation. The nomenclature applied to the different subdivisions and levels of the primate hippocampal formation was derived from that of Lorente de No´ ('34), described in the previous report (Saunders and Rosene, '88), and is more fully illustrated elsewhere (Rosene and Van Hoesen, '87). The term \"hippocampal formation\" refers to the three- layered allocortex of the dentate gyrus, the Ammonic subfields CA1, CA2, CA3, and CA4, the prosubiculum, (ProS), and the subiculum (Sub). …Two subdivisions need further description because they figure prominently in the present results and have not been adequately described previously. These regions are the prosubiculum, and a region in the medial and dorsal part of the genu which we have termed CA1´.\" (p. 188)"
+    },
+    {
+      "ID": 7960,
+      "BrainSite_A": "SR88-CA4",
+      "BrainSite_B": "SRV88-CA4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "1,3 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"Hippocampal formation. The nomenclature applied to the different subdivisions and levels of the primate hippocampal formation was derived from that of Lorente de No´ ('34), described in the previous report (Saunders and Rosene, '88), and is more fully illustrated elsewhere (Rosene and Van Hoesen, '87). The term \"hippocampal formation\" refers to the three- layered allocortex of the dentate gyrus, the Ammonic subfields CA1, CA2, CA3, and CA4, the prosubiculum, (ProS), and the subiculum (Sub). …Two subdivisions need further description because they figure prominently in the present results and have not been adequately described previously. These regions are the prosubiculum, and a region in the medial and dorsal part of the genu which we have termed CA1´.\" (p. 188)"
+    },
+    {
+      "ID": 7961,
+      "BrainSite_A": "SR88-DG",
+      "BrainSite_B": "SRV88-DG",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "1,3 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"Hippocampal formation. The nomenclature applied to the different subdivisions and levels of the primate hippocampal formation was derived from that of Lorente de No´ ('34), described in the previous report (Saunders and Rosene, '88), and is more fully illustrated elsewhere (Rosene and Van Hoesen, '87). The term \"hippocampal formation\" refers to the three- layered allocortex of the dentate gyrus, the Ammonic subfields CA1, CA2, CA3, and CA4, the prosubiculum, (ProS), and the subiculum (Sub). …Two subdivisions need further description because they figure prominently in the present results and have not been adequately described previously. These regions are the prosubiculum, and a region in the medial and dorsal part of the genu which we have termed CA1´.\" (p. 188)"
+    },
+    {
+      "ID": 7962,
+      "BrainSite_A": "SR88-ProS",
+      "BrainSite_B": "SRV88-ProS",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "1,3 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"Hippocampal formation. The nomenclature applied to the different subdivisions and levels of the primate hippocampal formation was derived from that of Lorente de No´ ('34), described in the previous report (Saunders and Rosene, '88), and is more fully illustrated elsewhere (Rosene and Van Hoesen, '87). The term \"hippocampal formation\" refers to the three- layered allocortex of the dentate gyrus, the Ammonic subfields CA1, CA2, CA3, and CA4, the prosubiculum, (ProS), and the subiculum (Sub). …Two subdivisions need further description because they figure prominently in the present results and have not been adequately described previously. These regions are the prosubiculum, and a region in the medial and dorsal part of the genu which we have termed CA1´.\" (p. 188)"
+    },
+    {
+      "ID": 7963,
+      "BrainSite_A": "SR88-Sub",
+      "BrainSite_B": "SRV88-Sub",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "1,3 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"Hippocampal formation. The nomenclature applied to the different subdivisions and levels of the primate hippocampal formation was derived from that of Lorente de No´ ('34), described in the previous report (Saunders and Rosene, '88), and is more fully illustrated elsewhere (Rosene and Van Hoesen, '87). The term \"hippocampal formation\" refers to the three- layered allocortex of the dentate gyrus, the Ammonic subfields CA1, CA2, CA3, and CA4, the prosubiculum, (ProS), and the subiculum (Sub). …Two subdivisions need further description because they figure prominently in the present results and have not been adequately described previously. These regions are the prosubiculum, and a region in the medial and dorsal part of the genu which we have termed CA1´.\" (p. 188)"
+    },
+    {
+      "ID": 7964,
+      "BrainSite_A": "SRV88-ParaS",
+      "BrainSite_B": "RV87-ParaS",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 7965,
+      "BrainSite_A": "SRV88-Pr1",
+      "BrainSite_B": "VP75-Pr1",
+      "RelationCode": "I",
+      "Reference_Text": "p. 200",
+      "Reference_Figures": "12-13",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is not clearly stated from which parcellation scheme the area Pr1 is adopted, but it is quite possible that it corresponds to area Pr (prorhinal cortex) of VP75, because their map is a classic map for the description of the prorhinal cortex and has the same abbreviation."
+    },
+    {
+      "ID": 7966,
+      "BrainSite_A": "SRV88-ProS",
+      "BrainSite_B": "L34-Pros.",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 188-189,191",
+      "Reference_Figures": "1,3",
+      "PDC_Relation": "H",
+      "Citation": "\"The cytoarchitectonic features of the prosubiculum are presented in Figs. 1 and 2. The \"prosubiculum\" was first mentioned by Vogt ('19) as a zone between the CA1 subfield and the subiculum; however, a description of its structure was not provided. Rose ('26) also mentions the prosubiculum, but again no detailed description of the region was given. It was Lorente de No´ ('34) who first described it in detail as a subdivision of the hippocampal formation. …As described by Lorente de No´, the prosubiculum is composed of four layers. …On the basis of only Golgi and Nissl stains, Lorente de No´ hypothesized that the prosubiculum might have its own \"distinctive chemical properties\" (Lorente de No´, '34, p. 136). Recently Bakst and Amaral ('84), and our own investigations (Moss and Rosene, '88; Rosene and Van Hoesen, '88), provide results consistent with this view. …Taken together the cytoarchitectural and histochemical characteristics of the prosubiculum suggest that it should be considered a distinct subdivision of the hippocampal formation. This is confirmed by the connectivity with the entorhinal and perirhinal cortices described previously (Saunders and Rosene, '88) and with the amygdala as described below.\" (pp. 188-189, 191)"
+    },
+    {
+      "ID": 7967,
+      "BrainSite_A": "SRV88-TF",
+      "BrainSite_B": "BB47-TF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 200",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is not stated, from which parcellation scheme areas TF and TH are adopted, but it is quite probable that they correspond to the same areas of BB47, because (i) they have the same abbreviation, (ii) approximately the same location (although both areas with their exact locations are not really described in SRV88), and (iii) the map of BB47 is a classic one for the description of the parahippocampal gyrus."
+    },
+    {
+      "ID": 7968,
+      "BrainSite_A": "SRV88-TH",
+      "BrainSite_B": "BB47-TH",
+      "RelationCode": "I",
+      "Reference_Text": "p. 200",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is not stated, from which parcellation scheme areas TF and TH are adopted, but it is quite probable that they correspond to the same areas of BB47, because (i) they have the same abbreviation, (ii) approximately the same location (although both areas with their exact locations are not really described in SRV88), and (iii) the map of BB47 is a classic one for the description of the parahippocampal gyrus."
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 639,
+      "Reference_Text": "pp. 186, 188",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "40",
+      "Comments": "It is said, that the results have been obtained from 46 rhesus monkeys. It is explicitly stated that 36 of these were used for cases with TAA, but it is not mentioned how many of the remaining 10 monkeys have been used for the WGA-HRP and FRT cases, respectively.",
+      "Animals": {
+        "ID": 639,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 661,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      }
+    },
+    {
+      "ID": 640,
+      "Reference_Text": "pp. 186, 188",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "5-10 d",
+      "Thickness_Sections": "10",
+      "Animals": {
+        "ID": 640,
+        "Nbr_AllAnimals": "36",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 662,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "36"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 191,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "100",
+          "SpecificActivity": "?",
+          "Ratio": "33"
+        },
+        {
+          "ID": 192,
+          "TracerSubstance": "[3H]-lysine",
+          "Activity": "100",
+          "SpecificActivity": "?",
+          "Ratio": "33"
+        },
+        {
+          "ID": 193,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "100",
+          "SpecificActivity": "?",
+          "Ratio": "33"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2750,
+          "BrainSite": "SRV88-CN",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 191",
+          "Reference_Figures": "Fig. 7",
+          "Citation": "\"Cortical nucleus. There was one case (case A-12) in which an injection was centered in the posterior part of the cortical nuclei with little involvement of the  deeper but adjacent accessory basal nucleus (see Fig. 7).\" (p. 191)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1327,
+              "BrainSite": "SRV88-AB",
+              "PDC_Site": "A",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "E"
+            },
+            {
+              "ID": 1328,
+              "BrainSite": "SRV88-MB",
+              "PDC_Site": "L",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3267,
+              "Citation": "\" Fiber pathways. The projections of the amygdala to the hippocampal formation followed two different routes. From the accessory basal nucleus and the cortical nuclei labeled fibers coursed medially and caudally in the molecular layer of HATA and the CA1´, CA2, and CA3 subfields of the genu of the hippocampus (Figs. 5, 7), and a few fibers continued through the molecular layer of CA1 to reach the prosubiculum. In contrast, labeled fibers from the medial basal nucleus or the cortical-amygdaloid area (CTA) coursed ventrally into the white matter of the angular bundle between the amygdala and the entorhinal cortex and traveled caudally to enter the alveus and ascend into the prosubiculum (Fig. 6).\" (pp. 191, 193)",
+              "Reference_Text": "p. 191",
+              "Reference_Figures": "Fig. 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "There is additional information about labeled/affected areas in the description of the corresponding figure.",
+              "LabelledSites": [
+                {
+                  "ID": 37990,
+                  "BrainSite": "SRV88-CA1´-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 37991,
+                  "BrainSite": "SRV88-ProS-SO",
+                  "PDC_Site": "O",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 37992,
+                  "BrainSite": "SRV88-ProS-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 37993,
+                  "BrainSite": "SRV88-CA1´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 37994,
+                  "BrainSite": "SRV88-ProS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 37995,
+                  "BrainSite": "SRV88-ParaS",
+                  "PDC_Site": "N",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 37996,
+                  "BrainSite": "SRV88-Sub",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 37997,
+                  "BrainSite": "SRV88-ProS-SA",
+                  "PDC_Site": "O",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 37998,
+                  "BrainSite": "SRV88-CA2",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 37999,
+                  "BrainSite": "SRV88-CA2-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38000,
+                  "BrainSite": "SRV88-CA3-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38001,
+                  "BrainSite": "SRV88-PreS",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38002,
+                  "BrainSite": "SRV88-ProS-SP",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38003,
+                  "BrainSite": "SRV88-CA3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38004,
+                  "BrainSite": "SRV88-DG",
+                  "PDC_Site": "O",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38005,
+                  "BrainSite": "SRV88-CA4",
+                  "PDC_Site": "O",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2751,
+          "BrainSite": "SRV88-AB",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 191",
+          "Reference_Figures": "Figs. 5, 8",
+          "Citation": "\"There were four cases in which injections of radioactively labeled amino acids were centered in the accessory basal nucleus. The injection site in all cases involved at least one adjacent area: the lateral basal nucleus, the anterior amygdaloid area, the medial nucleus, or the cortical nuclei. In Figures 5 and 8 the results are presented from case A-20, in which an injection of 10 microCi of radioactive amino acids involved primarily the dorsal half or magnocellular part of the accessory basal nucleus.\" (p. 191)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "0.1",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1329,
+              "BrainSite": "SRV88-LB",
+              "PDC_Site": "D",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "L"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3268,
+              "Citation": "\" Fiber pathways. The projections of the amygdala to the hippocampal formation followed two different routes. From the accessory basal nucleus and the cortical nuclei labeled fibers coursed medially and caudally in the molecular layer of HATA and the CA1´, CA2, and CA3 subfields of the genu of the hippocampus (Figs. 5, 7), and a few fibers continued through the molecular layer of CA1 to reach the prosubiculum. In contrast, labeled fibers from the medial basal nucleus or the cortical-amygdaloid area (CTA) coursed ventrally into the white matter of the angular bundle between the amygdala and the entorhinal cortex and traveled caudally to enter the alveus and ascend into the prosubiculum (Fig. 6).\" (pp. 191, 193)",
+              "Reference_Text": "p. 191",
+              "Reference_Figures": "igs. 5, 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "There is additional information about labeled/affected areas in the description of the corresponding figure.",
+              "LabelledSites": [
+                {
+                  "ID": 38006,
+                  "BrainSite": "SRV88-ProS-SR",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38007,
+                  "BrainSite": "SRV88-CA1´-SR",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38008,
+                  "BrainSite": "SRV88-CA2",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5275,
+                      "Laminae": "X0000?",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 38009,
+                  "BrainSite": "SRV88-CA2-SP",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38010,
+                  "BrainSite": "SRV88-CA3-SO",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38011,
+                  "BrainSite": "SRV88-ProS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5276,
+                      "Laminae": "XX00??",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 38012,
+                  "BrainSite": "SRV88-ProS-SA",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38013,
+                  "BrainSite": "SRV88-CA1-SO",
+                  "PDC_Site": "N",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38014,
+                  "BrainSite": "SRV88-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38015,
+                  "BrainSite": "SRV88-CA2-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38016,
+                  "BrainSite": "SRV88-CA2-SO",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38017,
+                  "BrainSite": "SRV88-ParaS",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38018,
+                  "BrainSite": "SRV88-CA3-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38019,
+                  "BrainSite": "SRV88-CA1-SA",
+                  "PDC_Site": "N",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38020,
+                  "BrainSite": "SRV88-CA1´-SO",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38021,
+                  "BrainSite": "SRV88-CA2-SR",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38022,
+                  "BrainSite": "SRV88-CA3-SP",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38023,
+                  "BrainSite": "SRV88-ProS-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38024,
+                  "BrainSite": "SRV88-ProS-SO",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38025,
+                  "BrainSite": "SRV88-ProS-SP",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38026,
+                  "BrainSite": "SRV88-CA3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5277,
+                      "Laminae": "X0000?",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 38027,
+                  "BrainSite": "SRV88-CA3-SA",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38028,
+                  "BrainSite": "SRV88-CA1´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5278,
+                      "Laminae": "X0000?",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 38029,
+                  "BrainSite": "SRV88-DG",
+                  "PDC_Site": "O",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38030,
+                  "BrainSite": "SRV88-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38031,
+                  "BrainSite": "SRV88-Sub",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38032,
+                  "BrainSite": "SRV88-CA2-SA",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38033,
+                  "BrainSite": "SRV88-CA4",
+                  "PDC_Site": "O",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38034,
+                  "BrainSite": "SRV88-CA3-SR",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38035,
+                  "BrainSite": "SRV88-CA1´-SA",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38036,
+                  "BrainSite": "SRV88-CA1´-SP",
+                  "PDC_Site": "E",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38037,
+                  "BrainSite": "SRV88-CA1´-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38038,
+                  "BrainSite": "SRV88-CA1-SP",
+                  "PDC_Site": "N",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2752,
+          "BrainSite": "SRV88-MB",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 191",
+          "Reference_Figures": "Figs. 6, 8",
+          "Citation": "\"Medial basal nucleus. There were no cases in which an injection of radioactive amino acids was centered in the medial basal nucleus, but this nucleus was involved in many of the cases in which the injection was centered in the lateral basal nucleus or cortical nuclei. In case A-4 (Figs. 6, 8) the injection was centered near the border of the lateral basal nucleus and the medial basal nucleus.\" (p. 191)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 3,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1330,
+              "BrainSite": "SRV88-AB",
+              "PDC_Site": "L",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1331,
+              "BrainSite": "SRV88-LB",
+              "PDC_Site": "A",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1332,
+              "BrainSite": "SRV88-LT",
+              "PDC_Site": "L",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3269,
+              "Citation": "\" Fiber pathways. The projections of the amygdala to the hippocampal formation followed two different routes. From the accessory basal nucleus and the cortical nuclei labeled fibers coursed medially and caudally in the molecular layer of HATA and the CA1´, CA2, and CA3 subfields of the genu of the hippocampus (Figs. 5, 7), and a few fibers continued through the molecular layer of CA1 to reach the prosubiculum. In contrast, labeled fibers from the medial basal nucleus or the cortical-amygdaloid area (CTA) coursed ventrally into the white matter of the angular bundle between the amygdala and the entorhinal cortex and traveled caudally to enter the alveus and ascend into the prosubiculum (Fig. 6).\" (pp. 191, 193)",
+              "Reference_Text": "p. 191",
+              "Reference_Figures": "Figs. 6, 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "There is additional information about labeled/affected areas in the description of the corresponding figure.",
+              "LabelledSites": [
+                {
+                  "ID": 38039,
+                  "BrainSite": "SRV88-CA3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38040,
+                  "BrainSite": "SRV88-ProS-SP",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1."
+                },
+                {
+                  "ID": 38041,
+                  "BrainSite": "SRV88-CA2",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38042,
+                  "BrainSite": "SRV88-HATA",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38043,
+                  "BrainSite": "SRV88-CA1´-SO",
+                  "PDC_Site": "O",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1."
+                },
+                {
+                  "ID": 38044,
+                  "BrainSite": "SRV88-CA1´-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1."
+                },
+                {
+                  "ID": 38045,
+                  "BrainSite": "SRV88-ProS-SO",
+                  "PDC_Site": "O",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1."
+                },
+                {
+                  "ID": 38046,
+                  "BrainSite": "SRV88-ProS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5279,
+                      "Laminae": "XX00??",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 38047,
+                  "BrainSite": "SRV88-ProS-SA",
+                  "PDC_Site": "O",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1."
+                },
+                {
+                  "ID": 38048,
+                  "BrainSite": "SRV88-ParaS",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38049,
+                  "BrainSite": "SRV88-CA4",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38050,
+                  "BrainSite": "SRV88-ProS-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1."
+                },
+                {
+                  "ID": 38051,
+                  "BrainSite": "SRV88-CA1´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 1,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1.",
+                  "Laminae": [
+                    {
+                      "ID": 5280,
+                      "Laminae": "XX00??",
+                      "PDC_Laminae": "E",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 38052,
+                  "BrainSite": "SRV88-Sub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38053,
+                  "BrainSite": "SRV88-ProS-SR",
+                  "PDC_Site": "O",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1."
+                },
+                {
+                  "ID": 38054,
+                  "BrainSite": "SRV88-CA1´-SR",
+                  "PDC_Site": "O",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1."
+                },
+                {
+                  "ID": 38055,
+                  "BrainSite": "SRV88-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38056,
+                  "BrainSite": "SRV88-CA1´-SP",
+                  "PDC_Site": "O",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1."
+                },
+                {
+                  "ID": 38057,
+                  "BrainSite": "SRV88-DG",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38058,
+                  "BrainSite": "SRV88-CA1´-SA",
+                  "PDC_Site": "O",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "On page 191 it is stated that the molecular layer of area CA1´is divided into stratum radiatum and stratum lacunosum-moleculare. Because of that it is not clear if CA1´ is a four layered area like prosubiculum or a five layered area like CA1."
+                },
+                {
+                  "ID": 38059,
+                  "BrainSite": "SRV88-PreS",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2753,
+          "BrainSite": "SRV88-ProS",
+          "PDC_Site": "A",
+          "SiteType": "Area_AlloCtx_3D",
+          "Reference_Text": "p. 200",
+          "Reference_Figures": "Fig. 10",
+          "Citation": "\"Of the three cases in which amino acid injections involved the prosubiculum, only one was centered in the prosubiculum (case H11, Fig. 10), but it also spread into the subiculum, the CA1[1], subfield and the deep layers of TF-TH below the hippocampal formation.\" (p. 200)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 4,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1333,
+              "BrainSite": "SRV88-CA1",
+              "PDC_Site": "B",
+              "SiteType": "Area_AlloCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1334,
+              "BrainSite": "SRV88-Sub",
+              "PDC_Site": "A",
+              "SiteType": "Area_AlloCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1335,
+              "BrainSite": "SRV88-TF",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1336,
+              "BrainSite": "SRV88-TH",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3270,
+              "Reference_Text": "p. 200",
+              "Reference_Figures": "Fig. 10, 11",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 38060,
+                  "BrainSite": "SRV88-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": "Cases with retrograde injections showed that the prosubiculum does actually not project to the lateral basal nucleus."
+                },
+                {
+                  "ID": 38061,
+                  "BrainSite": "SRV88-LT",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38062,
+                  "BrainSite": "SRV88-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38063,
+                  "BrainSite": "SRV88-CE",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38064,
+                  "BrainSite": "SRV88-AAA",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38065,
+                  "BrainSite": "SRV88-CN",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38066,
+                  "BrainSite": "SRV88-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38067,
+                  "BrainSite": "SRV88-AB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38068,
+                  "BrainSite": "SRV88-CTA",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2754,
+          "BrainSite": "SRV88-CA1´",
+          "PDC_Site": "C",
+          "SiteType": "Area_AlloCtx_3D",
+          "Reference_Text": "p. 200",
+          "Reference_Figures": "Fig. 11",
+          "Citation": "\"There was only one case in which the injection included the CA1´subfield located in the medial and dorsal part of the genu in the medial and dorsal part of the genu in the rostral part of the hippocampal formation (case H-26, Fig. 11). In other cases at this level with injections involving the more medial hippocampal-amygdaloid transition area (HATA) of the uncus or the more lateral CA3, CA2, CA1 subfields or the more ventral subiculum or presubiculum there was no evidence of label over the amygdala.\" (p. 200)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3271,
+              "Reference_Text": "p. 200",
+              "Reference_Figures": "Fig. 11",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 38069,
+                  "BrainSite": "SRV88-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38070,
+                  "BrainSite": "SRV88-CTA",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38071,
+                  "BrainSite": "SRV88-CN",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38072,
+                  "BrainSite": "SRV88-AB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 641,
+      "Reference_Text": "pp. 186, 188",
+      "Reference_Figures": "-",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "5-10 d",
+      "Thickness_Sections": "40",
+      "Comments": "It is said, that the results have been obtained from 46 rhesus monkeys. It is explicitly stated that 36 of these were used for cases with TAA, but it is not mentioned how many of the remaining 10 monkeys have been used for the WGA-HRP and FRT cases, respectively.",
+      "Animals": {
+        "ID": 641,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 663,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 2755,
+          "BrainSite": "SRV88-MB",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 200",
+          "Reference_Figures": "Figs. 12, 14",
+          "Citation": "\"In three other animals a total of eight small and restricted FRT injections were made. In case A-21 three different FRT injections were placed into the amygdala of the left hemisphere and two into the amygdala of the right hemisphere (Figs. 12, 13). In the left hemisphere (case A-21L) one injection was centered in the medial basal nucleus, a second in the CTA and the ventral part of the cortical nuclei, and a third in the CTA and the dorsal part of prorhinal cortex. In the right hemisphere (case A-21R) one injection was centered in the accessory basal nucleus and the other in the lateral basal and accessory basal nuclei.\r\n…In case A-21R (Fig. 13) an injection of FB was centered in the accessory basal nucleus and a smaller injection of DY involved both the accessory basal and the lateral basal nucleus of the amygdala. …In the other hemisphere an injection of FB was placed in the CTA and the ventral part of the cortical nuclei. An injection of DY was centered in the medial basal nucleus and an injection of the latex microspheres (LM) involved both the CTA and the dorsal part of the prorhinal cortex (Figs. 12 and 13, case A-21L).\" (p. 200)",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3272,
+              "Reference_Text": "p. 200",
+              "Reference_Figures": "Figs. 12, 14",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 38073,
+                  "BrainSite": "SRV88-CA2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38074,
+                  "BrainSite": "SRV88-ProS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38075,
+                  "BrainSite": "SRV88-Sub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38076,
+                  "BrainSite": "SRV88-CA1´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38077,
+                  "BrainSite": "SRV88-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38078,
+                  "BrainSite": "SRV88-CA3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2756,
+          "BrainSite": "SRV88-AB",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 200",
+          "Reference_Figures": "Fig. 13",
+          "Citation": "\"In three other animals a total of eight small and restricted FRT injections were made. In case A-21 three different FRT injections were placed into the amygdala of the left hemisphere and two into the amygdala of the right hemisphere (Figs. 12, 13). In the left hemisphere (case A-21L) one injection was centered in the medial basal nucleus, a second in the CTA and the ventral part of the cortical nuclei, and a third in the CTA and the dorsal part of prorhinal cortex. In the right hemisphere (case A-21R) one injection was centered in the accessory basal nucleus and the other in the lateral basal and accessory basal nuclei.\r\n…In case A-21R (Fig. 13) an injection of FB was centered in the accessory basal nucleus and a smaller injection of DY involved both the accessory basal and the lateral basal nucleus of the amygdala. …In the other hemisphere an injection of FB was placed in the CTA and the ventral part of the cortical nuclei. An injection of DY was centered in the medial basal nucleus and an injection of the latex microspheres (LM) involved both the CTA and the dorsal part of the prorhinal cortex (Figs. 12 and 13, case A-21L).\" (p. 200)",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1337,
+              "BrainSite": "SRV88-LB",
+              "PDC_Site": "C",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3273,
+              "Reference_Text": "p. 200",
+              "Reference_Figures": "Fig. 13",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 38079,
+                  "BrainSite": "SRV88-ProS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38080,
+                  "BrainSite": "SRV88-CA1´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38081,
+                  "BrainSite": "SRV88-CA1",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38082,
+                  "BrainSite": "SRV88-CA2",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38083,
+                  "BrainSite": "SRV88-CA3",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38084,
+                  "BrainSite": "SRV88-Sub",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2757,
+          "BrainSite": "SRV88-ProS-SP",
+          "PDC_Site": "A",
+          "SiteType": "Lamina_Ctx_3D",
+          "Reference_Text": "pp. 194, 196",
+          "Reference_Figures": "Fig. 9",
+          "Citation": "\"In case H-32, illustrated in Figure 9, an injection of FB was centered in the molecular layer of subfields CA3, CA2, and CA1, and an injection of DY involved both the molecular layer and the superficial cell layers of the prosubiculum.\" (pp. 194, 196)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1338,
+              "BrainSite": "SRV88-Sub",
+              "PDC_Site": "L",
+              "SiteType": "Area_AlloCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3274,
+              "Citation": "\"Together the retrograde and anterograde data demonstrate two prominent amygdaloid efferent projections to the hippocampal formation. The first originates from the accessory basal and cortical nuclei, which send a strong projection to the molecular layer of the CA3, CA2, and Ca1´ subfields that is most dense in the rostral hippocampal formation and a modest projection to the molecular layer and superficial pyramidal cell layer of the prosubiculum. The second originates from the medial basal nucleus, which sends a strong projection to the prosubiculum.The FRT and HRP-WGA results also established that the cortical-amygdaloid transition area contributes to the amygdaloid projection to the prosubiculum: a result not delineated by the anterograde tracing procedure alone. Both types of experiments indicate that there are probably no amygdaloid projections to the hippocampal formation from the lateral, central, or medial nuclei or the AAA.\" (pp197, 200)",
+              "Reference_Text": "pp. 194, 196-197",
+              "Reference_Figures": "Fig. 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 38085,
+                  "BrainSite": "SRV88-LB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38086,
+                  "BrainSite": "SRV88-CTA",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38087,
+                  "BrainSite": "SRV88-LT",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38088,
+                  "BrainSite": "SRV88-AB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38089,
+                  "BrainSite": "SRV88-CE",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38090,
+                  "BrainSite": "SRV88-AAA",
+                  "PDC_Site": "M",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38091,
+                  "BrainSite": "SRV88-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38092,
+                  "BrainSite": "SRV88-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2758,
+          "BrainSite": "SRV88-Sub",
+          "PDC_Site": "F",
+          "SiteType": "Area_AlloCtx_3D",
+          "Reference_Text": "p. 197",
+          "Reference_Figures": "-",
+          "Citation": "\"In case H-34 (not illustrated), an injection of DY was centered in the subiculum with apparently no spread into the prosubiculum, and in contrast to the prosubiculum injection in case H-32 there were no labeled cells in the amygdala.\" (p. 197)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3275,
+              "Citation": "\"In case H-34 (not illustrated), an injection of DY was centered in the subiculum with apparently no spread into the prosubiculum, and in contrast to the prosubiculum injection in case H-32 there were no labeled cells in the amygdala.\" (p. 197)",
+              "Reference_Text": "p. 197",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 38093,
+                  "BrainSite": "SRV88-AAA",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38094,
+                  "BrainSite": "SRV88-LB",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38095,
+                  "BrainSite": "SRV88-MB",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38096,
+                  "BrainSite": "SRV88-CTA",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38097,
+                  "BrainSite": "SRV88-AB",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38098,
+                  "BrainSite": "SRV88-ME",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38099,
+                  "BrainSite": "SRV88-CE",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38100,
+                  "BrainSite": "SRV88-LT",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38101,
+                  "BrainSite": "SRV88-CN",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 642,
+      "Reference_Text": "pp. 186, 188",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "5-10 d",
+      "Thickness_Sections": "40",
+      "Comments": "It is said, that the results have been obtained from 46 rhesus monkeys. It is explicitly stated that 36 of these were used for cases with TAA, but it is not mentioned how many of the remaining 10 monkeys have been used for the WGA-HRP and FRT cases, respectively.",
+      "Animals": {
+        "ID": 642,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 664,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 2759,
+          "BrainSite": "SRV88-CTA",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 200",
+          "Reference_Figures": "Figs. 12, 14",
+          "Citation": "\"In three other animals a total of eight small and restricted FRT injections were made. In case A-21 three different FRT injections were placed into the amygdala of the left hemisphere and two into the amygdala of the right hemisphere (Figs. 12, 13). In the left hemisphere (case A-21L) one injection was centered in the medial basal nucleus, a second in the CTA and the ventral part of the cortical nuclei, and a third in the CTA and the dorsal part of prorhinal cortex. In the right hemisphere (case A-21R) one injection was centered in the accessory basal nucleus and the other in the lateral basal and accessory basal nuclei.\r\n…In case A-21R (Fig. 13) an injection of FB was centered in the accessory basal nucleus and a smaller injection of DY involved both the accessory basal and the lateral basal nucleus of the amygdala. …In the other hemisphere an injection of FB was placed in the CTA and the ventral part of the cortical nuclei. An injection of DY was centered in the medial basal nucleus and an injection of the latex microspheres (LM) involved both the CTA and the dorsal part of the prorhinal cortex (Figs. 12 and 13, case A-21L).\" (p. 200)",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1339,
+              "BrainSite": "SRV88-CN",
+              "PDC_Site": "A",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3276,
+              "Reference_Text": "p. 200",
+              "Reference_Figures": "Figs. 12, 14",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 38102,
+                  "BrainSite": "SRV88-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38103,
+                  "BrainSite": "SRV88-CA3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38104,
+                  "BrainSite": "SRV88-Sub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38105,
+                  "BrainSite": "SRV88-CA2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38106,
+                  "BrainSite": "SRV88-ProS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38107,
+                  "BrainSite": "SRV88-CA1´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2760,
+          "BrainSite": "SRV88-AB",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 200",
+          "Reference_Figures": "Fig. 13",
+          "Citation": "\"In three other animals a total of eight small and restricted FRT injections were made. In case A-21 three different FRT injections were placed into the amygdala of the left hemisphere and two into the amygdala of the right hemisphere (Figs. 12, 13). In the left hemisphere (case A-21L) one injection was centered in the medial basal nucleus, a second in the CTA and the ventral part of the cortical nuclei, and a third in the CTA and the dorsal part of prorhinal cortex. In the right hemisphere (case A-21R) one injection was centered in the accessory basal nucleus and the other in the lateral basal and accessory basal nuclei.\r\n…In case A-21R (Fig. 13) an injection of FB was centered in the accessory basal nucleus and a smaller injection of DY involved both the accessory basal and the lateral basal nucleus of the amygdala. …In the other hemisphere an injection of FB was placed in the CTA and the ventral part of the cortical nuclei. An injection of DY was centered in the medial basal nucleus and an injection of the latex microspheres (LM) involved both the CTA and the dorsal part of the prorhinal cortex (Figs. 12 and 13, case A-21L).\" (p. 200)",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3277,
+              "Reference_Text": "p. 200",
+              "Reference_Figures": "Fig. 13",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 38108,
+                  "BrainSite": "SRV88-ProS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38109,
+                  "BrainSite": "SRV88-CA4",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38110,
+                  "BrainSite": "SRV88-CA3",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38111,
+                  "BrainSite": "SRV88-DG",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38112,
+                  "BrainSite": "SRV88-HATA",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38113,
+                  "BrainSite": "SRV88-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38114,
+                  "BrainSite": "SRV88-CA1",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38115,
+                  "BrainSite": "SRV88-CA1´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38116,
+                  "BrainSite": "SRV88-ParaS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38117,
+                  "BrainSite": "SRV88-CA2",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38118,
+                  "BrainSite": "SRV88-Sub",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2761,
+          "BrainSite": "SRV88-CA3-SM",
+          "PDC_Site": "C",
+          "SiteType": "Lamina_Ctx_3D",
+          "Reference_Text": "pp. 194, 196",
+          "Reference_Figures": "Fig. 9",
+          "Citation": "\"In case H-32, illustrated in Figure 9, an injection of FB was centered in the molecular layer of subfields CA3, CA2, and CA1, and an injection of DY involved both the molecular layer and the superficial cell layers of the prosubiculum.\" (pp. 194, 196)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 4,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1340,
+              "BrainSite": "SRV88-CA1",
+              "PDC_Site": "A",
+              "SiteType": "Area_AlloCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1341,
+              "BrainSite": "SRV88-CA1-SM",
+              "PDC_Site": "C",
+              "SiteType": "Lamina_Ctx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1342,
+              "BrainSite": "SRV88-CA2",
+              "PDC_Site": "C",
+              "SiteType": "Area_AlloCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1343,
+              "BrainSite": "SRV88-CA2-SM",
+              "PDC_Site": "C",
+              "SiteType": "Lamina_Ctx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3278,
+              "Reference_Text": "pp. 194, 196-197",
+              "Reference_Figures": "Fig. 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 38119,
+                  "BrainSite": "SRV88-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38120,
+                  "BrainSite": "SRV88-AB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38121,
+                  "BrainSite": "SRV88-LT",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38122,
+                  "BrainSite": "SRV88-AAA",
+                  "PDC_Site": "M",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38123,
+                  "BrainSite": "SRV88-LB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38124,
+                  "BrainSite": "SRV88-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38125,
+                  "BrainSite": "SRV88-CE",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38126,
+                  "BrainSite": "SRV88-CN",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38127,
+                  "BrainSite": "SRV88-CTA",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 643,
+      "Reference_Text": "pp. 186, 188",
+      "Reference_Figures": "-",
+      "TracerSubstance": "LM",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "5-10 d",
+      "Thickness_Sections": "40",
+      "Comments": "It is said, that the results have been obtained from 46 rhesus monkeys. It is explicitly stated that 36 of these were used for cases with TAA, but it is not mentioned how many of the remaining 10 monkeys have been used for the WGA-HRP and FRT cases, respectively.",
+      "Animals": {
+        "ID": 643,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 665,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 2762,
+          "BrainSite": "SRV88-CTA",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 200",
+          "Reference_Figures": "Figs. 12, 14",
+          "Citation": "\"In three other animals a total of eight small and restricted FRT injections were made. In case A-21 three different FRT injections were placed into the amygdala of the left hemisphere and two into the amygdala of the right hemisphere (Figs. 12, 13). In the left hemisphere (case A-21L) one injection was centered in the medial basal nucleus, a second in the CTA and the ventral part of the cortical nuclei, and a third in the CTA and the dorsal part of prorhinal cortex. In the right hemisphere (case A-21R) one injection was centered in the accessory basal nucleus and the other in the lateral basal and accessory basal nuclei.\r\n…In case A-21R (Fig. 13) an injection of FB was centered in the accessory basal nucleus and a smaller injection of DY involved both the accessory basal and the lateral basal nucleus of the amygdala. …In the other hemisphere an injection of FB was placed in the CTA and the ventral part of the cortical nuclei. An injection of DY was centered in the medial basal nucleus and an injection of the latex microspheres (LM) involved both the CTA and the dorsal part of the prorhinal cortex (Figs. 12 and 13, case A-21L).\" (p. 200)",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1344,
+              "BrainSite": "SRV88-Pr1",
+              "PDC_Site": "A",
+              "SiteType": "Area_AlloCtx_3D",
+              "EC": "P",
+              "PDC_EC": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3279,
+              "Reference_Text": "p. 200",
+              "Reference_Figures": "Figs. 12, 14",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 38128,
+                  "BrainSite": "SRV88-ProS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38129,
+                  "BrainSite": "SRV88-CA2",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38130,
+                  "BrainSite": "SRV88-Sub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "\"The labeled cells in the subiculum were most likely due to the involvement of the prorhinal cortex since the subiculum projects to this part of the entorhinal area (Saunders and Rosene, ' 88).\" (p. 200)"
+                },
+                {
+                  "ID": 38131,
+                  "BrainSite": "SRV88-CA3",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38132,
+                  "BrainSite": "SRV88-CA1",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 38133,
+                  "BrainSite": "SRV88-CA1´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 189,
+  "TextID": "KH88",
+  "Summary": "Kaas, JH et al. (KH88)",
+  "Title": "The Subcortical Visual System Of Primates",
+  "Abstract": "",
+  "Year": 1988,
+  "Journal_Chapter_Book": "C",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Kaas, JH",
+    "Huerta, MF"
+  ],
+  "BookChapter": {
+    "ID": 5,
+    "Pages": "327-391",
+    "Editors": "H.P. Steklis",
+    "Publisher": "Alan R. Liss, Inc."
+  },
+  "BrainMap": {
+    "ID": 189,
+    "BrainMap": "KH88",
+    "Delineation_BrainSites": 15,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 135
+    },
+    "Methods": [
+      {
+        "ID": 210,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "Nissl stain",
+        "Reference_Text": "p. 345"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 3590,
+        "BrainSite": "KH88-SAI",
+        "Acronym": "SAI - STRATUM ALBUM INTERMEDIALE OF THE SUPERIOR C",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3591,
+        "BrainSite": "KH88-SAP",
+        "Acronym": "SAP - STRATUM ALBUM PROFUNDUM OF THE SUPERIOR COLL",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3592,
+        "BrainSite": "KH88-SGI",
+        "Acronym": "SGI - STRATUM GRISEUM INTERMIEDIALE OF THE SUPERIO",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3593,
+        "BrainSite": "KH88-SGP",
+        "Acronym": "SGP - STRATUM GRISEUM PROFUNDUM OF THE SUPERIOR CO",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3594,
+        "BrainSite": "KH88-SGS",
+        "Acronym": "SGS - STRATUM GRISEUM SUPERFICIALE OF THE SUPERIOR",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3595,
+        "BrainSite": "KH88-SO",
+        "Acronym": "SO - STRATUM OPTICUM OF THE SUPERIOR COLLICULUS",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3596,
+        "BrainSite": "KH88-SZ",
+        "Acronym": "SZ - STRATUM ZONALE OF THE SUPERIOR COLLICULUS",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3597,
+        "BrainSite": "KH88-SC",
+        "Acronym": "SC - SUPERIOR COLLICULUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3598,
+        "BrainSite": "KH88-SC-1",
+        "Acronym": "SC_I - SUPERIOR COLLICULUS LAYER 1",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3599,
+        "BrainSite": "KH88-SC-2",
+        "Acronym": "SC_II - SUPERIOR COLLICULUS LAYER 2",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3600,
+        "BrainSite": "KH88-SC-3",
+        "Acronym": "SC_III - SUPERIOR COLLICULUS LAYER 3",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3601,
+        "BrainSite": "KH88-SC-4",
+        "Acronym": "SC_IV - SUPERIOR COLLICULUS LAYER 4",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3602,
+        "BrainSite": "KH88-SC-5",
+        "Acronym": "SC_V - SUPERIOR COLLICULUS LAYER 5",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3603,
+        "BrainSite": "KH88-SC-6",
+        "Acronym": "SC_VI - SUPERIOR COLLICULUS LAYER 6",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3604,
+        "BrainSite": "KH88-SC-7",
+        "Acronym": "SC_VII - SUPERIOR COLLICULUS LAYER 7",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4530,
+      "BrainSite_A": "KH88-SAI",
+      "BrainSite_B": "KH88-SC-5",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 346,347",
+      "Reference_Figures": "11",
+      "PDC_Relation": "H",
+      "Citation": "\"Layer 5 (Stratum album intermediale)\""
+    },
+    {
+      "ID": 4531,
+      "BrainSite_A": "KH88-SAP",
+      "BrainSite_B": "KH88-SC-7",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 346,347",
+      "Reference_Figures": "11",
+      "PDC_Relation": "H",
+      "Citation": "\"Layer 7 (Stratum album profundum)\""
+    },
+    {
+      "ID": 4532,
+      "BrainSite_A": "KH88-SC-1",
+      "BrainSite_B": "KH88-SZ",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 346,347",
+      "Reference_Figures": "11",
+      "PDC_Relation": "H",
+      "Citation": "\"Layer 1 (Stratum zonale)\""
+    },
+    {
+      "ID": 4533,
+      "BrainSite_A": "KH88-SC-2",
+      "BrainSite_B": "KH88-SGS",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 346,347",
+      "Reference_Figures": "11",
+      "PDC_Relation": "H",
+      "Citation": "\"Layer 2 (Stratum Griseum superficiale)\""
+    },
+    {
+      "ID": 4534,
+      "BrainSite_A": "KH88-SC-3",
+      "BrainSite_B": "KH88-SO",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 346,347",
+      "Reference_Figures": "11",
+      "PDC_Relation": "H",
+      "Citation": "\"Layer 3 (Stratum opticum)\"",
+      "Comments": "L"
+    },
+    {
+      "ID": 4535,
+      "BrainSite_A": "KH88-SC-4",
+      "BrainSite_B": "KH88-SGI",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 346,347",
+      "Reference_Figures": "11",
+      "PDC_Relation": "H",
+      "Citation": "\"Layer 4 (Stratum griseum intermediale)\""
+    },
+    {
+      "ID": 4536,
+      "BrainSite_A": "KH88-SC-6",
+      "BrainSite_B": "KH88-SGP",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 346,347",
+      "Reference_Figures": "11",
+      "PDC_Relation": "H",
+      "Citation": "\"Layer 6 (Stratum griseum profundum)\""
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 399,
+  "TextID": "UGM83",
+  "Summary": "Ungerleider, LG et al. (UGM83)",
+  "Title": "Visuotopic organization of projections from striate cortex to inferior and lateral pulvinar in rhesus monkey",
+  "Abstract": "",
+  "Year": 1983,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Ungerleider, LG",
+    "Galkin, TW",
+    "Mishkin, M"
+  ],
+  "JournalArticle": {
+    "ID": 375,
+    "PMID": 6886048,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "217",
+    "Pages": "137-157"
+  },
+  "BrainMap": {
+    "ID": 399,
+    "BrainMap": "UGM83",
+    "Delineation_BrainSites": 4,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 279
+    },
+    "BrainSites": [
+      {
+        "ID": 7599,
+        "BrainSite": "UGM83-p1",
+        "Acronym": "P1 - NUCLEUS PULVINARIS THALAMI 1",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7600,
+        "BrainSite": "UGM83-p2",
+        "Acronym": "P2 - NUCLEUS PULVINARIS THALAMI 2",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7601,
+        "BrainSite": "UGM83-p3",
+        "Acronym": "P3 - NUCLEUS PULVINARIS THALAMI 3",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7602,
+        "BrainSite": "UGM83-Pul",
+        "Acronym": "PUL - NUCLEUS PULVINARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8351,
+      "BrainSite_A": "UGM83-p1",
+      "BrainSite_B": "UGM83-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8352,
+      "BrainSite_A": "UGM83-p2",
+      "BrainSite_B": "UGM83-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8353,
+      "BrainSite_A": "UGM83-p3",
+      "BrainSite_B": "UGM83-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ]
+}

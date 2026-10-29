@@ -1,0 +1,3792 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 319,
+  "TextID": "RM",
+  "Summary": "Kötter, R et al. (RM)",
+  "Title": "Regional map of Macaque cortex",
+  "Abstract": "Brain mapping has evolved considerably over the last century. While most emphasis has been placed on coordinate-based spatial atlases, coordinate-independent parcellation-based mapping is an important technique for accessing the multitude of structural and functional data that have been reported from invasive experiments, and provides for flexible and efficient representations of information. Here. we provide an introduction to motivations, concepts, techniques and implications of coordinate-independent mapping of microstructurally or functionally defined brain structures. In particular, we explain the problems of constructing mapping paths and finding adequate heuristics for their evaluation. We then introduce the three auxiliary concepts of acronym-based mapping (AM), of a generalized hierarchy (GM ontology), and of a topographically oriented regional map (RM) with adequate granularity for mapping between individual brains with different cortical folding and between humans and non-human primates. Examples from the CoCoMac database of primate brain connectivity demonstrate how these concepts enhance coordinate-independent mapping based on published relational statements. Finally, we discuss the strengths and weaknesses of spatial coordinate-based versus coordinate-independent microstructural brain mapping and show perspectives for a wider application of parcellation-based approaches in the integration of multi-model structural, functional, and clinical data.",
+  "Year": 2005,
+  "Journal_Chapter_Book": "B",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "This is the virtual reference to an artificially defined cortical map whose units are cortical regions.",
+  "Authors": [
+    "Kötter, R",
+    "Wanke, E"
+  ],
+  "Book": {
+    "ID": 6,
+    "Publisher": "-"
+  },
+  "BrainMap": {
+    "ID": 319,
+    "BrainMap": "RM",
+    "Delineation_BrainSites": 45,
+    "UnspecificAdoption_BrainSites": 0,
+    "Comments": "This is an artificial topographically defined cortical map whose units are cortical regions.",
+    "Delineation": {
+      "ID": 224
+    },
+    "BrainSites": [
+      {
+        "ID": 5840,
+        "BrainSite": "RM-A1",
+        "Acronym": "A1 - PRIMARY AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5841,
+        "BrainSite": "RM-A2",
+        "Acronym": "A2 - SECONDARY AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5842,
+        "BrainSite": "RM-Ip",
+        "Acronym": "IP - POSTERIOR INSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5843,
+        "BrainSite": "RM-M1",
+        "Acronym": "M1 - PRIMARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5844,
+        "BrainSite": "RM-PCd",
+        "Acronym": "PCD - DORSAL PARIETAL CORTEX (= SPL AND PRECUNEUS)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5845,
+        "BrainSite": "RM-PCi",
+        "Acronym": "PCI - INFERIOR PARIETAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5846,
+        "BrainSite": "RM-PCip",
+        "Acronym": "PCIP - CORTEX OF THE INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5847,
+        "BrainSite": "RM-PCm",
+        "Acronym": "PCM - MEDIAL PARIETAL CORTEX (= PRECUNEUS)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5848,
+        "BrainSite": "RM-PCs",
+        "Acronym": "PCS - SUPERIOR PARIETAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5849,
+        "BrainSite": "RM-PFCcl",
+        "Acronym": "PFCCL - CENTROLATERAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5850,
+        "BrainSite": "RM-PFCd",
+        "Acronym": "PFCD - DORSAL (LATERAL AND MEDIAL) PREFRONTAL CORT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5851,
+        "BrainSite": "RM-PFCdl",
+        "Acronym": "PFCDL - DORSOLATERAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5852,
+        "BrainSite": "RM-Amyg",
+        "Acronym": "AMYG - AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5853,
+        "BrainSite": "RM-PFCdm",
+        "Acronym": "PFCDM - DORSOMEDIAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5854,
+        "BrainSite": "RM-PFCm",
+        "Acronym": "PFCM - MEDIAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5855,
+        "BrainSite": "RM-PFCoi",
+        "Acronym": "PFCOI - INTERMEDIATE ORBITAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5856,
+        "BrainSite": "RM-PFCol",
+        "Acronym": "PFCOL - ORBITOLATERAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5857,
+        "BrainSite": "RM-PFCom",
+        "Acronym": "PFCOM - ORBITOMEDIAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5858,
+        "BrainSite": "RM-PFCorb",
+        "Acronym": "PFCORB - ORBITAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5859,
+        "BrainSite": "RM-PFCpol",
+        "Acronym": "PFCPOL - POLE OF PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5860,
+        "BrainSite": "RM-PFCvl",
+        "Acronym": "PFCVL - VENTROLATERAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5861,
+        "BrainSite": "RM-PHC",
+        "Acronym": "PHC - PARAHIPPOCAMPAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5862,
+        "BrainSite": "RM-PMCdl",
+        "Acronym": "PMCDL - DORSOLATERAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5863,
+        "BrainSite": "RM-CCa",
+        "Acronym": "CCA - GYRUS CINGULI ANTERIOR",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5864,
+        "BrainSite": "RM-PMCm",
+        "Acronym": "PMCM - MEDIAL PREMOTOR CORTEX (= SUPPLEMENTARY MOT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5865,
+        "BrainSite": "RM-PMCvl",
+        "Acronym": "PMCVL - VENTROLATERAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5866,
+        "BrainSite": "RM-S1",
+        "Acronym": "S1 - PRIMARY SOMATOSENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5867,
+        "BrainSite": "RM-S2",
+        "Acronym": "S2 - SECONDARY SOMATOSENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5868,
+        "BrainSite": "RM-TCc",
+        "Acronym": "TCC - CENTRAL TEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5869,
+        "BrainSite": "RM-TCi",
+        "Acronym": "TCI - INFERIOR TEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5870,
+        "BrainSite": "RM-TCpol",
+        "Acronym": "TCPOL - POLE OF TEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5871,
+        "BrainSite": "RM-TCs",
+        "Acronym": "TCS - SUPERIOR TEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5872,
+        "BrainSite": "RM-TCv",
+        "Acronym": "TCV - VENTRAL TEMPORAL CORTEX (ANTERIOR PART OF LA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5873,
+        "BrainSite": "RM-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5874,
+        "BrainSite": "RM-CCp",
+        "Acronym": "CCP - GYRUS CINGULI POSTERIOR",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5875,
+        "BrainSite": "RM-V2",
+        "Acronym": "V2 - SECONDARY VISUAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5876,
+        "BrainSite": "RM-VAC",
+        "Acronym": "VAC - VISUAL ANTERIOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5877,
+        "BrainSite": "RM-VACd",
+        "Acronym": "VACD - VISUAL ANTERIOR CORTEX, DORSAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5878,
+        "BrainSite": "RM-VACv",
+        "Acronym": "VACV - VISUAL ANTERIOR CORTEX, VENTRAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5879,
+        "BrainSite": "RM-G",
+        "Acronym": "GU - GUSTATORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5880,
+        "BrainSite": "RM-CCr",
+        "Acronym": "CCR - GYRUS CINGULI RETROSPLENIALIS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5881,
+        "BrainSite": "RM-CCs",
+        "Acronym": "CCS - GYRUS CINGULI SUBGENUALIS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5882,
+        "BrainSite": "RM-FEF",
+        "Acronym": "FEF - FRONTAL EYE FIELD",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5883,
+        "BrainSite": "RM-HC",
+        "Acronym": "HC - HIPPOCAMPAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5884,
+        "BrainSite": "RM-IA",
+        "Acronym": "IA - ANTERIOR INSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 6588,
+      "BrainSite_A": "GM-Amyg",
+      "BrainSite_B": "RM-Amyg",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6589,
+      "BrainSite_A": "GM-HC",
+      "BrainSite_B": "RM-HC",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6590,
+      "BrainSite_A": "RM-CCa",
+      "BrainSite_B": "VPR87-24",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6591,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "CG89a-7b",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6592,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "PG91b-7a-l",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6593,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "PG91b-7a-m",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6594,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "PG91b-7b",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6595,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "PS82-Opt",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6596,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "PS82-PF",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6597,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "PS82-PFG",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6598,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "PS82-PG",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6599,
+      "BrainSite_A": "RM-PCip",
+      "BrainSite_B": "CG89a-7ip",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6600,
+      "BrainSite_A": "RM-PCip",
+      "BrainSite_B": "FV91-LIP",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6601,
+      "BrainSite_A": "RM-CCp",
+      "BrainSite_B": "B09-23",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6602,
+      "BrainSite_A": "RM-PCip",
+      "BrainSite_B": "FV91-MIP",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6603,
+      "BrainSite_A": "RM-PCip",
+      "BrainSite_B": "FV91-VIP",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6604,
+      "BrainSite_A": "RM-PCip",
+      "BrainSite_B": "PG91b-AIP",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6605,
+      "BrainSite_A": "RM-PCip",
+      "BrainSite_B": "PG91b-LIP",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6606,
+      "BrainSite_A": "RM-PCip",
+      "BrainSite_B": "PG91b-VIP",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6607,
+      "BrainSite_A": "RM-PCip",
+      "BrainSite_B": "PS82-PEa",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6608,
+      "BrainSite_A": "RM-PCip",
+      "BrainSite_B": "PS82-POa",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6609,
+      "BrainSite_A": "RM-PCm",
+      "BrainSite_B": "PG91b-31",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6610,
+      "BrainSite_A": "RM-PCm",
+      "BrainSite_B": "PG91b-7m",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6611,
+      "BrainSite_A": "RM-PCs",
+      "BrainSite_B": "PS82-PE",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6612,
+      "BrainSite_A": "RM-CCp",
+      "BrainSite_B": "VPR87-23",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6613,
+      "BrainSite_A": "RM-PCs",
+      "BrainSite_B": "PS82-PEc",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6614,
+      "BrainSite_A": "RM-PFCcl",
+      "BrainSite_B": "PG91a-46d",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6615,
+      "BrainSite_A": "RM-PFCcl",
+      "BrainSite_B": "PG91a-46dr",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6616,
+      "BrainSite_A": "RM-PFCcl",
+      "BrainSite_B": "PG91a-46v",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6617,
+      "BrainSite_A": "RM-PFCcl",
+      "BrainSite_B": "PG91a-46vr",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6618,
+      "BrainSite_A": "RM-PFCcl",
+      "BrainSite_B": "PP99-46",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6619,
+      "BrainSite_A": "RM-PFCcl",
+      "BrainSite_B": "PP99-9/46",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6620,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "PG91a-8Bd",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6621,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "PG91a-8Bm",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6622,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "PG91a-9d",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6623,
+      "BrainSite_A": "RM-CCr",
+      "BrainSite_B": "B09-26",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6624,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "PG91a-9m",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6625,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "PP99-8B",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6626,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "PP99-9",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6627,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "W40-8B",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6628,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "W40-9",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6629,
+      "BrainSite_A": "RM-PFCdl",
+      "BrainSite_B": "BP89-9",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6630,
+      "BrainSite_A": "RM-PFCdl",
+      "BrainSite_B": "CP94-9",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6631,
+      "BrainSite_A": "RM-PFCdl",
+      "BrainSite_B": "PG91a-8Bd",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6632,
+      "BrainSite_A": "RM-PFCdl",
+      "BrainSite_B": "PG91a-9d",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6633,
+      "BrainSite_A": "RM-PFCdm",
+      "BrainSite_B": "PG91a-8Bm",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6634,
+      "BrainSite_A": "RM-CCs",
+      "BrainSite_B": "BB47-FL",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6635,
+      "BrainSite_A": "RM-PFCdm",
+      "BrainSite_B": "PG91a-9m",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6636,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "BP89-11",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6637,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "BP89-13",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6638,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "BP89-O12",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6639,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-11l",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6640,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-11m",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6641,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-12m",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6642,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-12o",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6643,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-13a",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6644,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-13b",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6645,
+      "BrainSite_A": "RM-CCs",
+      "BrainSite_B": "VPR87-25",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6646,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-13L",
+      "RelationCode": "L",
+      "BrainSite_B_text": "CP94-13l",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6647,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-13M",
+      "RelationCode": "L",
+      "BrainSite_B_text": "CP94-13m",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6648,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "PG91a-11",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6649,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "PG91a-12orb",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6650,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "PG91a-13L",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6651,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "PG91a-14A",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6652,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "PG91a-14L",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6653,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "PG91a-14M",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6654,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "W40-11",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6655,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "W40-13",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6656,
+      "BrainSite_A": "RM-FEF",
+      "BrainSite_B": "W40-8A",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6657,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "W40-14",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6658,
+      "BrainSite_A": "RM-PFCpol",
+      "BrainSite_B": "CP94-10m",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6659,
+      "BrainSite_A": "RM-PFCpol",
+      "BrainSite_B": "CP94-10o",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6660,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "BP89-L12",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6661,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "BP89-V8",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6662,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "CP94-45",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6663,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "PG91a-12vl",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6664,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "PG91a-45",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6665,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "PP99-45A",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6666,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "PP99-45B",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6667,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "BB47-IA",
+      "RelationCode": "I",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6668,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "PP99-47/12",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6669,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "PP99-8Av",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6670,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "W40-45",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6671,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "AIC87-E",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6672,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "AIC87-PaS",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6673,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "AIC87-PrS",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6674,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "AIC87-S",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6675,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "B09-27",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6676,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "B09-28",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6677,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "BB47-A",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6678,
+      "BrainSite_A": "RM-Ip",
+      "BrainSite_B": "B09-13",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6679,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "BB47-TH",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6680,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "VP75-27",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6681,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "VP75-28",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6682,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "VP75-49",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6683,
+      "BrainSite_A": "RM-PHC",
+      "BrainSite_B": "VP75-Pr",
+      "RelationCode": "L",
+      "BrainSite_B_text": "VP75-pr",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6684,
+      "BrainSite_A": "RM-PMCdl",
+      "BrainSite_B": "BP87-6DR",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6685,
+      "BrainSite_A": "RM-PMCdl",
+      "BrainSite_B": "MLR91-F2",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6686,
+      "BrainSite_A": "RM-PMCdl",
+      "BrainSite_B": "MLR91-F7",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6687,
+      "BrainSite_A": "RM-PMCdl",
+      "BrainSite_B": "PG91a-6D",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6688,
+      "BrainSite_A": "RM-PMCdl",
+      "BrainSite_B": "PG91a-6Ds",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6689,
+      "BrainSite_A": "RM-Ip",
+      "BrainSite_B": "BB47-IB",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6690,
+      "BrainSite_A": "RM-PMCm",
+      "BrainSite_B": "BP87-MII",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6691,
+      "BrainSite_A": "RM-PMCm",
+      "BrainSite_B": "MLR91-F3",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6692,
+      "BrainSite_A": "RM-PMCm",
+      "BrainSite_B": "MLR91-F6",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6693,
+      "BrainSite_A": "RM-PMCvl",
+      "BrainSite_B": "BB47-FBA",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6694,
+      "BrainSite_A": "RM-PMCvl",
+      "BrainSite_B": "BB47-FCBm",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6695,
+      "BrainSite_A": "RM-PMCvl",
+      "BrainSite_B": "BP87-6Va",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6696,
+      "BrainSite_A": "RM-PMCvl",
+      "BrainSite_B": "BP87-6Vb",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6697,
+      "BrainSite_A": "RM-PMCvl",
+      "BrainSite_B": "MLR85-F4",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6698,
+      "BrainSite_A": "RM-PMCvl",
+      "BrainSite_B": "MLR85-F5",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6699,
+      "BrainSite_A": "RM-PMCvl",
+      "BrainSite_B": "PG91a-6Va",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6700,
+      "BrainSite_A": "PHT00-25",
+      "BrainSite_B": "RM-CCs",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6701,
+      "BrainSite_A": "RM-Ip",
+      "BrainSite_B": "JB76a-Ig",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6702,
+      "BrainSite_A": "RM-PMCvl",
+      "BrainSite_B": "PG91a-6Vb",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6703,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "B09-1",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6704,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "B09-2",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6705,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "B09-3",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6706,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "BB47-PA",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6707,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "BB47-PB",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6708,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "BB47-PC",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6709,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "JB76a-1",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6710,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "JB76a-2",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6711,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "JB76a-3b",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6712,
+      "BrainSite_A": "RM-Ip",
+      "BrainSite_B": "MM82a-Ig",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6713,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "FV91-AITd",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6714,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "FV91-CITd",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6715,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "FV91-FST",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6716,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "FV91-PITd",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6717,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "FV91-STP",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6718,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "SP78-IPa",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6719,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "SP78-OAa",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6720,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "SP78-PGa",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6721,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "SP78-TAa",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6722,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "SP78-TEa",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6723,
+      "BrainSite_A": "RM-Ip",
+      "BrainSite_B": "RA63-InsG",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6724,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "SP78-TEm",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6725,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "SP78-TPO",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6726,
+      "BrainSite_A": "RM-TCi",
+      "BrainSite_B": "FV91-AITv",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6727,
+      "BrainSite_A": "RM-TCi",
+      "BrainSite_B": "FV91-CITv",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6728,
+      "BrainSite_A": "RM-TCi",
+      "BrainSite_B": "FV91-PITv",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6729,
+      "BrainSite_A": "RM-TCi",
+      "BrainSite_B": "SP78-TE1",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6730,
+      "BrainSite_A": "RM-TCi",
+      "BrainSite_B": "SP78-TE2",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6731,
+      "BrainSite_A": "RM-TCi",
+      "BrainSite_B": "SP78-TE3",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6732,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "MMM87-TPa-p",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6733,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "MMM87-TPdg",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6734,
+      "BrainSite_A": "RM-M1",
+      "BrainSite_B": "B09-4",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6735,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "MMM87-TPg",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6736,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "PS73-Pro",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6737,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "PS73-Ts1",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6738,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "PS73-Ts2",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6739,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "MB73-a",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6740,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "MB73-b",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6741,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "MB73-c",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6742,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "MB73-CM",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6743,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "MB73-RL",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6744,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "PS73-paAc",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6745,
+      "BrainSite_A": "RM-M1",
+      "BrainSite_B": "BB47-FA",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6746,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "PS73-paI",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6747,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "PS73-reIt",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6748,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "PS73-Tpt",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6749,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "PS73-Ts1",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6750,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "PS73-Ts2",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6751,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "PS73-Ts3",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6752,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "SP78-IPa",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6753,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "SP78-Tpt",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6754,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "SP78-Ts1",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6755,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "SP78-Ts2",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6756,
+      "BrainSite_A": "RM-M1",
+      "BrainSite_B": "BP87-4",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6757,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "SP78-Ts3",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6758,
+      "BrainSite_A": "RM-TCv",
+      "BrainSite_B": "AIC87-35",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6759,
+      "BrainSite_A": "RM-TCv",
+      "BrainSite_B": "AIC87-36",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6760,
+      "BrainSite_A": "RM-TCv",
+      "BrainSite_B": "B09-35",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6761,
+      "BrainSite_A": "RM-TCv",
+      "BrainSite_B": "BB47-TF",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6762,
+      "BrainSite_A": "RM-TCv",
+      "BrainSite_B": "VP75-35",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6763,
+      "BrainSite_A": "RM-V2",
+      "BrainSite_B": "B09-18",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6764,
+      "BrainSite_A": "RM-V2",
+      "BrainSite_B": "BB47-OB",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6765,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "BB47-TEO",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6766,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "FV91-V4",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6767,
+      "BrainSite_A": "RM-M1",
+      "BrainSite_B": "CG89b-MI",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6768,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "FV91-VOT",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6769,
+      "BrainSite_A": "RM-PCd",
+      "BrainSite_B": "B09-7",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6770,
+      "BrainSite_A": "RM-PFCdl",
+      "BrainSite_B": "PP99-8B",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6771,
+      "BrainSite_A": "RM-PFCdl",
+      "BrainSite_B": "PP99-9",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6772,
+      "BrainSite_A": "RM-PFCdl",
+      "BrainSite_B": "W40-8B",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6773,
+      "BrainSite_A": "RM-PFCdl",
+      "BrainSite_B": "W40-9",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6774,
+      "BrainSite_A": "RM-PFCdm",
+      "BrainSite_B": "PP99-8B",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6775,
+      "BrainSite_A": "RM-PFCdm",
+      "BrainSite_B": "PP99-9",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6776,
+      "BrainSite_A": "RM-PFCdm",
+      "BrainSite_B": "W40-8B",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6777,
+      "BrainSite_A": "RM-PFCdm",
+      "BrainSite_B": "W40-9",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6778,
+      "BrainSite_A": "RM-M1",
+      "BrainSite_B": "MLR91-F1",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6779,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "BP89-14",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6780,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "BP89-25",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6781,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-12l",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6782,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-12r",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6783,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-14c",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6784,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "CP94-14r",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6785,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "W40-10",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6786,
+      "BrainSite_A": "RM-PFCorb",
+      "BrainSite_B": "W40-12",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6787,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "CP94-12l",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6788,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "CP94-12r",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6789,
+      "BrainSite_A": "RM-M1",
+      "BrainSite_B": "PG91a-M1",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6790,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "CP94-8",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6791,
+      "BrainSite_A": "RM-PFCvl",
+      "BrainSite_B": "W40-12",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6792,
+      "BrainSite_A": "RM-PMCdl",
+      "BrainSite_B": "BP87-6DC",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6793,
+      "BrainSite_A": "RM-PMCm",
+      "BrainSite_B": "BP87-6DC",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6794,
+      "BrainSite_A": "RM-TCc",
+      "BrainSite_B": "B09-21",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6795,
+      "BrainSite_A": "RM-TCi",
+      "BrainSite_B": "B09-20",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6796,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "B09-20",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6797,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "B09-21",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6798,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "B09-22",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6799,
+      "BrainSite_A": "RM-TCv",
+      "BrainSite_B": "B09-19",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6800,
+      "BrainSite_A": "RM-M1",
+      "BrainSite_B": "TTNI97-MI",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6801,
+      "BrainSite_A": "RM-TCv",
+      "BrainSite_B": "B09-20",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6802,
+      "BrainSite_A": "RM-TCv",
+      "BrainSite_B": "B09-21",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6803,
+      "BrainSite_A": "RM-V2",
+      "BrainSite_B": "B09-19",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6804,
+      "BrainSite_A": "RM-V2",
+      "BrainSite_B": "BB47-OA",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6805,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "B09-20",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6806,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "B09-21",
+      "RelationCode": "O",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6807,
+      "BrainSite_A": "PHT00-6/32",
+      "BrainSite_B": "RM-PMCm",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6808,
+      "BrainSite_A": "PHT00-6M",
+      "BrainSite_B": "RM-PMCm",
+      "RelationCode": "S",
+      "BrainSite_A_text": "PHT00-6M+",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Corrected_RelationCode": "I",
+      "Corrected_Why": "By introducing PHT00-6M+, this relation now becomes an identity"
+    },
+    {
+      "ID": 6809,
+      "BrainSite_A": "PHT00-DIP",
+      "BrainSite_B": "RM-PCip",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6810,
+      "BrainSite_A": "PHT00-LIP",
+      "BrainSite_B": "RM-PCip",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6811,
+      "BrainSite_A": "PHT00-4",
+      "BrainSite_B": "RM-M1",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6812,
+      "BrainSite_A": "RM-PCm",
+      "BrainSite_B": "PS82-PGm",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6813,
+      "BrainSite_A": "PHT00-PE",
+      "BrainSite_B": "RM-PCs",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6814,
+      "BrainSite_A": "PHT00-PEa",
+      "BrainSite_B": "RM-PCip",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6815,
+      "BrainSite_A": "PHT00-PEc",
+      "BrainSite_B": "RM-PCs",
+      "RelationCode": "S",
+      "BrainSite_A_text": "PHT00-PEC",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6816,
+      "BrainSite_A": "PHT00-PECg",
+      "BrainSite_B": "RM-PCm",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6817,
+      "BrainSite_A": "PHT00-PGm",
+      "BrainSite_B": "RM-PCm",
+      "RelationCode": "S",
+      "BrainSite_A_text": "PHT00-PGM",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6818,
+      "BrainSite_A": "PHT00-POa",
+      "BrainSite_B": "RM-PCip",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6819,
+      "BrainSite_A": "PHT00-VIP",
+      "BrainSite_B": "RM-PCip",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6820,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "B09-22",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6821,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "GP83-KA",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6822,
+      "BrainSite_A": "RM-CCa",
+      "BrainSite_B": "B09-24",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6823,
+      "BrainSite_A": "RM-PFCcl",
+      "BrainSite_B": "BP89-46",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6824,
+      "BrainSite_A": "RM-CCa",
+      "BrainSite_B": "W40-24",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6825,
+      "BrainSite_A": "RM-CCp",
+      "BrainSite_B": "BB47-LC",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6826,
+      "BrainSite_A": "RM-CCr",
+      "BrainSite_B": "BB47-LC",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6827,
+      "BrainSite_A": "RM-CCs",
+      "BrainSite_B": "B09-24",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6828,
+      "BrainSite_A": "RM-CCs",
+      "BrainSite_B": "W40-24",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6829,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "B09-7",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6830,
+      "BrainSite_A": "RM-PFCdl",
+      "BrainSite_B": "PP84-9",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6831,
+      "BrainSite_A": "RM-PFCdm",
+      "BrainSite_B": "BP89-9",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6832,
+      "BrainSite_A": "RM-PFCdm",
+      "BrainSite_B": "CP94-9",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6833,
+      "BrainSite_A": "RM-PFCdm",
+      "BrainSite_B": "PP84-9",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6834,
+      "BrainSite_A": "RM-PFCcl",
+      "BrainSite_B": "CP94-46",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6835,
+      "BrainSite_A": "RM-PMCdl",
+      "BrainSite_B": "B09-6",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6836,
+      "BrainSite_A": "RM-PMCdl",
+      "BrainSite_B": "BB47-FB",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6837,
+      "BrainSite_A": "RM-PMCm",
+      "BrainSite_B": "B09-6",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6838,
+      "BrainSite_A": "RM-PMCm",
+      "BrainSite_B": "BB47-FB",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6839,
+      "BrainSite_A": "RM-PMCvl",
+      "BrainSite_B": "B09-6",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6840,
+      "BrainSite_A": "RM-TCi",
+      "BrainSite_B": "BB47-TE",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6841,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "B09-22",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6842,
+      "BrainSite_A": "RM-G",
+      "BrainSite_B": "AP84-G",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "gustatory cortex was added to the regional map after publication of \"mapping brains without coordinates\""
+    },
+    {
+      "ID": 6843,
+      "BrainSite_A": "RM-PFCcl",
+      "BrainSite_B": "W40-46",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6844,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "BP89-9",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6845,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "CP94-9",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6846,
+      "BrainSite_A": "RM-PFCd",
+      "BrainSite_B": "PP84-9",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6847,
+      "BrainSite_A": "RM-PFCm",
+      "BrainSite_B": "BP89-32",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6848,
+      "BrainSite_A": "RM-PFCm",
+      "BrainSite_B": "CP94-32",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6849,
+      "BrainSite_A": "RM-PFCm",
+      "BrainSite_B": "PP99-32",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6850,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "BB47-TC",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6851,
+      "BrainSite_A": "RM-PFCm",
+      "BrainSite_B": "VPR87-32",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6852,
+      "BrainSite_A": "RM-PFCm",
+      "BrainSite_B": "W40-25",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6853,
+      "BrainSite_A": "RM-PFCpol",
+      "BrainSite_B": "BP89-10",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6854,
+      "BrainSite_A": "RM-PFCpol",
+      "BrainSite_B": "PG91a-10",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6855,
+      "BrainSite_A": "RM-PFCpol",
+      "BrainSite_B": "PP99-10",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6856,
+      "BrainSite_A": "RM-PFCpol",
+      "BrainSite_B": "W40-10",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6857,
+      "BrainSite_A": "RM-PMCm",
+      "BrainSite_B": "PG91a-6M",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6858,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "JB76a-SI",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6859,
+      "BrainSite_A": "RM-S1",
+      "BrainSite_B": "MM82a-SI",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6860,
+      "BrainSite_A": "RM-S2",
+      "BrainSite_B": "BB47-PCop",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6861,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "HSK98a-core",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6862,
+      "BrainSite_A": "RM-S2",
+      "BrainSite_B": "JB76a-SII",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 6863,
+      "BrainSite_A": "RM-S2",
+      "BrainSite_B": "MM82a-SII",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 6864,
+      "BrainSite_A": "RM-S2",
+      "BrainSite_B": "RA63-SSII",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6865,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "BB47-TG",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6866,
+      "BrainSite_A": "RM-TCpol",
+      "BrainSite_B": "MM82a-TP",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6867,
+      "BrainSite_A": "RM-TCs",
+      "BrainSite_B": "BB47-TA",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6868,
+      "BrainSite_A": "RM-V1",
+      "BrainSite_B": "B09-17",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6869,
+      "BrainSite_A": "RM-V1",
+      "BrainSite_B": "BB47-OC",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6870,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "HSK98a-AI",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6871,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "HSK98a-R",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6872,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "MB73-A1",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6873,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "HSK98a-RT",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6874,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "PS73-Kalt",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6875,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "PS73-Kam",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6876,
+      "BrainSite_A": "RM-A1",
+      "BrainSite_B": "PS73-paAr",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6877,
+      "BrainSite_A": "RM-A2",
+      "BrainSite_B": "GP83-paAlt",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6878,
+      "BrainSite_A": "RM-A2",
+      "BrainSite_B": "MB73-L",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6879,
+      "BrainSite_A": "RM-A2",
+      "BrainSite_B": "PS73-paAlt",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6880,
+      "BrainSite_A": "RM-A2",
+      "BrainSite_B": "PS73-proA",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6881,
+      "BrainSite_A": "RM-A2",
+      "BrainSite_B": "SP78-paAlt",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6882,
+      "BrainSite_A": "RM-CCa",
+      "BrainSite_B": "CP94-24a",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6883,
+      "BrainSite_A": "RM-A2",
+      "BrainSite_B": "BB47-TB",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6884,
+      "BrainSite_A": "RM-CCa",
+      "BrainSite_B": "CP94-24b",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6885,
+      "BrainSite_A": "RM-CCa",
+      "BrainSite_B": "CP94-24c",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6886,
+      "BrainSite_A": "RM-CCr",
+      "BrainSite_B": "VPR87-29",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6887,
+      "BrainSite_A": "RM-CCr",
+      "BrainSite_B": "VPR87-30",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6888,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "B09-14",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6889,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "B09-15",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6890,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "B09-16",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6891,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "CP94-Iai",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6892,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "CP94-Ial",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6893,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "CP94-Iam",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6894,
+      "BrainSite_A": "RM-A2",
+      "BrainSite_B": "HSK98a-belt",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6895,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "CP94-Iapl",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6896,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "CP94-Iapm",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6897,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "JB76a-Ia",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6898,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "JB76a-Id",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6899,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "MM82a-Ia-p",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6900,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "MM82a-Idg",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6901,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "RA63-InsA",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6902,
+      "BrainSite_A": "RM-IA",
+      "BrainSite_B": "RA63-InsD",
+      "RelationCode": "L",
+      "BrainSite_A_text": "RM-Ia",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6903,
+      "BrainSite_A": "RM-PCd",
+      "BrainSite_B": "B09-5",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6904,
+      "BrainSite_A": "RM-PCd",
+      "BrainSite_B": "BB47-PEm",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6905,
+      "BrainSite_A": "RM-CCa",
+      "BrainSite_B": "BB47-LA",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6906,
+      "BrainSite_A": "RM-PCd",
+      "BrainSite_B": "BB47-PEp",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6907,
+      "BrainSite_A": "RM-PCd",
+      "BrainSite_B": "PG91b-31",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6908,
+      "BrainSite_A": "RM-PCd",
+      "BrainSite_B": "PG91b-5",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6909,
+      "BrainSite_A": "RM-PCd",
+      "BrainSite_B": "PG91b-7m",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6910,
+      "BrainSite_A": "RM-PCd",
+      "BrainSite_B": "PS82-PE",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6911,
+      "BrainSite_A": "RM-PCd",
+      "BrainSite_B": "PS82-PEc",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6912,
+      "BrainSite_A": "RM-PCd",
+      "BrainSite_B": "PS82-PGm",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6913,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "BB47-PF",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6914,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "BB47-PG",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6915,
+      "BrainSite_A": "RM-PCi",
+      "BrainSite_B": "CG89a-7a",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6916,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "B09-19",
+      "RelationCode": "O",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6917,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "BB47-OA",
+      "RelationCode": "L",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6918,
+      "BrainSite_A": "RM-V1",
+      "BrainSite_B": "FV91-V1",
+      "RelationCode": "I",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6919,
+      "BrainSite_A": "RM-V2",
+      "BrainSite_B": "FV91-V2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6920,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "RM-VACd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6921,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "RM-VACv",
+      "RelationCode": "L",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6922,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "FV91-DP",
+      "RelationCode": "L",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6923,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "FV91-PO",
+      "RelationCode": "L",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6924,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "FV91-V3",
+      "RelationCode": "L",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6925,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "FV91-V3A",
+      "RelationCode": "L",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6926,
+      "BrainSite_A": "RM-VAC",
+      "BrainSite_B": "FV91-VP",
+      "RelationCode": "L",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    },
+    {
+      "ID": 6927,
+      "BrainSite_A": "RM-PFCm",
+      "BrainSite_B": "B09-32",
+      "RelationCode": "I",
+      "Reference_Text": "p. 759",
+      "Reference_Figures": "3",
+      "PDC_Relation": "P",
+      "Citation": "\"The Regional Map (RM) is a coarse parcellation scheme of the cerebral cortex with respect to a combination of microstructural, functional and topographic features. It consists of a full map of distinct BrainSites that can be used in the same way as other Original Maps (OMs), for example, the ones delineated by BrodMann (1909) or Petrides & Pandya (1994). Because its broad topographic definition, RM can be drawn on an individual or a schematic brain (see figure 3). In a spatial framework, approximate coordinates could be given for its constituent BrainSites as done for the Talairach atlas (Lancaster et al. 2000). The BrainSites of RM are supposed to be non-overlapping, but a small amound of overlap is bound to occur due to the relations of RM with a variety of standard brain maps that differ themselves in the precise definition and location of cortical areas.\"",
+      "Comments": "Text and Figures refer to KÃ¶tter and Wanke 2005"
+    }
+  ]
+}

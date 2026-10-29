@@ -1,0 +1,741 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 118,
+  "TextID": "GC97",
+  "Summary": "Gutierrez, C et al. (GC97)",
+  "Title": "Area V1 in macaque monkeys projects to multiple histochemically defined subdivisions of the inferior pulvinar complex",
+  "Abstract": "To investigate how visuotopic connections relate to chemoarchitecture of the inferior pulvinar (PI) complex in macaques, neuroanatomical tracers were placed into known portions of the visual representation in V1. Separate foci of label associated with both the upper and lower visual quadrants occupied neurochemically defined medial, central, lateral, and lateral-shell subdivisions, PIM, PIC, PIL, and PIL-S. Visuotopic connection patterns thus supported the concept of a larger PI that includes portions of three classically defined 'nuclei' [C. Gutierrez, A. Yaun and C.G. Cusick, Neurochemical subdivisions of the inferior pulvinar in macaque monkeys, J. Comp. Neurol., 363 (1995) 545-562.], and corresponds to the topographically organized V1 projection zone.",
+  "Year": 1997,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Gutierrez, C",
+    "Cusick, CG"
+  ],
+  "JournalArticle": {
+    "ID": 114,
+    "PMID": 9313911,
+    "Journal": "Brain Res.",
+    "Volume": "765",
+    "Pages": "349-356"
+  },
+  "BrainMap": {
+    "ID": 118,
+    "BrainMap": "GC97",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 9,
+    "UnspecificAdoption": {
+      "ID": 58
+    },
+    "BrainSites": [
+      {
+        "ID": 2334,
+        "BrainSite": "GC97-LGN",
+        "Acronym": "LGN - LATERAL GENICULATE NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2335,
+        "BrainSite": "GC97-PI",
+        "Acronym": "PI - NUCLEUS PULVINARIS INFERIOR THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2336,
+        "BrainSite": "GC97-PIc",
+        "Acronym": "PIC - NUCLEUS PULVINARIS INFERIOR THALAMI, CENTRAL",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2337,
+        "BrainSite": "GC97-PIl",
+        "Acronym": "PIL - NUCLEUS PULVINARIS INFERIOR THALAMI, LATERAL",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2338,
+        "BrainSite": "GC97-PIl-s",
+        "Acronym": "PIL-S - NUCLEUS PULVINARIS INFERIOR THALAMI, SHELL",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2339,
+        "BrainSite": "GC97-PIm",
+        "Acronym": "PIM - NUCLEUS PULVINARIS INFERIOR THALAMI, PARS ME",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2340,
+        "BrainSite": "GC97-PIp",
+        "Acronym": "PIP - NUCLEUS PULVINARIS INFERIOR THALAMI, POSTERI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2341,
+        "BrainSite": "GC97-Pul",
+        "Acronym": "PUL - NUCLEUS PULVINARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2342,
+        "BrainSite": "GC97-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 3105,
+      "BrainSite_A": "GC97-PI",
+      "BrainSite_B": "GYC95-PI",
+      "RelationCode": "I",
+      "Reference_Text": "p. 351",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 3106,
+      "BrainSite_A": "GC97-PIc",
+      "BrainSite_B": "GYC95-PIc",
+      "RelationCode": "I",
+      "Reference_Text": "p. 350",
+      "Reference_Figures": "- / 3",
+      "PDC_Relation": "H",
+      "Citation": "\"The neurochemically defined PI was described as containing three distinguishable zones lateral to PIm (Gutierrez et al., 1995). From medial to lateral, these have been termed the central, lateral, and lateral shell subdivisions (PIc, PIl, and PIl-s).\""
+    },
+    {
+      "ID": 3107,
+      "BrainSite_A": "GC97-PIl",
+      "BrainSite_B": "GYC95-PIl",
+      "RelationCode": "I",
+      "Reference_Text": "p. 350",
+      "Reference_Figures": "- / 3",
+      "PDC_Relation": "H",
+      "Citation": "\"The neurochemically defined PI was described as containing three distinguishable zones lateral to PIm (Gutierrez et al., 1995). From medial to lateral, these have been termed the central, lateral, and lateral shell subdivisions (PIc, PIl, and PIl-s).\""
+    },
+    {
+      "ID": 3108,
+      "BrainSite_A": "GC97-PIl-s",
+      "BrainSite_B": "GYC95-PIl-s",
+      "RelationCode": "I",
+      "Reference_Text": "p. 350",
+      "Reference_Figures": "- / 3",
+      "PDC_Relation": "H",
+      "Citation": "\"The neurochemically defined PI was described as containing three distinguishable zones lateral to PIm (Gutierrez et al., 1995). From medial to lateral, these have been termed the central, lateral, and lateral shell subdivisions (PIc, PIl, and PIl-s).\""
+    },
+    {
+      "ID": 3109,
+      "BrainSite_A": "GC97-PI",
+      "BrainSite_B": "GC97-PIc",
+      "RelationCode": "L",
+      "Reference_Text": "p. 350",
+      "Reference_Figures": "- / 3",
+      "PDC_Relation": "C",
+      "Citation": "\"The neurochemically defined PI was described as containing three distinguishable zones lateral to PIm (Gutierrez et al., 1995). From medial to lateral, these have been termed the central, lateral, and lateral shell subdivisions (PIc, PIl, and PIl-s).\""
+    },
+    {
+      "ID": 3110,
+      "BrainSite_A": "GC97-PI",
+      "BrainSite_B": "GC97-PIl",
+      "RelationCode": "L",
+      "Reference_Text": "p. 350",
+      "Reference_Figures": "- / 3",
+      "PDC_Relation": "C",
+      "Citation": "\"The neurochemically defined PI was described as containing three distinguishable zones lateral to PIm (Gutierrez et al., 1995). From medial to lateral, these have been termed the central, lateral, and lateral shell subdivisions (PIc, PIl, and PIl-s).\""
+    },
+    {
+      "ID": 3111,
+      "BrainSite_A": "GC97-PI",
+      "BrainSite_B": "GC97-PIl-s",
+      "RelationCode": "L",
+      "Reference_Text": "p. 350",
+      "Reference_Figures": "- / 3",
+      "PDC_Relation": "C",
+      "Citation": "\"The neurochemically defined PI was described as containing three distinguishable zones lateral to PIm (Gutierrez et al., 1995). From medial to lateral, these have been termed the central, lateral, and lateral shell subdivisions (PIc, PIl, and PIl-s).\""
+    },
+    {
+      "ID": 3112,
+      "BrainSite_A": "GC97-PI",
+      "BrainSite_B": "GC97-PIm",
+      "RelationCode": "L",
+      "Reference_Text": "p. 349",
+      "Reference_Figures": "3",
+      "PDC_Relation": "C",
+      "Citation": "\"...cyto- and myeloarchitectonic subdivisions of inferior pulvinar and showed that a medial division, termed PIm, ...\""
+    },
+    {
+      "ID": 3113,
+      "BrainSite_A": "GC97-PI",
+      "BrainSite_B": "GC97-PIp",
+      "RelationCode": "L",
+      "Reference_Text": "p. 351",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The posterior division PIp, ...\""
+    },
+    {
+      "ID": 3114,
+      "BrainSite_A": "GC97-PI",
+      "BrainSite_B": "C34-n.pul.inf.",
+      "RelationCode": "S",
+      "Reference_Text": "p. 349",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The PIm is neurochemically distinct using a variety of markers in squirrel and macaque monkeys,... as a lightly staines region in the medial half of the traditional PI nucleus... Classical studies in macaques such as those of Olszewski and Crouch...\""
+    },
+    {
+      "ID": 3115,
+      "BrainSite_A": "GC97-PIm",
+      "BrainSite_B": "O52-Pul.i",
+      "RelationCode": "S",
+      "Reference_Text": "p. 349",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The PIm is neurochemically distinct using a variety of markers in squirrel and macaque monkeys,... as a lightly staines region in the medial half of the traditional PI nucleus... Classical studies in macaques such as those of Olszewski and Crouch...\""
+    },
+    {
+      "ID": 3116,
+      "BrainSite_A": "GC97-PI",
+      "BrainSite_B": "GC97-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "p. 349 (abstract)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...the inferior pulvinar complex...\""
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 205,
+      "Reference_Text": "p. 351",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "48 h",
+      "Thickness_Sections": "25 (thalamus), 40 (cortex)",
+      "Animals": {
+        "ID": 205,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 200,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 54,
+          "TracerSubstance": "[3H]-methionine",
+          "Activity": "200",
+          "SpecificActivity": "-",
+          "Ratio": "100"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 912,
+          "BrainSite": "GC97-V1",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 353",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"Fig.2: ... injections sites of ... 35S-Methionine into V1 of rhesus monkey TMT.\" (legend to Fig.2)\r\n\"The radiolabeled tracer appeared confined to V1 and did not produce callosal label.\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "L",
+          "Volume": "0.15",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1289,
+              "Citation": "\"In the two cases [GC97-cTMT-TAA and GC97-cTMT-WGA], similar correlations were found between chemoarchitectonic subdivisions and labeled connedtions with V1, and the illustrated case shows the main findings (Figs. 1-3). Striate cortex was found to connect with four of the histochemically distinct zones in PI. The largest zone was found within PIl... The lateral-shell zone contained thin patches of label... Dense patches of connections were found in PIm... A small focus of of lighter terminations occupied PIc. Projections to PIp were not observed.\"",
+              "Reference_Text": "p. 353",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15406,
+                  "BrainSite": "GC97-PIl",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15407,
+                  "BrainSite": "GC97-PIc",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15408,
+                  "BrainSite": "GCSC00-PMm",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15409,
+                  "BrainSite": "GCSC00-PMm-c",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15410,
+                  "BrainSite": "GC97-PIp",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15411,
+                  "BrainSite": "GCSC00-PL",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15412,
+                  "BrainSite": "GC97-PIl-s",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15413,
+                  "BrainSite": "GCSC00-PLd",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15414,
+                  "BrainSite": "GCSC00-PMl",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15415,
+                  "BrainSite": "GC97-PIm",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 206,
+      "Reference_Text": "p. 351",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "9 d",
+      "Thickness_Sections": "25 (thalamus), 40 (cortex)",
+      "Animals": {
+        "ID": 206,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 201,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 913,
+          "BrainSite": "GC97-V1",
+          "PDC_Site": "G",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.351",
+          "Reference_Figures": "-",
+          "Citation": "\"In one monkey, nine injections of 0.2 µl of 4% fast blue had been placed one week previously along the dorsal lip of the ectocalcarine sulcus, a location estimated to be in the upper quadrant close to the representation of the horizontal meridian.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1290,
+              "Citation": "\"In the case of the fast blue injections (not shown), seperate patches of labeled neurons were observed in PIl and PIl-s but not in the other divisions.\"",
+              "Reference_Text": "p. 353",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 15416,
+                  "BrainSite": "GC97-PIm",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15417,
+                  "BrainSite": "GCSC00-PMl",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15418,
+                  "BrainSite": "GC97-PIc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15419,
+                  "BrainSite": "GCSC00-PMm",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15420,
+                  "BrainSite": "GC97-PIp",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15421,
+                  "BrainSite": "GCSC00-PL",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15422,
+                  "BrainSite": "GC97-PIl",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15423,
+                  "BrainSite": "GC97-PIl-s",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15424,
+                  "BrainSite": "GCSC00-PMm-c",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15425,
+                  "BrainSite": "GCSC00-PLd",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 207,
+      "Reference_Text": "p. 351",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "48 h",
+      "Thickness_Sections": "25 (thalamus), 40 (cortex)",
+      "Animals": {
+        "ID": 207,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 202,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 914,
+          "BrainSite": "GC97-V1",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 353",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"...injections sites of WGA-HRP ... into V1 of rhesus monkey TMT.\" (legend to Fig. 2)\r\n\"... the WGA-HRP deposits were centered approximately 2 mm caudal to the V1/V2 border, and the tracer approached but did not cross the V2 border.\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "2.4 - 3.3",
+          "Concentration": "0.5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "There was a light reaction product in the upper bank of the lunate sulcus. The authors state that it it appears unlikely to produce thalamic label.",
+          "Results": [
+            {
+              "ID": 1291,
+              "Citation": "\"In the two cases [GC97-cTMT-TAA and GC97-cTMT-WGA], similar correlations were found between chemoarchitectonic subdivisions and labeled connedtions with V1, and the illustrated case shows the main findings (Figs. 1-3). Striate cortex was found to connect with four of the histochemically distinct zones in PI. The largest zone was found within PIl... The lateral-shell zone contained thin patches of label... Dense patches of connections were found in PIm... A small focus of of lighter terminations occupied PIc. Projections to PIp were not observed.\"",
+              "Reference_Text": "p. 353",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15426,
+                  "BrainSite": "GCSC00-PLd",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15427,
+                  "BrainSite": "GC97-PIc",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15428,
+                  "BrainSite": "GCSC00-PMm",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15429,
+                  "BrainSite": "GC97-PIl-s",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15430,
+                  "BrainSite": "GCSC00-PL",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15431,
+                  "BrainSite": "GC97-PIp",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15432,
+                  "BrainSite": "GCSC00-PMl",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15433,
+                  "BrainSite": "GCSC00-PM",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15434,
+                  "BrainSite": "GC97-PIl",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15435,
+                  "BrainSite": "GC97-PIm",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15436,
+                  "BrainSite": "GCSC00-PMm-c",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

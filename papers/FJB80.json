@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 103,
+  "TextID": "FJB80",
+  "Summary": "Friedman, DP et al. (FJB80)",
+  "Title": "Representation pattern in the second somatic sensory area of the monkey cerebral cortex",
+  "Abstract": "",
+  "Year": 1980,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Friedman, DP",
+    "Jones, EG",
+    "Burton, H"
+  ],
+  "JournalArticle": {
+    "ID": 99,
+    "PMID": 7410612,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "192",
+    "Pages": "21-41"
+  },
+  "BrainMap": {
+    "ID": 103,
+    "BrainMap": "FJB80",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 79,
+      "Region_Parcellation": "Second somatosensory area",
+      "RelatedMaps": "FJB80-SII used by RB80a-c."
+    },
+    "Methods": [
+      {
+        "ID": 124,
+        "Criterion": "Cytoarchitecture"
+      },
+      {
+        "ID": 125,
+        "Criterion": "Connectivity"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 2112,
+        "BrainSite": "FJB80-SII",
+        "Acronym": "SII - SECONDARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 2867,
+      "BrainSite_A": "FJB80-SII",
+      "BrainSite_B": "JB76a-SII",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 24,36",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2868,
+      "BrainSite_A": "FJB80-SII",
+      "BrainSite_B": "RB80a-SII",
+      "RelationCode": "I",
+      "Reference_Text": "p. 22",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "FJB80 and RB80a are companion papers."
+    },
+    {
+      "ID": 2869,
+      "BrainSite_A": "FJB80-SII",
+      "BrainSite_B": "RB80b-SII",
+      "RelationCode": "I",
+      "Reference_Text": "p. 22",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "FJB80 and RB80b are companion papers."
+    },
+    {
+      "ID": 2870,
+      "BrainSite_A": "FJB80-SII",
+      "BrainSite_B": "W58-SII",
+      "RelationCode": "I",
+      "Reference_Text": "p. 38",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 2871,
+      "BrainSite_A": "FJB80-SII",
+      "BrainSite_B": "RA63-SSII",
+      "RelationCode": "O",
+      "Reference_Text": "p. 38",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2872,
+      "BrainSite_A": "WPW69-SII",
+      "BrainSite_B": "W58-SII",
+      "RelationCode": "L",
+      "Reference_Text": "p. 21",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 2873,
+      "BrainSite_A": "RA63-SSII",
+      "BrainSite_B": "W58-SII",
+      "RelationCode": "O",
+      "Reference_Text": "p. 21",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 2874,
+      "BrainSite_A": "RA63-SSII",
+      "BrainSite_B": "WF46-SII",
+      "RelationCode": "O",
+      "Reference_Text": "p. 21",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 2875,
+      "BrainSite_A": "FJB80-SII",
+      "BrainSite_B": "WPW69-SII",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 36-38",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ]
+}

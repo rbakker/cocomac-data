@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 403,
+  "TextID": "V85a",
+  "Summary": "Vogt, BA (V85a)",
+  "Title": "Cingulate cortex",
+  "Abstract": "",
+  "Year": 1985,
+  "Journal_Chapter_Book": "C",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Vogt, BA"
+  ],
+  "BookChapter": {
+    "ID": 16,
+    "Pages": "89-149",
+    "Editors": "Peters A, Jones EG",
+    "Publisher": "Plenum"
+  },
+  "BrainMap": {
+    "ID": 403,
+    "BrainMap": "V85a",
+    "Delineation_BrainSites": 9,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 283,
+      "Region_Parcellation": "Cingulate cortex",
+      "RelatedMaps": "See also VPR87, V93"
+    },
+    "Methods": [
+      {
+        "ID": 417,
+        "Criterion": "Cytoarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 7614,
+        "BrainSite": "V85a-23a",
+        "Acronym": "23A - AREA 23A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7615,
+        "BrainSite": "V85a-23b",
+        "Acronym": "23B - AREA 23B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7616,
+        "BrainSite": "V85a-23c",
+        "Acronym": "23C - AREA 23C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7617,
+        "BrainSite": "V85a-29a",
+        "Acronym": "29A - AREA 29A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7618,
+        "BrainSite": "V85a-29b",
+        "Acronym": "29B - AREA 29B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7619,
+        "BrainSite": "V85a-29c",
+        "Acronym": "29C - AREA 29C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7620,
+        "BrainSite": "V85a-29d",
+        "Acronym": "29D - AREA 29D",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7621,
+        "BrainSite": "V85a-30",
+        "Acronym": "30 - RETROSPLENIAL AREA 30",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7622,
+        "BrainSite": "V85a-31",
+        "Acronym": "31 - AREA 31",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8363,
+      "BrainSite_A": "V85a-23a",
+      "BrainSite_B": "B05-23",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 91,96",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8364,
+      "BrainSite_A": "V85a-23b",
+      "BrainSite_B": "B05-23",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 91,96",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8365,
+      "BrainSite_A": "V85a-23c",
+      "BrainSite_B": "B05-23",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 91,96",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ]
+}

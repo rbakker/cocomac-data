@@ -1,0 +1,1094 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 229,
+  "TextID": "MGGKL98",
+  "Summary": "Matelli, M et al. (MGGKL98)",
+  "Title": "Superior area 6 afferents from the superior parietal lobule in the macaque monkey.",
+  "Abstract": "Superior area 6 of the macaque monkey frontal cortex is formed by two cytoarchitectonic areas: F2 and F7. In the present experiment, we studied the input from the superior parietal lobule (SPL) to these areas by injecting retrograde neural tracers into restricted parts of F2 and F7. Additional injections of retrograde tracers were made into the spinal cord to define the origin of corticospinal projections from the SPL. The results are as follows: 1) The part of F2 located around the superior precentral dimple (F2 dimple region) receives its main input from areas PEc and PEip (PE intraparietal, the rostral part of area PEa of Pandya and Seltzer, [1982] J. Comp. Neurol. 204:196-210). Area PEip was defined as that part of area PEa that is the source of corticospinal projections. 2) The ventrorostral part of F2 is the target of strong projections from the medial intraparietal area (area MIP) and from the dorsal part of the anterior wall of the parietooccipital sulcus (area V6A). 3) The ventral and caudal parts of F7 receive their main parietal input from the cytoarchitectonic area PGm of the SPL and from the posterior cingulate cortex. 4) The dorsorostral part of F7, which is also known as the supplementary eye field, is not a target of the SPL, but it receives mostly afferents from the inferior parietal lobule and from the temporal cortex. It is concluded that at least three separate parietofrontal circuits link the superior parietal lobule with the superior area 6. Considering the functional properties of the areas that form these circuits, it is proposed that the PEc/PEip-F2 dimple region circuit is involved in controlling movements on the basis of somatosensory information, which is the traditional role proposed for the whole dorsal premotor cortex. The two remaining circuits appear to be involved in different aspects of visuomotor transformations.",
+  "Year": 1998,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Matelli, M",
+    "Govoni, P",
+    "Galletti, C",
+    "Kutz, DF",
+    "Luppino, G"
+  ],
+  "JournalArticle": {
+    "ID": 220,
+    "PMID": 9853903,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "402",
+    "Pages": "327-352"
+  },
+  "BrainMap": {
+    "ID": 229,
+    "BrainMap": "MGGKL98",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 0,
+    "Comments": "Only Area PEip is delineated; other areas are specificly adopted.",
+    "Delineation": {
+      "ID": 159,
+      "Reference_Text": "pp.335-336",
+      "Reference_Figures": "Fig.3",
+      "Region_Parcellation": "SPL",
+      "Citation": "\"In this map, that part of the medial bank of IP corresponding to area PEa of Pandya and Seltzer (1982) is subdivided into a rostral region and a caudal region..The rostral region and that part of the upper one-third of the caudal region bordering with area PE are defined as area PE intraparietale (PEip)."
+    },
+    "Methods": [
+      {
+        "ID": 249,
+        "Criterion": "Connectivity",
+        "Reference_Text": "pp.335-338"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 4099,
+        "BrainSite": "MGGKL98-PEip",
+        "Acronym": "PEIP - ROSTRAL PART OF AREA PEA (PS82); UPPER BANK",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4936,
+      "BrainSite_A": "CGOG88-MIP",
+      "BrainSite_B": "PS82-PEa",
+      "RelationCode": "S",
+      "Reference_Text": "p. 336",
+      "Reference_Figures": "3",
+      "PDC_Relation": "C",
+      "Citation": "\"In this map, that part of of the medial bank of IP corresponding to area PEa of Pandya and Seltzer (1982) is subdivided into a rostral and a caudal region..According to Colby et al. (1988), the middle one-third of the caudal egion is occupied by area MIP.\""
+    },
+    {
+      "ID": 4937,
+      "BrainSite_A": "GFBSZ96-V6",
+      "BrainSite_B": "BB47-OA",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 336-337",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In contrast, there is not agreement about the subdivision of the lateral sector, which corresponds to the medial bank of IP, and the caudal sector, which corresponds to the anterior wall of POs. According to earlier studies, ther is a single area in the medial bank of IP (area PEa of Pandya and Seltzer, 1982) and, similary, a single area in the anterior wall of POs (area OA of von Bonin and Bailey, 1947)..In the present study, the caudal sector was divided into two areas: V6 and V6A (Galletti et al., 1996).\""
+    },
+    {
+      "ID": 4938,
+      "BrainSite_A": "GFBSZ96-V6A",
+      "BrainSite_B": "BB47-OA",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 336-337",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In contrast, there is not agreement about the subdivision of the lateral sector, which corresponds to the medial bank of IP, and the caudal sector, which corresponds to the anterior wall of POs. According to earlier studies, ther is a single area in the medial bank of IP (area PEa of Pandya and Seltzer, 1982) and, similary, a single area in the anterior wall of POs (area OA of von Bonin and Bailey, 1947)..In the present study, the caudal sector was divided into two areas: V6 and V6A (Galletti et al., 1996).\""
+    },
+    {
+      "ID": 4939,
+      "BrainSite_A": "MGGKL98-PEip",
+      "BrainSite_B": "PS82-PEa",
+      "RelationCode": "S",
+      "Reference_Text": "p. 336",
+      "Reference_Figures": "3",
+      "PDC_Relation": "A",
+      "Citation": "\"In this map, that part of the medial bank of IP corresponding to area PEa of Pandya and Seltzer (1982) is subdivided into a rostral region and a caudal region..The rostral region and that part of the upper one-third of the caudal region bordering with area PE are defined as area PE intraparietale (PEip).\""
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 410,
+      "Reference_Text": "pp.328, 331-333",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "12-14 d",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 410,
+        "Nbr_AllAnimals": "4",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 444,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "2"
+          },
+          {
+            "ID": 445,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1639,
+          "BrainSite": "MLR91-F2",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2",
+          "Concentration": "3",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2087,
+              "Citation": "\"Figure 6 illustrates the results of an injection (case 10L FB) made into the caudal part of the dorsal convexity of F2,..All four SPL sectors were found to be labeled.\"",
+              "Reference_Text": "pp.339-340",
+              "Reference_Figures": "Figs.6,7,8,9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24717,
+                  "BrainSite": "CGOG88-MIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24718,
+                  "BrainSite": "GFBSZ96-V6",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24719,
+                  "BrainSite": "MGGKL98-PEip",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24720,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1640,
+          "BrainSite": "MLR91-F2",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2",
+          "Concentration": "3",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2088,
+              "Citation": "\"Marked neurons were found in the lateral, mesial, and caudal sectors of SPL, whereas the dosal sector was almost completely devoid of labeling.\"",
+              "Reference_Text": "pp.341-342",
+              "Reference_Figures": "Figs.8,9,11",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24721,
+                  "BrainSite": "MGGKL98-PEip",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24722,
+                  "BrainSite": "CGOG88-MIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24723,
+                  "BrainSite": "PS82-PGm",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24724,
+                  "BrainSite": "GFBSZ96-V6",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24725,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24726,
+                  "BrainSite": "GFBSZ96-V6A",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1641,
+          "BrainSite": "MLR91-F7",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2",
+          "Concentration": "3",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2089,
+              "Citation": "\"\"The labeling on the mesial sector was characterized by the pesence of a dense cluster with a location similar to that of the intermediate cluster observed in case 11R DY.\"",
+              "Reference_Text": "pp.342-343",
+              "Reference_Figures": "Figs.11,17,19",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24727,
+                  "BrainSite": "GFBSZ96-V6",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24728,
+                  "BrainSite": "GFBSZ96-V6A",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24729,
+                  "BrainSite": "OMG96-CGp",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24730,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24731,
+                  "BrainSite": "PS82-PGm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1642,
+          "BrainSite": "SS87-SEF",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2",
+          "Concentration": "3",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2090,
+              "Citation": "\"The only parital afferents to this oculomotor field orginate from area LIP.\"",
+              "Reference_Text": "pp.343,348",
+              "Reference_Figures": "Fig.21",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24732,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24733,
+                  "BrainSite": "MGGKL98-PEip",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24734,
+                  "BrainSite": "OMG96-CGp",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24735,
+                  "BrainSite": "PS82-PGm",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24736,
+                  "BrainSite": "GFBSZ96-V6A",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24737,
+                  "BrainSite": "CGOG88-MIP",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24738,
+                  "BrainSite": "BAS90-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24739,
+                  "BrainSite": "GFBSZ96-V6",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 411,
+      "Reference_Text": "pp.328, 331-333",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "12-14 d",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 411,
+        "Nbr_AllAnimals": "4",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 446,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "1"
+          },
+          {
+            "ID": 447,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "3"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1643,
+          "BrainSite": "MLR91-F2",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2",
+          "Concentration": "5",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2091,
+              "Citation": "\"The labeling in the medial bank of IP was sparse and was confined to the caudalmost part of area PEip.\"",
+              "Reference_Text": "p.341",
+              "Reference_Figures": "Figs.7,8,9,12",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24740,
+                  "BrainSite": "GFBSZ96-V6",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24741,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24742,
+                  "BrainSite": "MGGKL98-PEip",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1644,
+          "BrainSite": "MLR91-F7",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2",
+          "Concentration": "5",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2092,
+              "Citation": "\"In case 11R TB, in which the injection site was located close the rostral border of F7, the overall labeling was relatively sparse and was restricted mostly to the ventralmost part of area PGm, extending ventrally into area 19 of Brodmann.\"",
+              "Reference_Text": "pp.343,348",
+              "Reference_Figures": "Figs.17,20",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24743,
+                  "BrainSite": "B09-19",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24744,
+                  "BrainSite": "PS82-PGm",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24745,
+                  "BrainSite": "GFBSZ96-V6",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1645,
+          "BrainSite": "MLR91-F2",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,3",
+          "Concentration": "5",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2093,
+              "Citation": "\"Altough the overall density of marked cells was relatively low, the distribution of the labeling was very similar to that seen in case 11R FB.\"",
+              "Reference_Text": "p.342",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24746,
+                  "BrainSite": "GFBSZ96-V6",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24747,
+                  "BrainSite": "MGGKL98-PEip",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24748,
+                  "BrainSite": "GFBSZ96-V6A",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24749,
+                  "BrainSite": "PS82-PGm",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24750,
+                  "BrainSite": "CGOG88-MIP",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24751,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1646,
+          "BrainSite": "MLR91-F1",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2",
+          "Concentration": "5",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2094,
+              "Citation": "\"Other than the labeling, that was present in area 3a, the only other site of dense labeling was a region lying on the exposed surface of the middle one-third of postcentral gyrus and extending to the uppermost part of the rostral sector of IP.\"",
+              "Reference_Text": "p.342",
+              "Reference_Figures": "Figs.14,15",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24752,
+                  "BrainSite": "B09-2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24753,
+                  "BrainSite": "VV19-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24754,
+                  "BrainSite": "MGGKL98-PEip",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24755,
+                  "BrainSite": "PS82-PE",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 412,
+      "Reference_Text": "pp.328, 331-333",
+      "Reference_Figures": "-",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "12-14 d",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 412,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 448,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "1"
+          },
+          {
+            "ID": 449,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1647,
+          "BrainSite": "MLR91-F7",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2095,
+              "Citation": "\"The distribution of labeled cells covers a large cortial region, that extend mostly below the cingulate sulcus.\"",
+              "Reference_Text": "p.342",
+              "Reference_Figures": "Figs.11,16,17",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24756,
+                  "BrainSite": "OMG96-CGp",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24757,
+                  "BrainSite": "GFBSZ96-V6",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24758,
+                  "BrainSite": "GFBSZ96-V6A",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24759,
+                  "BrainSite": "PS82-PGm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1648,
+          "BrainSite": "MLR91-F2",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2096,
+              "Citation": "\"The distribution of labeling is similar to that observed in the previous case. In the medial bank of IP. area PEip is again densely labeled, whereas the labeling in area MIP is weak.\"",
+              "Reference_Text": "p.340",
+              "Reference_Figures": "Figs.7,8,9,10,11",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24760,
+                  "BrainSite": "GFBSZ96-V6A",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24761,
+                  "BrainSite": "CGOG88-MIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24762,
+                  "BrainSite": "PS82-PGm",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24763,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24764,
+                  "BrainSite": "MGGKL98-PEip",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24765,
+                  "BrainSite": "GFBSZ96-V6",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1649,
+          "BrainSite": "MLR91-F7",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.328 (Table 1)",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Table 1 summarizes locations of injections, the injected tracers, and their amounts.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2097,
+              "Citation": "\"The distribution of labeling on the mesial and caudal sectors was similar to that observed in case 11R DY.\"",
+              "Reference_Text": "p.342",
+              "Reference_Figures": "Figs.17,18",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24766,
+                  "BrainSite": "GFBSZ96-V6",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24767,
+                  "BrainSite": "OMG96-CGp",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24768,
+                  "BrainSite": "GFBSZ96-V6A",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24769,
+                  "BrainSite": "PS82-PGm",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

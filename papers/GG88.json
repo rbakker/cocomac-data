@@ -1,0 +1,2075 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 124,
+  "TextID": "GG88",
+  "Summary": "Giguere, M et al. (GG88)",
+  "Title": "Mediodorsal Nucleus: Areal, Laminar, and Tangential Distribution of Afferents and Efferents in the Frontal Lobe of Rhesus Monkeys",
+  "Abstract": "\"The terminal distribution of thalamic afferents in primate prefrontal cortex has never been examined in any detail. In the present study, WGA-HRP was injected into major subdivisions of the mediodorsal nucleus (MD) in the rhesus monkey in order to determine 1) The areal distribution of MD projections, 2) the layer(s) in which MD afferents terminate, 3) the tangential pattern of the MD axonal terminals, 4) the cells of origin of the reciprocal corticothalamic pathway, and 5) the degree of reciprocity between the corticothalamic and thalamocortical pathways in the different regions of the prefrontal cortex. As expected on the basis of retrograde degeneration and transport studies, injections centered in the magnocellular (MDmc) subnucleus of MD labeled cells and terminals in the ventral and medial prefrontal cortex. Injections involving ventral MDmc labeled the more lateral of these areas (Walker's areas 11 and 12); injections of the dorsal MDmc labeled the ventromedial regions (areas 13 and 14). In contrast, injections involving mainly the lateral, parvicellular (MDpc) moiety labeled cells and terminals in dorsolateral and dorsomedial areas (Walker's 46, 9, and 8B). Area 8A was labeled most prominently when injections included the multiform portion of MD (MDmf) and area 10 had connections with anterior portions of MD. A dorsal-ventral topography for MDpc exists with dorsal MDpc labeling dorsal and dorsomedial prefrontal areas and ventral MDpc labeling dorsolateral prefrontal cortex. Our findings with respect to MD are consistent with a nucleus-to-field organization of its thalamocortical projection system. Outside of the traditional boundaries of prefrontal cortex, lateral MD projections extended to the supplementary motor area (SMA) and the dorsal part of the anterior cingulate (AC) whereas the medial MD projection targeted the ventromedial cingulate cortex and spared SMA. In addition, a few labeled cells and sparse terminals were found in the inferior parietal lobule, the superior temporal sulcus, and the anterior part of the insula after injections that involved the medial part of MD. Labeled terminals were invariably confined to layer\r\nIV and adjacent deep layer III. No terminal label was ever observed in layers I, II, superficial III, V, or VI in any part of the\r\ncerebral cortex following injections confined to any part of MD\"",
+  "Year": 1988,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Giguere, M",
+    "Goldman-Rakic, PS"
+  ],
+  "JournalArticle": {
+    "ID": 120,
+    "PMID": 2466057,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "277",
+    "Pages": "195-213"
+  },
+  "BrainMap": {
+    "ID": 124,
+    "BrainMap": "GG88",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 5,
+    "UnspecificAdoption": {
+      "ID": 59
+    },
+    "BrainSites": [
+      {
+        "ID": 2366,
+        "BrainSite": "GG88-AM",
+        "Acronym": "AM - NUCLEUS ANTERIOR MEDIALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2367,
+        "BrainSite": "GG88-Cl",
+        "Acronym": "CL - NUCLEUS CENTRALIS LATERALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2368,
+        "BrainSite": "GG88-SI",
+        "Acronym": "SI - PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2369,
+        "BrainSite": "GG88-VA",
+        "Acronym": "VA - VENTRAL ANTERIOR NUCLEUS (THALAMUS)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2370,
+        "BrainSite": "GG88-VAmc",
+        "Acronym": "VAMC - NUCLEUS VENTRALIS ANTERIOR THALAMI, PARS MA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 3136,
+      "BrainSite_A": "GG88-AM",
+      "BrainSite_B": "O52-AM",
+      "RelationCode": "I",
+      "Reference_Text": "p. 200 / -",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"We used Olszewski's nomenclature ('52) for the four subdivisions of the mediodorsal nucleus...\"",
+      "Comments": "Because of the fact that the nomenclature of O52 is used for MD, it is assumpted that O52 is used for the nomenclature of the remaining thalamic nuclei, too."
+    },
+    {
+      "ID": 3137,
+      "BrainSite_A": "GG88-Cl",
+      "BrainSite_B": "O52-Cl",
+      "RelationCode": "I",
+      "BrainSite_B_text": "O52-CL",
+      "Reference_Text": "p. 200 / -",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"We used Olszewski's nomenclature ('52) for the four subdivisions of the mediodorsal nucleus...\"",
+      "Comments": "Because of the fact that the nomenclature of O52 is used for MD, it is assumpted that O52 is used for the nomenclature of the remaining thalamic nuclei, too."
+    },
+    {
+      "ID": 3138,
+      "BrainSite_A": "GG88-VA",
+      "BrainSite_B": "O52-VA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 200 / -",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"We used Olszewski's nomenclature ('52) for the four subdivisions of the mediodorsal nucleus...\"",
+      "Comments": "Because of the fact that the nomenclature of O52 is used for MD, it is assumpted that O52 is used for the nomenclature of the remaining thalamic nuclei, too."
+    },
+    {
+      "ID": 3139,
+      "BrainSite_A": "GG88-VAmc",
+      "BrainSite_B": "O52-VAmc",
+      "RelationCode": "I",
+      "Reference_Text": "p. 200 / -",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"We used Olszewski's nomenclature ('52) for the four subdivisions of the mediodorsal nucleus...\"",
+      "Comments": "Because of the fact that the nomenclature of O52 is used for MD, it is assumpted that O52 is used for the nomenclature of the remaining thalamic nuclei, too."
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 210,
+      "Reference_Text": "pp. 198, 199",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "5-7 d",
+      "Thickness_Sections": "?",
+      "Animals": {
+        "ID": 210,
+        "Nbr_AllAnimals": "9",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "2.5-6.8 kg",
+        "Details": [
+          {
+            "ID": 205,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "9"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 58,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "50-100",
+          "SpecificActivity": "?",
+          "Ratio": "50"
+        },
+        {
+          "ID": 59,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "50-100",
+          "SpecificActivity": "?",
+          "Ratio": "50"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 927,
+          "BrainSite": "O52-MD",
+          "PDC_Site": "F",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 204",
+          "Reference_Figures": "-",
+          "Citation": "\"In cases 8, 10, and 12R, the injections involved almost all of MD.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "1.00",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1303,
+              "Citation": "\"Labeling was extensive and similar in all three cases [8, 10, 12R] and covered to different extents all of the cytoarchitectonic subdivisions of the frontal cortex.\"",
+              "Reference_Text": "p. 204",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15587,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15588,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15589,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15590,
+                  "BrainSite": "W40-24",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15591,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15592,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15593,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15594,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15595,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15596,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15597,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15598,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15599,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 928,
+          "BrainSite": "O52-MDpc",
+          "PDC_Site": "F",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 206",
+          "Reference_Figures": "-",
+          "Citation": "\"In cases 1R and 11 the injections were restricted to the dorsal and lateral edge of MDpc (Fig. 8).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0.50",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1304,
+              "Citation": "\"... The terminal labeling [in case 1R and 11] in the PFC was relative conspicuous and was found in the dorsal prefrontal cortex (area 9), the anterior portions of dorsal premotor cortex (area 6), and the dorsal ramus of the anterior arcuate sulcus (area 8A) (Fig. 8).\"",
+              "Reference_Text": "p. 206",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15600,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15601,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15602,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15603,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15604,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15605,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15606,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15607,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15608,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15609,
+                  "BrainSite": "W40-24",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 929,
+          "BrainSite": "O52-MDmf",
+          "PDC_Site": "F",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 206",
+          "Reference_Figures": "-",
+          "Citation": "\"In case 12L, the dorsolateral edge was injected so as to partly cover MDmf and MDpc.\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 409,
+              "BrainSite": "O52-MDpc",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "F"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1305,
+              "Citation": "\"The resultant labeling was located in the dorsal PFC, mainly in the dorsal and ventral banks of the principle sulcus and the dorsomedial cortex corresponding to Walker's area 9 and 8B... the fundus of the principal sulcus was devoid of labeling.\"",
+              "Reference_Text": "p. 206",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15610,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15611,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15612,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15613,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15614,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15615,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15616,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15617,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15618,
+                  "BrainSite": "W40-24",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15619,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 930,
+          "BrainSite": "O52-MD",
+          "PDC_Site": "F",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 204",
+          "Reference_Figures": "-",
+          "Citation": "\"In cases 8, 10, and 12R, the injections involved the almost all of MD.\"",
+          "Hemisphere": "R",
+          "EC": "C",
+          "PDC_EC": "G",
+          "Volume": "0.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1306,
+              "Citation": "\"Labeling was extensive and similar in all three cases [8, 10, 12R] and covered to different extents all of the cytoarchitectonic subdivisions of the frontal cortex.\"",
+              "Reference_Text": "p. 204",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15620,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15621,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15622,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15623,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15624,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15625,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15626,
+                  "BrainSite": "W40-24",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15627,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15628,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15629,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15630,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15631,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15632,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 931,
+          "BrainSite": "O52-MDpc",
+          "PDC_Site": "G",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 201",
+          "Reference_Figures": "-",
+          "Citation": "\"The injection in case 13 was similarly located in lateral MD, ... , involving also MDmf.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.35",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 410,
+              "BrainSite": "O52-MDmf",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1307,
+              "Citation": "\"... in case 13 the medial surface was very weakly labeled, and heavy label was restricted to the principal sulcus (both dorsal and ventral banks), portions of the anterior bank of the arcuate sulcus, and the lateral edge of the inferior convexity (area 12). No labeling was found outside the frontal lobe...\"",
+              "Reference_Text": "p. 201",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15633,
+                  "BrainSite": "BB47-TEO",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15634,
+                  "BrainSite": "BB47-OB",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15635,
+                  "BrainSite": "BB47-PF",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15636,
+                  "BrainSite": "BB47-PB",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15637,
+                  "BrainSite": "BB47-TH",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15638,
+                  "BrainSite": "BB47-OA",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15639,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15640,
+                  "BrainSite": "BB47-TB",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15641,
+                  "BrainSite": "BB47-IB",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15642,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15643,
+                  "BrainSite": "BB47-PC",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15644,
+                  "BrainSite": "BB47-OC",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15645,
+                  "BrainSite": "BB47-IA",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15646,
+                  "BrainSite": "BB47-LA",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15647,
+                  "BrainSite": "BB47-TG",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15648,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15649,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15650,
+                  "BrainSite": "BB47-TE",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15651,
+                  "BrainSite": "BB47-LC",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15652,
+                  "BrainSite": "BB47-PG",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15653,
+                  "BrainSite": "BB47-PEp",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15654,
+                  "BrainSite": "BB47-TA",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15655,
+                  "BrainSite": "BB47-PEm",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15656,
+                  "BrainSite": "BB47-TF",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15657,
+                  "BrainSite": "BB47-A",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 932,
+          "BrainSite": "O52-MD",
+          "PDC_Site": "F",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 206",
+          "Reference_Figures": "-",
+          "Citation": "\"The injection in case, although centered medial to MD, spread dorsoventrally to the MDmf.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "G",
+          "Volume": "0.16",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 411,
+              "BrainSite": "O52-MDmf",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1308,
+              "Citation": "\"... [in case 6] the anterior bank of the superior arcuate sulcus within area 8A was heavily labeled, and area 46 contained a small amount of label.\"",
+              "Reference_Text": "p. 206",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15658,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15659,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 933,
+          "BrainSite": "O52-MDmf",
+          "PDC_Site": "F",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 206",
+          "Reference_Figures": "-",
+          "Citation": "\"...the ventrolateral edge of MD was injected in case 7, thereby involving partially the MDmf.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0.30",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 412,
+              "BrainSite": "O52-MD",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "F"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1309,
+              "Citation": "\"Clusters of label were present ... mainly in the posterior bank of the inferior arcuate sulcus... as well as in the primary somatosensory area.\"",
+              "Reference_Text": "p. 206",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15660,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15661,
+                  "BrainSite": "GG88-SI",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 934,
+          "BrainSite": "O52-MD",
+          "PDC_Site": "F",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 204",
+          "Reference_Figures": "-",
+          "Citation": "\"In cases 8, 10, and 12R, the injections involved the almost all of MD.\"",
+          "Hemisphere": "?",
+          "EC": "C",
+          "PDC_EC": "G",
+          "Volume": "0.15",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1310,
+              "Citation": "\"Labeling was extensive and similar in all three cases [8, 10, 12R] and covered to different extents all of the cytoarchitectonic subdivisions of the frontal cortex.\"",
+              "Reference_Text": "p. 204",
+              "Reference_Figures": "Figs. 7E, 7F",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15662,
+                  "BrainSite": "W40-24",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15663,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15664,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15665,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15666,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15667,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15668,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15669,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15670,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15671,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15672,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15673,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15674,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 211,
+      "Reference_Text": "pp. 198, 199",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "48 h",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 211,
+        "Nbr_AllAnimals": "4",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "2.5-6.8 kg",
+        "Details": [
+          {
+            "ID": 206,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "4"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 935,
+          "BrainSite": "O52-MD",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 202",
+          "Reference_Figures": "-",
+          "Citation": "\"Case 1L also had injections involving medial MD and the findings in this case were also focused, like that of case 2R, in the inferior prefrontal areas. In case 1L, the injection was more rostral and dorsal (Fig. 6) and included the anteriorally adjacent medial portion of the ventral anterior nucleus (VA) as well.\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.4",
+          "Concentration": "1.25 %",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 413,
+              "BrainSite": "GG88-VA",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "F"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1311,
+              "Citation": "\"... the medial orbital sulcus (Walker's area 11) and the gyrus rectus (Walker's area 14) were heavily labeled as was a portion of the medial wall corresponding to areas 9 and 25. Area 10 was largely but not fully spared (Fig. 6). No labeling was found in inferior convexity or the pricipal sulcus, with the exeption of some scattered terminals observed in the fundus.\"",
+              "Reference_Text": "p. 202",
+              "Reference_Figures": "Fig. 6",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15675,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "B",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15676,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "K",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15677,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "K",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15678,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15679,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "B",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15680,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "C",
+                  "PDC_EC": "K",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15681,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "K",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 936,
+          "BrainSite": "O52-MDpc",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 206",
+          "Reference_Figures": "Fig. 8",
+          "Citation": "\"In cases 1R and 11 the injections were restricted to the dorsal and lateral edge of MDpc (Fig. 8).\"",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.4",
+          "Concentration": "1.25 %",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Comments": "Figure 8 shows some other not clearly defined structures affected by this injection, too, which are not mentioned in the text.",
+          "Results": [
+            {
+              "ID": 1312,
+              "Citation": "\"... The terminal labeling [in case 1R] in the PFC was relative conspicuous and was found in the dorsal prefrontal cortex (area 9), the anterior portions of dorsal premotor cortex (area 6), and the dorsal ramus of the anterior arcuate sulcus (area 8A) (Fig. 8).\"",
+              "Reference_Text": "p. 206",
+              "Reference_Figures": "Fig. 8",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15682,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15683,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "O",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15684,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15685,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "O",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15686,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "O",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15687,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15688,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "O",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 937,
+          "BrainSite": "O52-MDpc",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 200",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"... case 2L in which the injection site minly labeled the dorsal or superior half of the MDpc on the left side, with very slight enchroachment, if any, of MDmf (Figs. 3, 4). There was additional involvement of the adjacent dorsal part of the central lateral nucleus but as far as MD was concerned, the medial subdivisions MDmc as well as MDdc were completely spared.\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "1.25 %",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 414,
+              "BrainSite": "GG88-Cl",
+              "PDC_Site": "C",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "C"
+            },
+            {
+              "ID": 415,
+              "BrainSite": "O52-MDmf",
+              "PDC_Site": "C",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1313,
+              "Citation": "\"In this case [case 2L], label was observed mainly in the dorsolateral PFC, extending dorsomedially from the upper lip of the entire length of the principal sulcus to the midline and over the callosal marginal gyrus to the cingulate sulcus (Walker's area 46 and 9) and subjacent cingulate gyrus (area 24)... the frontal eyefield areas (Walkers 8B and 45) were not labeled...\"",
+              "Reference_Text": "p. 200",
+              "Reference_Figures": "Figs. 3, 4",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15689,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15690,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "M",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15691,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15692,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "C",
+                  "PDC_EC": "M",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1314,
+              "Citation": "\"In this case [case 2L], label was observed mainly in the dorsolateral PFC, extending dorsomedially from the upper lip of the entire length of the principal sulcus to the midline and over the callosal marginal gyrus to the cingulate sulcus (Walker's area 46 and 9) and subjacent cingulate gyrus (area 24)... the frontal eyefield areas (Walkers 8B and 45) were not labeled...\"",
+              "Reference_Text": "p. 200",
+              "Reference_Figures": "Figs. 3, 4",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 15693,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "M",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15694,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15695,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "M",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15696,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 938,
+          "BrainSite": "O52-MDmc",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "pp. 201, 202",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"In this case [case 2R] the injection site involved the MDmc, its dorsal aspect primarily, and also a portion of MDdc at the level of the habenular nucleus; the injection completely spared the most ventral portion of MDmc as well as the parvicellular and multiform moieties of MD.\"",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "1.25 %",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 416,
+              "BrainSite": "O52-MDdc",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "F"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1315,
+              "Citation": "\"... in case 2R, it [label] was continuous on the ventral and ventromedial surfaces, extending anteriorposteriorally from the frontal pole to the temporal pole. ...conformed to Walker's areas 10-14. In addition, selected parts of the principal sulcus were also labeled - more precisely, the fundus ... which contained cells and terminals in the rostral part...\"",
+              "Reference_Text": "p. 202",
+              "Reference_Figures": "Figs. 3, 4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15697,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "K",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15698,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15699,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15700,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15701,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15702,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15703,
+                  "BrainSite": "W40-24",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15704,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15705,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15706,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15707,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 939,
+          "BrainSite": "O52-MDpc",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 201",
+          "Reference_Figures": "Fig. 5",
+          "Citation": "\"In case 3 the injection was rostral and lateral, involving the MDpc, MDmf, and to a very slight extend the medial edge of MDmc (Fig.5). In addition, the injection site crossed the anterior border of MD and labeled part of the anteromedial nucleus as well as the medial part of VAmc.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.3",
+          "Concentration": "1.25 %",
+          "AffectedNeighbours": 4,
+          "MethodicalProblems": 0,
+          "Comments": "Because of the various affected_sites the label of this injection is not entered.",
+          "AffectedSites": [
+            {
+              "ID": 417,
+              "BrainSite": "GG88-AM",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "F"
+            },
+            {
+              "ID": 418,
+              "BrainSite": "GG88-VAmc",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "F"
+            },
+            {
+              "ID": 419,
+              "BrainSite": "O52-MDmc",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "F"
+            },
+            {
+              "ID": 420,
+              "BrainSite": "O52-MDmf",
+              "PDC_Site": "C",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ]
+        },
+        {
+          "ID": 940,
+          "BrainSite": "O52-MDpc",
+          "PDC_Site": "F",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 206",
+          "Reference_Figures": "-",
+          "Citation": "\"In case 4L, the injection was similar to the cases described above in that it involved MDmf and MDpc primarily. However, it occupied a more limited area in the rostrocaudal axis. It therefore spared parts of MDmf, MDpc, and MDmc, ...\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0.18",
+          "Concentration": "1.25 %",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 421,
+              "BrainSite": "O52-MDmf",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "F"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1316,
+              "Citation": "\"... the focus of the prefrontal labeling was similarly restricted and was most prominent in the dorsal and inferior convexity. However, ventral and ventromedial areas were practically unlabeled.\"",
+              "Reference_Text": "p. 206",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 15708,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 941,
+          "BrainSite": "GG88-Cl",
+          "PDC_Site": "F",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 206",
+          "Reference_Figures": "-",
+          "Citation": "\"In case 4R ..., the WGA-HRP was in fact delivered to the area surrounding the MD, labeling marginally the most latteral part of MD. The focus of the injection was central lateral nucleus  in case 4R...\"",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.22",
+          "Concentration": "1.25 %",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "The labelled sites of this injection are not entered because it was not restricted to subareas of MD",
+          "AffectedSites": [
+            {
+              "ID": 422,
+              "BrainSite": "O52-MD",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "P",
+              "PDC_EC": "F"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

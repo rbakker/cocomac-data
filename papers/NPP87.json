@@ -1,0 +1,524 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 264,
+  "TextID": "NPP87",
+  "Summary": "Neal, JW et al. (NPP87)",
+  "Title": "The cortico-cortical connections of area 7b, PF, in the parietal lobe of the monkey.",
+  "Abstract": "The cortico-cortical connections of area 7b (or PF) in the parietal lobe of the monkey have been studied with the method of axoplasmic transport of horseradish peroxidase or with the method of axonal terminal degeneration. Area 7b is reciprocally and precisely connected with area 5, the second somatic sensory area (SII), area 23 of the cingulate cortex, the retroinsular area (Ri), the granular insular area (Ig), and with the cortex in the walls of the superior temporal sulcus.",
+  "Year": 1987,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Neal, JW",
+    "Pearson, RC",
+    "Powell, TP"
+  ],
+  "JournalArticle": {
+    "ID": 255,
+    "PMID": 2445426,
+    "Journal": "Brain Res.",
+    "Volume": "419",
+    "Pages": "341-346"
+  },
+  "BrainMap": {
+    "ID": 264,
+    "BrainMap": "NPP87",
+    "Delineation_BrainSites": 10,
+    "UnspecificAdoption_BrainSites": 3,
+    "Delineation": {
+      "ID": 182,
+      "Reference_Figures": "Fig. 1",
+      "Region_Parcellation": "Superior temporal -, intraparietal-, and cingulate sulcus",
+      "RelatedMaps": "JB76, SP78"
+    },
+    "UnspecificAdoption": {
+      "ID": 126,
+      "Reference_Text": "p. 343",
+      "Comments": "There is no information, from which parcellation scheme areas 23 , PF, and PG have been adopted."
+    },
+    "BrainSites": [
+      {
+        "ID": 4549,
+        "BrainSite": "NPP87-5",
+        "Acronym": "5 - AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4550,
+        "BrainSite": "NPP87-7a",
+        "Acronym": "7A - AREA 7A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4551,
+        "BrainSite": "NPP87-7b",
+        "Acronym": "7B - AREA 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4552,
+        "BrainSite": "NPP87-Ig",
+        "Acronym": "IG - GRANULAR INSULAR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4553,
+        "BrainSite": "NPP87-IPa",
+        "Acronym": "IPA - INTRAPARIETAL SULCUS ASSOCIATED AREA IN THE ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4554,
+        "BrainSite": "NPP87-Ri",
+        "Acronym": "RI - RETROINSULAR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4555,
+        "BrainSite": "NPP87-SI",
+        "Acronym": "SI - PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4556,
+        "BrainSite": "NPP87-SII",
+        "Acronym": "SII - SECONDARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4557,
+        "BrainSite": "NPP87-TEa",
+        "Acronym": "TEA - ANTERIOR PART OF AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4558,
+        "BrainSite": "NPP87-TPO",
+        "Acronym": "TPO - TEMPORAL PARIETOOCCIPITAL ASSOCIATED AREA IN",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4559,
+        "BrainSite": "NPP87-23",
+        "Acronym": "23 - AREA 23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4560,
+        "BrainSite": "NPP87-PF",
+        "Acronym": "PF - ROSTRAL INFERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4561,
+        "BrainSite": "NPP87-PG",
+        "Acronym": "PG - CAUDAL INFERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5413,
+      "BrainSite_A": "NPP87-7a",
+      "BrainSite_B": "NPP87-PF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 341",
+      "Reference_Figures": "1-2",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5414,
+      "BrainSite_A": "NPP87-7b",
+      "BrainSite_B": "NPP87-PG",
+      "RelationCode": "I",
+      "Reference_Text": "p. 341",
+      "Reference_Figures": "1-2",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5415,
+      "BrainSite_A": "NPP87-Ig",
+      "BrainSite_B": "JB76a-Ig",
+      "RelationCode": "I",
+      "Reference_Text": "p. 342",
+      "Reference_Figures": "1-2",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5416,
+      "BrainSite_A": "NPP87-Ig",
+      "BrainSite_B": "MM82a-Ig",
+      "RelationCode": "I",
+      "Reference_Text": "p. 342",
+      "Reference_Figures": "1-2",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5417,
+      "BrainSite_A": "NPP87-IPa",
+      "BrainSite_B": "SP78-IPa",
+      "RelationCode": "I",
+      "Reference_Text": "p. 342",
+      "Reference_Figures": "1-2",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5418,
+      "BrainSite_A": "NPP87-Ri",
+      "BrainSite_B": "JB76a-Ri",
+      "RelationCode": "I",
+      "BrainSite_B_text": "JB76a-RI",
+      "Reference_Text": "p. 342",
+      "Reference_Figures": "1-2",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5419,
+      "BrainSite_A": "NPP87-TEa",
+      "BrainSite_B": "SP78-TEa",
+      "RelationCode": "I",
+      "Reference_Text": "p. 342",
+      "Reference_Figures": "1-2",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5420,
+      "BrainSite_A": "NPP87-TPO",
+      "BrainSite_B": "SP78-TPO",
+      "RelationCode": "I",
+      "Reference_Text": "p. 342",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 474,
+      "Reference_Text": "p. 341",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "24-72 h",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 474,
+        "Nbr_AllAnimals": "14",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 510,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "14"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1909,
+          "BrainSite": "NPP87-5",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp, 341, 343",
+          "Reference_Figures": "-",
+          "Citation": "\"In the first type, injections of HRP or WGA-HRP were made into the cortex of area 7 or area 5 in 14 monkeys.\" (p. 341)\r\n\"Injections of HRP in area 5...\" (p. 343)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2372,
+              "Reference_Text": "pp. 343-344",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28075,
+                  "BrainSite": "NPP87-7b",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3869,
+                      "Laminae": "?11?3?",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28076,
+                  "BrainSite": "NPP87-SI",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3870,
+                      "Laminae": "??3?1?",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28077,
+                  "BrainSite": "NPP87-Ri",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3871,
+                      "Laminae": "?11?3?",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1910,
+          "BrainSite": "NPP87-7b",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 341-342,legend of figure 2",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"In the first type, injections of HRP or WGA-HRP were made into the cortex of area 7 or area 5 in 14 monkeys.\" (p. 341)\r\n\"After a large injection of HRP or WGA-HRP in area 7b ...\" ( p. 342)\r\n\"Fig. 2.  The site of a large injection of HRP into the cortex of area 7b (stippling) and the distribution of labelled cells (dots).\" (p. 342, legend of figure 2)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2373,
+              "Reference_Text": "pp. 342-343",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28078,
+                  "BrainSite": "NPP87-7a",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28079,
+                  "BrainSite": "NPP87-Ig",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3872,
+                      "Laminae": "?11?3?",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28080,
+                  "BrainSite": "NPP87-23",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3873,
+                      "Laminae": "??3?1?",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28081,
+                  "BrainSite": "NPP87-Ri",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3874,
+                      "Laminae": "??3?1?",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28082,
+                  "BrainSite": "NPP87-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3875,
+                      "Laminae": "??3?1?",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28083,
+                  "BrainSite": "NPP87-SII",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3876,
+                      "Laminae": "??3?1?",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28084,
+                  "BrainSite": "NPP87-TEa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3877,
+                      "Laminae": "??3?1?",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28085,
+                  "BrainSite": "NPP87-TPO",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3878,
+                      "Laminae": "??3?1?",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28086,
+                  "BrainSite": "NPP87-IPa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3879,
+                      "Laminae": "??3?1?",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

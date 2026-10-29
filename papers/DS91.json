@@ -1,0 +1,446 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 96,
+  "TextID": "DS91",
+  "Summary": "Dum, RP et al. (DS91)",
+  "Title": "The origin of corticospinal projections from the premotor areas in the frontal lobe",
+  "Abstract": "We examined interconnections between a portion of the prefrontal cortex and the premotor areas in the frontal lobe to provide insights into the routes by which the prefrontal cortex gains access to the primary motor cortex and the central control of movement. We placed multiple injections of one retrograde tracer in the arm area of the primary motor cortex to define the premotor areas in the frontal lobe. Then, in the same animal, we placed multiple injections of another retrograde tracer in and around the principal sulcus (Walker's area 46). This double labeling strategy enabled us to determine which premotor areas are interconnected with the prefrontal cortex. There are three major results of this study. First, we found that five of the six premotor areas in the frontal lobe are interconnected with the dorsolateral prefrontal cortex. Second, the major site for interactions between the prefrontal cortex and the premotor areas is the ventral premotor area. Third, the prefrontal cortex is interconnected with only a portion of the arm representation in three premotor areas (supplementary motor area, the caudal cingulate motor area on the ventral bank of the cingulate sulcus, and the dorsal premotor area), whereas it is interconnected with the entire arm representation in the ventral premotor area and the rostral cingulate motor area. These observations indicate that the output of the prefrontal cortex targets specific premotor areas and even subregions within individual premotor areas.",
+  "Year": 1991,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Dum, RP",
+    "Strick, PL"
+  ],
+  "JournalArticle": {
+    "ID": 93,
+    "PMID": 1705965,
+    "Journal": "J. Neurosci.",
+    "Volume": "11",
+    "Pages": "667-689"
+  },
+  "BrainMap": {
+    "ID": 96,
+    "BrainMap": "DS91",
+    "Delineation_BrainSites": 12,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 72,
+      "Region_Parcellation": "Cingulate and premotor cortex",
+      "RelatedMaps": "Adopts parts of VPR87, HMS88"
+    },
+    "Methods": [
+      {
+        "ID": 110,
+        "Criterion": "Connectivity"
+      },
+      {
+        "ID": 111,
+        "Criterion": "Cytoarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 2032,
+        "BrainSite": "DS91-23",
+        "Acronym": "23 - AREA 23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2033,
+        "BrainSite": "DS91-23c",
+        "Acronym": "23C - AREA 23C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2034,
+        "BrainSite": "DS91-CMAr",
+        "Acronym": "CMAR - ROSTRAL CINGULATE MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2035,
+        "BrainSite": "DS91-CMAv",
+        "Acronym": "CMAV - CAUDAL CINGULATE MOTOR AREA, VENTRAL BANK",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2036,
+        "BrainSite": "DS91-24",
+        "Acronym": "24 - ANTERIOR CINGULATE AREA 24",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2037,
+        "BrainSite": "DS91-24c",
+        "Acronym": "24C - AREA 24C (ROSTRAL PART OF THE CINGULATE SULC",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2038,
+        "BrainSite": "DS91-4",
+        "Acronym": "4 - AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2039,
+        "BrainSite": "DS91-6",
+        "Acronym": "6 - AREA 6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2040,
+        "BrainSite": "DS91-6c",
+        "Acronym": "6C - AREA 6C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2041,
+        "BrainSite": "DS91-APA",
+        "Acronym": "APA - ARCUATE PREMOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2042,
+        "BrainSite": "DS91-ARM",
+        "Acronym": "ARM - ARM REPRESENTATION OF THE PRIMARY MOTOR CORT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2043,
+        "BrainSite": "DS91-CMAd",
+        "Acronym": "CMAD - CAUDAL CINGULATE MOTOR AREA, DORSAL BANK",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 2810,
+      "BrainSite_A": "BB47-FA",
+      "BrainSite_B": "B05-4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 2811,
+      "BrainSite_A": "BB47-FB",
+      "BrainSite_B": "B05-6",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 2812,
+      "BrainSite_A": "DS91-4",
+      "BrainSite_B": "BB47-FA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 2813,
+      "BrainSite_A": "DS91-6",
+      "BrainSite_B": "B05-6",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 2814,
+      "BrainSite_A": "DS91-6",
+      "BrainSite_B": "BB47-FB",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 2815,
+      "BrainSite_A": "DS91-6c",
+      "BrainSite_B": "BB47-FAL",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2816,
+      "BrainSite_A": "DS91-23",
+      "BrainSite_B": "DS91-23c",
+      "RelationCode": "L",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 2817,
+      "BrainSite_A": "DS91-23",
+      "BrainSite_B": "DS91-CMAv",
+      "RelationCode": "L",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 2818,
+      "BrainSite_A": "DS91-24",
+      "BrainSite_B": "DS91-24c",
+      "RelationCode": "L",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 2819,
+      "BrainSite_A": "DS91-24",
+      "BrainSite_B": "DS91-CMAr",
+      "RelationCode": "L",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 2820,
+      "BrainSite_A": "DS91-24c",
+      "BrainSite_B": "HMS88-CMAr",
+      "RelationCode": "L",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 2821,
+      "BrainSite_A": "DS91-6",
+      "BrainSite_B": "DS91-6c",
+      "RelationCode": "L",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2822,
+      "BrainSite_A": "BB47-LA",
+      "BrainSite_B": "B05-24",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 2823,
+      "BrainSite_A": "DS91-6c",
+      "BrainSite_B": "DS91-CMAd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 2824,
+      "BrainSite_A": "DS91-CMAr",
+      "BrainSite_B": "VPR87-24c",
+      "RelationCode": "S",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2825,
+      "BrainSite_A": "BB47-LC",
+      "BrainSite_B": "B05-23",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 2826,
+      "BrainSite_A": "DS91-23",
+      "BrainSite_B": "BB47-LC",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 2827,
+      "BrainSite_A": "DS91-23c",
+      "BrainSite_B": "VPR87-23c",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2828,
+      "BrainSite_A": "DS91-24",
+      "BrainSite_B": "BB47-LA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 2829,
+      "BrainSite_A": "DS91-24c",
+      "BrainSite_B": "BB47-FDL",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 2830,
+      "BrainSite_A": "DS91-24c",
+      "BrainSite_B": "VPR87-24c",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 2831,
+      "BrainSite_A": "DS91-4",
+      "BrainSite_B": "B05-4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 2832,
+      "BrainSite_A": "DS91-CMAr",
+      "BrainSite_B": "HMS88-CMAr",
+      "RelationCode": "I",
+      "Reference_Text": "p. 671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2833,
+      "BrainSite_A": "DS91-23c",
+      "BrainSite_B": "HMS88-CMAc",
+      "RelationCode": "O",
+      "Reference_Text": "p. 671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2834,
+      "BrainSite_A": "DS91-6c",
+      "BrainSite_B": "HMS88-CMAc",
+      "RelationCode": "O",
+      "Reference_Text": "p. 671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2835,
+      "BrainSite_A": "DS91-CMAd",
+      "BrainSite_B": "HMS88-CMAc",
+      "RelationCode": "S",
+      "Reference_Text": "p. 671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2836,
+      "BrainSite_A": "DS91-CMAv",
+      "BrainSite_B": "HMS88-CMAc",
+      "RelationCode": "S",
+      "Reference_Text": "p. 671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2837,
+      "BrainSite_A": "HMS88-23",
+      "BrainSite_B": "HMS88-23c",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 670-671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 2838,
+      "BrainSite_A": "HMS88-23",
+      "BrainSite_B": "HMS88-CMAc",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 670-671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 2839,
+      "BrainSite_A": "HMS88-24",
+      "BrainSite_B": "HMS88-24c",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 670-671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 2840,
+      "BrainSite_A": "HMS88-24",
+      "BrainSite_B": "HMS88-CMAr",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 670-671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    }
+  ]
+}

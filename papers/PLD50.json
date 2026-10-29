@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 285,
+  "TextID": "PLD50",
+  "Summary": "Pribram, KH et al. (PLD50)",
+  "Title": "Some connections of the orbito-fronto-temporal, limbic and hippocampal areas of Macaca mulatta",
+  "Abstract": "",
+  "Year": 1950,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Pribram, KH",
+    "Lennox, MA",
+    "Dunsmore, RH"
+  ],
+  "JournalArticle": {
+    "ID": 273,
+    "PMID": 0,
+    "Journal": "J. Neurophysiol.",
+    "Volume": "13",
+    "Pages": "127-135"
+  },
+  "BrainMap": {
+    "ID": 285,
+    "BrainMap": "PLD50",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 0
+  },
+  "InterMapRelations": [
+    {
+      "ID": 6109,
+      "BrainSite_A": "BB47-FF",
+      "BrainSite_B": "W40-13",
+      "RelationCode": "I",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"... posterior orbital area... Corresponds to area FF of von Bonin and Bailey and 13 of Walker.\" (legend to Figure 6, p. 130)"
+    },
+    {
+      "ID": 6110,
+      "BrainSite_A": "BB47-LC",
+      "BrainSite_B": "B09-23",
+      "RelationCode": "I",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"... posterior cingulate area... Corresponds to area LC of von Bonin and Bailey or 23 of Brodmann...\" (legend to Figure 5, p. 130)"
+    }
+  ]
+}

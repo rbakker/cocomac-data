@@ -1,0 +1,2351 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 91,
+  "TextID": "DD93",
+  "Summary": "Darian-Smith, C et al. (DD93)",
+  "Title": "Thalamic projections to areas 3a, 3b, and 4 in the sensorimotor cortex of the mature and infant macaque monkey",
+  "Abstract": "Area 3a in the macaque monkey, located in the fundus of the central sulcus, separates motor and somatosensory cortical areas 4 and 3b. The known connections of areas 4 and 3b differ substantially, as does the information which they receive, process, and transfer to other parts of the central nervous system. In this analysis the thalamic projections to each of these three cortical fields were examined and compared by using retrogradely transported fluorescent dyes (Fast Blue, Diamidino Yellow, Rhodamine and Green latex microspheres) as neuron labels. Coincident labeling of projections to 2-3 cortical sites in each monkey allowed the direct comparison of the soma distributions within the thalamic space of the different neuron populations projecting to areas 3a, 3b, and 4, as well as to boundary zones between these cortical fields. The soma distribution of thalamic neurons projecting to a small circumscribed zone (diameter = 0.5-1.0 mm) strictly within cortical area 3a (in region of hand representation) filled out a \"territory\" traversing the dorsal half of the cytoarchitectonically defined thalamic nucleus, VPLc (abbreviations as in Olszewski [1952] The Thalamus of the Macaca mulatta. Basel: Karger). This elongate, rather cylindrical, territory extended caudally into the anterior pulvinar nucleus, but not forward into VPLo. The rostrocaudal extent of the thalamic territory defining the soma distribution of neurons projecting to small zones of cortical area 3b was similar, but typically extended into the ventral part of VPLc, filling out a medially concavo-convex laminar space. Two such territories projecting to adjacent zones of areas 3a and 3b, respectively, overlapped and shared thalamic space, but not thalamic neurons. Contrasting with the 3a and 3b thalamic territories, the soma distribution of thalamic neurons projecting to a circumscribed zone in the nearby motor cortex (area 4) did not penetrate into VPLc, but instead filled out a mediolaterally flattened territory extending from rostral VLo, VLm, VPLo to caudal and dorsal VLc, LP, and Pul.o. These territories skirted around VPLc. All three cortical areas 4, 3a, and 3b) also received input from distinctive clusters of cells in the intralaminar Cn.Md. It is inferred that, in combination, the thalamic territories enveloping those neuron somas projecting to, say, the sensorimotor hand representation in areas 3a, 3b, and 4 (and also areas 1 and 2), which would be coactive during the execution of a manual task, constituted a lamellar space extending from VLo rostrally to Pul.o caudally.",
+  "Year": 1993,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Darian-Smith, C",
+    "Darian-Smith, I"
+  ],
+  "JournalArticle": {
+    "ID": 88,
+    "PMID": 8227513,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "335",
+    "Pages": "173-199"
+  },
+  "BrainMap": {
+    "ID": 91,
+    "BrainMap": "DD93",
+    "Delineation_BrainSites": 4,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 68,
+      "Reference_Text": "pp. 176-178",
+      "Reference_Figures": "Figs. 2-4",
+      "Region_Parcellation": "Areas 3a,b, and 4"
+    },
+    "Methods": [
+      {
+        "ID": 107,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "cresyl violet staining",
+        "Reference_Text": "p. 176"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 1972,
+        "BrainSite": "DD93-3",
+        "Acronym": "3 - AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 1973,
+        "BrainSite": "DD93-3a",
+        "Acronym": "3A - POSTCENTRAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 1974,
+        "BrainSite": "DD93-3b",
+        "Acronym": "3B - POSTCENTRAL AREA 3B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 1975,
+        "BrainSite": "DD93-4",
+        "Acronym": "4 - AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "Methods": [
+    {
+      "ID": 158,
+      "Reference_Text": "pp. 175-176, table of figure 1",
+      "Reference_Figures": "Fig. 1",
+      "TracerSubstance": "GB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "12-15 d",
+      "Thickness_Sections": "40",
+      "Comments": "Please note that the results of the companion paper DDBR93 are related to the injections in DD93 (see pages 202-203 in DDBR93).",
+      "Animals": {
+        "ID": 158,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "1.0-6.5 y",
+        "WeightRange": "1.9-8.0 kg",
+        "Details": [
+          {
+            "ID": 140,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 141,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 702,
+          "BrainSite": "DD93-3b",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 183, table of figure 1",
+          "Reference_Figures": "Fig. 4",
+          "Citation": "\"Projections to areas 3b and 4 juxtaposed to area 3a\r\n...In the present experiments 2 deeply located dye injections were positioned within area 4, and 3 others within 3b (Figs. 1, 4-18 for details). Although close to the boundaries with area 3a, we judged from the reconstructions of the injection sites that these injections did not impringe on it. In the year-old monkey #1/cs the injection of RLM was deeply positioned within area 4, and that of GLM in area 3b: the injections were both laterally located, approximating to the region of the representation of the hand.\" (p. 183)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "The results of this injection were also described in the companion paper DDBR93.",
+          "Results": [
+            {
+              "ID": 1015,
+              "Citation": "\"The thalamic distribution of neurons projecting to the area 3b buried in the central sulcus (filled circles) was lamellar in shape confined primarily to VPLc and Pul.o (see also Fig.15).It did not penetrate into the caudal part of VPLo,..\"",
+              "Reference_Text": "p.183",
+              "Reference_Figures": "Figs.14,15",
+              "AddedDescription": "This is the description of labeled sites in DD93",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Fig.15 presents quantitative data and is interpreted as textual information.",
+              "LabelledSites": [
+                {
+                  "ID": 12785,
+                  "BrainSite": "O52-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12786,
+                  "BrainSite": "DDC90-VLm",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12787,
+                  "BrainSite": "DDC90-X",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12788,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 603,
+                    "TotalNbr_Neurons": 61
+                  }
+                },
+                {
+                  "ID": 12789,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12790,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "B",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 604,
+                    "TotalNbr_Neurons": 15
+                  }
+                },
+                {
+                  "ID": 12791,
+                  "BrainSite": "O52-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12792,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12793,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12794,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 605,
+                    "TotalNbr_Neurons": 243
+                  }
+                },
+                {
+                  "ID": 12795,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12796,
+                  "BrainSite": "O52-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1016,
+              "Reference_Text": "p. 206 (DDBR93)",
+              "Reference_Figures": "Figs. 4-5, 8 (DDBR93)",
+              "AddedDescription": "These data are derived from DDBR93, which is a companion article of DD93.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 12797,
+                  "BrainSite": "DDBR93-24c",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12798,
+                  "BrainSite": "DD93-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12799,
+                  "BrainSite": "DDBR93-SII",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12800,
+                  "BrainSite": "DD93-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12801,
+                  "BrainSite": "DDBR93-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12802,
+                  "BrainSite": "DDBR93-24b",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12803,
+                  "BrainSite": "DDBR93-1",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 703,
+          "BrainSite": "DD93-3a",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 178, table of figure 1",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"In this experimental series there were 4 dye injections that were located entirely within area 3a, as defined above. Two were in mature monkeys (#3/cs and #5/cs), ... .\r\nIn macaque #3/cs RLM was injected at the 3a/3b border (...) and GLM in 3a (...).  In macaque #5/cs only the small RLM injection (...) in area 2a is shown in the cresyl violet sections: its fluorescent image is also shown: The larger FB injection extends through area 4 into 3a.\" (p. 178)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "The results of this injection were also described in the companion paper DDBR93.",
+          "Results": [
+            {
+              "ID": 1017,
+              "Citation": "\"In the mature animal cell populations projecting to area 3a were mainly in VPLc and Pul.o with a consistent but small population of labeled somas found within Cn.Md.\"",
+              "Reference_Text": "p.181",
+              "Reference_Figures": "Figs.5,6,7",
+              "AddedDescription": "This is the desciption of the labeld cells in DD93",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Fig.7 presents quantitative data and is interpreted as textual information.",
+              "LabelledSites": [
+                {
+                  "ID": 12804,
+                  "BrainSite": "O52-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12805,
+                  "BrainSite": "O52-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12806,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12807,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 606,
+                    "TotalNbr_Neurons": 347
+                  }
+                },
+                {
+                  "ID": 12808,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12809,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 607,
+                    "TotalNbr_Neurons": 17
+                  }
+                },
+                {
+                  "ID": 12810,
+                  "BrainSite": "O52-GMpc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12811,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 608,
+                    "TotalNbr_Neurons": 14
+                  }
+                },
+                {
+                  "ID": 12812,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12813,
+                  "BrainSite": "O52-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12814,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 609,
+                    "TotalNbr_Neurons": 31
+                  }
+                },
+                {
+                  "ID": 12815,
+                  "BrainSite": "O52-GLd",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1018,
+              "Reference_Text": "pp. 202, 206 (DDBR93)",
+              "Reference_Figures": "Figs. 1, 3, 8 (DDBR93)",
+              "AddedDescription": "These data are derived from DDBR93, which is a companion article of DD93.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 12816,
+                  "BrainSite": "DDBR93-24c",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12817,
+                  "BrainSite": "DD93-4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12818,
+                  "BrainSite": "DDBR93-Iam",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12819,
+                  "BrainSite": "DD93-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12820,
+                  "BrainSite": "DDBR93-24b",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12821,
+                  "BrainSite": "DDBR93-SII",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12822,
+                  "BrainSite": "DDBR93-1",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 704,
+          "BrainSite": "DD93-3b",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 184, table of figure 1",
+          "Reference_Figures": "-",
+          "Citation": "\"In the mature macaque #6/cs 3 fluorescent dye injections were entirely intracortical: The GLM injection (...) extended into both areas 3a and 3b; the B injection (...) extended across the 3a/4 border; and the DY injection (...) was contained within deep part of area 3b. The GLM and RLM injections were lateral, approximating to the representation of the hand, and the FB injection was a few millimeters medial to these.\" (p. 184)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 354,
+              "BrainSite": "DD93-3a",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1019,
+              "Citation": "\"When the dye injection spread from area 3b over into area 3a the territirial distribution of labeled cells (crosses) extended a little laterally, but was otherwise unchanged.\"",
+              "Reference_Text": "p.184",
+              "Reference_Figures": "Fig.17",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 12823,
+                  "BrainSite": "O52-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12824,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12825,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12826,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12827,
+                  "BrainSite": "O52-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12828,
+                  "BrainSite": "O52-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12829,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12830,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12831,
+                  "BrainSite": "DDC90-X",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12832,
+                  "BrainSite": "DDC90-VLm",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12833,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12834,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 159,
+      "Reference_Text": "pp. 175-176, table of figure 1",
+      "Reference_Figures": "Fig. 1",
+      "TracerSubstance": "Rh",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "12-15 d",
+      "Thickness_Sections": "40",
+      "Comments": "Please note that the results of the companion paper DDBR93 are related to the injections in DD93 (see pages 202-203 in DDBR93).",
+      "Animals": {
+        "ID": 159,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "1.0-2.5 y",
+        "WeightRange": "1.9-3.0 kg",
+        "Details": [
+          {
+            "ID": 142,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 143,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 705,
+          "BrainSite": "DD93-4",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 183, table of figure 1",
+          "Reference_Figures": "Fig. 4",
+          "Citation": "\"Projections to areas 3b and 4 juxtaposed to area 3a\r\n...In the present experiments 2 deeply located dye injections were positioned within area 4, and 3 others within 3b (Figs. 1, 4-18 for details). Although close to the boundaries with area 3a, we judged from the reconstructions of the injection sites that these injections did not impringe on it. In the year-old monkey #1/cs the injection of RLM was deeply positioned within area 4, and that of GLM in area 3b: the injections were both laterally located, approximating to the region of the representation of the hand.\" (p. 183)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "The results of this injection were also described in the companion paper DDBR93.",
+          "Results": [
+            {
+              "ID": 1020,
+              "Citation": "\"In Fig.14 thalamic neuronsprojecting to the deeply located area 4 (triangles) extended through the rostral 4 mm of the ventral lateral thalamic complex, through a succession of nuclei, which included VLo, VLm, VPLo, and caudally (and dorsally) into VLc and even LP.\"",
+              "Reference_Text": "p.183",
+              "Reference_Figures": "Figs.14,15",
+              "AddedDescription": "This is the description of labeled sites in DD93",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Fig.15 presents quantitative data and is interpreted as textual information.",
+              "LabelledSites": [
+                {
+                  "ID": 12835,
+                  "BrainSite": "O52-MD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 610,
+                    "TotalNbr_Neurons": 20
+                  }
+                },
+                {
+                  "ID": 12836,
+                  "BrainSite": "DDC90-X",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12837,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 611,
+                    "TotalNbr_Neurons": 10
+                  }
+                },
+                {
+                  "ID": 12838,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 612,
+                    "TotalNbr_Neurons": 98
+                  }
+                },
+                {
+                  "ID": 12839,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 613,
+                    "TotalNbr_Neurons": 364
+                  }
+                },
+                {
+                  "ID": 12840,
+                  "BrainSite": "DDC90-VLm",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 614,
+                    "TotalNbr_Neurons": 181
+                  }
+                },
+                {
+                  "ID": 12841,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 615,
+                    "TotalNbr_Neurons": 378
+                  }
+                },
+                {
+                  "ID": 12842,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 616,
+                    "TotalNbr_Neurons": 2
+                  }
+                },
+                {
+                  "ID": 12843,
+                  "BrainSite": "O52-Pcn",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 617,
+                    "TotalNbr_Neurons": 2
+                  }
+                },
+                {
+                  "ID": 12844,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 618,
+                    "TotalNbr_Neurons": 77
+                  }
+                },
+                {
+                  "ID": 12845,
+                  "BrainSite": "O52-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12846,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 619,
+                    "TotalNbr_Neurons": 54
+                  }
+                },
+                {
+                  "ID": 12847,
+                  "BrainSite": "O52-LP",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1021,
+              "Reference_Text": "p. 206 (DDBR93)",
+              "Reference_Figures": "Figs. 4-5, 8 (DDBR93)",
+              "AddedDescription": "These data are derived from DDBR93, which is a companion article of DD93.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 12848,
+                  "BrainSite": "DDBR93-24b",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12849,
+                  "BrainSite": "DDBR93-6a-alpha",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12850,
+                  "BrainSite": "DDBR93-2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12851,
+                  "BrainSite": "DD93-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12852,
+                  "BrainSite": "DDBR93-5",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12853,
+                  "BrainSite": "DD93-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12854,
+                  "BrainSite": "DDBR93-Iam",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12855,
+                  "BrainSite": "DDBR93-24c",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 706,
+          "BrainSite": "DD93-3a",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 178, table of figure 1",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"In this experimental series there were 4 dye injections that were located entirely within area 3a, as defined above. Two were in mature monkeys (#3/cs and #5/cs), ... .\r\nIn macaque #3/cs RLM was injected at the 3a/3b border (...) and GLM in 3a (...).  In macaque #5/cs only the small RLM injection (...) in area 2a is shown in the cresyl violet sections: its fluorescent image is also shown: The larger FB injection extends through area 4 into 3a.\" (p. 178)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "The results of this injection were also described in the companion paper DDBR93.",
+          "AffectedSites": [
+            {
+              "ID": 355,
+              "BrainSite": "DD93-3b",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1022,
+              "Citation": "-",
+              "Reference_Text": "p.184",
+              "Reference_Figures": "Figs.5,6,7",
+              "AddedDescription": "This is the description of labeled sites in DD93",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Fig.7 presents quantitative data and is interpreted as textual information.",
+              "LabelledSites": [
+                {
+                  "ID": 12856,
+                  "BrainSite": "O52-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12857,
+                  "BrainSite": "O52-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12858,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12859,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 620,
+                    "TotalNbr_Neurons": 5
+                  }
+                },
+                {
+                  "ID": 12860,
+                  "BrainSite": "O52-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12861,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12862,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12863,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 621,
+                    "TotalNbr_Neurons": 96
+                  }
+                },
+                {
+                  "ID": 12864,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12865,
+                  "BrainSite": "O52-GMpc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12866,
+                  "BrainSite": "O52-GLd",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12867,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1023,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 1 (DDBR93)",
+              "AddedDescription": "These data are derived from DDBR93, which is a companion article of DD93.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 12868,
+                  "BrainSite": "DDBR93-24",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12869,
+                  "BrainSite": "DDBR93-5",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12870,
+                  "BrainSite": "DD93-4",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12871,
+                  "BrainSite": "DDBR93-2",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 707,
+          "BrainSite": "DD93-3a",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 178, table of figure 1",
+          "Reference_Figures": "Figs. 2-3",
+          "Citation": "\"In this experimental series there were 4 dye injections that were located entirely within area 3a, as defined above. Two were in mature monkeys (#3/cs and #5/cs), ... .\r\nIn macaque #3/cs RLM was injected at the 3a/3b border (...) and GLM in 3a (...).  In macaque #5/cs only the small RLM injection (...) in area 2a is shown in the cresyl violet sections: its fluorescent image is also shown: The larger FB injection extends through area 4 into 3a.\" (p. 178)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1024,
+              "Citation": "\"In the mature animal cell populations projecting to area 3a were mainly in VPLc andPul.o, with a consistent but small population of labeled somas found within Cn.Md.\"",
+              "Reference_Text": "p.181",
+              "Reference_Figures": "Figs.8,9",
+              "AddedDescription": "This is the description of labeled sites in DD93",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Fig.9 presents quantitative data and is interpreted as textual information.",
+              "LabelledSites": [
+                {
+                  "ID": 12872,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 622,
+                    "TotalNbr_Neurons": 23
+                  }
+                },
+                {
+                  "ID": 12873,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12874,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12875,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12876,
+                  "BrainSite": "DDC90-X",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12877,
+                  "BrainSite": "DDC90-VLm",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12878,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 623,
+                    "TotalNbr_Neurons": 36
+                  }
+                },
+                {
+                  "ID": 12879,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 624,
+                    "TotalNbr_Neurons": 372
+                  }
+                },
+                {
+                  "ID": 12880,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12881,
+                  "BrainSite": "O52-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12882,
+                  "BrainSite": "O52-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 160,
+      "Reference_Text": "pp. 175-176, table of figure 1",
+      "Reference_Figures": "Fig. 1",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "12-15 d",
+      "Thickness_Sections": "40",
+      "Comments": "Please note that the results of the companion paper DDBR93 are related to the injections in DD93 (see pages 202-203 in DDBR93).",
+      "Animals": {
+        "ID": 160,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "1.2-6.5 y",
+        "WeightRange": "1.6-8.0 kg",
+        "Details": [
+          {
+            "ID": 144,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 145,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 708,
+          "BrainSite": "DD93-4",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 184, table of figure 1",
+          "Reference_Figures": "-",
+          "Citation": "\"However, with dye injections straddling the boundary between cortical areas 3a and 4 (open circles in Fig. 17), the distribution of labeled thalamic neurons was greatly enlarged, ... .This spread of labeled thalamic neurons projecting to the boundary area 3a/4 was also illustrated in Figure 8 for the year-old macaque #5/cs, and observed in #4/cs and #2/cs in the current experiments.\" (p. 184)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 356,
+              "BrainSite": "DD93-3a",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1025,
+              "Citation": "\"However, with dye injections straddling the boundary between cortical areas 3a and 4 (open circles in Fig. 17), the distribution of labeled thalamic neurons was greatly enlarged, ... .This spread of labeled thalamic neurons projecting to the boundary area 3a/4 was also illustrated in Figure 8 for the year-old macaque #5/cs, and observed in #4/cs and #2/cs in the current experiments.\" (p. 184)",
+              "Reference_Text": "p.184",
+              "Reference_Figures": "-",
+              "AddedDescription": "This is the description of labeled sites in DD93",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 12883,
+                  "BrainSite": "DDC90-VLm",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12884,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12885,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12886,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12887,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 709,
+          "BrainSite": "DD93-3a",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 184, table of figure 1",
+          "Reference_Figures": "-",
+          "Citation": "\"In the mature macaque #6/cs 3 fluorescent dye injections were entirely intracortical: The GLM injection (...) extended into both areas 3a and 3b; the B injection (...) extended across the 3a/4 border; and the DY injection (...) was contained within deep part of area 3b. The GLM and RLM injections were lateral, approximating to the representation of the hand, and the FB injection was a few millimeters medial to these.\" (p. 184)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 357,
+              "BrainSite": "DD93-4",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1026,
+              "Citation": "\"However, with dye injections straddeling the boundary between cortical areas 3a and 4 (open cicles in Fig.17), the distribution of labeled thalamic neurons was greatly enlarged, extending into VPLo, VLo, VLm, Cl, and Cn.Md.\"",
+              "Reference_Text": "p.184",
+              "Reference_Figures": "Fig.17",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 12888,
+                  "BrainSite": "DDC90-X",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12889,
+                  "BrainSite": "O52-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12890,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12891,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12892,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12893,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12894,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12895,
+                  "BrainSite": "DDC90-VLm",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12896,
+                  "BrainSite": "O52-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12897,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12898,
+                  "BrainSite": "O52-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12899,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 161,
+      "Reference_Text": "pp. 175-176, table of figure 1",
+      "Reference_Figures": "Fig. 1",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "12-15 d",
+      "Thickness_Sections": "40",
+      "Comments": "Please note that the results of the companion paper DDBR93 are related to the injections in DD93 (see pages 202-203 in DDBR93).",
+      "Animals": {
+        "ID": 161,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "1.5-8.5 Y",
+        "WeightRange": "1.9-8.0 kg",
+        "Details": [
+          {
+            "ID": 146,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 147,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 710,
+          "BrainSite": "DD93-3a",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 184, table of figure 1",
+          "Reference_Figures": "-",
+          "Citation": "\"However, with dye injections straddling the boundary between cortical areas 3a and 4 (open circles in Fig. 17), the distribution of labeled thalamic neurons was greatly enlarged, ... .This spread of labeled thalamic neurons projecting to the boundary area 3a/4 was also illustrated in Figure 8 for the year-old macaque #5/cs, and observed in #4/cs and #2/cs in the current experiments.\" (p. 184)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 358,
+              "BrainSite": "DD93-4",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1027,
+              "Citation": "\"However, with dye injections straddling the boundary between cortical areas 3a and 4 (open circles in Fig. 17), the distribution of labeled thalamic neurons was greatly enlarged, ... .This spread of labeled thalamic neurons projecting to the boundary area 3a/4 was also illustrated in Figure 8 for the year-old macaque #5/cs, and observed in #4/cs and #2/cs in the current experiments.\" (p. 184)",
+              "Reference_Text": "p.184",
+              "Reference_Figures": "-",
+              "AddedDescription": "This is the description of labeled sites in DD93",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 12900,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12901,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12902,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12903,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12904,
+                  "BrainSite": "DDC90-VLm",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 711,
+          "BrainSite": "DD93-4",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 184, table of figure 1",
+          "Reference_Figures": "Figs. 2-3",
+          "Citation": "\"However, with dye injections straddling the boundary between cortical areas 3a and 4 (open circles in Fig. 17), the distribution of labeled thalamic neurons was greatly enlarged, ... .This spread of labeled thalamic neurons projecting to the boundary area 3a/4 was also illustrated in Figure 8 for the year-old macaque #5/cs, and observed in #4/cs and #2/cs in the current experiments.\" (p. 184)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 359,
+              "BrainSite": "DD93-3a",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1028,
+              "Citation": "\"However, with dye injections straddling the boundary between cortical areas 3a and 4 (open circles in Fig. 17), the distribution of labeled thalamic neurons was greatly enlarged, ... .This spread of labeled thalamic neurons projecting to the boundary area 3a/4 was also illustrated in Figure 8 for the year-old macaque #5/cs, and observed in #4/cs and #2/cs in the current experiments.\" (p. 184)",
+              "Reference_Text": "p.184",
+              "Reference_Figures": "Figs.8,9",
+              "AddedDescription": "This is the description of labeled sites in DD93",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Fig.9 presents quantitative data and is interpreted as textual information",
+              "LabelledSites": [
+                {
+                  "ID": 12905,
+                  "BrainSite": "DDC90-X",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12906,
+                  "BrainSite": "DDC90-VLm",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 625,
+                    "TotalNbr_Neurons": 56
+                  }
+                },
+                {
+                  "ID": 12907,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 626,
+                    "TotalNbr_Neurons": 548
+                  }
+                },
+                {
+                  "ID": 12908,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 627,
+                    "TotalNbr_Neurons": 117
+                  }
+                },
+                {
+                  "ID": 12909,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "B",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 628,
+                    "TotalNbr_Neurons": 35
+                  }
+                },
+                {
+                  "ID": 12910,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 629,
+                    "TotalNbr_Neurons": 190
+                  }
+                },
+                {
+                  "ID": 12911,
+                  "BrainSite": "O52-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12912,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 630,
+                    "TotalNbr_Neurons": 32
+                  }
+                },
+                {
+                  "ID": 12913,
+                  "BrainSite": "O52-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12914,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 631,
+                    "TotalNbr_Neurons": 455
+                  }
+                },
+                {
+                  "ID": 12915,
+                  "BrainSite": "O52-LP",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 632,
+                    "TotalNbr_Neurons": 14
+                  }
+                },
+                {
+                  "ID": 12916,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 633,
+                    "TotalNbr_Neurons": 43
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 712,
+          "BrainSite": "DD93-3b",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 183-184, table of figure 1",
+          "Reference_Figures": "-",
+          "Citation": "\"Projections to areas 3b and 4 juxtaposed to area 3a\r\n...In the present experiments 2 deeply located dye injections were positioned within area 4, and 3 others within 3b (Figs. 1, 4-18 for details). Although close to the boundaries with area 3a, we judged from the reconstructions of the injection sites that these injections did not impringe on it. In the year-old monkey #1/cs the injection of RLM was deeply positioned within area 4, and that of GLM in area 3b: the injections were both laterally located, approximating to the region of the representation of the hand.\" (p. 183)\r\n\"In the mature macaque #6/cs 3 fluorescent dye injections were entirely intracortical: The GLM injection (...) extended into both areas 3a and 3b; the B injection (...) extended across the 3a/4 border; and the DY injection (...) was contained within deep part of area 3b. The GLM and RLM injections were lateral, approximating to the representation of the hand, and the FB injection was a few millimeters medial to these.\" (p. 184)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,3-0,35",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "The results of this injection were also described in the companion paper DDBR93.",
+          "Results": [
+            {
+              "ID": 1029,
+              "Citation": "\"In the mature macaque #6/cs 3 flourescent dye injections were entirely intracortical:..Labeled neurons projecting solely to area 3b (filled squares) were contained within the familiar lamellar territory lying within VPLc and Pul.o, but not extending into the more rostral VPLo.\"",
+              "Reference_Text": "p.184",
+              "Reference_Figures": "Fig.17",
+              "AddedDescription": "This is the desciption of labeled sites in DD93",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 12917,
+                  "BrainSite": "DDC90-VLm",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12918,
+                  "BrainSite": "DDC90-X",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12919,
+                  "BrainSite": "O52-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12920,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12921,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12922,
+                  "BrainSite": "O52-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12923,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12924,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12925,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12926,
+                  "BrainSite": "O52-MD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12927,
+                  "BrainSite": "O52-Cn.Md",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 12928,
+                  "BrainSite": "O52-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

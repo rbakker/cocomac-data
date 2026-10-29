@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 402,
+  "TextID": "V82",
+  "Summary": "Van Hoesen, GW (V82)",
+  "Title": "The parahippocampal gyrus: New observations regarding its cortical connections in monkeys",
+  "Abstract": "",
+  "Year": 1982,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Van Hoesen, GW"
+  ],
+  "JournalArticle": {
+    "ID": 378,
+    "PMID": 0,
+    "Journal": "Trends Neurosci.",
+    "Volume": "5",
+    "Pages": "345-350"
+  },
+  "BrainMap": {
+    "ID": 402,
+    "BrainMap": "V82",
+    "Delineation_BrainSites": 4,
+    "UnspecificAdoption_BrainSites": 0,
+    "Comments": "This is a review article which, strictly spoken, does not delineate areas itself but describes a hybrid parcellation referring to several other maps. However, this article is often cited and referred to as a parcellation scheme  for the parahippocampal gyrus.",
+    "Delineation": {
+      "ID": 282,
+      "Reference_Text": "pp. 345-346",
+      "Reference_Figures": "Fig. 7",
+      "Region_Parcellation": "Parahippocampal cortex",
+      "ImportantNewBrainSites": "Area 51",
+      "RelatedMaps": "B09, BB47"
+    },
+    "BrainSites": [
+      {
+        "ID": 7610,
+        "BrainSite": "V82-28",
+        "Acronym": "28 - AREA 28",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7611,
+        "BrainSite": "V82-51",
+        "Acronym": "51 - AREA 51",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7612,
+        "BrainSite": "V82-TF",
+        "Acronym": "TF - TEMPORAL AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7613,
+        "BrainSite": "V82-TH",
+        "Acronym": "TH - TEMPORAL AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8358,
+      "BrainSite_A": "PG91b-TF",
+      "BrainSite_B": "V82-TF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 346",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 8359,
+      "BrainSite_A": "PG91b-TH",
+      "BrainSite_B": "V82-TH",
+      "RelationCode": "I",
+      "Reference_Text": "p. 346",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 8360,
+      "BrainSite_A": "V82-28",
+      "BrainSite_B": "B09-28",
+      "RelationCode": "I",
+      "Reference_Text": "p. 346",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Immediately posterior to this cortex is a large expanse of multilayered periallocortex called the entorhinal cortex. It is the most sizeable area of the anterior part of the parahippocampal gyrus and forms Brodmann's area 28 (Fig.1).\" (p. 346)"
+    },
+    {
+      "ID": 8361,
+      "BrainSite_A": "V82-TF",
+      "BrainSite_B": "BB47-TF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 346",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The posterior part of the parahippocampal gyrus (Fig. 1B) extends back to the anterior tip of the calcarine fissure...Bonin and Bailey divided it into two areas and labeled them TF and TH.\" (p. 346)"
+    },
+    {
+      "ID": 8362,
+      "BrainSite_A": "V82-TH",
+      "BrainSite_B": "BB47-TH",
+      "RelationCode": "I",
+      "Reference_Text": "p. 346",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The posterior part of the parahippocampal gyrus (Fig. 1B) extends back to the anterior tip of the calcarine fissure...Bonin and Bailey divided it into two areas and labeled them TF and TH.\" (p. 346)"
+    }
+  ]
+}

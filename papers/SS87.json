@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 374,
+  "TextID": "SS87",
+  "Summary": "Schlag, J et al. (SS87)",
+  "Title": "Evidence for a supplementary eye field",
+  "Abstract": "",
+  "Year": 1987,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Schlag, J",
+    "Schlag-Rey, M"
+  ],
+  "JournalArticle": {
+    "ID": 351,
+    "PMID": 3559671,
+    "Journal": "J. Neurosci.",
+    "Volume": "57",
+    "Pages": "179-199"
+  },
+  "BrainMap": {
+    "ID": 374,
+    "BrainMap": "SS87",
+    "Delineation_BrainSites": 2,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 261
+    },
+    "BrainSites": [
+      {
+        "ID": 7155,
+        "BrainSite": "SS87-FEF",
+        "Acronym": "FEF - FRONTAL EYE FIELD",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7156,
+        "BrainSite": "SS87-SEF",
+        "Acronym": "SEF - SUPPLEMENTARY EYE FIELD",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  }
+}

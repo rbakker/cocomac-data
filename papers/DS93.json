@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 97,
+  "TextID": "DS93",
+  "Summary": "Dum, RP et al. (DS93)",
+  "Title": "Cingulate Motor Areas",
+  "Abstract": "-",
+  "Year": 1993,
+  "Journal_Chapter_Book": "C",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "This book chapter is entered for mapping pourposes.",
+  "Authors": [
+    "Dum, RP",
+    "Strick, PL"
+  ],
+  "BookChapter": {
+    "ID": 2,
+    "Pages": "415-441",
+    "Editors": "Vogt BA, Gabriel M",
+    "Publisher": "Birkhaeuser"
+  },
+  "BrainMap": {
+    "ID": 97,
+    "BrainMap": "DS93",
+    "Delineation_BrainSites": 3,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 73,
+      "Reference_Text": "pp.417-418,423-424",
+      "Reference_Figures": "Figs.14.1,14.2",
+      "Region_Parcellation": "Cingulate cortex",
+      "Citation": "\"In this region, cortex on the cingulate gyrus has two major cytoarchitectonic subdevisions-area 24 rostrally and area 23 caudally..\"",
+      "ImportantNewBrainSites": "cingulate motor areas"
+    },
+    "Methods": [
+      {
+        "ID": 112,
+        "Criterion": "Cytoarchitecture",
+        "Reference_Text": "pp.423-424"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 2044,
+        "BrainSite": "DS93-CMAd",
+        "Acronym": "CMAD - CAUDAL CINGULATE MOTOR AREA, DORSAL BANK",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2045,
+        "BrainSite": "DS93-CMAr",
+        "Acronym": "CMAR - ROSTRAL CINGULATE MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2046,
+        "BrainSite": "DS93-CMAv",
+        "Acronym": "CMAV - CAUDAL CINGULATE MOTOR AREA, VENTRAL BANK",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 2841,
+      "BrainSite_A": "DS91-23c",
+      "BrainSite_B": "B09-23",
+      "RelationCode": "S",
+      "Reference_Text": "p. 424",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2842,
+      "BrainSite_A": "DS91-24c",
+      "BrainSite_B": "B09-24",
+      "RelationCode": "S",
+      "Reference_Text": "p. 424",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2843,
+      "BrainSite_A": "DS91-6c",
+      "BrainSite_B": "MLR91-24d",
+      "RelationCode": "S",
+      "Reference_Text": "p. 424",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2844,
+      "BrainSite_A": "DS93-CMAd",
+      "BrainSite_B": "DS91-6c",
+      "RelationCode": "S",
+      "Reference_Text": "p. 424",
+      "Reference_Figures": "14.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 2845,
+      "BrainSite_A": "DS93-CMAr",
+      "BrainSite_B": "DS91-24c",
+      "RelationCode": "S",
+      "Reference_Text": "p. 424",
+      "Reference_Figures": "14.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 2846,
+      "BrainSite_A": "DS93-CMAv",
+      "BrainSite_B": "DS91-23c",
+      "RelationCode": "S",
+      "Reference_Text": "p. 424",
+      "Reference_Figures": "14.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    }
+  ]
+}

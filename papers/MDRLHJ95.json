@@ -1,0 +1,2009 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 227,
+  "TextID": "MDRLHJ95",
+  "Summary": "Molinari, M et al. (MDRLHJ95)",
+  "Title": "Auditory thalamocortical pathways defined in monkeys by calcium-binding protein immunoreactivity",
+  "Abstract": "This study investigated differentiation of Macaca fuscata auditory thalamus into chemically defined nuclei forming relays to auditory cortical areas. The thalamus was stained immunocytochemically for parvalbumin and 28 kDa calbindin in normals and in brains in which retrogradely transported tracers were injected into middle layers of auditory cortical areas or applied to the cortical surface. Parvalbumin- and calbindin-immunoreactive cells show a complementary distribution in ventral, anterodorsal, posterodorsal, and magnocellular medial geniculate nuclei. The ventral nucleus has a high density of parvalbumin cells and few calbindin cells, and the anterodorsal nucleus has a high density of parvalbumin cells and moderate numbers of calbindin cells. Both nuclei have a dense parvalbumin-immunoreactive neuropil formed by terminations of fibers ascending in the brachium of the inferior colliculus. The posterodorsal nucleus has approximately equal proportions of parvalbumin and calbindin cells; neuropil staining is weak but contains terminations of calbindin-immunoreactive fibers ascending in the midbrain tegmentum. The magnocellular nucleus contains domains of parvalbumin and calbindin cells. Parvalbumin cells in the ventral nucleus project to a central core of auditory cortex with densest parvalbumin immunoreactivity. Those in anterodorsal and posterodorsal nuclei project to surrounding auditory fields with less dense parvalbumin immunoreactivity; those in the magnocellular nucleus project widely to auditory and other fields. Injections of middle cortical layers label a large majority of parvalbumin cells in the ventral, anterodorsal, or posterodorsal nuclei and in the magnocellular nucleus. Superficial deposits label calbindin cells only, usually in more than one nucleus, implying a widespread projection system.",
+  "Year": 1995,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Molinari, M",
+    "Dell'Anna, ME",
+    "Rausell, E",
+    "Leggio, MG",
+    "Hashikawa, T",
+    "Jones, EG"
+  ],
+  "JournalArticle": {
+    "ID": 218,
+    "PMID": 8576432,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "362",
+    "Pages": "171-194"
+  },
+  "BrainMap": {
+    "ID": 227,
+    "BrainMap": "MDRLHJ95",
+    "Delineation_BrainSites": 6,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 157,
+      "Reference_Text": "p. 173-182",
+      "Reference_Figures": "Fig. 1-3",
+      "Region_Parcellation": "medial geniculate nucleus"
+    },
+    "Methods": [
+      {
+        "ID": 244,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "nissil",
+        "Reference_Text": "p. 172"
+      },
+      {
+        "ID": 245,
+        "Criterion": "Immunohistochemistry",
+        "MethodicalDetails": "calbindin",
+        "Reference_Text": "p. 172"
+      },
+      {
+        "ID": 246,
+        "Criterion": "Immunohistochemistry",
+        "MethodicalDetails": "parvalbumin",
+        "Reference_Text": "p. 172"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 4054,
+        "BrainSite": "MDRLHJ95-AD",
+        "Acronym": "AD - ANTERODORSAL MEDIAL GENICULATE NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4055,
+        "BrainSite": "MDRLHJ95-MC",
+        "Acronym": "MC - MAGNOCELLULAR MEDIAL GENICULATE NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4056,
+        "BrainSite": "MDRLHJ95-PD",
+        "Acronym": "PD - POSTERODORSAL MEDIAL GENICULATE NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4057,
+        "BrainSite": "MDRLHJ95-SG",
+        "Acronym": "SG - NUCLEUS SUPRAGENICULATUS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4058,
+        "BrainSite": "MDRLHJ95-V",
+        "Acronym": "V - VENTRAL MEDIAL GENICULATE NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4059,
+        "BrainSite": "MDRLHJ95-Z",
+        "Acronym": "Z - ZONE OF TRANSFORMATION BETWEEN ANTERODORSAL, V",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4931,
+      "BrainSite_A": "MDRLHJ95-AD",
+      "BrainSite_B": "BJ76-MGad",
+      "RelationCode": "I",
+      "Reference_Text": "p. 190",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4932,
+      "BrainSite_A": "MDRLHJ95-MC",
+      "BrainSite_B": "BJ76-MGM",
+      "RelationCode": "I",
+      "BrainSite_B_text": "BJ76-MGm",
+      "Reference_Text": "p. 190",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4933,
+      "BrainSite_A": "MDRLHJ95-PD",
+      "BrainSite_B": "BJ76-MGpd",
+      "RelationCode": "I",
+      "Reference_Text": "p. 190",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4934,
+      "BrainSite_A": "MDRLHJ95-V",
+      "BrainSite_B": "BJ76-MGV",
+      "RelationCode": "I",
+      "BrainSite_B_text": "BJ76-MGv",
+      "Reference_Text": "p. 190",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4935,
+      "BrainSite_A": "MDRLHJ95-SG",
+      "BrainSite_B": "J85-SG",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 404,
+      "Reference_Text": "p. 172",
+      "Reference_Figures": "-",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "6-7 d",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 404,
+        "Nbr_AllAnimals": "4",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "3-5 kg",
+        "Details": [
+          {
+            "ID": 438,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "4"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1613,
+          "BrainSite": "JDMRH95-AI",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 10",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2061,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 10",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24443,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24444,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24445,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24446,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24447,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1614,
+          "BrainSite": "JDMRH95-P-m",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 10",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2062,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 10",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24448,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24449,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24450,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24451,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24452,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "B",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24453,
+                  "BrainSite": "MDRLHJ95-SG",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1615,
+          "BrainSite": "JDMRH95-R",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 8",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2063,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24454,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24455,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24456,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24457,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24458,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24459,
+                  "BrainSite": "MDRLHJ95-SG",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1616,
+          "BrainSite": "JDMRH95-L",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 9",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "2%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 735,
+              "BrainSite": "JDMRH95-3",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2064,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24460,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24461,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24462,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24463,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24464,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1617,
+          "BrainSite": "JDMRH95-A-m",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 9",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2065,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24465,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24466,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24467,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24468,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24469,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1618,
+          "BrainSite": "JDMRH95-L",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 9",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2066,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24470,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24471,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24472,
+                  "BrainSite": "MDRLHJ95-SG",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24473,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24474,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "B",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24475,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 405,
+      "Reference_Text": "p. 172",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 405,
+        "Nbr_AllAnimals": "4",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "3-5 kg",
+        "Details": [
+          {
+            "ID": 439,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "4"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1619,
+          "BrainSite": "JDMRH95-AI",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 8",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.15-0.3",
+          "Concentration": "30%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "It is not realy clear in which case WGA-HRP or HRP was used. But for both different concentrations and volumes are reported. We provide here the values of HRP.",
+          "AffectedSites": [
+            {
+              "ID": 736,
+              "BrainSite": "JDMRH95-L",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2067,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24476,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24477,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24478,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24479,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24480,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1620,
+          "BrainSite": "JDMRH95-AI",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 8",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.15-0.3",
+          "Concentration": "30%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "It is not realy clear in which case WGA-HRP or HRP was used. But for both different concentrations and volumes are reported. We provide here the values of HRP.",
+          "AffectedSites": [
+            {
+              "ID": 737,
+              "BrainSite": "JDMRH95-L",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2068,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24481,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24482,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24483,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24484,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24485,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1621,
+          "BrainSite": "JDMRH95-P-m",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 10",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.15-0.3",
+          "Concentration": "30%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "It is not realy clear in which case WGA-HRP or HRP was used. But for both different concentrations and volumes are reported. We provide here the values of HRP.",
+          "AffectedSites": [
+            {
+              "ID": 738,
+              "BrainSite": "JDMRH95-L",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2069,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 10",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24486,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24487,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24488,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "B",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24489,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24490,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1622,
+          "BrainSite": "JDMRH95-R",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 7",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.15-0.3",
+          "Concentration": "30%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "It is not realy clear in which case WGA-HRP or HRP was used. But for both different concentrations and volumes are reported. We provide here the values of HRP.",
+          "AffectedSites": [
+            {
+              "ID": 739,
+              "BrainSite": "JDMRH95-L",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2070,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24491,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24492,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24493,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24494,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24495,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 406,
+      "Reference_Text": "p. 172",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "6-7 d",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 406,
+        "Nbr_AllAnimals": "5",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "3-5 kg",
+        "Details": [
+          {
+            "ID": 440,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "5"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1623,
+          "BrainSite": "JDMRH95-R",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 7",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "8%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2071,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24496,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24497,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24498,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24499,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24500,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1624,
+          "BrainSite": "JDMRH95-AI",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 7",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "8%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2072,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24501,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24502,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24503,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24504,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24505,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1625,
+          "BrainSite": "JDMRH95-R",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 10",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "8%",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 740,
+              "BrainSite": "JDMRH95-AI",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            },
+            {
+              "ID": 741,
+              "BrainSite": "JDMRH95-L",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Laminae": [
+            {
+              "ID": 1625,
+              "Laminae": "XX0000",
+              "PDC_Laminae": "A"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2073,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 10",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24506,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24507,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24508,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24509,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24510,
+                  "BrainSite": "MDRLHJ95-SG",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24511,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1626,
+          "BrainSite": "JDMRH95-AI",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 10",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "8%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 742,
+              "BrainSite": "JDMRH95-L",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Laminae": [
+            {
+              "ID": 1626,
+              "Laminae": "XX0000",
+              "PDC_Laminae": "A"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2074,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 10",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24512,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24513,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24514,
+                  "BrainSite": "MDRLHJ95-SG",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24515,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24516,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24517,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1627,
+          "BrainSite": "JDMRH95-P-m",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 10",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "8%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2075,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig.10",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24518,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24519,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24520,
+                  "BrainSite": "MDRLHJ95-SG",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24521,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "B",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24522,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24523,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1628,
+          "BrainSite": "JDMRH95-AI",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 8",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "8%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2076,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24524,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24525,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24526,
+                  "BrainSite": "MDRLHJ95-SG",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24527,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24528,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24529,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1629,
+          "BrainSite": "JDMRH95-A-m",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 9",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "8%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 743,
+              "BrainSite": "JDMRH95-3",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2077,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24530,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24531,
+                  "BrainSite": "MDRLHJ95-SG",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24532,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24533,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24534,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24535,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1630,
+          "BrainSite": "JDMRH95-3",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 9",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "8%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2078,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24536,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24537,
+                  "BrainSite": "MDRLHJ95-SG",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24538,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24539,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24540,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24541,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1631,
+          "BrainSite": "JDMRH95-L",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Fig. 9",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "8%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 744,
+              "BrainSite": "JDMRH95-3",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2079,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig, 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 24542,
+                  "BrainSite": "MDRLHJ95-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24543,
+                  "BrainSite": "MDRLHJ95-V",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24544,
+                  "BrainSite": "MDRLHJ95-MC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24545,
+                  "BrainSite": "MDRLHJ95-SG",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24546,
+                  "BrainSite": "MDRLHJ95-PD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 24547,
+                  "BrainSite": "MDRLHJ95-Z",
+                  "PDC_Site": "B",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 386,
+  "TextID": "TJ74",
+  "Summary": "Trojanowski, JQ et al. (TJ74)",
+  "Title": "Medial pulvinar afferents to frontal eye field in rhesus monkey demonstrated by horseradish peroxidase",
+  "Abstract": "",
+  "Year": 1974,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Trojanowski, JQ",
+    "Jacobson, S"
+  ],
+  "JournalArticle": {
+    "ID": 363,
+    "PMID": 0,
+    "Journal": "Brain Res.",
+    "Volume": "80",
+    "Pages": "395-411"
+  },
+  "BrainMap": {
+    "ID": 386,
+    "BrainMap": "TJ74",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 2,
+    "UnspecificAdoption": {
+      "ID": 184
+    },
+    "BrainSites": [
+      {
+        "ID": 7375,
+        "BrainSite": "TJ74-8",
+        "Acronym": "8 - AREA 8",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7376,
+        "BrainSite": "TJ74-FEF",
+        "Acronym": "FEF - FRONTAL EYE FIELD",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8144,
+      "BrainSite_A": "TJ74-8",
+      "BrainSite_B": "B09-8",
+      "RelationCode": "I",
+      "Reference_Text": "p. 396",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"... FEF (approximately coextensive with area 8 of Brodmann)...\""
+    },
+    {
+      "ID": 8145,
+      "BrainSite_A": "TJ74-8",
+      "BrainSite_B": "TJ74-FEF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 395 (Summary)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"... afferents from medial pulvinar to a region of cortex within the arcuate sulcus roughly coextensive with the frontal eye field or area 8 could be demonstrated.\""
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 664,
+      "Reference_Text": "p. 396",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "3 d",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 664,
+        "Nbr_AllAnimals": "26",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "juvenile (p. 396)",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 691,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "26"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 2861,
+          "BrainSite": "W40-8A",
+          "PDC_Site": "K",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "-",
+          "Reference_Figures": "Fig. 2 (animal 1)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.6",
+          "Concentration": "10%",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1411,
+              "BrainSite": "W40-45",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1412,
+              "BrainSite": "W40-46",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3385,
+              "Citation": "\"No afferents from other pulvinar nuclei to this region were noted.\"\r\n(p. 395)",
+              "Reference_Text": "p. 401",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Only the findings in the pulvinar nucleus area evaluated in this experiment. The other thalamic nuclei, also shown in the Figures, are not entered as unlabelled.",
+              "LabelledSites": [
+                {
+                  "ID": 39173,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39174,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39175,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39176,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2862,
+          "BrainSite": "W40-8A",
+          "PDC_Site": "K",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "-",
+          "Reference_Figures": "Fig. 2 (animal 2)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.6",
+          "Concentration": "10%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1413,
+              "BrainSite": "W40-46",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3386,
+              "Citation": "\"No afferents from other pulvinar nuclei to this region were noted.\"\r\n(p. 395)",
+              "Reference_Text": "p. 401",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 39177,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39178,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39179,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39180,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2863,
+          "BrainSite": "W40-8A",
+          "PDC_Site": "K",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "-",
+          "Reference_Figures": "Fig. 2 (animal 3)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.6",
+          "Concentration": "10%",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1414,
+              "BrainSite": "W40-45",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            },
+            {
+              "ID": 1415,
+              "BrainSite": "W40-46",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3387,
+              "Citation": "\"No afferents from other pulvinar nuclei to this region were noted.\"\r\n(p. 395)",
+              "Reference_Text": "p. 401",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 39181,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39182,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39183,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39184,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2864,
+          "BrainSite": "W40-46",
+          "PDC_Site": "K",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "-",
+          "Reference_Figures": "Fig. 3 (animal 4)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.6",
+          "Concentration": "10%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1416,
+              "BrainSite": "W40-10",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3388,
+              "Citation": "\"No afferents from other pulvinar nuclei to this region were noted.\"\r\n(p. 395)",
+              "Reference_Text": "p. 401",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 39185,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39186,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39187,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39188,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2865,
+          "BrainSite": "W40-46",
+          "PDC_Site": "K",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "-",
+          "Reference_Figures": "Fig. 3 (animal 5)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.6",
+          "Concentration": "10%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1417,
+              "BrainSite": "W40-12",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3389,
+              "Citation": "\"No afferents from other pulvinar nuclei to this region were noted.\"\r\n(p. 395)",
+              "Reference_Text": "p. 403",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 39189,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39190,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39191,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39192,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2866,
+          "BrainSite": "W40-8B",
+          "PDC_Site": "K",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "-",
+          "Reference_Figures": "Fig. 3 (injection 6L)",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.6",
+          "Concentration": "10%",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1418,
+              "BrainSite": "W40-46",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            },
+            {
+              "ID": 1419,
+              "BrainSite": "W40-9",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3390,
+              "Citation": "\"No afferents from other pulvinar nuclei to this region were noted.\"\r\n(p. 395)",
+              "Reference_Text": "p. 403",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 39193,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39194,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39195,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39196,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2867,
+          "BrainSite": "W40-8B",
+          "PDC_Site": "K",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "-",
+          "Reference_Figures": "Fig. 4 (injection 6R)",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.6",
+          "Concentration": "10%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1420,
+              "BrainSite": "W40-6",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3391,
+              "Citation": "\"No afferents from other pulvinar nuclei to this region were noted.\"\r\n(p. 395)",
+              "Reference_Text": "p. 403",
+              "Reference_Figures": "Fig. 4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 39197,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39198,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39199,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39200,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2868,
+          "BrainSite": "BB47-FCBm",
+          "PDC_Site": "K",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "-",
+          "Reference_Figures": "Fig. 4 (injection 7L)",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.6",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3392,
+              "Citation": "\"No afferents from other pulvinar nuclei to this region were noted.\"\r\n(p. 395)",
+              "Reference_Text": "p. 403",
+              "Reference_Figures": "Fig. 4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 39201,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39202,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39203,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39204,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2869,
+          "BrainSite": "W40-6",
+          "PDC_Site": "K",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "-",
+          "Reference_Figures": "Fig. 4 (injection 7R)",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.6",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3393,
+              "Citation": "\"No afferents from other pulvinar nuclei to this region were noted.\"\r\n(p. 395)",
+              "Reference_Text": "p. 403",
+              "Reference_Figures": "Fig. 4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 39205,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39206,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39207,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39208,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

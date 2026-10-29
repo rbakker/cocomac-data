@@ -1,0 +1,2489 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 94,
+  "TextID": "DLRPK03",
+  "Summary": "Disbrow, E et al. (DLRPK03)",
+  "Title": "Cortical connections of the second somatosensory area and the parietal ventral area in macaque monkeys.",
+  "Abstract": "To gain insight into how cortical fields process somatic inputs and ultimately contribute to complex abilities such as tactile object perception, we examined the pattern of connections of two areas in the lateral sulcus of macaque monkeys: the second somatosensory area (S2), and the parietal ventral area (PV). Neuroanatomical tracers were injected into electrophysiologically and/or architectonically defined locations, and labeled cell bodies were identified in cortex ipsilateral and contralateral to the injection site. Transported tracer was related to architectonically defined boundaries so that the full complement of connections of S2 and PV could be appreciated. Our results indicate that S2 is densely interconnected with the primary somatosensory area (3b), PV, and area 7b of the ipsilateral hemisphere, and with S2, 7b, and 3b in the opposite hemisphere. PV is interconnected with areas 3b and 7b, with the parietal rostroventral area, premotor cortex, posterior parietal cortex, and with the medial auditory belt areas. Contralateral connections were restricted to PV in the opposite hemisphere. These data indicate that S2 and PV have unique and overlapping patterns of connections, and that they comprise part of a network that processes both cutaneous and proprioceptive inputs necessary for tactile discrimination and recognition. Although more data are needed, these patterns of interconnections of cortical fields and thalamic nuclei suggest that the somatosensory system may not be segregated into two separate streams of information processing, as has been hypothesized for the visual system. Rather, some fields may be involved in a variety of functions that require motor and sensory integration.",
+  "Year": 2003,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Disbrow, E",
+    "Litinas, E",
+    "Recanzone, GH",
+    "Padberg, J",
+    "Krubitzer, LA"
+  ],
+  "JournalArticle": {
+    "ID": 91,
+    "PMID": 12811808,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "462",
+    "Pages": "382-399"
+  },
+  "BrainMap": {
+    "ID": 94,
+    "BrainMap": "DLRPK03",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 28,
+    "Delineation": {
+      "ID": 70,
+      "Reference_Text": "p.387",
+      "Reference_Figures": "Fig.1d",
+      "Region_Parcellation": "lateral sulcus",
+      "Citation": "\"Just rostral to PV, a very lightly myelinated region\r\nof cortex was observed, and we have termed this field PR, as in previous investigations in New World monkeys (e.g., Krubitzer and Kaas, 1990; Qi et al., 2002).\"",
+      "ImportantNewBrainSites": "PR"
+    },
+    "UnspecificAdoption": {
+      "ID": 48,
+      "Reference_Text": "pp.386,387",
+      "Citation": "\"There were multiple cortical fields in somatosensory\r\ncortex that could be reliably identified from flattened cortex. First, the primary somatosensory area, S1 or 3b, stained very darkly for myelin (Fig. 2A).\""
+    },
+    "Methods": [
+      {
+        "ID": 109,
+        "Criterion": "Myeloarchitecture",
+        "MethodicalDetails": "light myelinated region",
+        "Reference_Text": "p.387"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 1992,
+        "BrainSite": "DLRPK03-PR",
+        "Acronym": "PR - ROSTROVENTRAL PARIETAL AREA AS DEFINED IN DLR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 1993,
+        "BrainSite": "DLRPK03-1",
+        "Acronym": "1 - AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1994,
+        "BrainSite": "DLRPK03-2",
+        "Acronym": "2 - AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1995,
+        "BrainSite": "DLRPK03-PM",
+        "Acronym": "PM - PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1996,
+        "BrainSite": "DLRPK03-PV",
+        "Acronym": "PV - PARIETAL VENTRAL AREA (SOMATOSENSORY)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1997,
+        "BrainSite": "DLRPK03-PV-f",
+        "Acronym": "PV-F - FACE REPRESENTATION IN PV AS DEFINED IN DLR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1998,
+        "BrainSite": "DLRPK03-PV-fl",
+        "Acronym": "PV-FL - FORELIMB REPRESENTATION IN PV AS DEFINED I",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1999,
+        "BrainSite": "DLRPK03-PV-foot",
+        "Acronym": "PV-FOOT - FOOT REPRESENTATION IN PV AS DEFINED IN ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2000,
+        "BrainSite": "DLRPK03-PV-h",
+        "Acronym": "PV-H - HAND REPRESENTATION IN PV AS DEFINED IN DLR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2001,
+        "BrainSite": "DLRPK03-PV-hip",
+        "Acronym": "PV-HIP - HIP REPRESENTATION IN PV AS DEFINED IN DL",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2002,
+        "BrainSite": "DLRPK03-PV-sh",
+        "Acronym": "PV-SH - SHOULDER REPRESENTATION IN PV AS DEFINED I",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2003,
+        "BrainSite": "DLRPK03-PV-trunk",
+        "Acronym": "PV-TRUNK - TRUNK REPRESENTATION IN PV AS DEFINED I",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2004,
+        "BrainSite": "DLRPK03-SII",
+        "Acronym": "SII - SECONDARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2005,
+        "BrainSite": "DLRPK03-3a",
+        "Acronym": "3A - POSTCENTRAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2006,
+        "BrainSite": "DLRPK03-SII-f",
+        "Acronym": "SII-F - FACE REPRESENTATION IN SII AS DEFINED IN D",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2007,
+        "BrainSite": "DLRPK03-SII-fl",
+        "Acronym": "SII-FL - FORELIMB REPRESENTATION IN SII AS DEFINED",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2008,
+        "BrainSite": "DLRPK03-SII-foot",
+        "Acronym": "SII-FOOT - FOOT REPRESENTATION IN SII AS DEFINED I",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2009,
+        "BrainSite": "DLRPK03-SII-h",
+        "Acronym": "SII-H - HAND REPRESENTATION IN SII AS DEFINED IN D",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2010,
+        "BrainSite": "DLRPK03-SII-hip",
+        "Acronym": "SII-HIP - HIP REPRESENTATION IN SII AS DEFINED IN ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2011,
+        "BrainSite": "DLRPK03-SII-sh",
+        "Acronym": "SII-SH - SHOULDER REPRESENTATION IN SII AS DEFINED",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2012,
+        "BrainSite": "DLRPK03-SII-trunk",
+        "Acronym": "SII-TRUNK - TRUNK REPRESENTATION IN SII AS DEFINED",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2013,
+        "BrainSite": "DLRPK03-VS",
+        "Acronym": "VS - VENTRAL SOMATOSENSORY AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2014,
+        "BrainSite": "DLRPK03-3b",
+        "Acronym": "3B - POSTCENTRAL AREA 3B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2015,
+        "BrainSite": "DLRPK03-5",
+        "Acronym": "5 - AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2016,
+        "BrainSite": "DLRPK03-7b",
+        "Acronym": "7B - AREA 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2017,
+        "BrainSite": "DLRPK03-A1",
+        "Acronym": "A1 - PRIMARY AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2018,
+        "BrainSite": "DLRPK03-FEF",
+        "Acronym": "FEF - FRONTAL EYE FIELD",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2019,
+        "BrainSite": "DLRPK03-MI",
+        "Acronym": "MI - PRIMARY MOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2020,
+        "BrainSite": "DLRPK03-OF",
+        "Acronym": "OF - ORBITOFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 2771,
+      "BrainSite_A": "DLRPK03-7b",
+      "BrainSite_B": "RB80b-7b",
+      "RelationCode": "I",
+      "Reference_Text": "p. 387",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Caudally to SII is a moderately myelinated field termed 7b (from Robinson and Burton, 1980a,b)\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 2772,
+      "BrainSite_A": "DLRPK03-PV",
+      "BrainSite_B": "KCTEC95-PV",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 386,387",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Cortex in the lateral sulcus has been described previously by our laboratory using a similar preparartion (Krubitzer et al.,1995).\"",
+      "Comments": "The legend of Fig.1 supports this relation."
+    },
+    {
+      "ID": 2773,
+      "BrainSite_A": "DLRPK03-SII",
+      "BrainSite_B": "KCTEC95-SII",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 386,387",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Cortex in the lateral sulcus has been described previously by our laboratory using a similar preparartion (Krubitzer et al.,1995).\"",
+      "Comments": "The legend of Fig.1 supports this relation."
+    },
+    {
+      "ID": 2774,
+      "BrainSite_A": "DLRPK03-VS",
+      "BrainSite_B": "KCTEC95-VS",
+      "RelationCode": "I",
+      "Reference_Text": "p. 385",
+      "Reference_Figures": "1",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "The legend of Fig.1 shows a map adapted from KCTEC95 and the same abbreviations as in KCTEC95 area used. Furthermore one of the authors participated on both articles."
+    },
+    {
+      "ID": 2775,
+      "BrainSite_A": "DLRPK03-PV",
+      "BrainSite_B": "DLRPK03-PV-f",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2776,
+      "BrainSite_A": "DLRPK03-PV",
+      "BrainSite_B": "DLRPK03-PV-fl",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2777,
+      "BrainSite_A": "DLRPK03-SII",
+      "BrainSite_B": "DLRPK03-SII-h",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2778,
+      "BrainSite_A": "DLRPK03-SII",
+      "BrainSite_B": "DLRPK03-SII-hip",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2779,
+      "BrainSite_A": "DLRPK03-SII",
+      "BrainSite_B": "DLRPK03-SII-sh",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2780,
+      "BrainSite_A": "DLRPK03-SII",
+      "BrainSite_B": "DLRPK03-SII-trunk",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2781,
+      "BrainSite_A": "DLRPK03-PV",
+      "BrainSite_B": "DLRPK03-PV-foot",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2782,
+      "BrainSite_A": "DLRPK03-PV",
+      "BrainSite_B": "DLRPK03-PV-h",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2783,
+      "BrainSite_A": "DLRPK03-PV",
+      "BrainSite_B": "DLRPK03-PV-hip",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2784,
+      "BrainSite_A": "DLRPK03-PV",
+      "BrainSite_B": "DLRPK03-PV-sh",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2785,
+      "BrainSite_A": "DLRPK03-PV",
+      "BrainSite_B": "DLRPK03-PV-trunk",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2786,
+      "BrainSite_A": "DLRPK03-SII",
+      "BrainSite_B": "DLRPK03-SII-f",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2787,
+      "BrainSite_A": "DLRPK03-SII",
+      "BrainSite_B": "DLRPK03-SII-fl",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    },
+    {
+      "ID": 2788,
+      "BrainSite_A": "DLRPK03-SII",
+      "BrainSite_B": "DLRPK03-SII-foot",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 385,386",
+      "Reference_Figures": "1d",
+      "PDC_Relation": "A",
+      "Citation": "\"Receptive field locations and submodality were defined and documented for neurons at all recording sites.\"",
+      "Comments": "Brain Site B is defined as an electophysiologically defined subfield of Brain Site A."
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 167,
+      "Reference_Text": "p.385",
+      "Reference_Figures": "-",
+      "TracerSubstance": "NY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "D",
+      "SurvivalTime": "14d",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 167,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 153,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 745,
+          "BrainSite": "DLRPK03-PV-f",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.388, Table 1",
+          "Reference_Figures": "Fig.8",
+          "Citation": "\"In another case (98-33RM, Fig.8), an injection of FB and another injection of NY were made in the expected location of the face representation.\"",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "-",
+          "Concentration": "-",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1062,
+              "Citation": "\"In case 98-33RM (Fig.8) of NY at the rostral boundary of PV, in the expected\r\nlocation of the representations of the face, oral structures,\r\nand upper trunk, resulted in label in S2 at the far caudal\r\nboundary, in the expected location of matched representations.\"",
+              "Reference_Text": "p.389",
+              "Reference_Figures": "Fig.8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 13161,
+                  "BrainSite": "DLRPK03-PR",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13162,
+                  "BrainSite": "DLRPK03-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13163,
+                  "BrainSite": "DLRPK03-3a",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13164,
+                  "BrainSite": "DLRPK03-A1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13165,
+                  "BrainSite": "DLRPK03-MI",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13166,
+                  "BrainSite": "DLRPK03-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13167,
+                  "BrainSite": "DLRPK03-PM",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13168,
+                  "BrainSite": "DLRPK03-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13169,
+                  "BrainSite": "DLRPK03-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13170,
+                  "BrainSite": "DLRPK03-FEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13171,
+                  "BrainSite": "DLRPK03-VS",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13172,
+                  "BrainSite": "DLRPK03-5",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13173,
+                  "BrainSite": "DLRPK03-SII-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 746,
+          "BrainSite": "DLRPK03-PV-f",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.388, Table1",
+          "Reference_Figures": "-",
+          "Citation": "\"In an additional case, an injection of FE and an injection of NY were made in the expected location of the face representation (99-6RM, not shown).\"",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "-",
+          "Concentration": "-",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "No information on labeled sites is presented in the article concerning this injection."
+        }
+      ]
+    },
+    {
+      "ID": 168,
+      "Reference_Text": "p.385",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FE",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "14d",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 168,
+        "Nbr_AllAnimals": "1",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 154,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 747,
+          "BrainSite": "DLRPK03-PV-f",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.388, Table1",
+          "Reference_Figures": "Fig.8",
+          "Citation": "\"In an additional case, an injection of FE and an injection of NY were made in the expected location of the face representation (99-6RM, not shown).\"",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4",
+          "Concentration": "7%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "No information on labeled sites is presented in the article concerning this injection."
+        }
+      ]
+    },
+    {
+      "ID": 169,
+      "Reference_Text": "p.385",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "14d",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 169,
+        "Nbr_AllAnimals": "1",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 155,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 748,
+          "BrainSite": "DLRPK03-PV-f",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.388, Table1",
+          "Reference_Figures": "Fig.8",
+          "Citation": "\"In another case (98-33RM, Fig.8), an injection of FB and another injection of NY were made in the expected location of the face representation.\"",
+          "Hemisphere": "r",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "-",
+          "Concentration": "-",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1063,
+              "Citation": "\" In case 98-33RM (Fig. 8), labeled cells were observed in the expected\r\nlocation of the hindlimb representation in PV, at its far medial border. \"",
+              "Reference_Text": "p.389",
+              "Reference_Figures": "Fig.8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 13174,
+                  "BrainSite": "DLRPK03-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13175,
+                  "BrainSite": "DLRPK03-SII-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13176,
+                  "BrainSite": "DLRPK03-PR",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13177,
+                  "BrainSite": "DLRPK03-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13178,
+                  "BrainSite": "DLRPK03-A1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13179,
+                  "BrainSite": "DLRPK03-MI",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13180,
+                  "BrainSite": "DLRPK03-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13181,
+                  "BrainSite": "DLRPK03-VS",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13182,
+                  "BrainSite": "DLRPK03-3a",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13183,
+                  "BrainSite": "DLRPK03-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13184,
+                  "BrainSite": "DLRPK03-FEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13185,
+                  "BrainSite": "DLRPK03-PM",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13186,
+                  "BrainSite": "DLRPK03-PV",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13187,
+                  "BrainSite": "DLRPK03-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 170,
+      "Reference_Text": "p.385",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FR",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "14d",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 170,
+        "Nbr_AllAnimals": "1",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 156,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 749,
+          "BrainSite": "DLRPK03-SII-f",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.387",
+          "Reference_Figures": "Fig.6",
+          "Citation": "\"In the second case (99-6RM, Fig.6), a small injection of FR was made into the approximate location of the face representation.\"",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4",
+          "Concentration": "7%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1064,
+              "Citation": "\"Similarly, in 99-6RM (Fig. 6), labeled cell bodies were in\r\nthe expected location of the adjacent hand representation\r\nmedial to the injection site, as well as the representation\r\nof the face, lateral to the injection site, at the lip of the\r\nlateral sulcus (LS).\"",
+              "Reference_Text": "pp.387,388",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 13188,
+                  "BrainSite": "DLRPK03-MI",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13189,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13190,
+                  "BrainSite": "DLRPK03-PR",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13191,
+                  "BrainSite": "DLRPK03-5",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13192,
+                  "BrainSite": "DLRPK03-A1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13193,
+                  "BrainSite": "DLRPK03-SII-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13194,
+                  "BrainSite": "DLRPK03-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13195,
+                  "BrainSite": "DLRPK03-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13196,
+                  "BrainSite": "DLRPK03-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13197,
+                  "BrainSite": "DLRPK03-3a",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13198,
+                  "BrainSite": "DLRPK03-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13199,
+                  "BrainSite": "DLRPK03-PM",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13200,
+                  "BrainSite": "DLRPK03-SII-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13201,
+                  "BrainSite": "DLRPK03-PV-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13202,
+                  "BrainSite": "DLRPK03-VS",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13203,
+                  "BrainSite": "DLRPK03-PV-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1065,
+              "Citation": "\"For the S2 injection in the expected location of the face/hand representation,\r\ncontralateral label was observed in the middle portion of both S2 and PV, in the electrophysiologically\r\ndefined representation of the hand, forelimb, and trunk representation (Fig. 10A). Label was also observed in area 7b, and in area 3b in the expected location of the face\r\nrepresentation.\"",
+              "Reference_Text": "p.389",
+              "Reference_Figures": "Fig.10a",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 13204,
+                  "BrainSite": "DLRPK03-SII-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13205,
+                  "BrainSite": "DLRPK03-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13206,
+                  "BrainSite": "DLRPK03-SII-trunk",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13207,
+                  "BrainSite": "DLRPK03-SII-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13208,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13209,
+                  "BrainSite": "DLRPK03-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13210,
+                  "BrainSite": "DLRPK03-PV-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13211,
+                  "BrainSite": "DLRPK03-PV-trunk",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 171,
+      "Reference_Text": "p.385, Table 1",
+      "Reference_Figures": "Fig.13",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "1d",
+      "Thickness_Sections": "40-80",
+      "Animals": {
+        "ID": 171,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 157,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "3"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 750,
+          "BrainSite": "DLRPK03-PV-fl",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.388, Table1",
+          "Reference_Figures": "Fig.9",
+          "Citation": "\"Finally, in case 98-1LM (Fig.9), WGA-HRP was injected into the electrophysiologically identified bilateral trunk/forelimb representations but spread into the face representation.\"",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,25-0,35",
+          "Concentration": "7%",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 360,
+              "BrainSite": "DLRPK03-PV-f",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 361,
+              "BrainSite": "DLRPK03-PV-trunk",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1066,
+              "Citation": "\" Finally, an injection of WGA-HRP centered in the electrophysiologically defined proximal\r\nforelimb and trunk representation in PV in case 98-1LM resulted transported tracer in the approximate location of the hand/forelimb representation of PV in the opposite hemisphere (see Fig. 9 for injection\r\nsite). A few labeled cells were also observed in area 5.\"",
+              "Reference_Text": "p.395",
+              "Reference_Figures": "Fig.10",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 13212,
+                  "BrainSite": "DLRPK03-5",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13213,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13214,
+                  "BrainSite": "DLRPK03-PV-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1067,
+              "Citation": "\" In case 98-1LM (Fig. 9A), labeled cells and axon terminals were in the electrophysiologically identified\r\nrepresentations of the forelimb, hand, face, and oral structures.\"",
+              "Reference_Text": "p.389",
+              "Reference_Figures": "Fig.9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 13215,
+                  "BrainSite": "DLRPK03-FEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13216,
+                  "BrainSite": "DLRPK03-3b",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13217,
+                  "BrainSite": "DLRPK03-PV-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13218,
+                  "BrainSite": "DLRPK03-PV-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13219,
+                  "BrainSite": "DLRPK03-1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13220,
+                  "BrainSite": "DLRPK03-PR",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13221,
+                  "BrainSite": "DLRPK03-5",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13222,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13223,
+                  "BrainSite": "DLRPK03-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13224,
+                  "BrainSite": "DLRPK03-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13225,
+                  "BrainSite": "DLRPK03-SII-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1068,
+              "Citation": "\" In case 98-1LM (Fig. 9A), labeled cells and axon terminals were in the electrophysiologically identified\r\nrepresentations of the forelimb, hand, face, and oral structures.\"",
+              "Reference_Text": "p.389",
+              "Reference_Figures": "Fig.9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 13226,
+                  "BrainSite": "DLRPK03-SII-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13227,
+                  "BrainSite": "DLRPK03-3b",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13228,
+                  "BrainSite": "DLRPK03-PR",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13229,
+                  "BrainSite": "DLRPK03-PV-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13230,
+                  "BrainSite": "DLRPK03-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13231,
+                  "BrainSite": "DLRPK03-PV-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13232,
+                  "BrainSite": "DLRPK03-FEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13233,
+                  "BrainSite": "DLRPK03-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13234,
+                  "BrainSite": "DLRPK03-1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13235,
+                  "BrainSite": "DLRPK03-5",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13236,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1069,
+              "Citation": "\" Finally, an injection of WGA-HRP centered in the electrophysiologically defined proximal\r\nforelimb and trunk representation in PV in case 98-1LM resulted transported tracer in the approximate location of the hand/forelimb representation of PV in the opposite hemisphere (see Fig. 9 for injection\r\nsite). A few labeled cells were also observed in area 5.\"",
+              "Reference_Text": "p.396",
+              "Reference_Figures": "Fig.10",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 13237,
+                  "BrainSite": "DLRPK03-PV-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13238,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 751,
+          "BrainSite": "DLRPK03-SII-h",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.387, Table 1",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"In this case, a small injection of WGA-HRP was centered in the representation of the hand (Fig.5b) and spread into the representation of trunk and face (Fig.5a).\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,3-0,5",
+          "Concentration": "1%",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 362,
+              "BrainSite": "DLRPK03-SII-f",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 363,
+              "BrainSite": "DLRPK03-SII-trunk",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1070,
+              "Citation": "\"In the case in which electrophysiological recordings were made (98-26LM, Fig.\r\n5), labeled cell bodies and axon terminals were found in adjacent representations of the hand in S2 (Fig. 5A,C).\"",
+              "Reference_Text": "pp.387.388",
+              "Reference_Figures": "Fig.5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 13239,
+                  "BrainSite": "DLRPK03-SII-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13240,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13241,
+                  "BrainSite": "DLRPK03-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13242,
+                  "BrainSite": "DLRPK03-MI",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13243,
+                  "BrainSite": "DLRPK03-PV-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13244,
+                  "BrainSite": "DLRPK03-A1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13245,
+                  "BrainSite": "DLRPK03-OF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13246,
+                  "BrainSite": "DLRPK03-VS",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13247,
+                  "BrainSite": "DLRPK03-1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13248,
+                  "BrainSite": "DLRPK03-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13249,
+                  "BrainSite": "DLRPK03-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13250,
+                  "BrainSite": "DLRPK03-PR",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13251,
+                  "BrainSite": "DLRPK03-PV-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13252,
+                  "BrainSite": "DLRPK03-5",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13253,
+                  "BrainSite": "DLRPK03-3a",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1071,
+              "Citation": "\"In the case in which electrophysiological recordings were made (98-26LM, Fig.\r\n5), labeled cell bodies and axon terminals were found in adjacent representations of the hand in S2 (Fig. 5A,C).\"",
+              "Reference_Text": "pp.387.388",
+              "Reference_Figures": "Fig.5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 13254,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13255,
+                  "BrainSite": "DLRPK03-PR",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13256,
+                  "BrainSite": "DLRPK03-SII-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13257,
+                  "BrainSite": "DLRPK03-VS",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13258,
+                  "BrainSite": "DLRPK03-MI",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13259,
+                  "BrainSite": "DLRPK03-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13260,
+                  "BrainSite": "DLRPK03-A1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13261,
+                  "BrainSite": "DLRPK03-5",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13262,
+                  "BrainSite": "DLRPK03-OF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13263,
+                  "BrainSite": "DLRPK03-PV-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13264,
+                  "BrainSite": "DLRPK03-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13265,
+                  "BrainSite": "DLRPK03-1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13266,
+                  "BrainSite": "DLRPK03-PV-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13267,
+                  "BrainSite": "DLRPK03-3a",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13268,
+                  "BrainSite": "DLRPK03-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 752,
+          "BrainSite": "DLRPK03-PV-h",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.388, Table1",
+          "Reference_Figures": "Fig.3a",
+          "Citation": "\"In one case (99-6LM, Figs.3A, 7A,B), WGA-HRP was injected into the electrphysiologically defined representation of the face/hand.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,3-0,5",
+          "Concentration": "7%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 364,
+              "BrainSite": "DLRPK03-PV-f",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1072,
+              "Citation": "\"In 99-6LM (Fig. 7A), a few labeled cells were observed\r\nin the shoulder representation in PV.\"",
+              "Reference_Text": "p.389",
+              "Reference_Figures": "Fig.7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 13269,
+                  "BrainSite": "DLRPK03-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13270,
+                  "BrainSite": "DLRPK03-PV-sh",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13271,
+                  "BrainSite": "DLRPK03-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13272,
+                  "BrainSite": "DLRPK03-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13273,
+                  "BrainSite": "DLRPK03-SII-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13274,
+                  "BrainSite": "DLRPK03-VS",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13275,
+                  "BrainSite": "DLRPK03-PM",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13276,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13277,
+                  "BrainSite": "DLRPK03-PR",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13278,
+                  "BrainSite": "DLRPK03-MI",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13279,
+                  "BrainSite": "DLRPK03-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13280,
+                  "BrainSite": "DLRPK03-3a",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13281,
+                  "BrainSite": "DLRPK03-5",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1073,
+              "Citation": "\"In 99-6LM (Fig. 7A), a few labeled cells were observed\r\nin the shoulder representation in PV.\"",
+              "Reference_Text": "p.389",
+              "Reference_Figures": "Fig.7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 13282,
+                  "BrainSite": "DLRPK03-MI",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13283,
+                  "BrainSite": "DLRPK03-VS",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13284,
+                  "BrainSite": "DLRPK03-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13285,
+                  "BrainSite": "DLRPK03-PV-sh",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13286,
+                  "BrainSite": "DLRPK03-3a",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13287,
+                  "BrainSite": "DLRPK03-PR",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13288,
+                  "BrainSite": "DLRPK03-5",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13289,
+                  "BrainSite": "DLRPK03-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13290,
+                  "BrainSite": "DLRPK03-PM",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13291,
+                  "BrainSite": "DLRPK03-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13292,
+                  "BrainSite": "DLRPK03-3b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13293,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13294,
+                  "BrainSite": "DLRPK03-SII-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1074,
+              "Citation": "\"The injection in PV in the electrophysiologically defined face/hand representations (99-6LM; Fig.\r\n7), resulted in transported tracer predominantly in a middle portion of PV in the opposite hemisphere, in the expected location of the hand, forelimb, and upper trunk representations (Fig. 10B). A small patch of label was also observed near the 3b/PV border, in the expected location of\r\nthe face.\"",
+              "Reference_Text": "p.389",
+              "Reference_Figures": "Fig.10",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 13295,
+                  "BrainSite": "DLRPK03-PV-trunk",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13296,
+                  "BrainSite": "DLRPK03-PV-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13297,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13298,
+                  "BrainSite": "DLRPK03-PV-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1075,
+              "Citation": "\"The injection in PV in the electrophysiologically defined face/hand representations (99-6LM; Fig.\r\n7), resulted in transported tracer predominantly in a middle portion of PV in the opposite hemisphere, in the expected location of the hand, forelimb, and upper trunk representations (Fig. 10B). A small patch of label was also observed near the 3b/PV border, in the expected location of\r\nthe face.\"",
+              "Reference_Text": "p.389",
+              "Reference_Figures": "Fig.10",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 13299,
+                  "BrainSite": "DLRPK03-PV-trunk",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13300,
+                  "BrainSite": "DLRPK03-PV-f",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13301,
+                  "BrainSite": "DLRPK03-PV-h",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 13302,
+                  "BrainSite": "DLRPK03-PV-fl",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

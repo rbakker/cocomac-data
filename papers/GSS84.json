@@ -1,0 +1,961 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 139,
+  "TextID": "GSS84",
+  "Summary": "Goldman-Rakic, PS et al. (GSS84)",
+  "Title": "Dual pathways connecting the dorsolateral prefrontal cortex with the hippocampal formation in the rhesus monkey",
+  "Abstract": "Anterograde and retrograde tracing methods including autoradiography, horseradish peroxidase histochemistry and fluorescent dye transport were used to demonstrate that the dorsolateral prefrontal cortex is connected with the hippocampal formation and associated cortical regions by two distinct pathways. Fibers forming a lateral pathway travel in the fronto-occipital fasciculus and connect the dorsolateral prefrontal cortex with the fundus of the rhinal sulcus, posterior subdivisions of the parahippocampal gyrus, and the presubiculum. A larger medial pathway forms in the cingulum bundle and terminates in the most caudal part of the presubiculum, as well as in adjacent transitional cortices. These cortices form a caudomedial promontory that is located between the posterior cingulate and prestriate areas. In all allo- and mesocortical targets of prefrontal cortex, labeled terminals form banding patterns reminiscent of the columnar organization of afferent fiber columns in neocortex. The same cytoarchitectonic areas that receive prefrontal afferents issue reciprocal projections. The largest source is the caudomedial lobule including its presubicular portion. Neurons in the parahippocampal gyrus and adjacent presubiculum also are retrogradely labeled following implants of horseradish peroxidase or injection of fluorescent dyes into prefrontal cortex. In addition, subicular neurons project to the prefrontal cortex although the subiculum does not appear to receive prefrontal afferent input. These findings emphasize that multiple channels of communication link the dorsolateral prefrontal cortex and the hippocampus via the parahippocampal gyrus, subiculum, presubiculum and adjacent transitional cortices. We speculate that each of these prefrontal projections may carry highly specific information into the hippocampus, whereas the reciprocal projections may allow retrieval by prefrontal cortex of memories stored in the hippocampus.",
+  "Year": 1984,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Goldman-Rakic, PS",
+    "Selemon, LD",
+    "Schwartz, ML"
+  ],
+  "JournalArticle": {
+    "ID": 133,
+    "PMID": 6472617,
+    "Journal": "Neuroscience",
+    "Volume": "12",
+    "Pages": "719-743"
+  },
+  "BrainMap": {
+    "ID": 139,
+    "BrainMap": "GSS84",
+    "Delineation_BrainSites": 12,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 106,
+      "Reference_Text": "pp. 720, 735",
+      "Reference_Figures": "Figs. 1-3, 11, 14",
+      "Region_Parcellation": "Parahippocampal cortex",
+      "ImportantNewBrainSites": "Caudomedial lobe (CML)"
+    },
+    "Methods": [
+      {
+        "ID": 169,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "cresyl violet",
+        "Reference_Text": "description of figures 1-3, 11, 14"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 2798,
+        "BrainSite": "GSS84-28",
+        "Acronym": "28 - AREA 28",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2799,
+        "BrainSite": "GSS84-35",
+        "Acronym": "35 - AREA 35",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2800,
+        "BrainSite": "GSS84-TF",
+        "Acronym": "TF - TEMPORAL AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2801,
+        "BrainSite": "GSS84-TH",
+        "Acronym": "TH - TEMPORAL AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2802,
+        "BrainSite": "GSS84-CA",
+        "Acronym": "CA - CORNU AMMONIS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2803,
+        "BrainSite": "GSS84-CML",
+        "Acronym": "CML - CAUDOMEDIAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2804,
+        "BrainSite": "GSS84-DG",
+        "Acronym": "DG - DENTATE GYRUS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2805,
+        "BrainSite": "GSS84-PARA",
+        "Acronym": "PARA - PARASUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2806,
+        "BrainSite": "GSS84-ParaHC",
+        "Acronym": "PARAHC - PARAHIPPOCAMPAL REGION",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2807,
+        "BrainSite": "GSS84-Psub",
+        "Acronym": "PSUB - PRESUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2808,
+        "BrainSite": "GSS84-Sub",
+        "Acronym": "SUB - SUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2809,
+        "BrainSite": "GSS84-TE",
+        "Acronym": "TE - INFEROTEMPORAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 3983,
+      "BrainSite_A": "AIC87-35",
+      "BrainSite_B": "GSS84-35",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "11",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is not stated from which parcellation scheme area 35 of GSS84  has been adopted, but it is quite probable that it is identical with area 35 of AIC87, because both areas have approximately the same location in the lateral wall of the rhinal sulcus."
+    },
+    {
+      "ID": 3984,
+      "BrainSite_A": "GSS84-28",
+      "BrainSite_B": "B09-28",
+      "RelationCode": "I",
+      "Reference_Text": "p. 720",
+      "Reference_Figures": "-",
+      "PDC_Relation": "G",
+      "Citation": "\"Parahippocampal gyrus. Three cytoarchitectonic subdivisions of the parahippocampal gyrus are relevant to this study: Brodmann's area 28 (entorhinal cortex) and areas TF and TH of von Bonin and Bailey.\" (p. 720)"
+    },
+    {
+      "ID": 3985,
+      "BrainSite_A": "GSS84-TF",
+      "BrainSite_B": "BB47-TF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 720",
+      "Reference_Figures": "-",
+      "PDC_Relation": "G",
+      "Citation": "\"Parahippocampal gyrus. Three cytoarchitectonic subdivisions of the parahippocampal gyrus are relevant to this study: Brodmann's area 28 (entorhinal cortex) and areas TF and TH of von Bonin and Bailey.\" (p. 720)"
+    },
+    {
+      "ID": 3986,
+      "BrainSite_A": "GSS84-TH",
+      "BrainSite_B": "BB47-TH",
+      "RelationCode": "I",
+      "Reference_Text": "p. 720",
+      "Reference_Figures": "-",
+      "PDC_Relation": "G",
+      "Citation": "\"Parahippocampal gyrus. Three cytoarchitectonic subdivisions of the parahippocampal gyrus are relevant to this study: Brodmann's area 28 (entorhinal cortex) and areas TF and TH of von Bonin and Bailey.\" (p. 720)"
+    },
+    {
+      "ID": 3987,
+      "BrainSite_A": "GSS84-TE",
+      "BrainSite_B": "BB47-TE",
+      "RelationCode": "I",
+      "Reference_Text": "p. 720",
+      "Reference_Figures": "9",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is quite probable that area TE of GSS84 is identical with area TE of BB47, because (i) they have approximately the same location, (ii) the same abbreviation, and (iii) the map of BB47 has been already cited for the description of the parahippocampal areas TH and TF."
+    },
+    {
+      "ID": 3988,
+      "BrainSite_A": "PHT00-PaS",
+      "BrainSite_B": "GSS84-PARA",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 3989,
+      "BrainSite_A": "PHT00-PrS",
+      "BrainSite_B": "GSS84-Psub",
+      "RelationCode": "I",
+      "BrainSite_B_text": "GSS84-PSUB",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 3990,
+      "BrainSite_A": "PHT00-S",
+      "BrainSite_B": "GSS84-Sub",
+      "RelationCode": "I",
+      "BrainSite_B_text": "GSS84-SUB",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 239,
+      "Reference_Text": "pp. 719-720",
+      "Reference_Figures": "-",
+      "TracerSubstance": "NY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "40-45 h",
+      "Thickness_Sections": "20-40",
+      "Animals": {
+        "ID": 239,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 233,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "3"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1027,
+          "BrainSite": "B09-9",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 720, 735",
+          "Reference_Figures": "Fig. 4",
+          "Citation": "\"Fluorescent dyes\r\nFour monkeys were injected with 1% Nuclear Yellow (NY) or 5% Fast Blue (FB) using a 10 microliter syringe. In three monkeys, 14-20 (0.5 microliter) injections of NY were placed in the dorsal bank of the principal sulcus. In the fourth monkey, the fluorescent dye FB was injected instead.\" (p. 720)\r\n\"Injection sites\r\nInjection sites were centered in Brodmann's areas 9 and 10 with some spread outside these boundaries only in the HRP cases. Thus, injection of the fluorescent dyes, FB and NY, produced injection sites that were restricted largely to the dorsal bank and convexity of the principal sulcus, with little or no involvement of the ventral bank (Fig. 4). Injection sites in radiolabeled and HRP cases were larger and included both banks of the principal sulcus (Figs. 4 and 5). In addition, HRP injection sites extended into the fundus of the principal sulcus, into the cortex posterior to the principal sulcus (Brodmann 's area 8) and onto the dorsal bank of the superior arcuate sulcus (area 6) (Fig. 4).\" (p. 735)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "7-10",
+          "Concentration": "1%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1414,
+              "Citation": "\"Dorsal prefrontal connections with the parahippocampal gyrus\r\nFrom HRP and radiolabeled injection sites, labeled axons extended into th\"Dorsal prefrontal connections with the parahippocampal gyrus\r\nFrom HRP and radiolabeled injection sites, labeled axons extended into the underlying white matter where they diverged into two pathways. Densely packed fascicles of labeled axons could be traced medially within the cingulum bundle (Figs. 6 and 7A) and laterally in the white matter between the putamen and orbitofrontal cortex (Figs 6 and 7B). The lateral bundle of axons was traced into the temporal lobe between the base of the claustrum and the amygdala at rostral level of the lobe  and could be followed caudally throughout the white matter adjacent to the inferior horn of the lateral ventricle (Figs. 6 and 7C). Labeled axons were observed in the most lateral aspect of the white matter deep to area 28 and also were present in the white matter dorsal to the cortex forming the posterior parahippocampal gyrus(Figs. 6 and 7D). Subjacent to areas TH and TF, labeled fibers extended medially and were continuous with the labeled core of white matter within the presubicular promontory (Figs. 6 and 7D).\r\nFollowing the fiber in the lateral pathway to their terminations, we observed prefrontal terminals in three major subdivisions of the parahippocampal gyrus (Fig. 8). Terminal labeling was most pronounced in the deeper layers of the medial bank of the rhinal sulcus (area 28) and also in the perirhinal cortex of the lateral bank (area 35) (Figs. 8A and 9A).Labeled fibers were also present in the white matter underlying area 28 proper and formed \"columns\" of terminal labeling far laterally in area 28 (Fig. 9A). Caudal to the rhinal fissure , columns of terminalsl labeling were also present in areas TH (Fig. 8B) and TF (Figs. 8C and 9C) whereas caudally in area TF, terminal labeling was restriced largely to layer I (Fig. 8C). It is noteworthy that labeled terminals were located superficially along the lateral bank of the occipitotemporal sulcus as well, although this area (TE) is situated outside the parahippocampal gyrus (Figs. 8B, 8D and 9C).\r\nAnalyses of the reciprocal connections from the parahippocampal gyrus to the prefrontal cortex in monkeys either injected with fluorescent dyes or implanted with HRP pellets in Brodmann 's area 9 revealed a consistent pattern and topography of neuronal labeling (Fig. 10). In anterior portions of the parhippocampal gyrus (area 28), only small numbers of labeled neurons were observed in the fundus of the rhinal sulcus in the transition area between areas 35 and 28 (Figs. 10A and 11B). Medially, the number of labeled neurons in the rhinal sulcus decreased markedly, and a few if any were found in area 28 proper. In more caudal coronal sections through the parahippocampal gyrus, the largest number of labeled cells was observed  near the occipitotemporal sulcus in area TF. The incidence of labeled cells was sharply lower in area TH (Fig. 10).\r\nThe laminar distribution of labeled neurons differed in each of the three parahippocampal areas examined. In area 28, HRP-reactive or fluorescently labeled cells were small to medium-sized pyramidal neurons concentrated in layer 4, although a few neurons were observed in layers 5, 6 and in the lower half of layer 3 (Fig. 11B). In area TH, labeled pyramidal neurons were sparsely distributed and were largely restricted to infragranular layers 5 and 6 with an occasional labeled neuron noted in layer 3 (Fig. 12A). In contrast, in area TF, near the occipitotemporal sulcus, many cells were found in layer 3 as well as in layers 5 and 6 (Fig 12B).\" (pp. 735, 737)\r\n\"Dorsal prefrontal connections with subicular, presubicular and transitional cortices\r\nIn all cases in which HRP or tritiated amino acids were injected into the cortex lining the PS, labeled axons could be traced throughout the medial pathway as it traveled within the cingulum bundle above the body of the corpus callosum and coursed around the splenium of the callsoum into the occipital lobe.Here, the prefrontal axons descended almost perpendicularly to the dorsal surface to reach the territory of the caudomedial lobule and the hippocampal formation. In both autoradiographic and HRP-reacted brains, terminal labeling was located in the molecular layer of the presubiculum (Figs. 8B and C). An interesting feature of the prefronto-presubicular terminal distribution in coronal sections was its disjunctive pattern, in which the terminals formed two discrete bands, 250-400 micrometer wide, that were separated and bordered by cell-free spaces (Fig. 13). This configuration could be followed in sequential sections and was reminiscent of ocular dominace stripes (Figs. 13A and C). Prefrontal terminals were never observed in the subiculum and, in fact, the junction of subiculum and presubiculum was sharply defined by the presence of prefrontal terminals in the latter. Within the presubiculum, a rostro-caudal gradient of prefrontal terminals was apparent with sparse terminal label at its most rostral levels and denser terminal labeling throughout the middle and caudal regions of this structure.\r\nBy far the most massive projection observed in this study was from the prefrontal cortex to the caudomedial lobule where fibers from the cingulum bundle swept into the core of the lobule (Figs. 8D and 14D-F). Terminals were distributed primarily in the deep layer and in the superficial cell-free layer of the caudomedial lobule, with only patchy terminal labeling observed between these two densely labeled lamina (Fig. 14D). At caudal levels labeled fibers formed columns extending throughout all cellular layers of the lobule (Figs. 14E and f). It is unclear whether this labeling represents terminal arborization of prefrontal afferents or fibers passing from the white matter core of the lobule to the outer-most layer. As in presubicular cortex, terminal labeling within the superficial layer exhibited spatial discontinuity.\r\nEvidence of reciprocal projections to prefrontal cortex were present in the cases with HRP implants or dye injections. At the level of the lateral geniculate ncucleus and the occipitotemporal  sulcus, scattered labeled neurons were found in the deep cell layer of the presubiculum and in the pyramidal layer in the medial third of this structure of the subiculum (Figs. 10B and C). Caudal to the lateral geniculate nucleus, the density labeled cells in the parahippocampal gyrus diminished greatly, and sections were frequently surveyed in which no labeled neurons were found. However, further caudally, in the caudomedial lobule, the density of labeled presubicular pyramidal cells exceeded that within any other region of the hippocampal formation (Figs. 10D, 15 and 16). Retrogradely labeled neurons were also preesnt in high density in th etransition cortex forming the ventrmedial wall of the lobul, where they assumed a bi-laminar configuration (Figs. 10D, 16A and C). (pp. 737-738)e underlying white matter where they diverged into two pathways. Densely packed fascicles of labeled axons could be traced medially within the cingulum bundle (Figs. 6 and 7A) and laterally in the white matter between the putamen and orbitofrontal cortex (Figs 6 and 7B). The lateral bundle of axons was traced into the temporal lobe between the base of the claustrum and the amygdala at rostral level of the lobe  and could be followed caudally throughout the white matter adjacent to the inferior horn of the lateral ventricle (Figs. 6 and 7C). Labeled axons were observed in the most lateral aspect of the white matter deep to area 28 and also were present in the white matter dorsal to the cortex forming the posterior parahippocampal gyrus(Figs. 6 and 7D). Subjacent to areas TH and TF, labeled fibers extended medially and were continuous with the labeled core of white matter within the presubicular promontory (Figs. 6 and 7D).\r\nFollowing the fiber in the lateral pathway to their terminations, we observed prefrontal terminals in three major subdivisions of the parahippocampal gyrus (Fig. 8). Terminal labeling was most pronounced in the deeper layers of the medial bank of the rhinal sulcus (area 28) and also in the perirhinal cortex of the lateral bank (area 35) (Figs. 8A and 9A).Labeled fibers were also present in the white matter underlying area 28 proper and formed \"columns\" of terminal labeling far laterally in area 28 (Fig. 9A). Caudal to the rhinal fissure , columns of terminalsl labeling were also present in areas TH (Fig. 8B) and TF (Figs. 8C and 9C) whereas caudally in area TF, terminal labeling was restriced largely to layer I (Fig. 8C). It is noteworthy that labeled terminals were located superficially along the lateral bank of the occipitotemporal sulcus as well, although this area (TE) is situated outside the parahippocampal gyrus (Figs. 8B, 8D and 9C).\r\nAnalyses of the reciprocal connections from the parahippocampal gyrus to the prefrontal cortex in monkeys either injected with fluorescent dyes or implanted with HRP pellets in Brodmann 's area 9 revealed a consistent pattern and topography of neuronal labeling (Fig. 10). In anterior portions of the parhippocampal gyrus (area 28), only small numbers of labeled neurons were observed in the fundus of the rhinal sulcus in the transition area between areas 35 and 28 (Figs. 10A and 11B). Medially, the number of labeled neurons in the rhinal sulcus decreased markedly, and a few if any were found in area 28 proper. In more caudal coronal sections through the parahippocampal gyrus, the largest number of labeled cells was observed  near the occipitotemporal sulcus in area TF. The incidence of labeled cells was sharply lower in area TH (Fig. 10).\r\nThe laminar distribution of labeled neurons differed in each of the three parahippocampal areas examined. In area 28, HRP-reactive or fluorescently labeled cells were small to medium-sized pyramidal neurons concentrated in layer 4, although a few neurons were observed in layers 5, 6 and in the lower half of layer 3 (Fig. 11B). In area TH, labeled pyramidal neurons were sparsely distributed and were largely restricted to infragranular layers 5 and 6 with an occasional labeled neuron noted in layer 3 (Fig. 12A). In contrast, in area TF, near the occipitotemporal sulcus, many cells were found in layer 3 as well as in layers 5 and 6 (Fig 12B).\" (pp. 735, 737)",
+              "Reference_Text": "pp. 735, 737",
+              "Reference_Figures": "Figs. 6-9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 16671,
+                  "BrainSite": "GSS84-35",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 16672,
+                  "BrainSite": "GSS84-Psub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2328,
+                      "Laminae": "00X???",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16673,
+                  "BrainSite": "GSS84-Sub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2329,
+                      "Laminae": "0X0???",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16674,
+                  "BrainSite": "GSS84-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2330,
+                      "Laminae": "??X?XX",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16675,
+                  "BrainSite": "GSS84-28",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2331,
+                      "Laminae": "??1X11",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16676,
+                  "BrainSite": "GSS84-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2332,
+                      "Laminae": "??X?XX",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 240,
+      "Reference_Text": "pp. 719-720",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "10 d",
+      "Thickness_Sections": "20-40",
+      "Animals": {
+        "ID": 240,
+        "Nbr_AllAnimals": "1",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 234,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1028,
+          "BrainSite": "B09-9",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 720, 735",
+          "Reference_Figures": "Fig. 4",
+          "Citation": "\"Fluorescent dyes\r\nFour monkeys were injected with 1% Nuclear Yellow (NY) or 5% Fast Blue (FB) using a 10 microliter syringe. In three monkeys, 14-20 (0.5 microliter) injections of NY were placed in the dorsal bank of the principal sulcus. In the fourth monkey, the fluorescent dye FB was injected instead.\" (p. 720)\r\n\r\n\"Injection sites\r\nInjection sites were centered in Brodmann's areas 9 and 10 with some spread outside these boundaries only in the HRP cases. Thus, injection of the fluorescent dyes, FB and NY, produced injection sites that were restricted largely to the dorsal bank and convexity of the principal sulcus, with little or no involvement of the ventral bank (Fig. 4). Injection sites in radiolabeled and HRP cases were larger and included both banks of the principal sulcus (Figs. 4 and 5). In addition, HRP injection sites extended into the fundus of the principal sulcus, into the cortex posterior to the principal sulcus (Brodmann 's area 8) and onto the dorsal bank of the superior arcuate sulcus (area 6) (Fig. 4).\" (p. 735)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "5%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": -1,
+          "AffectedSites": [
+            {
+              "ID": 487,
+              "BrainSite": "B09-10",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1415,
+              "Citation": "\"Dorsal prefrontal connections with the parahippocampal gyrus\r\nFrom HRP and radiolabeled injection sites, labeled axons extended into the underly\"Dorsal prefrontal connections with the parahippocampal gyrus\r\nFrom HRP and radiolabeled injection sites, labeled axons extended into the underlying white matter where they diverged into two pathways. Densely packed fascicles of labeled axons could be traced medially within the cingulum bundle (Figs. 6 and 7A) and laterally in the white matter between the putamen and orbitofrontal cortex (Figs 6 and 7B). The lateral bundle of axons was traced into the temporal lobe between the base of the claustrum and the amygdala at rostral level of the lobe  and could be followed caudally throughout the white matter adjacent to the inferior horn of the lateral ventricle (Figs. 6 and 7C). Labeled axons were observed in the most lateral aspect of the white matter deep to area 28 and also were present in the white matter dorsal to the cortex forming the posterior parahippocampal gyrus(Figs. 6 and 7D). Subjacent to areas TH and TF, labeled fibers extended medially and were continuous with the labeled core of white matter within the presubicular promontory (Figs. 6 and 7D).\r\nFollowing the fiber in the lateral pathway to their terminations, we observed prefrontal terminals in three major subdivisions of the parahippocampal gyrus (Fig. 8). Terminal labeling was most pronounced in the deeper layers of the medial bank of the rhinal sulcus (area 28) and also in the perirhinal cortex of the lateral bank (area 35) (Figs. 8A and 9A).Labeled fibers were also present in the white matter underlying area 28 proper and formed \"columns\" of terminal labeling far laterally in area 28 (Fig. 9A). Caudal to the rhinal fissure , columns of terminalsl labeling were also present in areas TH (Fig. 8B) and TF (Figs. 8C and 9C) whereas caudally in area TF, terminal labeling was restriced largely to layer I (Fig. 8C). It is noteworthy that labeled terminals were located superficially along the lateral bank of the occipitotemporal sulcus as well, although this area (TE) is situated outside the parahippocampal gyrus (Figs. 8B, 8D and 9C).\r\nAnalyses of the reciprocal connections from the parahippocampal gyrus to the prefrontal cortex in monkeys either injected with fluorescent dyes or implanted with HRP pellets in Brodmann 's area 9 revealed a consistent pattern and topography of neuronal labeling (Fig. 10). In anterior portions of the parhippocampal gyrus (area 28), only small numbers of labeled neurons were observed in the fundus of the rhinal sulcus in the transition area between areas 35 and 28 (Figs. 10A and 11B). Medially, the number of labeled neurons in the rhinal sulcus decreased markedly, and a few if any were found in area 28 proper. In more caudal coronal sections through the parahippocampal gyrus, the largest number of labeled cells was observed  near the occipitotemporal sulcus in area TF. The incidence of labeled cells was sharply lower in area TH (Fig. 10).\r\nThe laminar distribution of labeled neurons differed in each of the three parahippocampal areas examined. In area 28, HRP-reactive or fluorescently labeled cells were small to medium-sized pyramidal neurons concentrated in layer 4, although a few neurons were observed in layers 5, 6 and in the lower half of layer 3 (Fig. 11B). In area TH, labeled pyramidal neurons were sparsely distributed and were largely restricted to infragranular layers 5 and 6 with an occasional labeled neuron noted in layer 3 (Fig. 12A). In contrast, in area TF, near the occipitotemporal sulcus, many cells were found in layer 3 as well as in layers 5 and 6 (Fig 12B).\" (pp. 735, 737)\r\n\"Dorsal prefrontal connections with subicular, presubicular and transitional cortices\r\nIn all cases in which HRP or tritiated amino acids were injected into the cortex lining the PS, labeled axons could be traced throughout the medial pathway as it traveled within the cingulum bundle above the body of the corpus callosum and coursed around the splenium of the callsoum into the occipital lobe.Here, the prefrontal axons descended almost perpendicularly to the dorsal surface to reach the territory of the caudomedial lobule and the hippocampal formation. In both autoradiographic and HRP-reacted brains, terminal labeling was located in the molecular layer of the presubiculum (Figs. 8B and C). An interesting feature of the prefronto-presubicular terminal distribution in coronal sections was its disjunctive pattern, in which the terminals formed two discrete bands, 250-400 micrometer wide, that were separated and bordered by cell-free spaces (Fig. 13). This configuration could be followed in sequential sections and was reminiscent of ocular dominace stripes (Figs. 13A and C). Prefrontal terminals were never observed in the subiculum and, in fact, the junction of subiculum and presubiculum was sharply defined by the presence of prefrontal terminals in the latter. Within the presubiculum, a rostro-caudal gradient of prefrontal terminals was apparent with sparse terminal label at its most rostral levels and denser terminal labeling throughout the middle and caudal regions of this structure.\r\nBy far the most massive projection observed in this study was from the prefrontal cortex to the caudomedial lobule where fibers from the cingulum bundle swept into the core of the lobule (Figs. 8D and 14D-F). Terminals were distributed primarily in the deep layer and in the superficial cell-free layer of the caudomedial lobule, with only patchy terminal labeling observed between these two densely labeled lamina (Fig. 14D). At caudal levels labeled fibers formed columns extending throughout all cellular layers of the lobule (Figs. 14E and f). It is unclear whether this labeling represents terminal arborization of prefrontal afferents or fibers passing from the white matter core of the lobule to the outer-most layer. As in presubicular cortex, terminal labeling within the superficial layer exhibited spatial discontinuity.\r\nEvidence of reciprocal projections to prefrontal cortex were present in the cases with HRP implants or dye injections. At the level of the lateral geniculate ncucleus and the occipitotemporal  sulcus, scattered labeled neurons were found in the deep cell layer of the presubiculum and in the pyramidal layer in the medial third of this structure of the subiculum (Figs. 10B and C). Caudal to the lateral geniculate nucleus, the density labeled cells in the parahippocampal gyrus diminished greatly, and sections were frequently surveyed in which no labeled neurons were found. However, further caudally, in the caudomedial lobule, the density of labeled presubicular pyramidal cells exceeded that within any other region of the hippocampal formation (Figs. 10D, 15 and 16). Retrogradely labeled neurons were also preesnt in high density in th etransition cortex forming the ventrmedial wall of the lobul, where they assumed a bi-laminar configuration (Figs. 10D, 16A and C). (pp. 737-738)ing white matter where they diverged into two pathways. Densely packed fascicles of labeled axons could be traced medially within the cingulum bundle (Figs. 6 and 7A) and laterally in the white matter between the putamen and orbitofrontal cortex (Figs 6 and 7B). The lateral bundle of axons was traced into the temporal lobe between the base of the claustrum and the amygdala at rostral level of the lobe  and could be followed caudally throughout the white matter adjacent to the inferior horn of the lateral ventricle (Figs. 6 and 7C). Labeled axons were observed in the most lateral aspect of the white matter deep to area 28 and also were present in the white matter dorsal to the cortex forming the posterior parahippocampal gyrus(Figs. 6 and 7D). Subjacent to areas TH and TF, labeled fibers extended medially and were continuous with the labeled core of white matter within the presubicular promontory (Figs. 6 and 7D).\r\nFollowing the fiber in the lateral pathway to their terminations, we observed prefrontal terminals in three major subdivisions of the parahippocampal gyrus (Fig. 8). Terminal labeling was most pronounced in the deeper layers of the medial bank of the rhinal sulcus (area 28) and also in the perirhinal cortex of the lateral bank (area 35) (Figs. 8A and 9A).Labeled fibers were also present in the white matter underlying area 28 proper and formed \"columns\" of terminal labeling far laterally in area 28 (Fig. 9A). Caudal to the rhinal fissure , columns of terminalsl labeling were also present in areas TH (Fig. 8B) and TF (Figs. 8C and 9C) whereas caudally in area TF, terminal labeling was restriced largely to layer I (Fig. 8C). It is noteworthy that labeled terminals were located superficially along the lateral bank of the occipitotemporal sulcus as well, although this area (TE) is situated outside the parahippocampal gyrus (Figs. 8B, 8D and 9C).\r\nAnalyses of the reciprocal connections from the parahippocampal gyrus to the prefrontal cortex in monkeys either injected with fluorescent dyes or implanted with HRP pellets in Brodmann 's area 9 revealed a consistent pattern and topography of neuronal labeling (Fig. 10). In anterior portions of the parhippocampal gyrus (area 28), only small numbers of labeled neurons were observed in the fundus of the rhinal sulcus in the transition area between areas 35 and 28 (Figs. 10A and 11B). Medially, the number of labeled neurons in the rhinal sulcus decreased markedly, and a few if any were found in area 28 proper. In more caudal coronal sections through the parahippocampal gyrus, the largest number of labeled cells was observed  near the occipitotemporal sulcus in area TF. The incidence of labeled cells was sharply lower in area TH (Fig. 10).\r\nThe laminar distribution of labeled neurons differed in each of the three parahippocampal areas examined. In area 28, HRP-reactive or fluorescently labeled cells were small to medium-sized pyramidal neurons concentrated in layer 4, although a few neurons were observed in layers 5, 6 and in the lower half of layer 3 (Fig. 11B). In area TH, labeled pyramidal neurons were sparsely distributed and were largely restricted to infragranular layers 5 and 6 with an occasional labeled neuron noted in layer 3 (Fig. 12A). In contrast, in area TF, near the occipitotemporal sulcus, many cells were found in layer 3 as well as in layers 5 and 6 (Fig 12B).\" (pp. 735, 737)\r\n\"Dorsal prefrontal connections with subicular, presubicular and transitional cortices\r\nIn all cases in which HRP or tritiated amino acids were injected into the cortex lining the PS, labeled axons could be traced throughout the medial pathway as it traveled within the cingulum bundle above the body of the corpus callosum and coursed around the splenium of the callsoum into the occipital lobe.Here, the prefrontal axons descended almost perpendicularly to the dorsal surface to reach the territory of the caudomedial lobule and the hippocampal formation. In both autoradiographic and HRP-reacted brains, terminal labeling was located in the molecular layer of the presubiculum (Figs. 8B and C). An interesting feature of the prefronto-presubicular terminal distribution in coronal sections was its disjunctive pattern, in which the terminals formed two discrete bands, 250-400 micrometer wide, that were separated and bordered by cell-free spaces (Fig. 13). This configuration could be followed in sequential sections and was reminiscent of ocular dominace stripes (Figs. 13A and C). Prefrontal terminals were never observed in the subiculum and, in fact, the junction of subiculum and presubiculum was sharply defined by the presence of prefrontal terminals in the latter. Within the presubiculum, a rostro-caudal gradient of prefrontal terminals was apparent with sparse terminal label at its most rostral levels and denser terminal labeling throughout the middle and caudal regions of this structure.\r\nBy far the most massive projection observed in this study was from the prefrontal cortex to the caudomedial lobule where fibers from the cingulum bundle swept into the core of the lobule (Figs. 8D and 14D-F). Terminals were distributed primarily in the deep layer and in the superficial cell-free layer of the caudomedial lobule, with only patchy terminal labeling observed between these two densely labeled lamina (Fig. 14D). At caudal levels labeled fibers formed columns extending throughout all cellular layers of the lobule (Figs. 14E and f). It is unclear whether this labeling represents terminal arborization of prefrontal afferents or fibers passing from the white matter core of the lobule to the outer-most layer. As in presubicular cortex, terminal labeling within the superficial layer exhibited spatial discontinuity.\r\nEvidence of reciprocal projections to prefrontal cortex were present in the cases with HRP implants or dye injections. At the level of the lateral geniculate ncucleus and the occipitotemporal  sulcus, scattered labeled neurons were found in the deep cell layer of the presubiculum and in the pyramidal layer in the medial third of this structure of the subiculum (Figs. 10B and C). Caudal to the lateral geniculate nucleus, the density labeled cells in the parahippocampal gyrus diminished greatly, and sections were frequently surveyed in which no labeled neurons were found. However, further caudally, in the caudomedial lobule, the density of labeled presubicular pyramidal cells exceeded that within any other region of the hippocampal formation (Figs. 10D, 15 and 16). Retrogradely labeled neurons were also preesnt in high density in th etransition cortex forming the ventrmedial wall of the lobul, where they assumed a bi-laminar configuration (Figs. 10D, 16A and C). (pp. 737-738)",
+              "Reference_Text": "pp. 735, 737",
+              "Reference_Figures": "Figs. 6-12, 15",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 16677,
+                  "BrainSite": "GSS84-CML",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "also see the description of figure 15"
+                },
+                {
+                  "ID": 16678,
+                  "BrainSite": "GSS84-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2333,
+                      "Laminae": "??X?XX",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16679,
+                  "BrainSite": "GSS84-35",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 16680,
+                  "BrainSite": "GSS84-Psub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2334,
+                      "Laminae": "00X???",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16681,
+                  "BrainSite": "GSS84-Sub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2335,
+                      "Laminae": "0X0???",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16682,
+                  "BrainSite": "GSS84-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2336,
+                      "Laminae": "??X?XX",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16683,
+                  "BrainSite": "GSS84-28",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2337,
+                      "Laminae": "??1X11",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 241,
+      "Reference_Text": "pp. 719-720",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "48 h",
+      "Thickness_Sections": "40-50",
+      "Animals": {
+        "ID": 241,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 235,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "3"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1029,
+          "BrainSite": "B09-9",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 720, 735",
+          "Reference_Figures": "Fig. 4",
+          "Citation": "\"Horseradish peroxidase\r\nThree monkeys received implants of HRP slow release gels, prepared according to the method of Griffin, Watkins and Mayer. Four to eight pellets were implanted into the dorsal and/or ventral bank of the principal sulcus. The area implanted ranged in extent from the posterior half to the posterior two-thirds of the principal sulcus (PS).\" (p. 720)\r\n\r\n\r\n\"Injection sites\r\nInjection sites were centered in Brodmann's areas 9 and 10 with some spread outside these boundaries only in the HRP cases. Thus, injection of the fluorescent dyes, FB and NY, produced injection sites that were restricted largely to the dorsal bank and convexity of the principal sulcus, with little or no involvement of the ventral bank (Fig. 4). Injection sites in radiolabeled and HRP cases were larger and included both banks of the principal sulcus (Figs. 4 and 5). In addition, HRP injection sites extended into the fundus of the principal sulcus, into the cortex posterior to the principal sulcus (Brodmann 's area 8) and onto the dorsal bank of the superior arcuate sulcus (area 6) (Fig. 4).\" (p. 735)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 3,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 488,
+              "BrainSite": "B09-10",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 489,
+              "BrainSite": "B09-6",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 490,
+              "BrainSite": "B09-8",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1416,
+              "Citation": "\"Dorsal prefrontal conne\"Dorsal prefrontal connections with the parahippocampal gyrus\r\nFrom HRP and radiolabeled injection sites, labeled axons extended into the underlying white matter where they diverged into two pathways. Densely packed fascicles of labeled axons could be traced medially within the cingulum bundle (Figs. 6 and 7A) and laterally in the white matter between the putamen and orbitofrontal cortex (Figs 6 and 7B). The lateral bundle of axons was traced into the temporal lobe between the base of the claustrum and the amygdala at rostral level of the lobe  and could be followed caudally throughout the white matter adjacent to the inferior horn of the lateral ventricle (Figs. 6 and 7C). Labeled axons were observed in the most lateral aspect of the white matter deep to area 28 and also were present in the white matter dorsal to the cortex forming the posterior parahippocampal gyrus(Figs. 6 and 7D). Subjacent to areas TH and TF, labeled fibers extended medially and were continuous with the labeled core of white matter within the presubicular promontory (Figs. 6 and 7D).\r\nFollowing the fiber in the lateral pathway to their terminations, we observed prefrontal terminals in three major subdivisions of the parahippocampal gyrus (Fig. 8). Terminal labeling was most pronounced in the deeper layers of the medial bank of the rhinal sulcus (area 28) and also in the perirhinal cortex of the lateral bank (area 35) (Figs. 8A and 9A).Labeled fibers were also present in the white matter underlying area 28 proper and formed \"columns\" of terminal labeling far laterally in area 28 (Fig. 9A). Caudal to the rhinal fissure , columns of terminalsl labeling were also present in areas TH (Fig. 8B) and TF (Figs. 8C and 9C) whereas caudally in area TF, terminal labeling was restriced largely to layer I (Fig. 8C). It is noteworthy that labeled terminals were located superficially along the lateral bank of the occipitotemporal sulcus as well, although this area (TE) is situated outside the parahippocampal gyrus (Figs. 8B, 8D and 9C).\r\nAnalyses of the reciprocal connections from the parahippocampal gyrus to the prefrontal cortex in monkeys either injected with fluorescent dyes or implanted with HRP pellets in Brodmann 's area 9 revealed a consistent pattern and topography of neuronal labeling (Fig. 10). In anterior portions of the parhippocampal gyrus (area 28), only small numbers of labeled neurons were observed in the fundus of the rhinal sulcus in the transition area between areas 35 and 28 (Figs. 10A and 11B). Medially, the number of labeled neurons in the rhinal sulcus decreased markedly, and a few if any were found in area 28 proper. In more caudal coronal sections through the parahippocampal gyrus, the largest number of labeled cells was observed  near the occipitotemporal sulcus in area TF. The incidence of labeled cells was sharply lower in area TH (Fig. 10).\r\nThe laminar distribution of labeled neurons differed in each of the three parahippocampal areas examined. In area 28, HRP-reactive or fluorescently labeled cells were small to medium-sized pyramidal neurons concentrated in layer 4, although a few neurons were observed in layers 5, 6 and in the lower half of layer 3 (Fig. 11B). In area TH, labeled pyramidal neurons were sparsely distributed and were largely restricted to infragranular layers 5 and 6 with an occasional labeled neuron noted in layer 3 (Fig. 12A). In contrast, in area TF, near the occipitotemporal sulcus, many cells were found in layer 3 as well as in layers 5 and 6 (Fig 12B).\" (pp. 735, 737)\r\n\"Dorsal prefrontal connections with subicular, presubicular and transitional cortices\r\nIn all cases in which HRP or tritiated amino acids were injected into the cortex lining the PS, labeled axons could be traced throughout the medial pathway as it traveled within the cingulum bundle above the body of the corpus callosum and coursed around the splenium of the callsoum into the occipital lobe.Here, the prefrontal axons descended almost perpendicularly to the dorsal surface to reach the territory of the caudomedial lobule and the hippocampal formation. In both autoradiographic and HRP-reacted brains, terminal labeling was located in the molecular layer of the presubiculum (Figs. 8B and C). An interesting feature of the prefronto-presubicular terminal distribution in coronal sections was its disjunctive pattern, in which the terminals formed two discrete bands, 250-400 micrometer wide, that were separated and bordered by cell-free spaces (Fig. 13). This configuration could be followed in sequential sections and was reminiscent of ocular dominace stripes (Figs. 13A and C). Prefrontal terminals were never observed in the subiculum and, in fact, the junction of subiculum and presubiculum was sharply defined by the presence of prefrontal terminals in the latter. Within the presubiculum, a rostro-caudal gradient of prefrontal terminals was apparent with sparse terminal label at its most rostral levels and denser terminal labeling throughout the middle and caudal regions of this structure.\r\nBy far the most massive projection observed in this study was from the prefrontal cortex to the caudomedial lobule where fibers from the cingulum bundle swept into the core of the lobule (Figs. 8D and 14D-F). Terminals were distributed primarily in the deep layer and in the superficial cell-free layer of the caudomedial lobule, with only patchy terminal labeling observed between these two densely labeled lamina (Fig. 14D). At caudal levels labeled fibers formed columns extending throughout all cellular layers of the lobule (Figs. 14E and f). It is unclear whether this labeling represents terminal arborization of prefrontal afferents or fibers passing from the white matter core of the lobule to the outer-most layer. As in presubicular cortex, terminal labeling within the superficial layer exhibited spatial discontinuity.\r\nEvidence of reciprocal projections to prefrontal cortex were present in the cases with HRP implants or dye injections. At the level of the lateral geniculate ncucleus and the occipitotemporal  sulcus, scattered labeled neurons were found in the deep cell layer of the presubiculum and in the pyramidal layer in the medial third of this structure of the subiculum (Figs. 10B and C). Caudal to the lateral geniculate nucleus, the density labeled cells in the parahippocampal gyrus diminished greatly, and sections were frequently surveyed in which no labeled neurons were found. However, further caudally, in the caudomedial lobule, the density of labeled presubicular pyramidal cells exceeded that within any other region of the hippocampal formation (Figs. 10D, 15 and 16). Retrogradely labeled neurons were also preesnt in high density in th etransition cortex forming the ventrmedial wall of the lobul, where they assumed a bi-laminar configuration (Figs. 10D, 16A and C). (pp. 737-738)ctions with the parahippocampal gyrus\r\nFrom HRP and radiolabeled injection sites, labeled axons extended into the underlying white matter where they diverged into two pathways. Densely packed fascicles of labeled axons could be traced medially within the cingulum bundle (Figs. 6 and 7A) and laterally in the white matter between the putamen and orbitofrontal cortex (Figs 6 and 7B). The lateral bundle of axons was traced into the temporal lobe between the base of the claustrum and the amygdala at rostral level of the lobe  and could be followed caudally throughout the white matter adjacent to the inferior horn of the lateral ventricle (Figs. 6 and 7C). Labeled axons were observed in the most lateral aspect of the white matter deep to area 28 and also were present in the white matter dorsal to the cortex forming the posterior parahippocampal gyrus(Figs. 6 and 7D). Subjacent to areas TH and TF, labeled fibers extended medially and were continuous with the labeled core of white matter within the presubicular promontory (Figs. 6 and 7D).\r\nFollowing the fiber in the lateral pathway to their terminations, we observed prefrontal terminals in three major subdivisions of the parahippocampal gyrus (Fig. 8). Terminal labeling was most pronounced in the deeper layers of the medial bank of the rhinal sulcus (area 28) and also in the perirhinal cortex of the lateral bank (area 35) (Figs. 8A and 9A).Labeled fibers were also present in the white matter underlying area 28 proper and formed \"columns\" of terminal labeling far laterally in area 28 (Fig. 9A). Caudal to the rhinal fissure , columns of terminalsl labeling were also present in areas TH (Fig. 8B) and TF (Figs. 8C and 9C) whereas caudally in area TF, terminal labeling was restriced largely to layer I (Fig. 8C). It is noteworthy that labeled terminals were located superficially along the lateral bank of the occipitotemporal sulcus as well, although this area (TE) is situated outside the parahippocampal gyrus (Figs. 8B, 8D and 9C).\r\nAnalyses of the reciprocal connections from the parahippocampal gyrus to the prefrontal cortex in monkeys either injected with fluorescent dyes or implanted with HRP pellets in Brodmann 's area 9 revealed a consistent pattern and topography of neuronal labeling (Fig. 10). In anterior portions of the parhippocampal gyrus (area 28), only small numbers of labeled neurons were observed in the fundus of the rhinal sulcus in the transition area between areas 35 and 28 (Figs. 10A and 11B). Medially, the number of labeled neurons in the rhinal sulcus decreased markedly, and a few if any were found in area 28 proper. In more caudal coronal sections through the parahippocampal gyrus, the largest number of labeled cells was observed  near the occipitotemporal sulcus in area TF. The incidence of labeled cells was sharply lower in area TH (Fig. 10).\r\nThe laminar distribution of labeled neurons differed in each of the three parahippocampal areas examined. In area 28, HRP-reactive or fluorescently labeled cells were small to medium-sized pyramidal neurons concentrated in layer 4, although a few neurons were observed in layers 5, 6 and in the lower half of layer 3 (Fig. 11B). In area TH, labeled pyramidal neurons were sparsely distributed and were largely restricted to infragranular layers 5 and 6 with an occasional labeled neuron noted in layer 3 (Fig. 12A). In contrast, in area TF, near the occipitotemporal sulcus, many cells were found in layer 3 as well as in layers 5 and 6 (Fig 12B).\" (pp. 735, 737)\r\n\"Dorsal prefrontal connections with subicular, presubicular and transitional cortices\r\nIn all cases in which HRP or tritiated amino acids were injected into the cortex lining the PS, labeled axons could be traced throughout the medial pathway as it traveled within the cingulum bundle above the body of the corpus callosum and coursed around the splenium of the callsoum into the occipital lobe.Here, the prefrontal axons descended almost perpendicularly to the dorsal surface to reach the territory of the caudomedial lobule and the hippocampal formation. In both autoradiographic and HRP-reacted brains, terminal labeling was located in the molecular layer of the presubiculum (Figs. 8B and C). An interesting feature of the prefronto-presubicular terminal distribution in coronal sections was its disjunctive pattern, in which the terminals formed two discrete bands, 250-400 micrometer wide, that were separated and bordered by cell-free spaces (Fig. 13). This configuration could be followed in sequential sections and was reminiscent of ocular dominace stripes (Figs. 13A and C). Prefrontal terminals were never observed in the subiculum and, in fact, the junction of subiculum and presubiculum was sharply defined by the presence of prefrontal terminals in the latter. Within the presubiculum, a rostro-caudal gradient of prefrontal terminals was apparent with sparse terminal label at its most rostral levels and denser terminal labeling throughout the middle and caudal regions of this structure.\r\nBy far the most massive projection observed in this study was from the prefrontal cortex to the caudomedial lobule where fibers from the cingulum bundle swept into the core of the lobule (Figs. 8D and 14D-F). Terminals were distributed primarily in the deep layer and in the superficial cell-free layer of the caudomedial lobule, with only patchy terminal labeling observed between these two densely labeled lamina (Fig. 14D). At caudal levels labeled fibers formed columns extending throughout all cellular layers of the lobule (Figs. 14E and f). It is unclear whether this labeling represents terminal arborization of prefrontal afferents or fibers passing from the white matter core of the lobule to the outer-most layer. As in presubicular cortex, terminal labeling within the superficial layer exhibited spatial discontinuity.\r\nEvidence of reciprocal projections to prefrontal cortex were present in the cases with HRP implants or dye injections. At the level of the lateral geniculate ncucleus and the occipitotemporal  sulcus, scattered labeled neurons were found in the deep cell layer of the presubiculum and in the pyramidal layer in the medial third of this structure of the subiculum (Figs. 10B and C). Caudal to the lateral geniculate nucleus, the density labeled cells in the parahippocampal gyrus diminished greatly, and sections were frequently surveyed in which no labeled neurons were found. However, further caudally, in the caudomedial lobule, the density of labeled presubicular pyramidal cells exceeded that within any other region of the hippocampal formation (Figs. 10D, 15 and 16). Retrogradely labeled neurons were also preesnt in high density in th etransition cortex forming the ventrmedial wall of the lobul, where they assumed a bi-laminar configuration (Figs. 10D, 16A and C). (pp. 737-738)",
+              "Reference_Text": "pp. 735, 737",
+              "Reference_Figures": "Figs. 6-9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 16684,
+                  "BrainSite": "GSS84-Sub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2338,
+                      "Laminae": "0X0???",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16685,
+                  "BrainSite": "GSS84-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2339,
+                      "Laminae": "??X?XX",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16686,
+                  "BrainSite": "GSS84-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2340,
+                      "Laminae": "??X?XX",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16687,
+                  "BrainSite": "GSS84-28",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2341,
+                      "Laminae": "??1X11",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16688,
+                  "BrainSite": "GSS84-35",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 16689,
+                  "BrainSite": "GSS84-Psub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2342,
+                      "Laminae": "00X???",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 242,
+      "Reference_Text": "pp. 719-720",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "1-3 w",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 242,
+        "Nbr_AllAnimals": "4",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 236,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "4"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 64,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "100",
+          "SpecificActivity": "?",
+          "Ratio": "?"
+        },
+        {
+          "ID": 65,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "100",
+          "SpecificActivity": "?",
+          "Ratio": "?"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 1030,
+          "BrainSite": "B09-9",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 720, 735",
+          "Reference_Figures": "Fig. 4",
+          "Citation": "\"Autoradiography\r\nA mixture of [3H]-leucine and [3H]-proline was injected into the principal sulcus in four cases .\" (p. 720)\r\n\r\n\"Injection sites\r\nInjection sites were centered in Brodmann's areas 9 and 10 with some spread outside these boundaries only in the HRP cases. Thus, injection of the fluorescent dyes, FB and NY, produced injection sites that were restricted largely to the dorsal bank and convexity of the principal sulcus, with little or no involvement of the ventral bank (Fig. 4). Injection sites in radiolabeled and HRP cases were larger and included both banks of the principal sulcus (Figs. 4 and 5). In addition, HRP injection sites extended into the fundus of the principal sulcus, into the cortex posterior to the principal sulcus (Brodmann 's area 8) and onto the dorsal bank of the superior arcuate sulcus (area 6) (Fig. 4).\" (p. 735)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "3-4",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 491,
+              "BrainSite": "B09-10",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1417,
+              "Citation": "\"Dorsal prefrontal connections with the parahippocampal gyrus\r\nFrom HRP and radiolabeled injection sites, labeled axons extended\"Dorsal prefrontal connections with the parahippocampal gyrus\r\nFrom HRP and radiolabeled injection sites, labeled axons extended into the underlying white matter where they diverged into two pathways. Densely packed fascicles of labeled axons could be traced medially within the cingulum bundle (Figs. 6 and 7A) and laterally in the white matter between the putamen and orbitofrontal cortex (Figs 6 and 7B). The lateral bundle of axons was traced into the temporal lobe between the base of the claustrum and the amygdala at rostral level of the lobe  and could be followed caudally throughout the white matter adjacent to the inferior horn of the lateral ventricle (Figs. 6 and 7C). Labeled axons were observed in the most lateral aspect of the white matter deep to area 28 and also were present in the white matter dorsal to the cortex forming the posterior parahippocampal gyrus(Figs. 6 and 7D). Subjacent to areas TH and TF, labeled fibers extended medially and were continuous with the labeled core of white matter within the presubicular promontory (Figs. 6 and 7D).\r\nFollowing the fiber in the lateral pathway to their terminations, we observed prefrontal terminals in three major subdivisions of the parahippocampal gyrus (Fig. 8). Terminal labeling was most pronounced in the deeper layers of the medial bank of the rhinal sulcus (area 28) and also in the perirhinal cortex of the lateral bank (area 35) (Figs. 8A and 9A).Labeled fibers were also present in the white matter underlying area 28 proper and formed \"columns\" of terminal labeling far laterally in area 28 (Fig. 9A). Caudal to the rhinal fissure , columns of terminalsl labeling were also present in areas TH (Fig. 8B) and TF (Figs. 8C and 9C) whereas caudally in area TF, terminal labeling was restriced largely to layer I (Fig. 8C). It is noteworthy that labeled terminals were located superficially along the lateral bank of the occipitotemporal sulcus as well, although this area (TE) is situated outside the parahippocampal gyrus (Figs. 8B, 8D and 9C).\r\nAnalyses of the reciprocal connections from the parahippocampal gyrus to the prefrontal cortex in monkeys either injected with fluorescent dyes or implanted with HRP pellets in Brodmann 's area 9 revealed a consistent pattern and topography of neuronal labeling (Fig. 10). In anterior portions of the parhippocampal gyrus (area 28), only small numbers of labeled neurons were observed in the fundus of the rhinal sulcus in the transition area between areas 35 and 28 (Figs. 10A and 11B). Medially, the number of labeled neurons in the rhinal sulcus decreased markedly, and a few if any were found in area 28 proper. In more caudal coronal sections through the parahippocampal gyrus, the largest number of labeled cells was observed  near the occipitotemporal sulcus in area TF. The incidence of labeled cells was sharply lower in area TH (Fig. 10).\r\nThe laminar distribution of labeled neurons differed in each of the three parahippocampal areas examined. In area 28, HRP-reactive or fluorescently labeled cells were small to medium-sized pyramidal neurons concentrated in layer 4, although a few neurons were observed in layers 5, 6 and in the lower half of layer 3 (Fig. 11B). In area TH, labeled pyramidal neurons were sparsely distributed and were largely restricted to infragranular layers 5 and 6 with an occasional labeled neuron noted in layer 3 (Fig. 12A). In contrast, in area TF, near the occipitotemporal sulcus, many cells were found in layer 3 as well as in layers 5 and 6 (Fig 12B).\" (pp. 735, 737)\r\n\"Dorsal prefrontal connections with subicular, presubicular and transitional cortices\r\nIn all cases in which HRP or tritiated amino acids were injected into the cortex lining the PS, labeled axons could be traced throughout the medial pathway as it traveled within the cingulum bundle above the body of the corpus callosum and coursed around the splenium of the callsoum into the occipital lobe.Here, the prefrontal axons descended almost perpendicularly to the dorsal surface to reach the territory of the caudomedial lobule and the hippocampal formation. In both autoradiographic and HRP-reacted brains, terminal labeling was located in the molecular layer of the presubiculum (Figs. 8B and C). An interesting feature of the prefronto-presubicular terminal distribution in coronal sections was its disjunctive pattern, in which the terminals formed two discrete bands, 250-400 micrometer wide, that were separated and bordered by cell-free spaces (Fig. 13). This configuration could be followed in sequential sections and was reminiscent of ocular dominace stripes (Figs. 13A and C). Prefrontal terminals were never observed in the subiculum and, in fact, the junction of subiculum and presubiculum was sharply defined by the presence of prefrontal terminals in the latter. Within the presubiculum, a rostro-caudal gradient of prefrontal terminals was apparent with sparse terminal label at its most rostral levels and denser terminal labeling throughout the middle and caudal regions of this structure.\r\nBy far the most massive projection observed in this study was from the prefrontal cortex to the caudomedial lobule where fibers from the cingulum bundle swept into the core of the lobule (Figs. 8D and 14D-F). Terminals were distributed primarily in the deep layer and in the superficial cell-free layer of the caudomedial lobule, with only patchy terminal labeling observed between these two densely labeled lamina (Fig. 14D). At caudal levels labeled fibers formed columns extending throughout all cellular layers of the lobule (Figs. 14E and f). It is unclear whether this labeling represents terminal arborization of prefrontal afferents or fibers passing from the white matter core of the lobule to the outer-most layer. As in presubicular cortex, terminal labeling within the superficial layer exhibited spatial discontinuity.\r\nEvidence of reciprocal projections to prefrontal cortex were present in the cases with HRP implants or dye injections. At the level of the lateral geniculate ncucleus and the occipitotemporal  sulcus, scattered labeled neurons were found in the deep cell layer of the presubiculum and in the pyramidal layer in the medial third of this structure of the subiculum (Figs. 10B and C). Caudal to the lateral geniculate nucleus, the density labeled cells in the parahippocampal gyrus diminished greatly, and sections were frequently surveyed in which no labeled neurons were found. However, further caudally, in the caudomedial lobule, the density of labeled presubicular pyramidal cells exceeded that within any other region of the hippocampal formation (Figs. 10D, 15 and 16). Retrogradely labeled neurons were also preesnt in high density in th etransition cortex forming the ventrmedial wall of the lobul, where they assumed a bi-laminar configuration (Figs. 10D, 16A and C). (pp. 737-738) into the underlying white matter where they diverged into two pathways. Densely packed fascicles of labeled axons could be traced medially within the cingulum bundle (Figs. 6 and 7A) and laterally in the white matter between the putamen and orbitofrontal cortex (Figs 6 and 7B). The lateral bundle of axons was traced into the temporal lobe between the base of the claustrum and the amygdala at rostral level of the lobe  and could be followed caudally throughout the white matter adjacent to the inferior horn of the lateral ventricle (Figs. 6 and 7C). Labeled axons were observed in the most lateral aspect of the white matter deep to area 28 and also were present in the white matter dorsal to the cortex forming the posterior parahippocampal gyrus(Figs. 6 and 7D). Subjacent to areas TH and TF, labeled fibers extended medially and were continuous with the labeled core of white matter within the presubicular promontory (Figs. 6 and 7D).\r\nFollowing the fiber in the lateral pathway to their terminations, we observed prefrontal terminals in three major subdivisions of the parahippocampal gyrus (Fig. 8). Terminal labeling was most pronounced in the deeper layers of the medial bank of the rhinal sulcus (area 28) and also in the perirhinal cortex of the lateral bank (area 35) (Figs. 8A and 9A).Labeled fibers were also present in the white matter underlying area 28 proper and formed \"columns\" of terminal labeling far laterally in area 28 (Fig. 9A). Caudal to the rhinal fissure , columns of terminalsl labeling were also present in areas TH (Fig. 8B) and TF (Figs. 8C and 9C) whereas caudally in area TF, terminal labeling was restriced largely to layer I (Fig. 8C). It is noteworthy that labeled terminals were located superficially along the lateral bank of the occipitotemporal sulcus as well, although this area (TE) is situated outside the parahippocampal gyrus (Figs. 8B, 8D and 9C).\r\nAnalyses of the reciprocal connections from the parahippocampal gyrus to the prefrontal cortex in monkeys either injected with fluorescent dyes or implanted with HRP pellets in Brodmann 's area 9 revealed a consistent pattern and topography of neuronal labeling (Fig. 10). In anterior portions of the parhippocampal gyrus (area 28), only small numbers of labeled neurons were observed in the fundus of the rhinal sulcus in the transition area between areas 35 and 28 (Figs. 10A and 11B). Medially, the number of labeled neurons in the rhinal sulcus decreased markedly, and a few if any were found in area 28 proper. In more caudal coronal sections through the parahippocampal gyrus, the largest number of labeled cells was observed  near the occipitotemporal sulcus in area TF. The incidence of labeled cells was sharply lower in area TH (Fig. 10).\r\nThe laminar distribution of labeled neurons differed in each of the three parahippocampal areas examined. In area 28, HRP-reactive or fluorescently labeled cells were small to medium-sized pyramidal neurons concentrated in layer 4, although a few neurons were observed in layers 5, 6 and in the lower half of layer 3 (Fig. 11B). In area TH, labeled pyramidal neurons were sparsely distributed and were largely restricted to infragranular layers 5 and 6 with an occasional labeled neuron noted in layer 3 (Fig. 12A). In contrast, in area TF, near the occipitotemporal sulcus, many cells were found in layer 3 as well as in layers 5 and 6 (Fig 12B).\" (pp. 735, 737)\r\n\"Dorsal prefrontal connections with subicular, presubicular and transitional cortices\r\nIn all cases in which HRP or tritiated amino acids were injected into the cortex lining the PS, labeled axons could be traced throughout the medial pathway as it traveled within the cingulum bundle above the body of the corpus callosum and coursed around the splenium of the callsoum into the occipital lobe.Here, the prefrontal axons descended almost perpendicularly to the dorsal surface to reach the territory of the caudomedial lobule and the hippocampal formation. In both autoradiographic and HRP-reacted brains, terminal labeling was located in the molecular layer of the presubiculum (Figs. 8B and C). An interesting feature of the prefronto-presubicular terminal distribution in coronal sections was its disjunctive pattern, in which the terminals formed two discrete bands, 250-400 micrometer wide, that were separated and bordered by cell-free spaces (Fig. 13). This configuration could be followed in sequential sections and was reminiscent of ocular dominace stripes (Figs. 13A and C). Prefrontal terminals were never observed in the subiculum and, in fact, the junction of subiculum and presubiculum was sharply defined by the presence of prefrontal terminals in the latter. Within the presubiculum, a rostro-caudal gradient of prefrontal terminals was apparent with sparse terminal label at its most rostral levels and denser terminal labeling throughout the middle and caudal regions of this structure.\r\nBy far the most massive projection observed in this study was from the prefrontal cortex to the caudomedial lobule where fibers from the cingulum bundle swept into the core of the lobule (Figs. 8D and 14D-F). Terminals were distributed primarily in the deep layer and in the superficial cell-free layer of the caudomedial lobule, with only patchy terminal labeling observed between these two densely labeled lamina (Fig. 14D). At caudal levels labeled fibers formed columns extending throughout all cellular layers of the lobule (Figs. 14E and f). It is unclear whether this labeling represents terminal arborization of prefrontal afferents or fibers passing from the white matter core of the lobule to the outer-most layer. As in presubicular cortex, terminal labeling within the superficial layer exhibited spatial discontinuity.\r\nEvidence of reciprocal projections to prefrontal cortex were present in the cases with HRP implants or dye injections. At the level of the lateral geniculate ncucleus and the occipitotemporal  sulcus, scattered labeled neurons were found in the deep cell layer of the presubiculum and in the pyramidal layer in the medial third of this structure of the subiculum (Figs. 10B and C). Caudal to the lateral geniculate nucleus, the density labeled cells in the parahippocampal gyrus diminished greatly, and sections were frequently surveyed in which no labeled neurons were found. However, further caudally, in the caudomedial lobule, the density of labeled presubicular pyramidal cells exceeded that within any other region of the hippocampal formation (Figs. 10D, 15 and 16). Retrogradely labeled neurons were also preesnt in high density in th etransition cortex forming the ventrmedial wall of the lobul, where they assumed a bi-laminar configuration (Figs. 10D, 16A and C). (pp. 737-738)",
+              "Reference_Text": "pp. 735, 737",
+              "Reference_Figures": "Figs. 5-9, 13-14, 16",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 16690,
+                  "BrainSite": "GSS84-28",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2343,
+                      "Laminae": "????33",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16691,
+                  "BrainSite": "GSS84-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 16692,
+                  "BrainSite": "GSS84-Sub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 16693,
+                  "BrainSite": "GSS84-CML",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 16694,
+                  "BrainSite": "GSS84-TE",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 16695,
+                  "BrainSite": "GSS84-Psub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2344,
+                      "Laminae": "3XXX33",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    },
+                    {
+                      "ID": 2345,
+                      "Laminae": "X?????",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16696,
+                  "BrainSite": "GSS84-35",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2346,
+                      "Laminae": "????33",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 16697,
+                  "BrainSite": "GSS84-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2347,
+                      "Laminae": "????33",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

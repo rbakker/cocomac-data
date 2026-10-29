@@ -1,0 +1,907 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 26,
+  "TextID": "B09",
+  "Summary": "Brodmann, K (B09)",
+  "Title": "Vergleichende Lokalisationslehre der Grosshirnrinde",
+  "Abstract": "",
+  "Year": 1909,
+  "Journal_Chapter_Book": "B",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Brodmann, K"
+  ],
+  "Book": {
+    "ID": 1,
+    "Publisher": "Barth"
+  },
+  "BrainMap": {
+    "ID": 26,
+    "BrainMap": "B09",
+    "Delineation_BrainSites": 48,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 20,
+      "Region_Parcellation": "Entire cortex",
+      "RelatedMaps": "B05",
+      "Comments": "In the literature, many authors are not aware of the differences between between B05 and B09. Unfortunately, Brodmann himslef misleadingly implies that in B09 the map of B05 was simply reproduced (see legend to Figs. 90, 91). However, in B09 new areas 32, 35, and 43 are defined that were formerly not known by B05.\r\nFurther confusion is often caused by areas 25 and 43 which are not shown by the map (Figs. 90, 91 in B09) but are defined in the text (p. 154, 159)."
+    },
+    "Methods": [
+      {
+        "ID": 24,
+        "Criterion": "Cytoarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 600,
+        "BrainSite": "B09-1",
+        "Acronym": "1 - AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 601,
+        "BrainSite": "B09-10",
+        "Acronym": "10 - AREA 10",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 602,
+        "BrainSite": "B09-19",
+        "Acronym": "19 - AREA 19",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 603,
+        "BrainSite": "B09-2",
+        "Acronym": "2 - AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 604,
+        "BrainSite": "B09-20",
+        "Acronym": "20 - AREA 20",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 605,
+        "BrainSite": "B09-21",
+        "Acronym": "21 - AREA 21",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 606,
+        "BrainSite": "B09-22",
+        "Acronym": "22 - AREA 22",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 607,
+        "BrainSite": "B09-23",
+        "Acronym": "23 - AREA 23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 608,
+        "BrainSite": "B09-24",
+        "Acronym": "24 - ANTERIOR CINGULATE AREA 24",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 609,
+        "BrainSite": "B09-25",
+        "Acronym": "25 - AREA 25",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 610,
+        "BrainSite": "B09-26",
+        "Acronym": "26 - AREA 26",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 611,
+        "BrainSite": "B09-27",
+        "Acronym": "27 - AREA 27 (PRESUBICULUM)",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 612,
+        "BrainSite": "B09-11",
+        "Acronym": "11 - AREA 11",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 613,
+        "BrainSite": "B09-28",
+        "Acronym": "28 - AREA 28",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 614,
+        "BrainSite": "B09-28-I",
+        "Acronym": "28-I - ENTORHINAL CORTEX, LAMINA I",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 615,
+        "BrainSite": "B09-28-II",
+        "Acronym": "28-II - ENTORHINAL CORTEX, LAMINA II",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 616,
+        "BrainSite": "B09-28-III",
+        "Acronym": "28-III - ENTORHINAL CORTEX, LAMINA III",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 617,
+        "BrainSite": "B09-28-V",
+        "Acronym": "28-V - ENTORHINAL CORTEX, LAMINA V",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 618,
+        "BrainSite": "B09-28-VI",
+        "Acronym": "28-VI - ENTORHINAL CORTEX, LAMINA VI",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 619,
+        "BrainSite": "B09-3",
+        "Acronym": "3 - AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 620,
+        "BrainSite": "B09-32",
+        "Acronym": "32 - AREA 32",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 621,
+        "BrainSite": "B09-35",
+        "Acronym": "35 - AREA 35",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 622,
+        "BrainSite": "B09-35-I",
+        "Acronym": "35-I - PERIRHINAL AREA 35, LAMINA I",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 623,
+        "BrainSite": "B09-12",
+        "Acronym": "12 - AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 624,
+        "BrainSite": "B09-35-II",
+        "Acronym": "35-II - PERIRHINAL AREA 35, LAMINA II",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 625,
+        "BrainSite": "B09-35-III",
+        "Acronym": "35-III - PERIRHINAL AREA 35, LAMINA III",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 626,
+        "BrainSite": "B09-35-V",
+        "Acronym": "35-V - PERIRHINAL AREA 35, LAMINA V",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 627,
+        "BrainSite": "B09-35-VI",
+        "Acronym": "35-VI - PERIRHINAL AREA 35, LAMINA VI",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 628,
+        "BrainSite": "B09-36",
+        "Acronym": "36 - AREA 36",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 629,
+        "BrainSite": "B09-36-I",
+        "Acronym": "36-I - PERIRHINAL AREA 36, LAMINA I",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 630,
+        "BrainSite": "B09-36-II",
+        "Acronym": "36-II - PERIRHINAL AREA 36, LAMINA II",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 631,
+        "BrainSite": "B09-36-III",
+        "Acronym": "36-III - PERIRHINAL AREA 36, LAMINA III",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 632,
+        "BrainSite": "B09-36-IV",
+        "Acronym": "36-IV - PERIRHINAL AREA 36, LAMINA IV",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 633,
+        "BrainSite": "B09-36-V",
+        "Acronym": "36-V - PEIRHINAL AREA 36, LAMINA V",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 634,
+        "BrainSite": "B09-13",
+        "Acronym": "13 - ORBITOFRONTAL AREA 13",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 635,
+        "BrainSite": "B09-36-VI",
+        "Acronym": "36-VI - PEIRHINAL AREA 36, LAMINA VI",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 636,
+        "BrainSite": "B09-4",
+        "Acronym": "4 - AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 637,
+        "BrainSite": "B09-43",
+        "Acronym": "43 - CORTICAL AREA 43",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 638,
+        "BrainSite": "B09-5",
+        "Acronym": "5 - AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 639,
+        "BrainSite": "B09-6",
+        "Acronym": "6 - AREA 6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 640,
+        "BrainSite": "B09-7",
+        "Acronym": "7 - AREA 7",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 641,
+        "BrainSite": "B09-8",
+        "Acronym": "8 - AREA 8",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 642,
+        "BrainSite": "B09-9",
+        "Acronym": "9 - AREA 9",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 643,
+        "BrainSite": "B09-14",
+        "Acronym": "14 - ORBITOFRONTAL AREA 14",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 644,
+        "BrainSite": "B09-15",
+        "Acronym": "15 - AREA 15",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 645,
+        "BrainSite": "B09-16",
+        "Acronym": "16 - AREA 16",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 646,
+        "BrainSite": "B09-17",
+        "Acronym": "17 - AREA 17",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 647,
+        "BrainSite": "B09-18",
+        "Acronym": "18 - AREA 18",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 853,
+      "BrainSite_A": "B09-28",
+      "BrainSite_B": "B09-28-I",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 854,
+      "BrainSite_A": "B09-28",
+      "BrainSite_B": "B09-28-II",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 855,
+      "BrainSite_A": "B09-36",
+      "BrainSite_B": "B09-36-I",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 856,
+      "BrainSite_A": "B09-36",
+      "BrainSite_B": "B09-36-II",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 857,
+      "BrainSite_A": "B09-36",
+      "BrainSite_B": "B09-36-III",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 858,
+      "BrainSite_A": "B09-36",
+      "BrainSite_B": "B09-36-IV",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 859,
+      "BrainSite_A": "B09-36",
+      "BrainSite_B": "B09-36-V",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 860,
+      "BrainSite_A": "B09-36",
+      "BrainSite_B": "B09-36-VI",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 861,
+      "BrainSite_A": "B09-28",
+      "BrainSite_B": "B09-28-III",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 862,
+      "BrainSite_A": "B09-28",
+      "BrainSite_B": "B09-28-V",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 863,
+      "BrainSite_A": "B09-28",
+      "BrainSite_B": "B09-28-VI",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 864,
+      "BrainSite_A": "B09-35",
+      "BrainSite_B": "B09-35-I",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 865,
+      "BrainSite_A": "B09-35",
+      "BrainSite_B": "B09-35-II",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 866,
+      "BrainSite_A": "B09-35",
+      "BrainSite_B": "B09-35-III",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 867,
+      "BrainSite_A": "B09-35",
+      "BrainSite_B": "B09-35-V",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 868,
+      "BrainSite_A": "B09-35",
+      "BrainSite_B": "B09-35-VI",
+      "RelationCode": "E",
+      "Reference_Text": "p. 48,(legend of Figs. 25-26)",
+      "Reference_Figures": "26",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "In contrast to area 36, areas 28 and 35 don't have an layer IV."
+    },
+    {
+      "ID": 869,
+      "BrainSite_A": "B09-10",
+      "BrainSite_B": "B05-10",
+      "RelationCode": "I",
+      "Reference_Text": "p. 155",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 870,
+      "BrainSite_A": "B09-4",
+      "BrainSite_B": "B05-4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 155",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 871,
+      "BrainSite_A": "B09-6",
+      "BrainSite_B": "B05-6",
+      "RelationCode": "I",
+      "Reference_Text": "p. 155",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 872,
+      "BrainSite_A": "B09-8",
+      "BrainSite_B": "B05-8",
+      "RelationCode": "I",
+      "Reference_Text": "p. 155",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 873,
+      "BrainSite_A": "B09-9",
+      "BrainSite_B": "B05-9",
+      "RelationCode": "I",
+      "Reference_Text": "p. 155",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 874,
+      "BrainSite_A": "B09-11",
+      "BrainSite_B": "B05-11",
+      "RelationCode": "I",
+      "Reference_Text": "p. 156",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 875,
+      "BrainSite_A": "B09-12",
+      "BrainSite_B": "B05-12",
+      "RelationCode": "I",
+      "Reference_Text": "p. 156",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 876,
+      "BrainSite_A": "B09-13",
+      "BrainSite_B": "B05-13",
+      "RelationCode": "I",
+      "Reference_Text": "p. 156",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 877,
+      "BrainSite_A": "B09-14",
+      "BrainSite_B": "B05-14",
+      "RelationCode": "I",
+      "Reference_Text": "p. 156",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 878,
+      "BrainSite_A": "B09-15",
+      "BrainSite_B": "B05-15",
+      "RelationCode": "I",
+      "Reference_Text": "p. 156",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 879,
+      "BrainSite_A": "B09-16",
+      "BrainSite_B": "B05-16",
+      "RelationCode": "I",
+      "Reference_Text": "p. 156",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 880,
+      "BrainSite_A": "B09-5",
+      "BrainSite_B": "B05-5",
+      "RelationCode": "I",
+      "Reference_Text": "p. 156",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 881,
+      "BrainSite_A": "B09-7",
+      "BrainSite_B": "B05-7",
+      "RelationCode": "I",
+      "Reference_Text": "p. 156",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 882,
+      "BrainSite_A": "B09-17",
+      "BrainSite_B": "B05-17",
+      "RelationCode": "I",
+      "Reference_Text": "p. 158",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 883,
+      "BrainSite_A": "B09-18",
+      "BrainSite_B": "B05-18",
+      "RelationCode": "I",
+      "Reference_Text": "p. 158",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 884,
+      "BrainSite_A": "B09-19",
+      "BrainSite_B": "B05-19",
+      "RelationCode": "I",
+      "Reference_Text": "p. 159",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 885,
+      "BrainSite_A": "B09-23",
+      "BrainSite_B": "B05-23",
+      "RelationCode": "I",
+      "Reference_Text": "p. 159",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 886,
+      "BrainSite_A": "BB47-FL",
+      "BrainSite_B": "B09-25",
+      "RelationCode": "I",
+      "Reference_Text": "p. 159",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "-"
+    },
+    {
+      "ID": 887,
+      "BrainSite_A": "BB47-LA",
+      "BrainSite_B": "B09-24",
+      "RelationCode": "I",
+      "Reference_Text": "p. 159",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "-"
+    },
+    {
+      "ID": 888,
+      "BrainSite_A": "B09-24",
+      "BrainSite_B": "B05-24",
+      "RelationCode": "S",
+      "Reference_Text": "p. 159",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 889,
+      "BrainSite_A": "B09-25",
+      "BrainSite_B": "B05-24",
+      "RelationCode": "S",
+      "Reference_Text": "p. 159",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 890,
+      "BrainSite_A": "B09-20",
+      "BrainSite_B": "B05-20",
+      "RelationCode": "I",
+      "Reference_Text": "p. 157",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 891,
+      "BrainSite_A": "B09-21",
+      "BrainSite_B": "B05-21",
+      "RelationCode": "I",
+      "Reference_Text": "p. 157",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 892,
+      "BrainSite_A": "B09-22",
+      "BrainSite_B": "B05-22",
+      "RelationCode": "I",
+      "Reference_Text": "p. 157",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 893,
+      "BrainSite_A": "BB47-TB",
+      "BrainSite_B": "B09-22",
+      "RelationCode": "S",
+      "Reference_Text": "p. 157",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 894,
+      "BrainSite_A": "BB47-TC",
+      "BrainSite_B": "B09-22",
+      "RelationCode": "S",
+      "Reference_Text": "p. 157",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 895,
+      "BrainSite_A": "B09-27",
+      "BrainSite_B": "B05-27",
+      "RelationCode": "I",
+      "Reference_Text": "p. 160",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 896,
+      "BrainSite_A": "BB47-A",
+      "BrainSite_B": "B09-27",
+      "RelationCode": "L",
+      "Reference_Text": "p. 160",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 897,
+      "BrainSite_A": "BB47-A",
+      "BrainSite_B": "B09-28",
+      "RelationCode": "L",
+      "Reference_Text": "p. 160",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 898,
+      "BrainSite_A": "B09-28",
+      "BrainSite_B": "B05-28",
+      "RelationCode": "S",
+      "Reference_Text": "p. 160",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 899,
+      "BrainSite_A": "B09-35",
+      "BrainSite_B": "B05-28",
+      "RelationCode": "S",
+      "Reference_Text": "p. 160",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 900,
+      "BrainSite_A": "BB47-PCop",
+      "BrainSite_B": "B09-43",
+      "RelationCode": "I",
+      "Reference_Text": "p. 154",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "-"
+    },
+    {
+      "ID": 901,
+      "BrainSite_A": "B09-43",
+      "BrainSite_B": "B05-1",
+      "RelationCode": "O",
+      "Reference_Text": "p. 154",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 902,
+      "BrainSite_A": "B09-43",
+      "BrainSite_B": "B05-2",
+      "RelationCode": "O",
+      "Reference_Text": "p. 154",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 903,
+      "BrainSite_A": "B09-43",
+      "BrainSite_B": "B05-3",
+      "RelationCode": "O",
+      "Reference_Text": "p. 154",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    }
+  ]
+}

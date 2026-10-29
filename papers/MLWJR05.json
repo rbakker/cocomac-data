@@ -1,0 +1,2376 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 243,
+  "TextID": "MLWJR05",
+  "Summary": "Morel, A et al. (MLWJR05)",
+  "Title": "Divergence and convergence of thalamocortical projections to premotor and supplementary motor cortex: a multiple tracing study in the macaque monkey.",
+  "Abstract": "The premotor cortex of macaque monkeys is currently subdivided into at least six different subareas on the basis of structural, hodological and physiological criteria. To determine the degree of divergence/convergence of thalamocortical projections to mesial [supplementary motor area (SMA)-proper and pre-SMA] and lateral (PMd-c, PMd-r, PMv-c and PMv-r) premotor (PM) subareas, quantitative analyses were performed on the distribution of retrograde labelling after multiple tracer injections in the same animal. The results demonstrate that all PM and SMA subareas receive common inputs from several thalamic nuclei, but the relative contribution of these nuclei to thalamocortical projections differs. The largest difference occurs between subareas of SMA, with much greater contribution from the mediodorsal (MD) and area X, and a smaller contribution from the ventral lateral anterior (VLa) and ventral part of the ventral lateral posterior (VLpv) to pre-SMA than to SMA-proper. In PM, differences between subareas are less pronounced; in particular, all receive a significant contribution from MD, the ventral anterior (VApc) and area X. However, there are clear gradients, such as increasing projections from MD to rostral, from VLa and VLpv to caudal, and from dorsal VLp (VLpd) to dorsal premotor subareas. Intralaminar nuclei provide widespread projections to all premotor subareas. The degree of overlap between thalamocortical projections varies among different PM and SMA subareas and different sectors of the thalamus. These variations, which correspond to different origin and topography of thalamocortical projections, are discussed in relation to functional organizations at thalamic and cortical levels.",
+  "Year": 2005,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Morel, A",
+    "Liu, J",
+    "Wannier, T",
+    "Jeanmonod, D",
+    "Rouiller, EM"
+  ],
+  "JournalArticle": {
+    "ID": 234,
+    "PMID": 15787707,
+    "Journal": "Eur. J. Neurosci.",
+    "Volume": "21",
+    "Pages": "1007-1029"
+  },
+  "BrainMap": {
+    "ID": 243,
+    "BrainMap": "MLWJR05",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 7,
+    "UnspecificAdoption": {
+      "ID": 112,
+      "Reference_Text": "p.1007",
+      "Citation": "\"..(premotor subareas PMd-c, PMd-r, PMv-c and PMv-r..)(Rouiller et al. 1999)"
+    },
+    "BrainSites": [
+      {
+        "ID": 4264,
+        "BrainSite": "MLWJR05-M1",
+        "Acronym": "M1 - PRIMARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4265,
+        "BrainSite": "MLWJR05-PMd-c",
+        "Acronym": "PMD-C - SUBAREA OF DORSAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4266,
+        "BrainSite": "MLWJR05-PMd-r",
+        "Acronym": "PMD-R - SUBAREA OF DORSAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4267,
+        "BrainSite": "MLWJR05-PMv-c",
+        "Acronym": "PMV-C - SUBAREA OF VENTRAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4268,
+        "BrainSite": "MLWJR05-PMv-r",
+        "Acronym": "PMV-R - SUBAREA OF VENTRAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4269,
+        "BrainSite": "MLWJR05-pre-SMA",
+        "Acronym": "PRE-SMA - SUPPLEMENTARY MOTOR AREA (=F6)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4270,
+        "BrainSite": "MLWJR05-SMA-proper",
+        "Acronym": "SMA-PROPER - SUPPLEMENTARY MOTOR AREA (=F3)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5114,
+      "BrainSite_A": "MLWJR05-M1",
+      "BrainSite_B": "MLR85-F1",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 5115,
+      "BrainSite_A": "MLWJR05-M1",
+      "BrainSite_B": "RTMB99-M1",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "all other  cortical brainsites refer to rtmb99"
+    },
+    {
+      "ID": 5116,
+      "BrainSite_A": "MLWJR05-PMd-c",
+      "BrainSite_B": "MLR85-F2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r, or F2, F7, F4, and F5)(..Matelli et al., 1985, 1991; Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5117,
+      "BrainSite_A": "MLWJR05-PMd-r",
+      "BrainSite_B": "MLR91-F7",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r, or F2, F7, F4, and F5)(..Matelli et al., 1985, 1991; Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5118,
+      "BrainSite_A": "MLWJR05-PMv-c",
+      "BrainSite_B": "MLR85-F4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r, or F2, F7, F4, and F5)(..Matelli et al., 1985, 1991; Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5119,
+      "BrainSite_A": "MLWJR05-PMv-r",
+      "BrainSite_B": "MLR85-F5",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r, or F2, F7, F4, and F5)(..Matelli et al., 1985, 1991; Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5120,
+      "BrainSite_A": "MLWJR05-pre-SMA",
+      "BrainSite_B": "MLR91-F6",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r, or F2, F7, F4, and F5)(..Matelli et al., 1985, 1991; Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5121,
+      "BrainSite_A": "MLWJR05-PMd-c",
+      "BrainSite_B": "RTMB99-PMdc",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r..)(..Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5122,
+      "BrainSite_A": "MLWJR05-PMd-r",
+      "BrainSite_B": "RTMB99-PMdr",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r..)(..Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5123,
+      "BrainSite_A": "MLWJR05-PMv-c",
+      "BrainSite_B": "RTMB99-PMvc",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r..)(..Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5124,
+      "BrainSite_A": "MLWJR05-PMv-r",
+      "BrainSite_B": "RTMB99-PMvr",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r..)(..Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5125,
+      "BrainSite_A": "MLWJR05-pre-SMA",
+      "BrainSite_B": "RTMB99-preSMA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r..)(..Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5126,
+      "BrainSite_A": "MLWJR05-SMA-proper",
+      "BrainSite_B": "MLR85-F3",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r..)(..Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5127,
+      "BrainSite_A": "MLWJR05-SMA-proper",
+      "BrainSite_B": "RTMB99-SMA-proper",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1007",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"(premotor subareas PMd-c, PMd-r, PMv-c, and PMv-r..)(..Rouiller et al., 1999)..\"",
+      "Comments": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 440,
+      "Reference_Text": "p.1008",
+      "Reference_Figures": "-",
+      "TracerSubstance": "CB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2-3d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 440,
+        "Nbr_AllAnimals": "4",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "4-10",
+        "WeightRange": "4-10",
+        "Details": [
+          {
+            "ID": 476,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "4"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1736,
+          "BrainSite": "MLWJR05-SMA-proper",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "4",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2201,
+              "Citation": "\"Further labeling in MD was also found after..injections in SMA-proper of Mk1 (see Fig.11).\"",
+              "Reference_Text": "p.1011",
+              "Reference_Figures": "Fig.11",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26189,
+                  "BrainSite": "J85-CeM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26190,
+                  "BrainSite": "J85-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26191,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26192,
+                  "BrainSite": "J85-VLa",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26193,
+                  "BrainSite": "J85-MD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26194,
+                  "BrainSite": "J85-AM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26195,
+                  "BrainSite": "O52-X",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26196,
+                  "BrainSite": "J85-AV",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26197,
+                  "BrainSite": "J85-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26198,
+                  "BrainSite": "O52-MDpc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26199,
+                  "BrainSite": "J85-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26200,
+                  "BrainSite": "J85-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26201,
+                  "BrainSite": "J85-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26202,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26203,
+                  "BrainSite": "J85-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1737,
+          "BrainSite": "MLWJR05-PMd-c",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "2.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1; no description of label for this injection (p.1011)"
+        },
+        {
+          "ID": 1738,
+          "BrainSite": "MLWJR05-PMd-r",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "2,7",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2202,
+              "Citation": "\"After injections in PMd-r and PMd-c, labelled neurons occupied similar territories in VApc,..\"",
+              "Reference_Text": "p.1013",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26204,
+                  "BrainSite": "J85-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26205,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26206,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26207,
+                  "BrainSite": "J85-AM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26208,
+                  "BrainSite": "O52-VAmc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26209,
+                  "BrainSite": "J85-Po",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26210,
+                  "BrainSite": "J85-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26211,
+                  "BrainSite": "J85-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26212,
+                  "BrainSite": "O52-MDpc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26213,
+                  "BrainSite": "J85-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1739,
+          "BrainSite": "MLWJR05-PMv-r",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "12",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2203,
+              "Citation": "\"In ventral PM, injections in PMv-r and PMv-c resulted in largely overlapping arrays of labelled neurons in VApc, VLa and VLpv,.\"",
+              "Reference_Text": "p.1013",
+              "Reference_Figures": "Fig.7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26214,
+                  "BrainSite": "J85-VLa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26215,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26216,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 441,
+      "Reference_Text": "p.1008",
+      "Reference_Figures": "-",
+      "TracerSubstance": "DR",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "14-21d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 441,
+        "Nbr_AllAnimals": "1",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "4-10",
+        "WeightRange": "4-10",
+        "Comments": "no specific information of age and weight for every single monkey",
+        "Details": [
+          {
+            "ID": 477,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1740,
+          "BrainSite": "MLWJR05-M1",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "3",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2204,
+              "Citation": "\"Thalamic distribution of neurons labelled after injection of..DR in primary motor cortex (M1),.\" (Legend of Fig.11)",
+              "Reference_Text": "p.1024",
+              "Reference_Figures": "Fig.11",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26217,
+                  "BrainSite": "J85-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26218,
+                  "BrainSite": "J85-VM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26219,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26220,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26221,
+                  "BrainSite": "J85-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26222,
+                  "BrainSite": "J85-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26223,
+                  "BrainSite": "J85-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 442,
+      "Reference_Text": "p.1008",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "14-21",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 442,
+        "Nbr_AllAnimals": "7",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "4-10",
+        "WeightRange": "4-10",
+        "Details": [
+          {
+            "ID": 478,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "7"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1741,
+          "BrainSite": "MLWJR05-pre-SMA",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "3",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1; no description of label for this injection (p.1011)"
+        },
+        {
+          "ID": 1742,
+          "BrainSite": "MLWJR05-pre-SMA",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "3.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2205,
+              "Citation": "\"In the first monkey (Mk3, Fig.4), thalamocortical neurons labeled by injection of FB in pre-SMA wrer distributed rostrally in VA..\"",
+              "Reference_Text": "p.1011",
+              "Reference_Figures": "Fig.4",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26224,
+                  "BrainSite": "J85-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26225,
+                  "BrainSite": "J85-AM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26226,
+                  "BrainSite": "J85-VM",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26227,
+                  "BrainSite": "J85-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26228,
+                  "BrainSite": "O52-X",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26229,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26230,
+                  "BrainSite": "J85-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26231,
+                  "BrainSite": "J85-VLa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26232,
+                  "BrainSite": "J85-VA",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26233,
+                  "BrainSite": "J85-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26234,
+                  "BrainSite": "J85-AV",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26235,
+                  "BrainSite": "J85-Cl",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26236,
+                  "BrainSite": "O52-VAmc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26237,
+                  "BrainSite": "J85-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26238,
+                  "BrainSite": "J85-CM",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26239,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26240,
+                  "BrainSite": "J85-MD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1743,
+          "BrainSite": "MLWJR05-pre-SMA",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "3.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1; no description of label for this injection (p.1011)"
+        },
+        {
+          "ID": 1744,
+          "BrainSite": "MLWJR05-SMA-proper",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "3.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2206,
+              "Citation": "\"labelled by DY-injections in SMA-proper in VApc,..\"",
+              "Reference_Text": "p.1011",
+              "Reference_Figures": "Fig.5",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26241,
+                  "BrainSite": "J85-Cl",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26242,
+                  "BrainSite": "J85-AM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26243,
+                  "BrainSite": "J85-AV",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26244,
+                  "BrainSite": "J85-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26245,
+                  "BrainSite": "J85-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26246,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26247,
+                  "BrainSite": "J85-VM",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26248,
+                  "BrainSite": "J85-MD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26249,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26250,
+                  "BrainSite": "J85-VLa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26251,
+                  "BrainSite": "J85-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26252,
+                  "BrainSite": "J85-CM",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1745,
+          "BrainSite": "MLWJR05-PMv-r",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "9",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1; no description of label for this injection (p.1011)"
+        },
+        {
+          "ID": 1746,
+          "BrainSite": "MLWJR05-PMd-c",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "7",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2207,
+              "Citation": "\"After injections in PMd-r and PMd-c, labelled neurons occupied similar territories in VApc, VLpd and MD..\"",
+              "Reference_Text": "p.1013",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26253,
+                  "BrainSite": "J85-AM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26254,
+                  "BrainSite": "J85-VM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26255,
+                  "BrainSite": "J85-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26256,
+                  "BrainSite": "J85-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26257,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26258,
+                  "BrainSite": "J85-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26259,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26260,
+                  "BrainSite": "J85-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26261,
+                  "BrainSite": "J85-AV",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26262,
+                  "BrainSite": "J85-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26263,
+                  "BrainSite": "J85-MD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26264,
+                  "BrainSite": "O52-MDmc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26265,
+                  "BrainSite": "J85-VLa",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26266,
+                  "BrainSite": "J85-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1747,
+          "BrainSite": "MLWJR05-PMv-c",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "12",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2208,
+              "Citation": "\"In ventral PM, injections in PMv-r and PMv-c resulted in largely overlapping arrays of labelled neurons in VApc, VLa and VLpv,..\"",
+              "Reference_Text": "p.1013",
+              "Reference_Figures": "Fig.7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26267,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26268,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26269,
+                  "BrainSite": "J85-VLa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 443,
+      "Reference_Text": "p.1008",
+      "Reference_Figures": "-",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "14-21d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 443,
+        "Nbr_AllAnimals": "6",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "4-10",
+        "WeightRange": "4-10",
+        "Details": [
+          {
+            "ID": 479,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "6"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1748,
+          "BrainSite": "MLWJR05-SMA-proper",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "3",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1; no description of label for this injection (p.1011)"
+        },
+        {
+          "ID": 1749,
+          "BrainSite": "MLWJR05-SMA-proper",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2209,
+              "Citation": "\"The thalamocortical neurons labelled by the DY injections in SMA-proper were distributed more caudally and laterally then FB neurons in VApc,..\"",
+              "Reference_Text": "p.1011",
+              "Reference_Figures": "Fig.4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "s",
+              "LabelledSites": [
+                {
+                  "ID": 26270,
+                  "BrainSite": "J85-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26271,
+                  "BrainSite": "J85-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26272,
+                  "BrainSite": "J85-VLp",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26273,
+                  "BrainSite": "J85-VM",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26274,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26275,
+                  "BrainSite": "J85-AM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26276,
+                  "BrainSite": "J85-AV",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26277,
+                  "BrainSite": "J85-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26278,
+                  "BrainSite": "J85-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26279,
+                  "BrainSite": "O52-X",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26280,
+                  "BrainSite": "J85-VLa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26281,
+                  "BrainSite": "J85-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26282,
+                  "BrainSite": "J85-MD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1750,
+          "BrainSite": "MLWJR05-SMA-proper",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "4",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented no description of label for this injection (p.1011)"
+        },
+        {
+          "ID": 1751,
+          "BrainSite": "MLWJR05-pre-SMA",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2210,
+              "Citation": "\"In Mk5 (Fig.5), for example, neurons labeled by DY...in VApc,..\"",
+              "Reference_Text": "p.1011",
+              "Reference_Figures": "Fig.5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26283,
+                  "BrainSite": "J85-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26284,
+                  "BrainSite": "J85-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26285,
+                  "BrainSite": "J85-LP",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26286,
+                  "BrainSite": "J85-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26287,
+                  "BrainSite": "O52-X",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26288,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26289,
+                  "BrainSite": "J85-VLa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26290,
+                  "BrainSite": "J85-VM",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26291,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26292,
+                  "BrainSite": "J85-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26293,
+                  "BrainSite": "J85-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1752,
+          "BrainSite": "MLWJR05-PMv-c",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "16",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2211,
+              "Citation": "\"In ventral PM, injections in PMv-r and PMv-c resulted in largely overlapping arrays of labelled neurons in VApc, VLa and VLpv,..\"",
+              "Reference_Text": "p.1013",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26294,
+                  "BrainSite": "O52-X",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26295,
+                  "BrainSite": "J85-LD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26296,
+                  "BrainSite": "J85-AV",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26297,
+                  "BrainSite": "O52-MDpc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26298,
+                  "BrainSite": "J85-AM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26299,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26300,
+                  "BrainSite": "J85-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26301,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26302,
+                  "BrainSite": "J85-VPM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26303,
+                  "BrainSite": "J85-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26304,
+                  "BrainSite": "J85-VLa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1753,
+          "BrainSite": "MLWJR05-PMd-c",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "12",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2212,
+              "Citation": "\"After injections in PMd-r and PMd-c, labelled neurons occupied similar territories in VApc, VLpd and MD..\"",
+              "Reference_Text": "p.1013",
+              "Reference_Figures": "Fig.7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26305,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26306,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26307,
+                  "BrainSite": "J85-MD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 444,
+      "Reference_Text": "p.1008",
+      "Reference_Figures": "-",
+      "TracerSubstance": "BDA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "14-21d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 444,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "4-10",
+        "WeightRange": "4-10",
+        "Details": [
+          {
+            "ID": 480,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "3"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1754,
+          "BrainSite": "MLWJR05-PMv-c",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "6",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1; no description of label for this injection (p.1011)"
+        },
+        {
+          "ID": 1755,
+          "BrainSite": "MLWJR05-PMv-r",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "9",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2213,
+              "Citation": "\"In ventral PM, injections in PMv-r and PMv-c resulted in largely overlapping arrays of labelled neurons in VApc, VLa and VLpv,.\"",
+              "Reference_Text": "p.1013",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26308,
+                  "BrainSite": "J85-AD",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26309,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26310,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26311,
+                  "BrainSite": "J85-VPL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26312,
+                  "BrainSite": "J85-CM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26313,
+                  "BrainSite": "J85-Cl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26314,
+                  "BrainSite": "J85-AV",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26315,
+                  "BrainSite": "J85-VPI",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26316,
+                  "BrainSite": "J85-VM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26317,
+                  "BrainSite": "J85-AM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26318,
+                  "BrainSite": "J85-VLa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1756,
+          "BrainSite": "MLWJR05-PMd-r",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.1008",
+          "Reference_Figures": "Fig.1",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "20",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Information on injections is presented tablewise in Tbl.1",
+          "Results": [
+            {
+              "ID": 2214,
+              "Citation": "\"After injections in PMd-r and PMd-c, labelled neurons occupied similar territories in VApc, VLpd and MD..\"",
+              "Reference_Text": "p.1013",
+              "Reference_Figures": "Fig.7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 26319,
+                  "BrainSite": "J85-MD",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26320,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 26321,
+                  "BrainSite": "O52-VApc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

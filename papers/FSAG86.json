@@ -1,0 +1,616 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 108,
+  "TextID": "FSAG86",
+  "Summary": "Fenstemaker, SB et al. (FSAG86)",
+  "Title": "A comparison of subcortical afferents to visual cortical areas V4, TEO and IT in the macaque.",
+  "Abstract": "",
+  "Year": 1986,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Fenstemaker, SB",
+    "Sauceda, AM",
+    "Albright, TD",
+    "Gross, CG"
+  ],
+  "JournalArticle": {
+    "ID": 104,
+    "PMID": 0,
+    "Journal": "Soc. Neurosci. Abstr.",
+    "Volume": "12",
+    "Pages": "1364"
+  },
+  "BrainMap": {
+    "ID": 108,
+    "BrainMap": "FSAG86",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 13,
+    "Delineation": {
+      "ID": 82,
+      "Region_Parcellation": "Visual area TEO"
+    },
+    "UnspecificAdoption": {
+      "ID": 53
+    },
+    "Methods": [
+      {
+        "ID": 127,
+        "Criterion": "Electrophysiology"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 2188,
+        "BrainSite": "FSAG86-TEO",
+        "Acronym": "TEO - POSTERIOR INFERIOR TEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2189,
+        "BrainSite": "FSAG86-Amyg",
+        "Acronym": "AMYG - AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2190,
+        "BrainSite": "FSAG86-Amyg_AB",
+        "Acronym": "AMYG_AB - ",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2191,
+        "BrainSite": "FSAG86-PM",
+        "Acronym": "PM - NUCLEUS PULVINARIS MEDIALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2192,
+        "BrainSite": "FSAG86-Pul",
+        "Acronym": "PUL - NUCLEUS PULVINARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2193,
+        "BrainSite": "FSAG86-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2194,
+        "BrainSite": "FSAG86-Amyg_B",
+        "Acronym": "AMYG_B - ",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2195,
+        "BrainSite": "FSAG86-Amyg_CE",
+        "Acronym": "AMYG_CE - ",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2196,
+        "BrainSite": "FSAG86-Amyg_CO",
+        "Acronym": "AMYG_CO - ",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2197,
+        "BrainSite": "FSAG86-Amyg_L",
+        "Acronym": "AMYG_L - ",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2198,
+        "BrainSite": "FSAG86-Clau",
+        "Acronym": "CLAU - CLAUSTRUM",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2199,
+        "BrainSite": "FSAG86-IT",
+        "Acronym": "IT - INFEROTEMPORAL CORTEX (VISUAL AREA)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2200,
+        "BrainSite": "FSAG86-PI",
+        "Acronym": "PI - NUCLEUS PULVINARIS INFERIOR THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2201,
+        "BrainSite": "FSAG86-PL",
+        "Acronym": "PL - NUCLEUS PULVINARIS LATERALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 2890,
+      "BrainSite_A": "FSAG86-TEO",
+      "BrainSite_B": "FAG85-TEO",
+      "RelationCode": "I",
+      "Reference_Text": "p. 1364",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"We have previously reported that...TEO...can be distinguished on the bases of cortical connections, visuotopic organization, receptive field size and stimulus preferences (Fenstermaker et al., ARVO 25:213, 1984; Neurosci. Abstr. 11:1012, 1985).\" (p. 1364)"
+    },
+    {
+      "ID": 2891,
+      "BrainSite_A": "FSAG86-PI",
+      "BrainSite_B": "FSAG86-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "p. 1364",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2892,
+      "BrainSite_A": "FSAG86-PL",
+      "BrainSite_B": "FSAG86-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "p. 1364",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 2893,
+      "BrainSite_A": "FSAG86-PM",
+      "BrainSite_B": "FSAG86-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "p. 1364",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 189,
+      "Reference_Text": "p. 1364",
+      "Reference_Figures": "-",
+      "TracerSubstance": "UTr",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "?",
+      "Thickness_Sections": "?",
+      "Animals": {
+        "ID": 189,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 180,
+            "MacaqueSpecies": "?",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 835,
+          "BrainSite": "FSAG86-IT",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 1364",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1163,
+              "Reference_Text": "p. 1364",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 14057,
+                  "BrainSite": "FSAG86-PM",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14058,
+                  "BrainSite": "FSAG86-Amyg_AB",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14059,
+                  "BrainSite": "FSAG86-Amyg_CO",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14060,
+                  "BrainSite": "FSAG86-PI",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14061,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14062,
+                  "BrainSite": "FSAG86-PL",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14063,
+                  "BrainSite": "FSAG86-Amyg_L",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 836,
+          "BrainSite": "FSAG86-TEO",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 1364",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1164,
+              "Reference_Text": "p. 1364",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 14064,
+                  "BrainSite": "FSAG86-Amyg_L",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14065,
+                  "BrainSite": "FSAG86-Amyg_AB",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14066,
+                  "BrainSite": "FSAG86-PI",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14067,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14068,
+                  "BrainSite": "FSAG86-PM",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14069,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14070,
+                  "BrainSite": "FSAG86-PL",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14071,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14072,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14073,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14074,
+                  "BrainSite": "FSAG86-Amyg_CO",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 837,
+          "BrainSite": "FSAG86-V4",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 1364",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1165,
+              "Reference_Text": "p. 1364",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 14075,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14076,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14077,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14078,
+                  "BrainSite": "FSAG86-PM",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14079,
+                  "BrainSite": "FSAG86-Amyg_CO",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14080,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14081,
+                  "BrainSite": "FSAG86-PL",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14082,
+                  "BrainSite": "FSAG86-PI",
+                  "PDC_Site": "G",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14083,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "P",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14084,
+                  "BrainSite": "FSAG86-Amyg_AB",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 14085,
+                  "BrainSite": "FSAG86-Amyg_L",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

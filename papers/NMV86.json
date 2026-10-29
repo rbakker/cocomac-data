@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 263,
+  "TextID": "NMV86",
+  "Summary": "Newsome, WT et al. (NMV86)",
+  "Title": "Ventral posterior visual area of the macaque: visual topography and areal boundaries.",
+  "Abstract": "\"Using both physiological and anatomical techniques, we have studied the topographic organization of extrastriate visual cortex on the ventral surface of the occipital lobe in macaque monkeys. Our results show that a topographically organized representation of the superior contralateral quadrant of the visual field lies immediately anterior to the ventral half of V2. This area is organized in a mirror symmetric fashion to ventral V2: it shares a horizontal meridian representation with V2 and a representation of the superior vertical meridian forms its anterior border. A well-defined strip of callosal inputs runs along the vertical meridian representation, thereby providing a reliable anatomical marker for areal boundaries in ventral extrastriate cortex. We refer to this area as the ventral posterior area (VP) because it is, in all these respects, notably similar to VP in the owl monkey. Ventral V2 has strong reciprocal connections with VP, and the topography of the V2 projection agrees closely with the topography revealed in our physiological mapping experiments. The visual field representation in VP is strikingly anisotropic, with linear magnification factor being much larger along contours of constant polar angle than along contours of constant eccentricity.\"",
+  "Year": 1986,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Newsome, WT",
+    "Maunsell, JHR",
+    "Van Essen, DC"
+  ],
+  "JournalArticle": {
+    "ID": 254,
+    "PMID": 3782504,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "252",
+    "Pages": "139-153"
+  },
+  "BrainMap": {
+    "ID": 263,
+    "BrainMap": "NMV86",
+    "Delineation_BrainSites": 2,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 181
+    },
+    "BrainSites": [
+      {
+        "ID": 4547,
+        "BrainSite": "NMV86-V3",
+        "Acronym": "V3 - VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4548,
+        "BrainSite": "NMV86-VP",
+        "Acronym": "VP - VENTRAL POSTERIOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5409,
+      "BrainSite_A": "BFNV86-V3d",
+      "BrainSite_B": "NMV86-V3",
+      "RelationCode": "I",
+      "Reference_Text": "p. 150",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"An alternative pair of names, V3d and V3v, has recently been suggested in addition to the V3/VP nomenclature (Burkhalter et al., 1986; Ungerleider and Desimone, 1986) and we consider either to be acceptable.\" ( p. 150)"
+    },
+    {
+      "ID": 5410,
+      "BrainSite_A": "BFNV86-V3v",
+      "BrainSite_B": "NMV86-VP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 150",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"An alternative pair of names, V3d and V3v, has recently been suggested in addition to the V3/VP nomenclature (Burkhalter et al., 1986; Ungerleider and Desimone, 1986) and we consider either to be acceptable.\" ( p. 150)"
+    },
+    {
+      "ID": 5411,
+      "BrainSite_A": "NMV86-V3",
+      "BrainSite_B": "UD86b-V3d",
+      "RelationCode": "I",
+      "Reference_Text": "p. 150",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"An alternative pair of names, V3d and V3v, has recently been suggested in addition to the V3/VP nomenclature (Burkhalter et al., 1986; Ungerleider and Desimone, 1986) and we consider either to be acceptable.\" ( NMV86, p. 150) \"Newsome et al. (1980) and more recently Van Essen et al. (1986) have suggested the term VP for the portion of V3 on the ventral surface of the hemisphere because of similarities with area VP in the owl monkey. We prefer the terms V3d and V3v for the dorsal and ventral portions of V3, respectively, because a homology between V3v and VP has not yet been shown.\" (UD86b, p. 196)"
+    },
+    {
+      "ID": 5412,
+      "BrainSite_A": "NMV86-VP",
+      "BrainSite_B": "UD86b-V3v",
+      "RelationCode": "I",
+      "Reference_Text": "p. 150",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"An alternative pair of names, V3d and V3v, has recently been suggested in addition to the V3/VP nomenclature (Burkhalter et al., 1986; Ungerleider and Desimone, 1986) and we consider either to be acceptable.\" ( NMV86, p. 150) \"Newsome et al. (1980) and more recently Van Essen et al. (1986) have suggested the term VP for the portion of V3 on the ventral surface of the hemisphere because of similarities with area VP in the owl monkey. We prefer the terms V3d and V3v for the dorsal and ventral portions of V3, respectively, because a homology between V3v and VP has not yet been shown.\" (UD86b, p. 196)"
+    }
+  ]
+}

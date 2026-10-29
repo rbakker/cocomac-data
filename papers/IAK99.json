@@ -1,0 +1,401 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 164,
+  "TextID": "IAK99",
+  "Summary": "Ilinsky, IA et al. (IAK99)",
+  "Title": "Organization of projections from the anterior pole of the nucleus reticularis thalami (NRT) to subdivisions of the motor thalamus: light and electron microscopic studies in the rhesus monkey.",
+  "Abstract": "Projections to the motor-related thalamic nuclei from the anterior pole of the reticular thalamic nucleus (NRT) were studied after injections of biotinylated dextran amine and wheat germ agglutinin conjugated horseradish peroxidase at light and electron microscopic levels, respectively. Each injection resulted in anterograde labeling in the three subdivisions of the ventral anterior nucleus (pars parvicellularis, VApc; pars densicellularis, VAdc; and pars magnocellularis, VAmc) and in the ventral lateral nucleus (VL). NRT fibers had beaded shapes and coursed in a posterior direction giving rise to relatively diffuse terminal plexuses. The average size of the beads (0.7 microm2) and their density per 100 microm of fiber length (23.7-25.7) were similar between the nuclei studied. At the electron microscopic level, anterogradely labeled boutons displayed positive immunoreactivity for gamma-aminobutyric acid (GABA), contained pleomorphic synaptic vesicles, and formed relatively long (approximately 0.4 microm) symmetric synaptic contacts. Usually, a single terminal formed synapses on more than one postsynaptic structure. Synaptic contacts were on projection and local circuit neurons and targeted mainly their distal dendrites. In the VAmc, synapses on local circuit neurons composed 48% of the total sample, in the VAdc/VApc and in the VL the proportion was higher, 65% and 62%, respectively. The results suggest that the input from the anterior pole of the monkey reticular nucleus to the motor-related thalamic nuclei is organized differently from what is known on the organization of connections of NRT with sensory thalamic nuclei in other species in that the terminal fields of individual fibers are diffuse rather than focal and that at least 50% of synapses are established on GABAergic local circuit neurons.",
+  "Year": 1999,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Ilinsky, IA",
+    "Ambardekar, AV",
+    "Kultas-Ilinsky, K"
+  ],
+  "JournalArticle": {
+    "ID": 158,
+    "PMID": 10379824,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "409",
+    "Pages": "369-384"
+  },
+  "BrainMap": {
+    "ID": 164,
+    "BrainMap": "IAK99",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 2,
+    "UnspecificAdoption": {
+      "ID": 75
+    },
+    "BrainSites": [
+      {
+        "ID": 3242,
+        "BrainSite": "IAK99-NRT",
+        "Acronym": "NRT - NUCLEUS RETICULARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3243,
+        "BrainSite": "IAK99-NRT_AnteriorPole",
+        "Acronym": "NRT_ANTERIORPOLE - ANTERIOR POLE OF THE NUCLEUS RE",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4271,
+      "BrainSite_A": "IAK99-NRT",
+      "BrainSite_B": "IAK99-NRT_AnteriorPole",
+      "RelationCode": "L",
+      "Reference_Text": "p. 371",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 297,
+      "Reference_Text": "pp. 370, 371",
+      "Reference_Figures": "-",
+      "TracerSubstance": "BDA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "14 d",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 297,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 322,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1214,
+          "BrainSite": "IAK99-NRT_AnteriorPole",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 371",
+          "Reference_Figures": "Fig. 1",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0.3 - 0.5",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1615,
+              "Reference_Text": "p. 371",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 18995,
+                  "BrainSite": "IK87-VApc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 18996,
+                  "BrainSite": "IK87-VAmc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 18997,
+                  "BrainSite": "IK87-VL",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 18998,
+                  "BrainSite": "IK87-VAdc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1215,
+          "BrainSite": "IAK99-NRT_AnteriorPole",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 371",
+          "Reference_Figures": "Fig. 1",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0.3 - 0.5",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1616,
+              "Reference_Text": "p. 371",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 18999,
+                  "BrainSite": "IK87-VL",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19000,
+                  "BrainSite": "IK87-VApc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19001,
+                  "BrainSite": "IK87-VAdc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19002,
+                  "BrainSite": "IK87-VAmc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 298,
+      "Reference_Text": "pp. 370, 371",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "36 - 48 d",
+      "Thickness_Sections": "50 - 100",
+      "Animals": {
+        "ID": 298,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 323,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1216,
+          "BrainSite": "IAK99-NRT_AnteriorPole",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 371",
+          "Reference_Figures": "Fig. 1",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "?",
+          "Concentration": "7%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1617,
+              "Reference_Text": "p. 371",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 19003,
+                  "BrainSite": "IK87-VL",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19004,
+                  "BrainSite": "IK87-VApc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19005,
+                  "BrainSite": "IK87-VAdc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19006,
+                  "BrainSite": "IK87-VAmc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1217,
+          "BrainSite": "IAK99-NRT_AnteriorPole",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 371",
+          "Reference_Figures": "Fig. 1",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "?",
+          "Concentration": "7%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1618,
+              "Reference_Text": "p. 371",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 19007,
+                  "BrainSite": "IK87-VAdc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19008,
+                  "BrainSite": "IK87-VL",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19009,
+                  "BrainSite": "IK87-VApc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19010,
+                  "BrainSite": "IK87-VAmc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

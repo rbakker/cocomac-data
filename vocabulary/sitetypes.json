@@ -1,0 +1,57 @@
+{
+ "table": "BrainMaps_BrainSites_SiteTypes",
+ "rows": [
+  {
+   "SiteType": "Area_AlloCtx_2D",
+   "Description": "This SiteType is used for the representation of experimental data referring to allocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. see the hippocampal brain sites CA1-CA4 in Blatt and Rosene 1998 and Barbas and Blatt 1995)."
+  },
+  {
+   "SiteType": "Area_AlloCtx_3D",
+   "Description": "This SiteType is used for the representation of experimental data referring to allocortical brain sites that are shown within a 3D space (e.g. a labelled area shown by several sections)."
+  },
+  {
+   "SiteType": "Area_IsoCtx_2D",
+   "Description": "This SiteType is used for the representation of experimental data referring to isocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. data on visual cortical brain sites shown by Distler et al. 1993)."
+  },
+  {
+   "SiteType": "Area_IsoCtx_3D",
+   "Description": "This SiteType is used for the representation of experimental data referring to isocortical BrainSites that are shown within a 3D space (e.g. a labelled area shown by several sections)."
+  },
+  {
+   "SiteType": "Band_Ctx_3D",
+   "Description": "This SiteType is used for the representation of experimental data referring to three-dimensional structurally homogenous bands of tissue across several or all cortical laminae within a cortical area (e.g. thick, thin and pale stripes defined by cytochrome oxidase staining in area V2). In other words, this type refers to \"intra-areal volumes\". Note: this type is restricted to structurally homogenous neuronal populations in the cortex; for subcortical and highly distributed populations of neurons, choose the type “Neuron_Ensemble_3D” instead."
+  },
+  {
+   "SiteType": "BrainRegion_3D",
+   "Description": ""
+  },
+  {
+   "SiteType": "Column_Ctx_3D",
+   "Description": "This SiteType is used for the representation of experimental data referring to cortical columns (conceptualized as 3D elements)."
+  },
+  {
+   "SiteType": "Lamina_Ctx_2D",
+   "Description": "This SiteType is used for the representation of experimental data referring to single cortical laminae that are shown by 2D views, e.g. sections tangential to their main orientation. It should be used for allocortical brain sites that lack the typical six-layered organization of isocortical areas (for example, hippocampal brain sites CA1-CA4 in Yukie 2000) or isocortical brain sites with sublaminae (for example, visual area 17 in Hubel & Wiesel 1972). Each of the laminae in such an area should be represented separately."
+  },
+  {
+   "SiteType": "Lamina_Ctx_3D",
+   "Description": "This SiteType is used for the representation of experimental data referring to single cortical laminae that are shown by sections perpendicular or oblique to their main orientation. It should be used for allocortical brain sites that lack the typical six-layered organization of isocortical areas (for example, hippocampal brain sites CA1-CA4 in Yukie 2000) or isocortical brain sites with sublaminae (for example, visual area 17 in Hubel & Wiesel 1972). Each of the laminae in such an area should be represented separately."
+  },
+  {
+   "SiteType": "Lamina_SubCtx_3D",
+   "Description": "This SiteType is used for the representation of experimental data referring to single laminae of subcortical brain sites. These are normally shown by sections. This SiteType should be used for subcortical brain sites with laminar organization (e.g. layers of the superior colliculus in Huerta and Kaas 1988 or the superficial amygdaloid nuclei in Amaral et al. 1992). Each lamina of such layered nuclei should be represented separately."
+  },
+  {
+   "SiteType": "Neuron_Ensemble_3D",
+   "Description": "This SiteType is used for the representation of experimental data referring to general populations of neurons. These populations can be defined by arbitrary criteria (e.g. all pyramidal cells within a given area, all calbindin-positive cells within a given lamina, all dopaminergic neurons of a given nucleus, etc.). Also, they may consist of spatially distributed neurons or form a continuous block of tissue.  This SiteType thus is the most general type above the single neuron level."
+  },
+  {
+   "SiteType": "Neuron_Soma_3D",
+   "Description": "This SiteType is used for the representation of experimental data referring to the soma of a single neuron."
+  },
+  {
+   "SiteType": "Nucl_SubCtx_3D",
+   "Description": "This SiteType is used for the representation of experimental data referring to subcortical nuclei and their subparts. These data are usually represented by sections (e.g. amygdaloid nuclei in Amaral et al. 1992 or thalamic nuclei in Olszewski 1952)."
+  }
+ ]
+}

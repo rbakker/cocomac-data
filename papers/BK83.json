@@ -1,0 +1,1031 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 48,
+  "TextID": "BK83",
+  "Summary": "Bullier, J et al. (BK83)",
+  "Title": "Projection of the lateral geniculate nucleus onto cortical area V2 in the macaque monkey",
+  "Abstract": "Recent publications have demonstrated a projection of the lateral geniculate nucleus (LGN) onto extrastriate cortical regions in the old world monkey but have failed to identify a projection from this nucleus to V2, the area adjacent to the striate cortex. In this report we show that such a projection exists, as demonstrated by the retrograde transport of the fluorescent labels fast blue (FB) and diamidino yellow (DY). Neurons labelled after V2 injections are more scattered in the LGN than the cells backfilled by the V1 injections and mostly belong to the interlaminar zones and the S layers, regions which are largely devoid of neurons labelled by the V1 injections.",
+  "Year": 1983,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Bullier, J",
+    "Kennedy, H"
+  ],
+  "JournalArticle": {
+    "ID": 45,
+    "PMID": 6201379,
+    "Journal": "Exp. Brain Res.",
+    "Volume": "53",
+    "Pages": "168-172"
+  },
+  "BrainMap": {
+    "ID": 48,
+    "BrainMap": "BK83",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 6,
+    "UnspecificAdoption": {
+      "ID": 22
+    },
+    "BrainSites": [
+      {
+        "ID": 1019,
+        "BrainSite": "BK83-LGN",
+        "Acronym": "LGN - LATERAL GENICULATE NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1020,
+        "BrainSite": "BK83-LGN_il",
+        "Acronym": "LGN_IL - INTRALAMINAR PARTS OF THE LGN",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1021,
+        "BrainSite": "BK83-LGN_l",
+        "Acronym": "LGN_L - LGN MAIN LAMINAS",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1022,
+        "BrainSite": "BK83-LGN_s",
+        "Acronym": "LGN_S - SUPERFICIAL LAYERS OF THE LGN",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1023,
+        "BrainSite": "BK83-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1024,
+        "BrainSite": "BK83-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 1445,
+      "BrainSite_A": "BK83-V2",
+      "BrainSite_B": "GGS81-V2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 168",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1446,
+      "BrainSite_A": "BK83-V2",
+      "BrainSite_B": "VZ78-V2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 168",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1447,
+      "BrainSite_A": "BK83-LGN",
+      "BrainSite_B": "BK83-LGN_il",
+      "RelationCode": "L",
+      "Reference_Text": "p. 170",
+      "Reference_Figures": "2",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 1448,
+      "BrainSite_A": "BK83-LGN",
+      "BrainSite_B": "BK83-LGN_l",
+      "RelationCode": "L",
+      "Reference_Text": "p. 170",
+      "Reference_Figures": "2",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 1449,
+      "BrainSite_A": "BK83-LGN",
+      "BrainSite_B": "BK83-LGN_s",
+      "RelationCode": "L",
+      "Reference_Text": "p. 170",
+      "Reference_Figures": "2",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 70,
+      "Reference_Text": "pp. 168-169",
+      "Reference_Figures": "Fig. 1",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "7-11 d",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 70,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "adult",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 55,
+            "MacaqueSpecies": "Macaca irus",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 359,
+          "BrainSite": "BK83-V1",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 171 (Table 1)",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5 - 1",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 488,
+              "Reference_Text": "p. 171 (Table 1)",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 6281,
+                  "BrainSite": "BK83-LGN_l",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6282,
+                  "BrainSite": "BK83-LGN",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 360,
+          "BrainSite": "BK83-V2",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 171 (Table 1)",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5 - 1",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 489,
+              "Reference_Text": "p. 171 (Table 1)",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 6283,
+                  "BrainSite": "BK83-LGN",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6284,
+                  "BrainSite": "BK83-LGN_l",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6285,
+                  "BrainSite": "BK83-LGN_s",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6286,
+                  "BrainSite": "BK83-LGN_il",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 361,
+          "BrainSite": "BK83-V2",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 171 (Table 1)",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5 - 1",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 490,
+              "Reference_Text": "p. 171 (Table 1)",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 6287,
+                  "BrainSite": "BK83-LGN",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6288,
+                  "BrainSite": "BK83-LGN_s",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6289,
+                  "BrainSite": "BK83-LGN_l",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6290,
+                  "BrainSite": "BK83-LGN_il",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 362,
+          "BrainSite": "BK83-V2",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 171 (Table 1)",
+          "Reference_Figures": "Fig. 1",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5 - 1",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 491,
+              "Reference_Text": "p. 171 (Table 1)",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 6291,
+                  "BrainSite": "NK78-LGN_1",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6292,
+                  "BrainSite": "BK83-LGN_il",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6293,
+                  "BrainSite": "NK78-LGN_0",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6294,
+                  "BrainSite": "NK78-LGN_6",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6295,
+                  "BrainSite": "BK83-LGN",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6296,
+                  "BrainSite": "NK78-LGN_2",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6297,
+                  "BrainSite": "BK83-LGN_l",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6298,
+                  "BrainSite": "SQK00-LGN_k1",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6299,
+                  "BrainSite": "SQK00-LGN_pc",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6300,
+                  "BrainSite": "NK78-LGN_5",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6301,
+                  "BrainSite": "BK83-LGN_s",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6302,
+                  "BrainSite": "NK78-LGN_3",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6303,
+                  "BrainSite": "SQK00-LGN_mc",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6304,
+                  "BrainSite": "NK78-LGN_4",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 363,
+          "BrainSite": "BK83-V2",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 171 (Table 1)",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5 - 1",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 492,
+              "Reference_Text": "p. 171 (Table 1)",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 6305,
+                  "BrainSite": "BK83-LGN",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6306,
+                  "BrainSite": "BK83-LGN_s",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6307,
+                  "BrainSite": "BK83-LGN_l",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6308,
+                  "BrainSite": "BK83-LGN_il",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 71,
+      "Reference_Text": "pp. 168-169",
+      "Reference_Figures": "Fig. 1",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "7-11 d",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 71,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "adult",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 56,
+            "MacaqueSpecies": "Macaca irus",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 364,
+          "BrainSite": "BK83-V2",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 171 (Table 1)",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5 - 1",
+          "Concentration": "3%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 493,
+              "Reference_Text": "p. 171 (Table 1)",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 6309,
+                  "BrainSite": "BK83-LGN_l",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6310,
+                  "BrainSite": "BK83-LGN_il",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6311,
+                  "BrainSite": "BK83-LGN_s",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6312,
+                  "BrainSite": "BK83-LGN",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 365,
+          "BrainSite": "BK83-V1",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 171 (Table 1)",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5 - 1",
+          "Concentration": "3%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 494,
+              "Reference_Text": "p. 171 (Table 1)",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 6313,
+                  "BrainSite": "BK83-LGN",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6314,
+                  "BrainSite": "BK83-LGN_l",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 366,
+          "BrainSite": "BK83-V1",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 171 (Table 1)",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5 - 1",
+          "Concentration": "3%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 495,
+              "Reference_Text": "p. 171 (Table 1)",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 6315,
+                  "BrainSite": "BK83-LGN_l",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6316,
+                  "BrainSite": "BK83-LGN",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 367,
+          "BrainSite": "BK83-V1",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 171 (Table 1)",
+          "Reference_Figures": "Fig. 1",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5 - 1",
+          "Concentration": "3%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 496,
+              "Reference_Text": "p. 171 (Table 1)\r\np. 171 (Table 1)",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 6317,
+                  "BrainSite": "NK78-LGN_2",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6318,
+                  "BrainSite": "BK83-LGN_s",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6319,
+                  "BrainSite": "BK83-LGN_il",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6320,
+                  "BrainSite": "BK83-LGN_l",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "1",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6321,
+                  "BrainSite": "SQK00-LGN_mc",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6322,
+                  "BrainSite": "NK78-LGN_1",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6323,
+                  "BrainSite": "NK78-LGN_4",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6324,
+                  "BrainSite": "NK78-LGN_0",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6325,
+                  "BrainSite": "BK83-LGN",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6326,
+                  "BrainSite": "NK78-LGN_3",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6327,
+                  "BrainSite": "NK78-LGN_6",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6328,
+                  "BrainSite": "SQK00-LGN_pc",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6329,
+                  "BrainSite": "NK78-LGN_5",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6330,
+                  "BrainSite": "SQK00-LGN_k1",
+                  "PDC_Site": "P",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 368,
+          "BrainSite": "BB47-PG",
+          "PDC_Site": "G",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 171 (Table 1)",
+          "Reference_Figures": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5 - 1",
+          "Concentration": "3%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 497,
+              "Reference_Text": "p. 171",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 6331,
+                  "BrainSite": "BK83-LGN",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6332,
+                  "BrainSite": "BK83-LGN_s",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 6333,
+                  "BrainSite": "BK83-LGN_il",
+                  "PDC_Site": "F",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

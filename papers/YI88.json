@@ -1,0 +1,1210 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 440,
+  "TextID": "YI88",
+  "Summary": "Yukie, M et al. (YI88)",
+  "Title": "Direct projections from the ventral TE area of the inferotemporal cortex to the hippocampal field CA1 in the monkey",
+  "Abstract": "Anterogradely labeled terminals were found densely in field CA1, but not in any other field, of the hippocampal formation following injections of horseradish peroxidase into the ventral TE area of the inferotemporal cortex, whereas no label was seen in any field of the hippocampal formation following injections into the dorsal TE area. The labeled terminals were distributed mainly in a medial part of the stratum moleculare of field CA1 throughout its rostrocaudal extent. The present finding provides the first demonstration of direct projections from the inferotemporal cortex to the hippocampal formation.",
+  "Year": 1988,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Yukie, M",
+    "Iwai, E"
+  ],
+  "JournalArticle": {
+    "ID": 410,
+    "PMID": 2456493,
+    "Journal": "Neurosci. Lett.",
+    "Volume": "88",
+    "Pages": "6-10"
+  },
+  "BrainMap": {
+    "ID": 440,
+    "BrainMap": "YI88",
+    "Delineation_BrainSites": 16,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 315,
+      "Reference_Figures": "Figs. 1-2",
+      "Region_Parcellation": "Area TE, hippocampal formation",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)",
+      "RelatedMaps": "BB47, B09, L34, VP75",
+      "Comments": "There were no abbreviations for their own defined subfields of CA1, which should correspond to those subfields of CA1(CA1a-c) defined by Lorente de Nò ('34).\r\nTherefore, we called the medial one-third field of CA1 area       CA1-med, the middle one-third field of CA1 area CA1-mid, and the lateral one-third of CA1 area CA1-lat."
+    },
+    "Methods": [
+      {
+        "ID": 440,
+        "Criterion": "cytoarchitecture",
+        "MethodicalDetails": "Nissl staining",
+        "Reference_Text": "p. 7"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 8054,
+        "BrainSite": "YI88-CA1",
+        "Acronym": "CA1 - CA1 SUBFIELD OF AMMON`S HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8055,
+        "BrainSite": "YI88-CA1lat",
+        "Acronym": "CA1LAT - CA1 SUBFIELD OF CORNU AMMONIS: LATERAL ON",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8056,
+        "BrainSite": "YI88-DG",
+        "Acronym": "DG - DENTATE GYRUS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8057,
+        "BrainSite": "YI88-ProS",
+        "Acronym": "PROS - PROSUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8058,
+        "BrainSite": "YI88-Sub",
+        "Acronym": "SUB - SUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8059,
+        "BrainSite": "YI88-TE",
+        "Acronym": "TE - INFEROTEMPORAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8060,
+        "BrainSite": "YI88-TEd",
+        "Acronym": "TED - DORSAL PART OF AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8061,
+        "BrainSite": "YI88-TEv",
+        "Acronym": "TEV - VENTRAL PART OF AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8062,
+        "BrainSite": "YI88-CA1med",
+        "Acronym": "CA1MED - CA1 SUBFIELD OF CORNU AMMONIS: MEDIAL ONE",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8063,
+        "BrainSite": "YI88-CA1med-sm",
+        "Acronym": "CA1MED-SM - CA1 SUBFIELD OF CORNU AMMONIS: MEDIAL ",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8064,
+        "BrainSite": "YI88-CA1med-sp",
+        "Acronym": "CA1MED-SP - CA1 SUBFIELD OF CORNU AMMONIS: MEDIAL ",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8065,
+        "BrainSite": "YI88-CA1med-sr",
+        "Acronym": "CA1MED-SR - CA1 SUBFIELD OF CORNU AMMONIS: MEDIAL ",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8066,
+        "BrainSite": "YI88-CA1mid",
+        "Acronym": "CA1MID - CA1 SUBFIELD OF CORNU AMMONIS: MIDDLE ONE",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8067,
+        "BrainSite": "YI88-CA2",
+        "Acronym": "CA2 - CA2 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8068,
+        "BrainSite": "YI88-CA3",
+        "Acronym": "CA3 - CA3 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8069,
+        "BrainSite": "YI88-CA4",
+        "Acronym": "CA4 - CA4 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8802,
+      "BrainSite_A": "YI88-CA1med",
+      "BrainSite_B": "YI88-CA1med-sm",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 7-8",
+      "Reference_Figures": "2b",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 8803,
+      "BrainSite_A": "YI88-CA1med",
+      "BrainSite_B": "YI88-CA1med-sp",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 7-8",
+      "Reference_Figures": "2b",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 8804,
+      "BrainSite_A": "YI88-CA1med",
+      "BrainSite_B": "YI88-CA1med-sr",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 7-8",
+      "Reference_Figures": "2b",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 8805,
+      "BrainSite_A": "YI88-CA1",
+      "BrainSite_B": "L34-CA1",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8806,
+      "BrainSite_A": "YI88-CA1lat",
+      "BrainSite_B": "L34-CA1c",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8807,
+      "BrainSite_A": "YI88-TE",
+      "BrainSite_B": "BB47-TE",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8808,
+      "BrainSite_A": "YI88-TEd",
+      "BrainSite_B": "B09-21",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8809,
+      "BrainSite_A": "YI88-TEv",
+      "BrainSite_B": "B09-20",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8810,
+      "BrainSite_A": "YI88-CA1",
+      "BrainSite_B": "YI88-CA1lat",
+      "RelationCode": "L",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8811,
+      "BrainSite_A": "YI88-CA1",
+      "BrainSite_B": "YI88-CA1med",
+      "RelationCode": "L",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8812,
+      "BrainSite_A": "YI88-CA1",
+      "BrainSite_B": "YI88-CA1mid",
+      "RelationCode": "L",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8813,
+      "BrainSite_A": "YI88-TE",
+      "BrainSite_B": "YI88-TEd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "C",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8814,
+      "BrainSite_A": "YI88-TE",
+      "BrainSite_B": "YI88-TEv",
+      "RelationCode": "L",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "C",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8815,
+      "BrainSite_A": "YI88-CA1med",
+      "BrainSite_B": "L34-CA1a",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8816,
+      "BrainSite_A": "YI88-CA1mid",
+      "BrainSite_B": "L34-CA1b",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8817,
+      "BrainSite_A": "YI88-CA2",
+      "BrainSite_B": "L34-CA2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8818,
+      "BrainSite_A": "YI88-CA3",
+      "BrainSite_B": "L34-CA3",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8819,
+      "BrainSite_A": "YI88-CA4",
+      "BrainSite_B": "L34-CA4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8820,
+      "BrainSite_A": "YI88-DG",
+      "BrainSite_B": "L34-FD",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8821,
+      "BrainSite_A": "YI88-ProS",
+      "BrainSite_B": "L34-Pros.",
+      "RelationCode": "I",
+      "BrainSite_A_text": "YI88-Pros",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8822,
+      "BrainSite_A": "YI88-Sub",
+      "BrainSite_B": "L34-Sub.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "- / 1-2",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8]. The border between them was established as the anterior middle temporal sulcus and its caudal extension toward the gaze point in area V1. The delineations of the hippocampal formation were based on the descriptions of Lorente de Nò [9] and Van Hoesen and Pandya [14]. The hippocampal formation included 7 fields of the dentate gyrus, fields CA1-4, the prosubiculum and subiculum. Lorente de Nó [9] has subdivided field CA1 into 3 subfields named CA1a, CA1b, and CA1c. We adopted this classification to refer to the portion of label. Although Nissl-stained material do not clarify the borders between subfields CA1a, CA1b and CA1c, these subfields were defined as the medial, middle and lateral one-third of field CA1, respectively. The border between subfield CA1a and the prosubiculum was defined by the appearance of polymorph layer in the prosubiculum [9].\" (p. 7)"
+    },
+    {
+      "ID": 8823,
+      "BrainSite_A": "YI88-TEd",
+      "BrainSite_B": "B05-21",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of Von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8].\""
+    },
+    {
+      "ID": 8824,
+      "BrainSite_A": "YI88-TEv",
+      "BrainSite_B": "B05-20",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical arae TE and the hippocampal formation were the same as were described in our previous study [7]. Area TE and its surrounding areas of TEO, TF, TH, TG and 35 (perirhinal ) were delineated on the cytoarchitectonic parcellations of Von Bonin and Bailey [15] and Brodmann [1]. In this study, area TE was divided ointo the dorsal and ventral TE fields (TEd and TEv, respectively), because Brodmann [1] subdivided the inferotemporal cortex cytoarchitectonically into areas 20 and 21, which correspond to fields TEv and TEd, respectively. In fact, these two fields are different from each other in their connectivities with the amygdala [8].\""
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 732,
+      "Reference_Text": "p. 6",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 732,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 753,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "1"
+          },
+          {
+            "ID": 754,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 3145,
+          "BrainSite": "YI88-TEv",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 7-8",
+          "Reference_Figures": "Fig. 1A",
+          "Citation": "\"The HRP injection sites in the 7 cases are indicated in Fig. 1A. In all cases, the needle tracks for the injections remained within the gray matter. Each injection site was well localized within either the TEd or TEv field; no diffusion into neighboring areas of 35 (perirhinal), TEO, TF, TH and TG was seen in any case.\r\nIn all cases with field TEv injections (cases 1-4), whether of WGA-HRP or free HRP, anterograde label was found in hippocampal field CA1 ipsilateral to the injections, but no label  was encountered in any other field or in the contralateral hippocampal formation.\" (p. 7)\r\n\"The label in cases with injections into the anterior TEv field (cases 1 and 2) was heavier and more extensive than that in cases with the posterior TEv injections (cases 3 and 4).\" (p. 7)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.09",
+          "Concentration": "50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 3146,
+          "BrainSite": "YI88-TEd",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 8",
+          "Reference_Figures": "Fig. 1A",
+          "Citation": "\"In cases with TEd injections (cases 5-7), neither anterograde nor retrograde label was found in any field of the hippocampal formation.\" (p. 8)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.09",
+          "Concentration": "50",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        }
+      ]
+    },
+    {
+      "ID": 733,
+      "Reference_Text": "p. 6",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 733,
+        "Nbr_AllAnimals": "5",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 755,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 756,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 3147,
+          "BrainSite": "YI88-TEv",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 7-8",
+          "Reference_Figures": "Fig. 1A",
+          "Citation": "\"The HRP injection sites in the 7 cases are indicated in Fig. 1A. In all cases, the needle tracks for the injections remained within the gray matter. Each injection site was well localized within either the TEd or TEv field; no diffusion into neighboring areas of 35 (perirhinal), TEO, TF, TH and TG was seen in any case.\r\nIn all cases with field TEv injections (cases 1-4), whether of WGA-HRP or free HRP, anterograde label was found in hippocampal field CA1 ipsilateral to the injections, but no label  was encountered in any other field or in the contralateral hippocampal formation.\" (p. 7)\r\n\"The label in cases with injections into the anterior TEv field (cases 1 and 2) was heavier and more extensive than that in cases with the posterior TEv injections (cases 3 and 4).\" (p. 7)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3722,
+              "Citation": "\"The HRP injection sites in the 7 cases are indicated in Fig. 1A. In all cases, the needle tracks for the injections remained within the gray matter. Each injection site was well localized within either the TEd or TEv field; no diffusion into neighboring areas of 35 (perirhinal), TEO, TF, TH and TG was seen in any case.\r\nIn all cases with field TEv injections (cases 1-4), whether of WGA-HRP or free HRP, anterograde label was found in hippocampal field CA1 ipsilateral to the injections, but no label  was encountered in any other field or in the contralateral hippocampal formation.\" (p. 7)\r\n\"The label in cases with injections into the anterior TEv field (cases 1 and 2) was heavier and more extensive than that in cases with the posterior TEv injections (cases 3 and 4).\" (p. 7)",
+              "Reference_Text": "pp. 7-9",
+              "Reference_Figures": "Figs. 1-2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 41626,
+                  "BrainSite": "YI88-Sub",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41627,
+                  "BrainSite": "YI88-CA3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41628,
+                  "BrainSite": "YI88-CA2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41629,
+                  "BrainSite": "YI88-CA4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41630,
+                  "BrainSite": "YI88-CA1med-sp",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41631,
+                  "BrainSite": "YI88-ProS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41632,
+                  "BrainSite": "YI88-DG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41633,
+                  "BrainSite": "YI88-CA1med-sr",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41634,
+                  "BrainSite": "YI88-CA1med-sm",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 3723,
+              "Reference_Text": "pp.8,  9 (description of figure 2)",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 41635,
+                  "BrainSite": "YI88-CA2",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41636,
+                  "BrainSite": "YI88-CA1med-sp",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41637,
+                  "BrainSite": "YI88-CA4",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41638,
+                  "BrainSite": "YI88-ProS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41639,
+                  "BrainSite": "YI88-DG",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41640,
+                  "BrainSite": "YI88-CA3",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41641,
+                  "BrainSite": "YI88-Sub",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 3724,
+              "Citation": "\"The HRP injection sites in the 7 cases are indicated in Fig. 1A. In all cases, the needle tracks for the injections remained within the gray matter. Each injection site was well localized within either the TEd or TEv field; no diffusion into neighboring areas of 35 (perirhinal), TEO, TF, TH and TG was seen in any case.\r\nIn all cases with field TEv injections (cases 1-4), whether of WGA-HRP or free HRP, anterograde label was found in hippocampal field CA1 ipsilateral to the injections, but no label  was encountered in any other field or in the contralateral hippocampal formation.\" (p. 7)\r\n\"The label in cases with injections into the anterior TEv field (cases 1 and 2) was heavier and more extensive than that in cases with the posterior TEv injections (cases 3 and 4).\" (p. 7)",
+              "Reference_Text": "pp. 7-9",
+              "Reference_Figures": "-",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 41642,
+                  "BrainSite": "YI88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41643,
+                  "BrainSite": "YI88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41644,
+                  "BrainSite": "YI88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41645,
+                  "BrainSite": "YI88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41646,
+                  "BrainSite": "YI88-Sub",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41647,
+                  "BrainSite": "YI88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41648,
+                  "BrainSite": "YI88-ProS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3148,
+          "BrainSite": "YI88-TEv",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 7-8",
+          "Reference_Figures": "Fig. 1A",
+          "Citation": "\"The HRP injection sites in the 7 cases are indicated in Fig. 1A. In all cases, the needle tracks for the injections remained within the gray matter. Each injection site was well localized within either the TEd or TEv field; no diffusion into neighboring areas of 35 (perirhinal), TEO, TF, TH and TG was seen in any case.\r\nIn all cases with field TEv injections (cases 1-4), whether of WGA-HRP or free HRP, anterograde label was found in hippocampal field CA1 ipsilateral to the injections, but no label  was encountered in any other field or in the contralateral hippocampal formation.\" (p. 7)\r\n\"The label in cases with injections into the anterior TEv field (cases 1 and 2) was heavier and more extensive than that in cases with the posterior TEv injections (cases 3 and 4).\" (p. 7)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.05",
+          "Concentration": "50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 3149,
+          "BrainSite": "YI88-TEv",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 7-8",
+          "Reference_Figures": "Fig. 1A",
+          "Citation": "\"The HRP injection sites in the 7 cases are indicated in Fig. 1A. In all cases, the needle tracks for the injections remained within the gray matter. Each injection site was well localized within either the TEd or TEv field; no diffusion into neighboring areas of 35 (perirhinal), TEO, TF, TH and TG was seen in any case.\r\nIn all cases with field TEv injections (cases 1-4), whether of WGA-HRP or free HRP, anterograde label was found in hippocampal field CA1 ipsilateral to the injections, but no label  was encountered in any other field or in the contralateral hippocampal formation.\" (p. 7)\r\n\"The label in cases with injections into the anterior TEv field (cases 1 and 2) was heavier and more extensive than that in cases with the posterior TEv injections (cases 3 and 4).\" (p. 7)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 3150,
+          "BrainSite": "YI88-TEd",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 8",
+          "Reference_Figures": "Fig. 1A",
+          "Citation": "\"In cases with TEd injections (cases 5-7), neither anterograde nor retrograde label was found in any field of the hippocampal formation.\" (p. 8)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3725,
+              "Citation": "\"In cases with TEd injections (cases 5-7), neither anterograde nor retrograde label was found in any field of the hippocampal formation.\" (p. 8)",
+              "Reference_Text": "p. 8",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 41649,
+                  "BrainSite": "YI88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41650,
+                  "BrainSite": "YI88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41651,
+                  "BrainSite": "YI88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41652,
+                  "BrainSite": "YI88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41653,
+                  "BrainSite": "YI88-ProS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41654,
+                  "BrainSite": "YI88-Sub",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41655,
+                  "BrainSite": "YI88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 3726,
+              "Citation": "\"In cases with TEd injections (cases 5-7), neither anterograde nor retrograde label was found in any field of the hippocampal formation.\" (p. 8)",
+              "Reference_Text": "p. 8",
+              "Reference_Figures": "-",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 41656,
+                  "BrainSite": "YI88-ProS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41657,
+                  "BrainSite": "YI88-Sub",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41658,
+                  "BrainSite": "YI88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41659,
+                  "BrainSite": "YI88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41660,
+                  "BrainSite": "YI88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41661,
+                  "BrainSite": "YI88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41662,
+                  "BrainSite": "YI88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 3727,
+              "Citation": "\"In cases with TEd injections (cases 5-7), neither anterograde nor retrograde label was found in any field of the hippocampal formation.\" (p. 8)",
+              "Reference_Text": "p. 8",
+              "Reference_Figures": "-",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 41663,
+                  "BrainSite": "YI88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41664,
+                  "BrainSite": "YI88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41665,
+                  "BrainSite": "YI88-Sub",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41666,
+                  "BrainSite": "YI88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41667,
+                  "BrainSite": "YI88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41668,
+                  "BrainSite": "YI88-ProS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41669,
+                  "BrainSite": "YI88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 3728,
+              "Citation": "\"In cases with TEd injections (cases 5-7), neither anterograde nor retrograde label was found in any field of the hippocampal formation.\" (p. 8)",
+              "Reference_Text": "p. 8",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 41670,
+                  "BrainSite": "YI88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41671,
+                  "BrainSite": "YI88-Sub",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41672,
+                  "BrainSite": "YI88-ProS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41673,
+                  "BrainSite": "YI88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41674,
+                  "BrainSite": "YI88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41675,
+                  "BrainSite": "YI88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 41676,
+                  "BrainSite": "YI88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3151,
+          "BrainSite": "YI88-TEd",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 8",
+          "Reference_Figures": "Fig. 1A",
+          "Citation": "\"In cases with TEd injections (cases 5-7), neither anterograde nor retrograde label was found in any field of the hippocampal formation.\" (p. 8)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        }
+      ]
+    }
+  ]
+}

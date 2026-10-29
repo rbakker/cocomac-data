@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 220,
+  "TextID": "MB84",
+  "Summary": "Maguire, WM et al. (MB84)",
+  "Title": "Visuotopic organization of the prelunate gyrus in rhesus monkey",
+  "Abstract": "\"We have examined topographic organization of the prelunate gyrus and adjacent cortex buried in the lunate and superior temporal sulci. We recorded from cortex of awake rhesus monkeys performing a fixation task. Multiunit receptive fields were mapped with small, stationary spots of light to determine borders and points of strongest driving or \"activity centers\" of the fields. We found evidence for several distinct subdivisions of this cortex. A representation of the vertical meridian runs across the gyrus, and two crude topographic representations of the central 30 degrees of the lower quadrant, the posteromedial and anterolateral areas (area PM and area AL), share this representation of the meridian. Area AL extends from the prelunate gyrus into the posterior bank of the superior temporal sulcus; it is separated from the MT area by a narrow strip of cortex. Area PM occupies part of the prelunate gyrus and extends into the anterior bank of the lunate sulcus. Receptive field size in both AL and PM is an increasing function of eccentricity and is similar for the two areas. Medial to areas PM and AL on the prelunate gyrus is another cortical region with qualitatively different topographic organization.\"",
+  "Year": 1984,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Maguire, WM",
+    "Baizer, JS"
+  ],
+  "JournalArticle": {
+    "ID": 211,
+    "PMID": 6737038,
+    "Journal": "J. Neurosci.",
+    "Volume": "4",
+    "Pages": "1690-1704"
+  },
+  "BrainMap": {
+    "ID": 220,
+    "BrainMap": "MB84",
+    "Delineation_BrainSites": 2,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 151,
+      "Region_Parcellation": "Prelunate gyrus"
+    },
+    "Methods": [
+      {
+        "ID": 238,
+        "Criterion": "Electrophysiology"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 3965,
+        "BrainSite": "MB84-AL",
+        "Acronym": "AL - ANTEROLATERAL FIELD OF PRELUNATE GYRUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3966,
+        "BrainSite": "MB84-PM",
+        "Acronym": "PM - POSTEROMEDIAL FIELD OF PRELUNATE GYRUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  }
+}

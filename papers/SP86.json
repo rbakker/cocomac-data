@@ -1,0 +1,1567 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 362,
+  "TextID": "SP86",
+  "Summary": "Seltzer, B et al. (SP86)",
+  "Title": "Posterior parietal projections to the intraparietal sulcus of the rhesus monkey",
+  "Abstract": "",
+  "Year": 1986,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Seltzer, B",
+    "Pandya, DN"
+  ],
+  "JournalArticle": {
+    "ID": 339,
+    "PMID": 3720878,
+    "Journal": "Exp. Brain Res.",
+    "Volume": "62",
+    "Pages": "459-469"
+  },
+  "BrainMap": {
+    "ID": 362,
+    "BrainMap": "SP86",
+    "Delineation_BrainSites": 15,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 250,
+      "Region_Parcellation": "Cortex of the intraparietal sulcus",
+      "ImportantNewBrainSites": "IPd",
+      "RelatedMaps": "Repeats SP80 (area POa) and PS82 (PEa)"
+    },
+    "Methods": [
+      {
+        "ID": 376,
+        "Criterion": "Cytoarchitecture"
+      },
+      {
+        "ID": 377,
+        "Criterion": "Myeloarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 6761,
+        "BrainSite": "SP86-IPd",
+        "Acronym": "IPD - DEPTH OF THE INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6762,
+        "BrainSite": "SP86-Opt",
+        "Acronym": "OPT - OCCIPITOPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6763,
+        "BrainSite": "SP86-PGop",
+        "Acronym": "PGOP - CAUDAL PARIETAL OPERCULUM",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6764,
+        "BrainSite": "SP86-POa",
+        "Acronym": "POA - LOWER BANK OF THE INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6765,
+        "BrainSite": "SP86-POa-e",
+        "Acronym": "POA-E - LOWER BANK OF THE INTRAPARIETAL SULCUS (EX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6766,
+        "BrainSite": "SP86-POa-i",
+        "Acronym": "POA-I - LOWER BANK OF THE INTRAPARIETAL SULCUS (IN",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6767,
+        "BrainSite": "SP86-STS",
+        "Acronym": "STS - SUPERIOR TEMPORAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6768,
+        "BrainSite": "SP86-PE",
+        "Acronym": "PE - SUPERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6769,
+        "BrainSite": "SP86-PEa",
+        "Acronym": "PEA - UPPER BANK OF THE INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6770,
+        "BrainSite": "SP86-PEc",
+        "Acronym": "PEC - CAUDAL AND MEDIAL SUPERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6771,
+        "BrainSite": "SP86-PF",
+        "Acronym": "PF - ROSTRAL INFERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6772,
+        "BrainSite": "SP86-PFG",
+        "Acronym": "PFG - MIDPART OF THE INFERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6773,
+        "BrainSite": "SP86-PFop",
+        "Acronym": "PFOP - ROSTRAL PARIETAL OPERCULUM",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6774,
+        "BrainSite": "SP86-PG",
+        "Acronym": "PG - CAUDAL INFERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6775,
+        "BrainSite": "SP86-PGm",
+        "Acronym": "PGM - PARIETAL AREA PG, MEDIAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 7518,
+      "BrainSite_A": "SP86-Opt",
+      "BrainSite_B": "PS82-Opt",
+      "RelationCode": "I",
+      "Reference_Text": "p. 460",
+      "Reference_Figures": "1",
+      "PDC_Relation": "C",
+      "Citation": "\"...to locate the sites of injections and terminal label in terms of cortical cytoarchitecture according to the parcellation of Pandya and Seltzer (1982) (Fig. 1).\" (p. 460) \"Diagram of the lateral and medial surfaces of the cerebral hemisphere in Macaca mulatta to show the architectonic parcellation of the parietal lobe (Pandya and Seltzer, 1982).\" (legend to Fig. 1)"
+    },
+    {
+      "ID": 7519,
+      "BrainSite_A": "SP86-PE",
+      "BrainSite_B": "PS82-PE",
+      "RelationCode": "I",
+      "Reference_Text": "p. 460",
+      "Reference_Figures": "1",
+      "PDC_Relation": "C",
+      "Citation": "\"...to locate the sites of injections and terminal label in terms of cortical cytoarchitecture according to the parcellation of Pandya and Seltzer (1982) (Fig. 1).\" (p. 460) \"Diagram of the lateral and medial surfaces of the cerebral hemisphere in Macaca mulatta to show the architectonic parcellation of the parietal lobe (Pandya and Seltzer, 1982).\" (legend to Fig. 1)"
+    },
+    {
+      "ID": 7520,
+      "BrainSite_A": "SP86-PEc",
+      "BrainSite_B": "PS82-PEc",
+      "RelationCode": "I",
+      "Reference_Text": "p. 460",
+      "Reference_Figures": "1",
+      "PDC_Relation": "C",
+      "Citation": "\"...to locate the sites of injections and terminal label in terms of cortical cytoarchitecture according to the parcellation of Pandya and Seltzer (1982) (Fig. 1).\" (p. 460) \"Diagram of the lateral and medial surfaces of the cerebral hemisphere in Macaca mulatta to show the architectonic parcellation of the parietal lobe (Pandya and Seltzer, 1982).\" (legend to Fig. 1)"
+    },
+    {
+      "ID": 7521,
+      "BrainSite_A": "SP86-PF",
+      "BrainSite_B": "PS82-PF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 460",
+      "Reference_Figures": "1",
+      "PDC_Relation": "C",
+      "Citation": "\"...to locate the sites of injections and terminal label in terms of cortical cytoarchitecture according to the parcellation of Pandya and Seltzer (1982) (Fig. 1).\" (p. 460) \"Diagram of the lateral and medial surfaces of the cerebral hemisphere in Macaca mulatta to show the architectonic parcellation of the parietal lobe (Pandya and Seltzer, 1982).\" (legend to Fig. 1)"
+    },
+    {
+      "ID": 7522,
+      "BrainSite_A": "SP86-PFG",
+      "BrainSite_B": "PS82-PFG",
+      "RelationCode": "I",
+      "Reference_Text": "p. 460",
+      "Reference_Figures": "1",
+      "PDC_Relation": "C",
+      "Citation": "\"...to locate the sites of injections and terminal label in terms of cortical cytoarchitecture according to the parcellation of Pandya and Seltzer (1982) (Fig. 1).\" (p. 460) \"Diagram of the lateral and medial surfaces of the cerebral hemisphere in Macaca mulatta to show the architectonic parcellation of the parietal lobe (Pandya and Seltzer, 1982).\" (legend to Fig. 1)"
+    },
+    {
+      "ID": 7523,
+      "BrainSite_A": "SP86-PFop",
+      "BrainSite_B": "PS82-PFop",
+      "RelationCode": "I",
+      "Reference_Text": "p. 460",
+      "Reference_Figures": "1",
+      "PDC_Relation": "C",
+      "Citation": "\"...to locate the sites of injections and terminal label in terms of cortical cytoarchitecture according to the parcellation of Pandya and Seltzer (1982) (Fig. 1).\" (p. 460) \"Diagram of the lateral and medial surfaces of the cerebral hemisphere in Macaca mulatta to show the architectonic parcellation of the parietal lobe (Pandya and Seltzer, 1982).\" (legend to Fig. 1)"
+    },
+    {
+      "ID": 7524,
+      "BrainSite_A": "SP86-PG",
+      "BrainSite_B": "PS82-PG",
+      "RelationCode": "I",
+      "Reference_Text": "p. 460",
+      "Reference_Figures": "1",
+      "PDC_Relation": "C",
+      "Citation": "\"...to locate the sites of injections and terminal label in terms of cortical cytoarchitecture according to the parcellation of Pandya and Seltzer (1982) (Fig. 1).\" (p. 460) \"Diagram of the lateral and medial surfaces of the cerebral hemisphere in Macaca mulatta to show the architectonic parcellation of the parietal lobe (Pandya and Seltzer, 1982).\" (legend to Fig. 1)"
+    },
+    {
+      "ID": 7525,
+      "BrainSite_A": "SP86-PGm",
+      "BrainSite_B": "PS82-PGm",
+      "RelationCode": "I",
+      "Reference_Text": "p. 460",
+      "Reference_Figures": "1",
+      "PDC_Relation": "C",
+      "Citation": "\"...to locate the sites of injections and terminal label in terms of cortical cytoarchitecture according to the parcellation of Pandya and Seltzer (1982) (Fig. 1).\" (p. 460) \"Diagram of the lateral and medial surfaces of the cerebral hemisphere in Macaca mulatta to show the architectonic parcellation of the parietal lobe (Pandya and Seltzer, 1982).\" (legend to Fig. 1)"
+    },
+    {
+      "ID": 7526,
+      "BrainSite_A": "SP86-PGop",
+      "BrainSite_B": "PS82-PGop",
+      "RelationCode": "I",
+      "Reference_Text": "p. 460",
+      "Reference_Figures": "1",
+      "PDC_Relation": "C",
+      "Citation": "\"...to locate the sites of injections and terminal label in terms of cortical cytoarchitecture according to the parcellation of Pandya and Seltzer (1982) (Fig. 1).\" (p. 460) \"Diagram of the lateral and medial surfaces of the cerebral hemisphere in Macaca mulatta to show the architectonic parcellation of the parietal lobe (Pandya and Seltzer, 1982).\" (legend to Fig. 1)"
+    },
+    {
+      "ID": 7527,
+      "BrainSite_A": "SP86-PEa",
+      "BrainSite_B": "PS82-PEa",
+      "RelationCode": "I",
+      "Reference_Text": "p. 461",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7528,
+      "BrainSite_A": "SP86-POa",
+      "BrainSite_B": "SP80-POa",
+      "RelationCode": "I",
+      "Reference_Text": "p. 461",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7529,
+      "BrainSite_A": "SP86-POa-e",
+      "BrainSite_B": "SP80-POa-e",
+      "RelationCode": "I",
+      "Reference_Text": "p. 461",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7530,
+      "BrainSite_A": "SP86-POa-i",
+      "BrainSite_B": "SP80-POa-i",
+      "RelationCode": "I",
+      "Reference_Text": "p. 461",
+      "Reference_Figures": "-",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 620,
+      "Reference_Text": "p. 460",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "7-10 d",
+      "Thickness_Sections": "?",
+      "Animals": {
+        "ID": 620,
+        "Nbr_AllAnimals": "22",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 642,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "22"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 180,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "?",
+          "SpecificActivity": "40-80",
+          "Ratio": "?"
+        },
+        {
+          "ID": 181,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "?",
+          "SpecificActivity": "40-80",
+          "Ratio": "?"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2607,
+          "BrainSite": "PS82-PE",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 462",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"...injections in the rostral and dorsal superior parietal lobule (...area PE)...\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3131,
+              "Reference_Text": "p. 462",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36108,
+                  "BrainSite": "SP86-PEa",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36109,
+                  "BrainSite": "SP86-POa",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36110,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2608,
+          "BrainSite": "PS82-PGm",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 464",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"...inn case 10 the injection was...restricted to areas PGm and PEci.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1178,
+              "BrainSite": "PS82-PEci",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3132,
+              "Reference_Text": "p. 464",
+              "Reference_Figures": "Figs. 6, 7B",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36111,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4977,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36112,
+                  "BrainSite": "SP86-PEa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4978,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36113,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4979,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2609,
+          "BrainSite": "PS82-PF",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 465",
+          "Reference_Figures": "Figs. 3, 5",
+          "Citation": "\"Cases 11-13 received isotope injections in the rostralmost portion of the inferior parietal lobule (area PF and rostral PFG). The injections also encroached upon the lower bank of the rostral tip of the intraparietal sulcus (area 2).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1179,
+              "BrainSite": "B09-2",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            },
+            {
+              "ID": 1180,
+              "BrainSite": "PS82-PFG",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3133,
+              "Reference_Text": "p. 465",
+              "Reference_Figures": "Fig. 5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36114,
+                  "BrainSite": "PS82-PF",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4980,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36115,
+                  "BrainSite": "PS82-PFG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4981,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36116,
+                  "BrainSite": "B09-2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4982,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36117,
+                  "BrainSite": "SP86-POa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4983,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36118,
+                  "BrainSite": "SP86-PEa",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36119,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2610,
+          "BrainSite": "PS82-PFG",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 465",
+          "Reference_Figures": "Figs. 3, 5",
+          "Citation": "\"The injection in case 14 was situated...in the midinferior parietal lobule (area PFG and rostral area PG) and avoided both the lower bank of the intraparietal sulcus and the upper bank of the Sylvian fissure.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1181,
+              "BrainSite": "PS82-PG",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3134,
+              "Reference_Text": "p. 465",
+              "Reference_Figures": "Fig. 5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36120,
+                  "BrainSite": "PS82-PFG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36121,
+                  "BrainSite": "PS82-PG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36122,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "K",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4984,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36123,
+                  "BrainSite": "SP86-POa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2611,
+          "BrainSite": "PS82-PFop",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 465",
+          "Reference_Figures": "Figs. 3, 5",
+          "Citation": "\"...injection of the mid-inferior parietal lobule which extended into the parietal operculum (area PFop and PGop).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1182,
+              "BrainSite": "PS82-PGop",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3135,
+              "Reference_Text": "p. 465",
+              "Reference_Figures": "Fig. 5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36124,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "K",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4985,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36125,
+                  "BrainSite": "SP86-POa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2612,
+          "BrainSite": "SP86-POa",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p, 465",
+          "Reference_Figures": "Figs. 3, 5",
+          "Citation": "\"Case 16 was also situated at the level of the mid-inferior parietal lobule, but this injection involved both the lower rim of the intraparietal sulcus and a portion of the lower bank, including area POa.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1183,
+              "BrainSite": "PS82-PFG",
+              "PDC_Site": "E",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3136,
+              "Reference_Text": "p. 465",
+              "Reference_Figures": "Figs. 5, 6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36126,
+                  "BrainSite": "SP86-POa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "K",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4986,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36127,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2613,
+          "BrainSite": "PS82-PG",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 465",
+          "Reference_Figures": "Figs. 3, 5",
+          "Citation": "\"There were five monkeys with injections of the caudal inferior parietal lobule (caudal area PG and area Opt...). The injection site in case 18 extended from the lower lip of the intraparietal sulcus to the upper bank of the superior temporal sulcus.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1184,
+              "BrainSite": "PS82-Opt",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3137,
+              "Reference_Text": "p. 466",
+              "Reference_Figures": "Figs. 5, 6, 7D",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36128,
+                  "BrainSite": "PS82-PG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4987,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36129,
+                  "BrainSite": "PS82-Opt",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4988,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36130,
+                  "BrainSite": "SP86-POa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36131,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4989,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2614,
+          "BrainSite": "PS82-PG",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 465-466",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"There were five monkeys with injections of the caudal inferior parietal lobule (caudal area PG and area Opt...)...Injections restricted to the ventral sector of the caudal inferior parietal lobule...which included, in case 21, a portion of the upper bank of the superior temporal sulcus...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1185,
+              "BrainSite": "PS82-Opt",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3138,
+              "Reference_Text": "p. 466",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36132,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4990,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36133,
+                  "BrainSite": "SP86-POa",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2615,
+          "BrainSite": "PS82-PG",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 466",
+          "Reference_Figures": "Figs. 3, 5",
+          "Citation": "\"There were five monkeys with injections of the caudal inferior parietal lobule (caudal area PG and area Opt...)...injection of the dorsal sector of the caudal inferior parietal lobule (case 22)...\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1186,
+              "BrainSite": "PS82-Opt",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3139,
+              "Reference_Text": "p. 466",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36134,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36135,
+                  "BrainSite": "SP86-POa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "K",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4991,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2616,
+          "BrainSite": "PS82-PEci",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 462",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"...injections...in the caudalmost segment of the cingulate sulcus...(...area PEci)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3140,
+              "Reference_Text": "p. 462",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36136,
+                  "BrainSite": "SP86-PEa",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36137,
+                  "BrainSite": "SP86-POa",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36138,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2617,
+          "BrainSite": "PS82-PE",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 463",
+          "Reference_Figures": "Figs. 3, 4",
+          "Citation": "\"Case 4 had an injection in the ventralmost portion of the rostral superior parietal lobule (area PE).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3141,
+              "Reference_Text": "p. 463",
+              "Reference_Figures": "Figs. 4, 6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36139,
+                  "BrainSite": "PS82-PEa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4992,
+                      "Laminae": "???X??",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36140,
+                  "BrainSite": "B09-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4993,
+                      "Laminae": "X00000",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36141,
+                  "BrainSite": "PS82-PE",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4994,
+                      "Laminae": "???X??",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36142,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4995,
+                      "Laminae": "???X??",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36143,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36144,
+                  "BrainSite": "SP86-POa",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2618,
+          "BrainSite": "PS82-PEc",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 463",
+          "Reference_Figures": "Figs. 3, 4",
+          "Citation": "\"In case 5, the injection straddled the upper lip of the intraparietal sulcus and involved both areas PEc and PEa.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1187,
+              "BrainSite": "SP86-PEa",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3142,
+              "Reference_Text": "p. 463",
+              "Reference_Figures": "Figs. 4, 7A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36145,
+                  "BrainSite": "PS82-PE",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4996,
+                      "Laminae": "X00000",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36146,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4997,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36147,
+                  "BrainSite": "SP86-PEa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4998,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36148,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4999,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2619,
+          "BrainSite": "PS82-PEc",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 463",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"The injection in case 8...principally affecting area PEc with relatively little involvement of area PEa within the intraparietal sulcus.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4",
+          "Concentration": "0.4-1.0",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1188,
+              "BrainSite": "SP86-PEa",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "F"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3143,
+              "Reference_Text": "p. 463",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36149,
+                  "BrainSite": "SP86-PEa",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5000,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36150,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5001,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2620,
+          "BrainSite": "PS82-PEc",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 464",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"In case 9, the injection involved the caudalmost sector of area PEc as well as areas PGm and PEci...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.0",
+          "Concentration": "?",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1189,
+              "BrainSite": "PS82-PEci",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1190,
+              "BrainSite": "PS82-PGm",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3144,
+              "Reference_Text": "p. 464",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36151,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5002,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36152,
+                  "BrainSite": "SP86-PEa",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5003,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36153,
+                  "BrainSite": "SP86-IPd",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5004,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

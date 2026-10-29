@@ -1,0 +1,614 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 208,
+  "TextID": "LMGM99",
+  "Summary": "Luppino, G et al. (LMGM99)",
+  "Title": "Largely segregated parietofrontal connections linking rostral intraparietal cortex (areas AIP and VIP) and the ventral premotor cortex (areas F5 and F4)",
+  "Abstract": "Two functionally different cortical areas are located in the rostral part of the intraparietal sulcus (IP): the ventral intraparietal area (VIP), along the fundus of the sulcus, and the anterior intraparietal area (AIP), rostral in the lateral bank. VIP and AIP have functional properties comparable to those of the ventral premotor areas, F4 and F5, respectively. The aim of this study was to establish whether these intraparietal and premotor areas have direct and specific anatomical connections. Neural tracers were injected in F4, F5, and AIP in three macaque monkeys. The results showed that F4 and F5 are targets of strong projections from VIP and AIP, respectively, and that the linkage between F5 and AIP is highly selective. These data support the notion that parietofrontal connections selectively link areas displaying similar functional properties and form largely segregated anatomical circuits. Each of these circuits is possibly dedicated to specific aspects of sensorimotor transformations. In particular, the AIP-F5 circuit should play a crucial role in visuomotor transformation for grasping, the VIP-F4 circuit is possibly involved in peripersonal space coding for movement.",
+  "Year": 1999,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Luppino, G",
+    "Murata, A",
+    "Govoni, P",
+    "Matelli, M"
+  ],
+  "JournalArticle": {
+    "ID": 199,
+    "PMID": 10473756,
+    "Journal": "Exp. Brain Res.",
+    "Volume": "128",
+    "Pages": "181-187"
+  },
+  "BrainMap": {
+    "ID": 208,
+    "BrainMap": "LMGM99",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 6,
+    "UnspecificAdoption": {
+      "ID": 95,
+      "Reference_Text": "pp. 181-182"
+    },
+    "BrainSites": [
+      {
+        "ID": 3751,
+        "BrainSite": "LMGM99-7b",
+        "Acronym": "7B - AREA 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3752,
+        "BrainSite": "LMGM99-AIP",
+        "Acronym": "AIP - ANTERIOR INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3753,
+        "BrainSite": "LMGM99-F4",
+        "Acronym": "F4 - AGRANULAR FRONTAL AREA 4 (= CAUDAL VENTROLATE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3754,
+        "BrainSite": "LMGM99-F5",
+        "Acronym": "F5 - AGRANULAR FRONTAL AREA 5 (= ROSTRAL VENTROLAT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3755,
+        "BrainSite": "LMGM99-LIP",
+        "Acronym": "LIP - LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3756,
+        "BrainSite": "LMGM99-VIP",
+        "Acronym": "VIP - VENTRAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4636,
+      "BrainSite_A": "LMGM99-7b",
+      "BrainSite_B": "FV91-7b",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "While no other relation is available, this assumption is made."
+    },
+    {
+      "ID": 4637,
+      "BrainSite_A": "LV00a-AIP",
+      "BrainSite_B": "LMGM99-AIP",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "While no other relation is available, this assumption ios made."
+    },
+    {
+      "ID": 4638,
+      "BrainSite_A": "LMGM99-F4",
+      "BrainSite_B": "MLR85-F4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 181",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "-"
+    },
+    {
+      "ID": 4639,
+      "BrainSite_A": "LMGM99-F5",
+      "BrainSite_B": "MLR85-F5",
+      "RelationCode": "I",
+      "Reference_Text": "p. 181",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "-"
+    },
+    {
+      "ID": 4640,
+      "BrainSite_A": "LMGM99-LIP",
+      "BrainSite_B": "AAES90-LIP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 182",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4641,
+      "BrainSite_A": "LMGM99-VIP",
+      "BrainSite_B": "CDG93-VIP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 182",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 363,
+      "Reference_Text": "p. 182",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": -1,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 363,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 393,
+            "MacaqueSpecies": "?",
+            "Gender": "?",
+            "Nbr": "1"
+          },
+          {
+            "ID": 394,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1475,
+          "BrainSite": "LMGM99-F4",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 182",
+          "Reference_Figures": "Fig. 1A",
+          "Citation": "\"In case 16, wheat-germ agglutinin conjugated with horseradish peroxidase (WGA-HRP; 4% in distilled water, 0,08µl) was injected in F4, 1,5mm below the cortical surface... \" p. 182",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "0,08",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1918,
+              "Reference_Text": "pp. 182-183",
+              "Reference_Figures": "Fig. 1A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21416,
+                  "BrainSite": "CDG93-VIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21417,
+                  "BrainSite": "LMGM99-7b",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1476,
+          "BrainSite": "LMGM99-AIP",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 182",
+          "Reference_Figures": "Fig. 2",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "0,7",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1919,
+              "Reference_Text": "p. 182",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21418,
+                  "BrainSite": "LMGM99-F4",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "I",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21419,
+                  "BrainSite": "LMGM99-F5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "I",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1920,
+              "Citation": "\"The anterograde labeling in the agranular frontal cortex was completely limited to PMv\"",
+              "Reference_Text": "p.182",
+              "Reference_Figures": "Fig.2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 21420,
+                  "BrainSite": "LMGM99-F5",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21421,
+                  "BrainSite": "LMGM99-F4",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 364,
+      "Reference_Text": "p. 182",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "12 d",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 364,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 395,
+            "MacaqueSpecies": "?",
+            "Gender": "?",
+            "Nbr": "1"
+          },
+          {
+            "ID": 396,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1477,
+          "BrainSite": "LMGM99-F4",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 182",
+          "Reference_Figures": "Fig. 1B",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "0,6",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1921,
+              "Reference_Text": "pp. 182-183",
+              "Reference_Figures": "Fig. 1B",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21422,
+                  "BrainSite": "LMGM99-VIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1478,
+          "BrainSite": "LMGM99-LIP",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 182",
+          "Reference_Figures": "Fig. 3",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "0,4",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1922,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21423,
+                  "BrainSite": "LMGM99-F5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 365,
+      "Reference_Text": "p. 182",
+      "Reference_Figures": "-",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "12 d",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 365,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 397,
+            "MacaqueSpecies": "?",
+            "Gender": "?",
+            "Nbr": "1"
+          },
+          {
+            "ID": 398,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1479,
+          "BrainSite": "LMGM99-F5",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 182",
+          "Reference_Figures": "Fig. 1B",
+          "Citation": "\"In case 15, Diamidino Yellow (DY, 2% in 0,2 M phosphate buffer, three injections 0,2µl each) ...were injected in F5 ...\" p. 182",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "0,6",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1923,
+              "Citation": "\"..DY-labeled neurons were mostly located in the rostral part of the lateral bank,..well within area AIP..\"",
+              "Reference_Text": "p.182",
+              "Reference_Figures": "Fig.1",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21424,
+                  "BrainSite": "LMGM99-AIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1480,
+          "BrainSite": "LMGM99-AIP",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 182",
+          "Reference_Figures": "Fig. 3",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,6",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1924,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21425,
+                  "BrainSite": "LMGM99-F4",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "I",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21426,
+                  "BrainSite": "LMGM99-F5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "I",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 366,
+      "Reference_Text": "p. 182",
+      "Reference_Figures": "Fig. 3",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "12",
+      "Thickness_Sections": "60",
+      "Animals": {
+        "ID": 366,
+        "Nbr_AllAnimals": "1",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 399,
+            "MacaqueSpecies": "?",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1481,
+          "BrainSite": "LMGM99-AIP",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 182",
+          "Reference_Figures": "Fig. 3",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "0,6",
+          "Concentration": "3%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1925,
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21427,
+                  "BrainSite": "LMGM99-F5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "I",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21428,
+                  "BrainSite": "LMGM99-F4",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "I",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

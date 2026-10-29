@@ -1,0 +1,1096 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 259,
+  "TextID": "NHYM96",
+  "Summary": "Nimchinsky, EA et al. (NHYM96)",
+  "Title": "Neurochemical, morphologic, and laminar characterization of cortical projection neurons in the cingulate motor areas of the macaque monkey",
+  "Abstract": "The primate cingulate gyrus contains multiple cortical areas that can be distinguished by several neurochemical features, including the distribution of neurofilament protein-enriched pyramidal neurons. In addition, connectivity and functional properties indicate that there are multiple motor areas in the cortex lining the cingulate sulcus. These motor areas were targeted for analysis of potential interactions among regional specialization, connectivity, and cellular characteristics such as neurochemical profile and morphology. Specifically, intracortical injections of retrogradely transported dyes and intracellular injection were combined with immunocytochemistry to investigate neurons projecting from the cingulate motor areas to the putative forelimb region of the primary motor cortex, area M1. Two separate groups of neurons projecting to area M1 emanated from the cingulate sulcus, one anterior and one posterior, both of which furnished commissural and ipsilateral connections with area M1. The primary difference between the two populations was laminar origin, with the anterior projection originating largely in deep layers, and the posterior projection taking origin equally in superficial and deep layers. With regard to cellular morphology, the anterior projection exhibited more morphologic diversity than the posterior projection. Commissural projections from both anterior and posterior fields originated largely in layer VI. Neurofilament protein distribution was a reliable tool for localizing the two projections and for discriminating between them. Comparable proportions of the two sets of projection neurons contained neurofilament protein, although the density and distribution of the total population of neurofilament protein-enriched neurons was very different in the two subareas of origin. Within a projection, the participating neurons exhibited a high degree of morphologic heterogeneity, and no correlation was observed between somatodendritic morphology and neurofilament protein content. Thus, although the neurons that provide the anterior and posterior cingulate motor projections to area M1 differ morphologically and in laminar origin, their neurochemical profiles are similar with respect to neurofilament protein. This suggests that neurochemical phenotype may be a more important unifying feature for corticocortical projections than morphology.",
+  "Year": 1996,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Nimchinsky, EA",
+    "Hof, PR",
+    "Young, WG",
+    "Morrison, JH"
+  ],
+  "JournalArticle": {
+    "ID": 250,
+    "PMID": 8891952,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "374",
+    "Pages": "136-160"
+  },
+  "BrainMap": {
+    "ID": 259,
+    "BrainMap": "NHYM96",
+    "Delineation_BrainSites": 8,
+    "UnspecificAdoption_BrainSites": 2,
+    "Delineation": {
+      "ID": 177,
+      "Reference_Text": "pp. 137, 144",
+      "Reference_Figures": "Figs. 3-6",
+      "Region_Parcellation": "Cingulate cortex"
+    },
+    "UnspecificAdoption": {
+      "ID": 123
+    },
+    "Methods": [
+      {
+        "ID": 272,
+        "Criterion": "Immunohistochemistry",
+        "MethodicalDetails": "SMI-32 antibody",
+        "Reference_Text": "p. 140; legens of figures 3-6"
+      },
+      {
+        "ID": 273,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "nissl-, thionin staining",
+        "Reference_Text": "p. 140; legends of figures 3-6"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 4509,
+        "BrainSite": "NHYM96-23",
+        "Acronym": "23 - AREA 23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4510,
+        "BrainSite": "NHYM96-23c",
+        "Acronym": "23C - AREA 23C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4511,
+        "BrainSite": "NHYM96-24",
+        "Acronym": "24 - ANTERIOR CINGULATE AREA 24",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4512,
+        "BrainSite": "NHYM96-24c",
+        "Acronym": "24C - AREA 24C (ROSTRAL PART OF THE CINGULATE SULC",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4513,
+        "BrainSite": "NHYM96-24c´",
+        "Acronym": "24C´ - CINGULATE AREA 24C´",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4514,
+        "BrainSite": "NHYM96-CMAc",
+        "Acronym": "CMAC - CAUDAL CINGULATE MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4515,
+        "BrainSite": "NHYM96-CMAr",
+        "Acronym": "CMAR - ROSTRAL CINGULATE MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4516,
+        "BrainSite": "NHYM96-SMA",
+        "Acronym": "SMA - SUPPLEMENTARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4517,
+        "BrainSite": "NHYM96-M1",
+        "Acronym": "M1 - PRIMARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4518,
+        "BrainSite": "NHYM96-M1-FL",
+        "Acronym": "M1-FL - PRIMARY MOTOR CORTEX M1, FORELIMB AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5373,
+      "BrainSite_A": "NHYM96-24c",
+      "BrainSite_B": "MLR91-24c",
+      "RelationCode": "I",
+      "Reference_Text": "p. 153",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5374,
+      "BrainSite_A": "NHYM96-24c",
+      "BrainSite_B": "MV92-24c",
+      "RelationCode": "I",
+      "Reference_Text": "p. 153",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5375,
+      "BrainSite_A": "NHYM96-24",
+      "BrainSite_B": "BP87-24",
+      "RelationCode": "L",
+      "Reference_Text": "p. 153",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5376,
+      "BrainSite_A": "NHYM96-24c",
+      "BrainSite_B": "V93-24c",
+      "RelationCode": "I",
+      "Reference_Text": "p. 144",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"...These defined the caudal portion of area 24c (Fig. 5D) using the nomenclature of Vogt (1993). The density of these deep layer III neurons remained fairly constant until more caudally; at approximately the level of the anterior commissure their frequency abruptly increased, marking the beginning of area 24c´(Fig. 5F) (Vogt et al., 1987; Vogt, 1993).\" (p. 144)"
+    },
+    {
+      "ID": 5377,
+      "BrainSite_A": "NHYM96-24c´",
+      "BrainSite_B": "V93-24c´",
+      "RelationCode": "I",
+      "Reference_Text": "p. 144",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"...These defined the caudal portion of area 24c (Fig. 5D) using the nomenclature of Vogt (1993). The density of these deep layer III neurons remained fairly constant until more caudally; at approximately the level of the anterior commissure their frequency abruptly increased, marking the beginning of area 24c´(Fig. 5F) (Vogt et al., 1987; Vogt, 1993).\" (p. 144)"
+    },
+    {
+      "ID": 5378,
+      "BrainSite_A": "NHYM96-24c´",
+      "BrainSite_B": "MLR91-24d",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 152-153",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"In agreement with earlier studies (Dum and Strick, 1991; Shima et al., 1991; Morecraft and Van Hoesen, 1992), the present study places the anterior projection in cytoarchitectonic area 24c. It was clear, however, that the posterior projection (at least for the forelimb representation) resides not in area 23c as previously reported (Dum and Strick, 1991; Shima et al., 1991; Morecraft and Van Hoesen, 1992), but in an agranular or dysgranular area here referred to as 24c´. This is in agreement with conclusions of Matelli et al. (1991) and others (Luppino et al., 1991, 1993), who referred to this area as area 24d.\" (pp. 152-153)"
+    },
+    {
+      "ID": 5379,
+      "BrainSite_A": "NHYM96-CMAr",
+      "BrainSite_B": "DS91-CMAr",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 152-153",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In agreement with earlier studies (Dum and Strick, 1991; Shima et al., 1991; Morecraft and Van Hoesen, 1992), the present study places the anterior projection in cytoarchitectonic area 24c. It was clear, however, that the posterior projection (at least for the forelimb representation) resides not in area 23c as previously reported (Dum and Strick, 1991; Shima et al., 1991; Morecraft and Van Hoesen, 1992), but in an agranular or dysgranular area here referred to as 24c´. This is in agreement with conclusions of Matelli et al. (1991) and others (Luppino et al., 1991, 1993), who referred to this area as area 24d.\" (pp. 152-153)"
+    },
+    {
+      "ID": 5380,
+      "BrainSite_A": "NHYM96-CMAr",
+      "BrainSite_B": "DS91-24c",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 152-153",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"In agreement with earlier studies (Dum and Strick, 1991; Shima et al., 1991; Morecraft and Van Hoesen, 1992), the present study places the anterior projection in cytoarchitectonic area 24c. It was clear, however, that the posterior projection (at least for the forelimb representation) resides not in area 23c as previously reported (Dum and Strick, 1991; Shima et al., 1991; Morecraft and Van Hoesen, 1992), but in an agranular or dysgranular area here referred to as 24c´. This is in agreement with conclusions of Matelli et al. (1991) and others (Luppino et al., 1991, 1993), who referred to this area as area 24d.\" (pp. 152-153)"
+    },
+    {
+      "ID": 5381,
+      "BrainSite_A": "NHYM96-CMAr",
+      "BrainSite_B": "MV92-24c",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 152-153",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"In agreement with earlier studies (Dum and Strick, 1991; Shima et al., 1991; Morecraft and Van Hoesen, 1992), the present study places the anterior projection in cytoarchitectonic area 24c. It was clear, however, that the posterior projection (at least for the forelimb representation) resides not in area 23c as previously reported (Dum and Strick, 1991; Shima et al., 1991; Morecraft and Van Hoesen, 1992), but in an agranular or dysgranular area here referred to as 24c´. This is in agreement with conclusions of Matelli et al. (1991) and others (Luppino et al., 1991, 1993), who referred to this area as area 24d.\" (pp. 152-153)"
+    },
+    {
+      "ID": 5382,
+      "BrainSite_A": "NHYM96-24c",
+      "BrainSite_B": "NHYM96-CMAr",
+      "RelationCode": "L",
+      "Reference_Text": "p. 145",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"However, in all cases, the locations of the projections corresponded to chemoarchitectural features, with the anterior projection located in caudal 24c and the posterior projection in 24c´.\" (p. 145)"
+    },
+    {
+      "ID": 5383,
+      "BrainSite_A": "NHYM96-24c´",
+      "BrainSite_B": "NHYM96-CMAc",
+      "RelationCode": "L",
+      "Reference_Text": "p. 145",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"However, in all cases, the locations of the projections corresponded to chemoarchitectural features, with the anterior projection located in caudal 24c and the posterior projection in 24c´.\" (p. 145)"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 466,
+      "Reference_Text": "pp. 138, 140",
+      "Reference_Figures": "-",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "3 w",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 466,
+        "Nbr_AllAnimals": "5",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 502,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "5"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1892,
+          "BrainSite": "NHYM96-M1-FL",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 138, 140",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)\r\n\"The animals received injections into the forelimb representation of the primary motor cortex. The locations of these injections were not mapped physiologically, but were determined on the basis of previous reports (Woolsey et al., 1952; Kwan et al., 1978; Muakkassa and Strick, 1979; Godschalck et al., 1984; Huntley and Jones, 1991; Lu et al., 1994). Injections were placed very close to the central sulcus; in fact, many injections were placed in the anterior bank of the central sulcus. \" (p. 138)\r\n\"The injection sites for teh five animals used in the prwesent study varied in size and in precise location in the mediolateral and rostrocaudal directions. As mentzioned previously, injections wer placed very close to the central sulcusd (Figs. 1,2). This was done with the aim of isolating the projectoin to the primary motor cortex (as opposed to involving the premotor cortex also) for analysis.\" (p. 140)",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5-6",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2351,
+              "Citation": "\"In each animal, all sections stained with SMI-32 were systematically evaluated. The hemisphere that received the FB injection was used for this analysis in all cases, and both FB and DY -labeled neurons were analyzedin this hemisphere.\" (p. 140)\r\n\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)",
+              "Reference_Text": "pp. 144-147; table 1",
+              "Reference_Figures": "Fig. 12",
+              "AddedDescription": "Figs. 11 and 12 were treated as textual information for the PD-codes.",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "The descriptions of  retrogradely labeling (pp. 144-147, table1, figures 11 and 12) do not distinguish directly between DY and FB labeled neurons, but between ipsilateral and contralateral labeled neurons. Because only the hemispheres with the FB injection were analyzed for both DY- and FB- labeled neurons, we assume that the ipsilateral and contralateral neuronal labeling refers to FB and DY, respectively.",
+              "LabelledSites": [
+                {
+                  "ID": 28005,
+                  "BrainSite": "NHYM96-CMAr",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3848,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28006,
+                  "BrainSite": "NHYM96-23",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28007,
+                  "BrainSite": "NHYM96-CMAc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3849,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1893,
+          "BrainSite": "NHYM96-M1-FL",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 138, 140",
+          "Reference_Figures": "Figs. 1-2",
+          "Citation": "\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)\r\n\"The animals received injections into the forelimb representation of the primary motor cortex. The locations of these injections were not mapped physiologically, but were determined on the basis of previous reports (Woolsey et al., 1952; Kwan et al., 1978; Muakkassa and Strick, 1979; Godschalck et al., 1984; Huntley and Jones, 1991; Lu et al., 1994). Injections were placed very close to the central sulcus; in fact, many injections were placed in the anterior bank of the central sulcus. \" (p. 138)\r\n\"The injection sites for teh five animals used in the prwesent study varied in size and in precise location in the mediolateral and rostrocaudal directions. As mentzioned previously, injections wer placed very close to the central sulcusd (Figs. 1,2). This was done with the aim of isolating the projectoin to the primary motor cortex (as opposed to involving the premotor cortex also) for analysis.\" (p. 140)",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5-6",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2352,
+              "Citation": "\"In each animal, all sections stained with SMI-32 were systematically evaluated. The hemisphere that received the FB injection was used for this analysis in all cases, and both FB and DY -labeled neurons were analyzedin this hemisphere.\" (p. 140)\r\n\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)",
+              "Reference_Text": "pp. 144-147; table 1",
+              "Reference_Figures": "Fig. 12",
+              "AddedDescription": "Figs. 11 and 12 were treated as textual information for the PD-codes.",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "The descriptions of  retrogradely labeling (pp. 144-147, table1, figures 11 and 12) do not distinguish directly between DY and FB labeled neurons, but between ipsilateral and contralateral labeled neurons. Because only the hemispheres with the FB injection were analyzed for both DY- and FB- labeled neurons, we assume that the ipsilateral and contralateral neuronal labeling refers to FB and DY, respectively.",
+              "LabelledSites": [
+                {
+                  "ID": 28008,
+                  "BrainSite": "NHYM96-23",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28009,
+                  "BrainSite": "NHYM96-CMAc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3850,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28010,
+                  "BrainSite": "NHYM96-CMAr",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3851,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1894,
+          "BrainSite": "NHYM96-M1-FL",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 138, 140",
+          "Reference_Figures": "Figs. 1-2",
+          "Citation": "\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)\r\n\"The animals received injections into the forelimb representation of the primary motor cortex. The locations of these injections were not mapped physiologically, but were determined on the basis of previous reports (Woolsey et al., 1952; Kwan et al., 1978; Muakkassa and Strick, 1979; Godschalck et al., 1984; Huntley and Jones, 1991; Lu et al., 1994). Injections were placed very close to the central sulcus; in fact, many injections were placed in the anterior bank of the central sulcus. \" (p. 138)\r\n\"The injection sites for teh five animals used in the prwesent study varied in size and in precise location in the mediolateral and rostrocaudal directions. As mentzioned previously, injections wer placed very close to the central sulcusd (Figs. 1,2). This was done with the aim of isolating the projectoin to the primary motor cortex (as opposed to involving the premotor cortex also) for analysis.\" (p. 140)",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5-6",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2353,
+              "Citation": "\"In each animal, all sections stained with SMI-32 were systematically evaluated. The hemisphere that received the FB injection was used for this analysis in all cases, and both FB and DY -labeled neurons were analyzedin this hemisphere.\" (p. 140)\r\n\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)",
+              "Reference_Text": "pp. 144-147; table 1",
+              "Reference_Figures": "Fig. 12",
+              "AddedDescription": "Figs. 11 and 12 were treated as textual information for the PD-codes.",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "The descriptions of  retrogradely labeling (pp. 144-147, table1, figures 11 and 12) do not distinguish directly between DY and FB labeled neurons, but between ipsilateral and contralateral labeled neurons. Because only the hemispheres with the FB injection were analyzed for both DY- and FB- labeled neurons, we assume that the ipsilateral and contralateral neuronal labeling refers to FB and DY, respectively.",
+              "LabelledSites": [
+                {
+                  "ID": 28011,
+                  "BrainSite": "NHYM96-23",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28012,
+                  "BrainSite": "NHYM96-CMAr",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3852,
+                      "Laminae": "000?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28013,
+                  "BrainSite": "NHYM96-CMAc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3853,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1895,
+          "BrainSite": "NHYM96-M1-FL",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 138, 140",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)\r\n\"The animals received injections into the forelimb representation of the primary motor cortex. The locations of these injections were not mapped physiologically, but were determined on the basis of previous reports (Woolsey et al., 1952; Kwan et al., 1978; Muakkassa and Strick, 1979; Godschalck et al., 1984; Huntley and Jones, 1991; Lu et al., 1994). Injections were placed very close to the central sulcus; in fact, many injections were placed in the anterior bank of the central sulcus. \" (p. 138)\r\n\"The injection sites for teh five animals used in the prwesent study varied in size and in precise location in the mediolateral and rostrocaudal directions. As mentzioned previously, injections wer placed very close to the central sulcusd (Figs. 1,2). This was done with the aim of isolating the projectoin to the primary motor cortex (as opposed to involving the premotor cortex also) for analysis.\" (p. 140)",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5-6",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2354,
+              "Citation": "\"In each animal, all sections stained with SMI-32 were systematically evaluated. The hemisphere that received the FB injection was used for this analysis in all cases, and both FB and DY -labeled neurons were analyzedin this hemisphere.\" (p. 140)\r\n\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)",
+              "Reference_Text": "pp. 144-147; table 1",
+              "Reference_Figures": "Fig. 10A-B",
+              "AddedDescription": "Figs. 11 and 12 were treated as textual information for the PD-codes.",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "The descriptions of  retrogradely labeling (pp. 144-147, table1, figures 11 and 12) do not distinguish directly between DY and FB labeled neurons, but between ipsilateral and contralateral labeled neurons. Because only the hemispheres with the FB injection were analyzed for both DY- and FB- labeled neurons, we assume that the ipsilateral and contralateral neuronal labeling refers to FB and DY, respectively.",
+              "LabelledSites": [
+                {
+                  "ID": 28014,
+                  "BrainSite": "NHYM96-23",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3854,
+                      "Laminae": "333?11",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28015,
+                  "BrainSite": "NHYM96-CMAc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3855,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28016,
+                  "BrainSite": "NHYM96-CMAr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3856,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1896,
+          "BrainSite": "NHYM96-M1-FL",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 138, 140",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)\r\n\"The animals received injections into the forelimb representation of the primary motor cortex. The locations of these injections were not mapped physiologically, but were determined on the basis of previous reports (Woolsey et al., 1952; Kwan et al., 1978; Muakkassa and Strick, 1979; Godschalck et al., 1984; Huntley and Jones, 1991; Lu et al., 1994). Injections were placed very close to the central sulcus; in fact, many injections were placed in the anterior bank of the central sulcus. \" (p. 138)\r\n\"The injection sites for teh five animals used in the prwesent study varied in size and in precise location in the mediolateral and rostrocaudal directions. As mentzioned previously, injections wer placed very close to the central sulcusd (Figs. 1,2). This was done with the aim of isolating the projectoin to the primary motor cortex (as opposed to involving the premotor cortex also) for analysis.\" (p. 140)",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5-6",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2355,
+              "Citation": "\"In each animal, all sections stained with SMI-32 were systematically evaluated. The hemisphere that received the FB injection was used for this analysis in all cases, and both FB and DY -labeled neurons were analyzedin this hemisphere.\" (p. 140)\r\n\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)",
+              "Reference_Text": "pp. 144-147; table 1",
+              "Reference_Figures": "Fig. 10C-D",
+              "AddedDescription": "Figs. 11 and 12 were treated as textual information for the PD-codes.",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "The descriptions of  retrogradely labeling (pp. 144-147, table1, figures 11 and 12) do not distinguish directly between DY and FB labeled neurons, but between ipsilateral and contralateral labeled neurons. Because only the hemispheres with the FB injection were analyzed for both DY- and FB- labeled neurons, we assume that the ipsilateral and contralateral neuronal labeling refers to FB and DY, respectively.",
+              "LabelledSites": [
+                {
+                  "ID": 28017,
+                  "BrainSite": "NHYM96-23",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28018,
+                  "BrainSite": "NHYM96-CMAr",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3857,
+                      "Laminae": "000?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28019,
+                  "BrainSite": "NHYM96-CMAc",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3858,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 467,
+      "Reference_Text": "pp. 138, 140",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "3 w",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 467,
+        "Nbr_AllAnimals": "5",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 503,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "5"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1897,
+          "BrainSite": "NHYM96-M1-FL",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 138, 140",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)\r\n\"The animals received injections into the forelimb representation of the primary motor cortex. The locations of these injections were not mapped physiologically, but were determined on the basis of previous reports (Woolsey et al., 1952; Kwan et al., 1978; Muakkassa and Strick, 1979; Godschalck et al., 1984; Huntley and Jones, 1991; Lu et al., 1994). Injections were placed very close to the central sulcus; in fact, many injections were placed in the anterior bank of the central sulcus. \" (p. 138)\r\n\"The injection sites for teh five animals used in the prwesent study varied in size and in precise location in the mediolateral and rostrocaudal directions. As mentzioned previously, injections wer placed very close to the central sulcusd (Figs. 1,2). This was done with the aim of isolating the projectoin to the primary motor cortex (as opposed to involving the premotor cortex also) for analysis.\" (p. 140)",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5-6",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2356,
+              "Citation": "\"In each animal, all sections stained with SMI-32 were systematically evaluated. The hemisphere that received the FB injection was used for this analysis in all cases, and both FB and DY -labeled neurons were analyzedin this hemisphere.\" (p. 140)\r\n\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)",
+              "Reference_Text": "pp. 144-147; table 1",
+              "Reference_Figures": "Fig. 11",
+              "AddedDescription": "Figs. 11 and 12 were treated as textual information for the PD-codes.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "The descriptions of  retrogradely labeling (pp. 144-147, table1, figures 11 and 12) do not distinguish directly between DY and FB labeled neurons, but between ipsilateral and contralateral labeled neurons. Because only the hemispheres with the FB injection were analyzed for both DY- and FB- labeled neurons, we assume that the ipsilateral and contralateral neuronal labeling refers to FB and DY, respectively.",
+              "LabelledSites": [
+                {
+                  "ID": 28020,
+                  "BrainSite": "NHYM96-23",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28021,
+                  "BrainSite": "NHYM96-CMAc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3859,
+                      "Laminae": "222?22",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28022,
+                  "BrainSite": "NHYM96-CMAr",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3860,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1898,
+          "BrainSite": "NHYM96-M1-FL",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 138, 140",
+          "Reference_Figures": "Figs. 1-2",
+          "Citation": "\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)\r\n\"The animals received injections into the forelimb representation of the primary motor cortex. The locations of these injections were not mapped physiologically, but were determined on the basis of previous reports (Woolsey et al., 1952; Kwan et al., 1978; Muakkassa and Strick, 1979; Godschalck et al., 1984; Huntley and Jones, 1991; Lu et al., 1994). Injections were placed very close to the central sulcus; in fact, many injections were placed in the anterior bank of the central sulcus. \" (p. 138)\r\n\"The injection sites for teh five animals used in the prwesent study varied in size and in precise location in the mediolateral and rostrocaudal directions. As mentzioned previously, injections wer placed very close to the central sulcusd (Figs. 1,2). This was done with the aim of isolating the projectoin to the primary motor cortex (as opposed to involving the premotor cortex also) for analysis.\" (p. 140)",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5-6",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2357,
+              "Citation": "\"In each animal, all sections stained with SMI-32 were systematically evaluated. The hemisphere that received the FB injection was used for this analysis in all cases, and both FB and DY -labeled neurons were analyzedin this hemisphere.\" (p. 140)\r\n\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)",
+              "Reference_Text": "pp. 144-147; table 1",
+              "Reference_Figures": "Fig. 11",
+              "AddedDescription": "Figs. 11 and 12 were treated as textual information for the PD-codes.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "The descriptions of  retrogradely labeling (pp. 144-147, table1, figures 11 and 12) do not distinguish directly between DY and FB labeled neurons, but between ipsilateral and contralateral labeled neurons. Because only the hemispheres with the FB injection were analyzed for both DY- and FB- labeled neurons, we assume that the ipsilateral and contralateral neuronal labeling refers to FB and DY, respectively.",
+              "LabelledSites": [
+                {
+                  "ID": 28023,
+                  "BrainSite": "NHYM96-CMAc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3861,
+                      "Laminae": "222?22",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28024,
+                  "BrainSite": "NHYM96-23",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28025,
+                  "BrainSite": "NHYM96-CMAr",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3862,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1899,
+          "BrainSite": "NHYM96-M1-FL",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 138, 140",
+          "Reference_Figures": "Figs. 1-2",
+          "Citation": "\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)\r\n\"The animals received injections into the forelimb representation of the primary motor cortex. The locations of these injections were not mapped physiologically, but were determined on the basis of previous reports (Woolsey et al., 1952; Kwan et al., 1978; Muakkassa and Strick, 1979; Godschalck et al., 1984; Huntley and Jones, 1991; Lu et al., 1994). Injections were placed very close to the central sulcus; in fact, many injections were placed in the anterior bank of the central sulcus. \" (p. 138)\r\n\"The injection sites for teh five animals used in the prwesent study varied in size and in precise location in the mediolateral and rostrocaudal directions. As mentzioned previously, injections wer placed very close to the central sulcusd (Figs. 1,2). This was done with the aim of isolating the projectoin to the primary motor cortex (as opposed to involving the premotor cortex also) for analysis.\" (p. 140)",
+          "Hemisphere": "R",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5-6",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2358,
+              "Citation": "\"In each animal, all sections stained with SMI-32 were systematically evaluated. The hemisphere that received the FB injection was used for this analysis in all cases, and both FB and DY -labeled neurons were analyzedin this hemisphere.\" (p. 140)\r\n\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)",
+              "Reference_Text": "pp. 144-147; table 1",
+              "Reference_Figures": "Fig. 11",
+              "AddedDescription": "Figs. 11 and 12 were treated as textual information for the PD-codes.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "The descriptions of  retrogradely labeling (pp. 144-147, table1, figures 11 and 12) do not distinguish directly between DY and FB labeled neurons, but between ipsilateral and contralateral labeled neurons. Because only the hemispheres with the FB injection were analyzed for both DY- and FB- labeled neurons, we assume that the ipsilateral and contralateral neuronal labeling refers to FB and DY, respectively.",
+              "LabelledSites": [
+                {
+                  "ID": 28026,
+                  "BrainSite": "NHYM96-CMAc",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3863,
+                      "Laminae": "222?22",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28027,
+                  "BrainSite": "NHYM96-23",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28028,
+                  "BrainSite": "NHYM96-CMAr",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3864,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1900,
+          "BrainSite": "NHYM96-M1-FL",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 138, 140",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)\r\n\"The animals received injections into the forelimb representation of the primary motor cortex. The locations of these injections were not mapped physiologically, but were determined on the basis of previous reports (Woolsey et al., 1952; Kwan et al., 1978; Muakkassa and Strick, 1979; Godschalck et al., 1984; Huntley and Jones, 1991; Lu et al., 1994). Injections were placed very close to the central sulcus; in fact, many injections were placed in the anterior bank of the central sulcus. \" (p. 138)\r\n\"The injection sites for teh five animals used in the prwesent study varied in size and in precise location in the mediolateral and rostrocaudal directions. As mentzioned previously, injections wer placed very close to the central sulcusd (Figs. 1,2). This was done with the aim of isolating the projectoin to the primary motor cortex (as opposed to involving the premotor cortex also) for analysis.\" (p. 140)",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5-6",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2359,
+              "Citation": "\"In each animal, all sections stained with SMI-32 were systematically evaluated. The hemisphere that received the FB injection was used for this analysis in all cases, and both FB and DY -labeled neurons were analyzedin this hemisphere.\" (p. 140)\r\n\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)",
+              "Reference_Text": "pp. 144-147; table 1",
+              "Reference_Figures": "Fig. 8",
+              "AddedDescription": "Figs. 11 and 12 were treated as textual information for the PD-codes.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "The descriptions of  retrogradely labeling (pp. 144-147, table1, figures 11 and 12) do not distinguish directly between DY and FB labeled neurons, but between ipsilateral and contralateral labeled neurons. Because only the hemispheres with the FB injection were analyzed for both DY- and FB- labeled neurons, we assume that the ipsilateral and contralateral neuronal labeling refers to FB and DY, respectively.",
+              "LabelledSites": [
+                {
+                  "ID": 28029,
+                  "BrainSite": "NHYM96-23",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28030,
+                  "BrainSite": "NHYM96-CMAr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3865,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28031,
+                  "BrainSite": "NHYM96-CMAc",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3866,
+                      "Laminae": "222?22",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1901,
+          "BrainSite": "NHYM96-M1-FL",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "pp. 138, 140",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)\r\n\"The animals received injections into the forelimb representation of the primary motor cortex. The locations of these injections were not mapped physiologically, but were determined on the basis of previous reports (Woolsey et al., 1952; Kwan et al., 1978; Muakkassa and Strick, 1979; Godschalck et al., 1984; Huntley and Jones, 1991; Lu et al., 1994). Injections were placed very close to the central sulcus; in fact, many injections were placed in the anterior bank of the central sulcus. \" (p. 138)\r\n\"The injection sites for teh five animals used in the prwesent study varied in size and in precise location in the mediolateral and rostrocaudal directions. As mentzioned previously, injections wer placed very close to the central sulcusd (Figs. 1,2). This was done with the aim of isolating the projectoin to the primary motor cortex (as opposed to involving the premotor cortex also) for analysis.\" (p. 140)",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "5-6",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2360,
+              "Citation": "\"In each animal, all sections stained with SMI-32 were systematically evaluated. The hemisphere that received the FB injection was used for this analysis in all cases, and both FB and DY -labeled neurons were analyzedin this hemisphere.\" (p. 140)\r\n\"Fig. 1. ...In animal CYN3, the right hemisphere recieved injections of Fast Blue (FB), and the left received Diamidino Yellow (DY). In all others, the right hemisphere received DY and the left received FB.\" (p. 138, legend of figure 1)",
+              "Reference_Text": "pp. 144-147; table 1",
+              "Reference_Figures": "Fig. 9",
+              "AddedDescription": "Figs. 11 and 12 were treated as textual information for the PD-codes.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "The descriptions of  retrogradely labeling (pp. 144-147, table1, figures 11 and 12) do not distinguish directly between DY and FB labeled neurons, but between ipsilateral and contralateral labeled neurons. Because only the hemispheres with the FB injection were analyzed for both DY- and FB- labeled neurons, we assume that the ipsilateral and contralateral neuronal labeling refers to FB and DY, respectively.",
+              "LabelledSites": [
+                {
+                  "ID": 28032,
+                  "BrainSite": "NHYM96-CMAc",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3867,
+                      "Laminae": "222?22",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28033,
+                  "BrainSite": "NHYM96-CMAr",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "J",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3868,
+                      "Laminae": "111?33",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28034,
+                  "BrainSite": "NHYM96-23",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

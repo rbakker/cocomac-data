@@ -1,0 +1,183 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 219,
+  "TextID": "MB73",
+  "Summary": "Merzenich, MM et al. (MB73)",
+  "Title": "Representation of the cochlear partition on the superior temporal plane of the macaque monkey",
+  "Abstract": "",
+  "Year": 1973,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Merzenich, MM",
+    "Brugge, JF"
+  ],
+  "JournalArticle": {
+    "ID": 210,
+    "PMID": 4196192,
+    "Journal": "Brain Res.",
+    "Volume": "50",
+    "Pages": "275-296"
+  },
+  "BrainMap": {
+    "ID": 219,
+    "BrainMap": "MB73",
+    "Delineation_BrainSites": 7,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 150,
+      "Region_Parcellation": "Auditory cortex (superior temporal plane)"
+    },
+    "Methods": [
+      {
+        "ID": 236,
+        "Criterion": "Electrophysiology"
+      },
+      {
+        "ID": 237,
+        "Criterion": "Cytoarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 3958,
+        "BrainSite": "MB73-a",
+        "Acronym": "A - AUDITORY FIELD A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3959,
+        "BrainSite": "MB73-A1",
+        "Acronym": "A1 - PRIMARY AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3960,
+        "BrainSite": "MB73-b",
+        "Acronym": "B - AUDITORY FIELD B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3961,
+        "BrainSite": "MB73-c",
+        "Acronym": "C - AUDITORY FIELD C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3962,
+        "BrainSite": "MB73-CM",
+        "Acronym": "CM - CAUDOMEDIAL AUDITORY FIELD",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3963,
+        "BrainSite": "MB73-L",
+        "Acronym": "L - LATERAL AUDITORY FIELD",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3964,
+        "BrainSite": "MB73-RL",
+        "Acronym": "RL - ROSTROLATERAL AUDITORY FIELD",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4839,
+      "BrainSite_A": "GP83-KA",
+      "BrainSite_B": "MB73-A1",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 275. 280",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "-"
+    },
+    {
+      "ID": 4840,
+      "BrainSite_A": "MB73-A1",
+      "BrainSite_B": "BB47-TC",
+      "RelationCode": "I",
+      "Reference_Text": "p. 292",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4841,
+      "BrainSite_A": "MB73-RL",
+      "BrainSite_B": "S72-paAr",
+      "RelationCode": "I",
+      "Reference_Text": "p. 293",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "Merzenich, Brugge 1973 mentioned a wrong reference (year of publication). The year should be 1972. So the article that should be used instead is S72"
+    },
+    {
+      "ID": 4842,
+      "BrainSite_A": "MB73-L",
+      "BrainSite_B": "BB47-TA",
+      "RelationCode": "S",
+      "Reference_Text": "p. 293",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4843,
+      "BrainSite_A": "MB73-L",
+      "BrainSite_B": "S72-paAlt",
+      "RelationCode": "S",
+      "Reference_Text": "p. 293",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "Merzenich, Brugge 1973 mentioned a wrong reference (year of publication). The year should be 1972. So the article that should be used instead is S72! The article by Sanides 1973 (S73) does not provide the are paAH. Considering the topography of \"paAH\" and CM we asume that Merzenich and Brugge meant paAlt. It could probably be a typo (lt<->H)."
+    },
+    {
+      "ID": 4844,
+      "BrainSite_A": "MB73-A1",
+      "BrainSite_B": "PS73-Kalt",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 275,280",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 4845,
+      "BrainSite_A": "MB73-A1",
+      "BrainSite_B": "PS73-Kam",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 275,280",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 4846,
+      "BrainSite_A": "MB73-CM",
+      "BrainSite_B": "S72-paAc",
+      "RelationCode": "O",
+      "Reference_Text": "pp. 292-293",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "\"In the macaque, Sanides describes ana rea adjoining A1 medially (his field paAc) that appears to coincide, at least in part, with the caudomedial field described herein.\" (pp. 292-293)",
+      "Comments": "Merzenich, Brugge 1973 mentioned a wrong reference (year of publication). The year should be 1972. So the article that should be used instead is S72! Interpreting this statement in the article concidering the figures in MB73 and S72 as overlaping (\"O\"). \"In the macaque, Sanides describes ana rea adjoining A1 medially (his field paAc) that appears to coincide, at least in part, with the caudomedial field described herein.\" (pp. 292-293)"
+    }
+  ]
+}

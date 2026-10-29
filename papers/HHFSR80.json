@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 146,
+  "TextID": "HHFSR80",
+  "Summary": "Harting, JK et al. (HHFSR80)",
+  "Title": "Ascending pathways from the monkey superior colliculus: an autoradiographic analysis",
+  "Abstract": "The autoradiographic tracing method has been used to analyze the distribution of ascending tectofugal pathways in the rhesus monkey. Our findings show that axons which arise from deep collicular neurons terminate within several dorsal thalamic nuclei which in turn project upon the frontal eye fields (area 8) and the inferior parietal lobule (area 7). Both of these cortical areas are functionally quite similar to the deep colliculus, and we suggest that ascending channels from the deep tectum must account, at least in part, for these functional similarities. The present autoradiographs reveal projections to several nuclear zones previously not identified as deep collicular targets in the monkey. Such targets include the visceral cell columns of the oculomotor complex, the rostral interstitial nucleus of the medial longitudinal fasciculus, and the magnocellular division of the ventral anterior nucleus. Deep tectal input also has been shown to terminate quite extensively within the paralamellar region of the mediodorsal nucleus and in the parafascicular nucleus; very little input to the central lateral and centromedian nuclei was observed. Radioisotope injections restricted to the superficial layers reveal dense projections to the parabigeminal nucleus, the pretectum, the inferior and lateral pulvinar nuclei, and to the ventral and dorsal lateral geniculate nuclei. Transported protein within the dorsal lateral geniculate nucleus occupied the \"S\" layers and the interlaminar zones.",
+  "Year": 1980,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Harting, JK",
+    "Huerta, MF",
+    "Frankfurter, AJ",
+    "Strominger, NL",
+    "Royce, GJ"
+  ],
+  "JournalArticle": {
+    "ID": 140,
+    "PMID": 7419758,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "192",
+    "Pages": "853-882"
+  },
+  "BrainMap": {
+    "ID": 146,
+    "BrainMap": "HHFSR80",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 6,
+    "UnspecificAdoption": {
+      "ID": 70
+    },
+    "BrainSites": [
+      {
+        "ID": 2948,
+        "BrainSite": "HHFSR80-GLd",
+        "Acronym": "GLD - NUCLEUS GENICULATUS LATERALIS DORSALIS THALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2949,
+        "BrainSite": "HHFSR80-ME",
+        "Acronym": "ME - LGN EXTERNAL MAGNOCELLULAR LAYER",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2950,
+        "BrainSite": "HHFSR80-MI",
+        "Acronym": "MI - LGN INTERNAL MAGNOCELLULAR LAYER",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2951,
+        "BrainSite": "HHFSR80-PE",
+        "Acronym": "PE - LGN EXTERNAL PARVOCELLULAR LAYER",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2952,
+        "BrainSite": "HHFSR80-PI",
+        "Acronym": "PI - NUCLEUS PULVINARIS INFERIOR THALAMI",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2953,
+        "BrainSite": "HHFSR80-S",
+        "Acronym": "S - LGN SUPERFICIAL LAYER",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4005,
+      "BrainSite_A": "HHFSR80-GLd",
+      "BrainSite_B": "HHFSR80-ME",
+      "RelationCode": "L",
+      "Reference_Text": "p. 855 (list of abbreviations)",
+      "Reference_Figures": "5",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 4006,
+      "BrainSite_A": "HHFSR80-GLd",
+      "BrainSite_B": "HHFSR80-MI",
+      "RelationCode": "L",
+      "Reference_Text": "p. 855 (list of abbreviations)",
+      "Reference_Figures": "5",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 4007,
+      "BrainSite_A": "HHFSR80-GLd",
+      "BrainSite_B": "HHFSR80-PE",
+      "RelationCode": "L",
+      "Reference_Text": "p. 855 (list of abbreviations)",
+      "Reference_Figures": "5",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 4008,
+      "BrainSite_A": "HHFSR80-GLd",
+      "BrainSite_B": "HHFSR80-PI",
+      "RelationCode": "L",
+      "Reference_Text": "p. 855 (list of abbreviations)",
+      "Reference_Figures": "5",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 4009,
+      "BrainSite_A": "HHFSR80-GLd",
+      "BrainSite_B": "HHFSR80-S",
+      "RelationCode": "L",
+      "Reference_Text": "p. 855 (list of abbreviations)",
+      "Reference_Figures": "5",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    }
+  ]
+}

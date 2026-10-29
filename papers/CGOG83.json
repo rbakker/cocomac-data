@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 77,
+  "TextID": "CGOG83",
+  "Summary": "Colby, CL et al. (CGOG83)",
+  "Title": "Cortical afferents to visual area PO in the macaque.",
+  "Abstract": "",
+  "Year": 1983,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "Soc. f. Neurosci. Abstract of CGOG88.",
+  "Authors": [
+    "Colby, CL",
+    "Gattass, R",
+    "Olson, CR",
+    "Gross, CG"
+  ],
+  "JournalArticle": {
+    "ID": 74,
+    "PMID": 0,
+    "Journal": "Soc. Neurosci. Abstr.",
+    "Volume": "9",
+    "Pages": "152"
+  },
+  "BrainMap": {
+    "ID": 77,
+    "BrainMap": "CGOG83",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 0,
+    "Comments": "This is the SocNeurosci-abstract of CGOG88.",
+    "Delineation": {
+      "ID": 58,
+      "Region_Parcellation": "Visual area PO",
+      "RelatedMaps": "CGG82, CGOG88",
+      "Comments": "This is the SocNeurosci-abstract of CGOG88."
+    },
+    "BrainSites": [
+      {
+        "ID": 1653,
+        "BrainSite": "CGOG83-PO",
+        "Acronym": "PO - PARIETO-OCCIPITAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 2343,
+      "BrainSite_A": "CGOG83-PO",
+      "BrainSite_B": "CGG82-PO",
+      "RelationCode": "I",
+      "Reference_Text": "p. 152",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Area PO is a retinotopically organized area located on the anterior bank of the parieto-occipital sulcus extending onto the medial surface. Its viusal topography is unusual in that the reprsentation of the periphery dominates (Covey, Gattas and Gross...1982). To determine the afferents to PO...tracers...were injected into representations of the upper and lower peripheral field [of PO] under physiological guidance.\" (p. 152)"
+    }
+  ]
+}

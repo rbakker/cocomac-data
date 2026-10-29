@@ -1,0 +1,229 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 7,
+  "TextID": "ABP80",
+  "Summary": "Aggleton, JP et al. (ABP80)",
+  "Title": "Cortical and subcortical afferents to the amygdala of the rhesus monkey (Macaca mulatta)",
+  "Abstract": "The afferent projections to the primate amygdala were studied using horseradish peroxidase. The potential advantages of this technique are discussed compared with those previously used to determine amygdaloid afferents. The findings indicate that certain agranular or dysgranular cortical regions may project directly to the amygdala: in particular, the orbital frontal cortex, anterior cingulate gyrus, subcallosal gyrus, temporal pole and anterior insula. These projections probably terminate predominantly in either the lateral or accessory basal nuclei. Other cortical projections from the inferotemporal and superior temporal gyri are described. Evidence was found for a heavy projection from the superior temporal sulcus to the lateral nucleus. Subcortical\r\nafferents were found from the hypothalamus, substantia\r\ninnominata, diagonal band, thalamus, periaqueductal central gray, peripeduncular nucleus and from a band of cells extending medially from the peripeduncular nucleus to the midline, just ventral to the thalamus. In the thalamus, labelled cells were restricted to the non-specific nuclei, and were common in the rostral midline nuclei. No projection was observed from the dorsomedial nucleus of the thalamus. We discuss the implications of these results for interpreting the functions of the amygdala.",
+  "Year": 1980,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Aggleton, JP",
+    "Burton, MJ",
+    "Passingham, RE"
+  ],
+  "JournalArticle": {
+    "ID": 7,
+    "PMID": 6768425,
+    "Journal": "Brain Res.",
+    "Volume": "190",
+    "Pages": "347-368"
+  },
+  "BrainMap": {
+    "ID": 7,
+    "BrainMap": "ABP80",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 10,
+    "UnspecificAdoption": {
+      "ID": 5,
+      "Reference_Text": "p. 349",
+      "Citation": "\"Injections were made into subareas of the amygdala, as defined cytoarchitectonically [9].\" (p. 349)",
+      "Comments": "The reference, indicated here by number \"9\", is E.C. Crosby and T. Humphrey (J. Comp. Neurol.,  Vol. 74 (1941), pp. 309-352), but in this paper the human amygdala is parcellated."
+    },
+    "BrainSites": [
+      {
+        "ID": 128,
+        "BrainSite": "ABP80-A",
+        "Acronym": "A - ANTERIOR AMYGDALOID AREA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 129,
+        "BrainSite": "ABP80-AB",
+        "Acronym": "AB - ACCESSORY BASAL NUCLEUS (AMYGDALA)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 130,
+        "BrainSite": "ABP80-Bla",
+        "Acronym": "BLA - BASOLATERAL NUCLEUS OF AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 131,
+        "BrainSite": "ABP80-C",
+        "Acronym": "C - CENTRAL NUCLEUS, AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 132,
+        "BrainSite": "ABP80-Co",
+        "Acronym": "CO - CORTICAL NUCLEUS (AMYGDALA)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 133,
+        "BrainSite": "ABP80-La",
+        "Acronym": "LA - LATERAL NUCLEUS AMYGDALAE",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 134,
+        "BrainSite": "ABP80-LB",
+        "Acronym": "LB - LATERAL BASAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 135,
+        "BrainSite": "ABP80-MB",
+        "Acronym": "MB - MEDIAL BASAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 136,
+        "BrainSite": "ABP80-ME",
+        "Acronym": "ME - MEDIAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 137,
+        "BrainSite": "ABP80-pam",
+        "Acronym": "PAM - PERIAMYGDALOID CORTEX",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 205,
+      "BrainSite_A": "AM84-A",
+      "BrainSite_B": "ABP80-A",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "In both papers the amydaloid nuclei of the non-human primate are referred to a parcellation scheme of Crosby and Humphrey (J. Comp. Neurol., 1941), who examined the human amygdala. \r\nNevertheless, it seems that the parcellation of the amygdalar complex in both papers is approximately identical, because (i) the different amygdaloid nuclei have almost the same location and (ii) J.P. Aggleton is first author in both papers."
+    },
+    {
+      "ID": 206,
+      "BrainSite_A": "AM84-ACCB",
+      "BrainSite_B": "ABP80-AB",
+      "RelationCode": "I",
+      "BrainSite_B_text": "ABP80-Ab",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "In both papers the amydaloid nuclei of the non-human primate are referred to a parcellation scheme of Crosby and Humphrey (J. Comp. Neurol., 1941), who examined the human amygdala. \r\nNevertheless, it seems that the parcellation of the amygdalar complex in both papers is approximately identical, because (i) the different amygdaloid nuclei have almost the same location and (ii) J.P. Aggleton is first author in both papers."
+    },
+    {
+      "ID": 207,
+      "BrainSite_A": "AM84-CE",
+      "BrainSite_B": "ABP80-C",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "In both papers the amydaloid nuclei of the non-human primate are referred to a parcellation scheme of Crosby and Humphrey (J. Comp. Neurol., 1941), who examined the human amygdala. \r\nNevertheless, it seems that the parcellation of the amygdalar complex in both papers is approximately identical, because (i) the different amygdaloid nuclei have almost the same location and (ii) J.P. Aggleton is first author in both papers."
+    },
+    {
+      "ID": 208,
+      "BrainSite_A": "AM84-Co",
+      "BrainSite_B": "ABP80-Co",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "In both papers the amydaloid nuclei of the non-human primate are referred to a parcellation scheme of Crosby and Humphrey (J. Comp. Neurol., 1941), who examined the human amygdala. \r\nNevertheless, it seems that the parcellation of the amygdalar complex in both papers is approximately identical, because (i) the different amygdaloid nuclei have almost the same location and (ii) J.P. Aggleton is first author in both papers."
+    },
+    {
+      "ID": 209,
+      "BrainSite_A": "AM84-LAT",
+      "BrainSite_B": "ABP80-La",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "In both papers the amydaloid nuclei of the non-human primate are referred to a parcellation scheme of Crosby and Humphrey (J. Comp. Neurol., 1941), who examined the human amygdala. \r\nNevertheless, it seems that the parcellation of the amygdalar complex in both papers is approximately identical, because (i) the different amygdaloid nuclei have almost the same location and (ii) J.P. Aggleton is first author in both papers."
+    },
+    {
+      "ID": 210,
+      "BrainSite_A": "AM84-LB",
+      "BrainSite_B": "ABP80-LB",
+      "RelationCode": "I",
+      "BrainSite_B_text": "ABP80-Lb",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "In both papers the amydaloid nuclei of the non-human primate are referred to a parcellation scheme of Crosby and Humphrey (J. Comp. Neurol., 1941), who examined the human amygdala. \r\nNevertheless, it seems that the parcellation of the amygdalar complex in both papers is approximately identical, because (i) the different amygdaloid nuclei have almost the same location and (ii) J.P. Aggleton is first author in both papers."
+    },
+    {
+      "ID": 211,
+      "BrainSite_A": "AM84-MB",
+      "BrainSite_B": "ABP80-MB",
+      "RelationCode": "I",
+      "BrainSite_B_text": "ABP80-Mb",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "In both papers the amydaloid nuclei of the non-human primate are referred to a parcellation scheme of Crosby and Humphrey (J. Comp. Neurol., 1941), who examined the human amygdala. \r\nNevertheless, it seems that the parcellation of the amygdalar complex in both papers is approximately identical, because (i) the different amygdaloid nuclei have almost the same location and (ii) J.P. Aggleton is first author in both papers."
+    },
+    {
+      "ID": 212,
+      "BrainSite_A": "AM84-ME",
+      "BrainSite_B": "ABP80-ME",
+      "RelationCode": "I",
+      "BrainSite_B_text": "ABP80-Me",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "In both papers the amydaloid nuclei of the non-human primate are referred to a parcellation scheme of Crosby and Humphrey (J. Comp. Neurol., 1941), who examined the human amygdala. \r\nNevertheless, it seems that the parcellation of the amygdalar complex in both papers is approximately identical, because (i) the different amygdaloid nuclei have almost the same location and (ii) J.P. Aggleton is first author in both papers."
+    },
+    {
+      "ID": 213,
+      "BrainSite_A": "AM84-pam",
+      "BrainSite_B": "ABP80-pam",
+      "RelationCode": "I",
+      "BrainSite_A_text": "AM84-PAM",
+      "BrainSite_B_text": "ABP80-Pam",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "In both papers the amydaloid nuclei of the non-human primate are referred to a parcellation scheme of Crosby and Humphrey (J. Comp. Neurol., 1941), who examined the human amygdala. \r\nNevertheless, it seems that the parcellation of the amygdalar complex in both papers is approximately identical, because (i) the different amygdaloid nuclei have almost the same location and (ii) J.P. Aggleton is first author in both papers."
+    },
+    {
+      "ID": 214,
+      "BrainSite_A": "PHT00-BL",
+      "BrainSite_B": "ABP80-Bla",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    }
+  ]
+}

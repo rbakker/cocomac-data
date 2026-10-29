@@ -1,0 +1,2840 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 450,
+  "TextID": "YTHI90",
+  "Summary": "Yukie, M et al. (YTHI90)",
+  "Title": "Differential connectivity of inferotemporal area TE with the amygdala and the hippocampus in the monkey",
+  "Abstract": "",
+  "Year": 1990,
+  "Journal_Chapter_Book": "C",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Yukie, M",
+    "Takeuchi, H",
+    "Hasegawa, Y",
+    "Iwai, E"
+  ],
+  "BookChapter": {
+    "ID": 21,
+    "Pages": "129-135",
+    "Editors": "Iwai, E. and Mishkin, M.",
+    "Publisher": "Elsevier"
+  },
+  "BrainMap": {
+    "ID": 450,
+    "BrainMap": "YTHI90",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 23,
+    "UnspecificAdoption": {
+      "ID": 205,
+      "Reference_Text": "pp. 130, 132-133",
+      "Citation": "\"The hippocampal formation contains the dentate gyrus (DG), the hippocampus proper (fields (CA1-4), the prosubiculum (PoS), and the subiculum (S) (Figure 13.1).\" (p. 132)\r\n\"Following  WGA-HRP injections into TEav and TEpv, labeled cells and terminals were seen in all the parahippocampal areas: the presubiculum (PrS), parasubiculum (PaS), entorhinal cortex (EC), prorhinal cortex (PR), perirhinal cortex, and areas TF and TH (Figure 13.1).\" (pp. 132-133)\r\n\"...injections into one of four different regions within area TE: the anterodorsal (TEad), posterodorsal (TEpd), anteroventral (TEav), or posteroventral (TEpv) regions (Figure 13.1A)\" (p. 130)\r\n\"...Furthermore, the connections between the TEd region and amygdala, and between the TEv region and hippocampus or parahippocampal areas, were stronger in the anterior portion of area TE (TEa; TEad+TEav) than in its posterior one (TEp; TEpd + TEpv).\" (p. 133)"
+    },
+    "BrainSites": [
+      {
+        "ID": 8348,
+        "BrainSite": "YTHI90-CA1",
+        "Acronym": "CA1 - CA1 SUBFIELD OF AMMON`S HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8349,
+        "BrainSite": "YTHI90-CA1-SM",
+        "Acronym": "CA1-SM - CA1 SUBFIELD, STRATUM MOLECULARE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8350,
+        "BrainSite": "YTHI90-PoS",
+        "Acronym": "POS - PROSUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8351,
+        "BrainSite": "YTHI90-Pr",
+        "Acronym": "PR - PRORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8352,
+        "BrainSite": "YTHI90-PrS",
+        "Acronym": "PRS - PRESUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8353,
+        "BrainSite": "YTHI90-S",
+        "Acronym": "S - SUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8354,
+        "BrainSite": "YTHI90-TE",
+        "Acronym": "TE - INFEROTEMPORAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8355,
+        "BrainSite": "YTHI90-TEad",
+        "Acronym": "TEAD - INFERIOR TEMPORAL CORTEX, ANTERODORSAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8356,
+        "BrainSite": "YTHI90-TEav",
+        "Acronym": "TEAV - INFERIOR TEMPORAL CORTEX, ANTEROVENTRAL PAR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8357,
+        "BrainSite": "YTHI90-TEd",
+        "Acronym": "TED - DORSAL PART OF AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8358,
+        "BrainSite": "YTHI90-TEpd",
+        "Acronym": "TEPD - INFERIOR TEMPORAL CORTEX, POSTERODORSAL PAR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8359,
+        "BrainSite": "YTHI90-TEpv",
+        "Acronym": "TEPV - INFERIOR TEMPORAL CORTEX, POSTEROVENTRAL PA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8360,
+        "BrainSite": "YTHI90-CA1-SP",
+        "Acronym": "CA1-SP - CA1 SUBFIELD, STRATUM PYRAMIDALE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8361,
+        "BrainSite": "YTHI90-TEv",
+        "Acronym": "TEV - VENTRAL PART OF AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8362,
+        "BrainSite": "YTHI90-TF",
+        "Acronym": "TF - TEMPORAL AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8363,
+        "BrainSite": "YTHI90-TH",
+        "Acronym": "TH - TEMPORAL AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8364,
+        "BrainSite": "YTHI90-CA2",
+        "Acronym": "CA2 - CA2 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8365,
+        "BrainSite": "YTHI90-CA3",
+        "Acronym": "CA3 - CA3 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8366,
+        "BrainSite": "YTHI90-CA4",
+        "Acronym": "CA4 - CA4 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8367,
+        "BrainSite": "YTHI90-DG",
+        "Acronym": "DG - DENTATE GYRUS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8368,
+        "BrainSite": "YTHI90-EC",
+        "Acronym": "EC - ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8369,
+        "BrainSite": "YTHI90-PaS",
+        "Acronym": "PAS - PARASUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 8370,
+        "BrainSite": "YTHI90-Per",
+        "Acronym": "PER - PERIRHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8928,
+      "BrainSite_A": "YTHI90-CA1",
+      "BrainSite_B": "YTHI90-CA1-SM",
+      "RelationCode": "E",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 8929,
+      "BrainSite_A": "YTHI90-CA1",
+      "BrainSite_B": "YTHI90-CA1-SP",
+      "RelationCode": "E",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 8930,
+      "BrainSite_A": "YTHI90-CA1",
+      "BrainSite_B": "L34-CA1",
+      "RelationCode": "I",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"The hippocampal formation contains the dentate gyrus (DG), the hippocampus proper (fields (CA1-4), the prosubiculum (PoS), and the subiculum (S) (Figure 13.1). ...The labeling in field CA1 was localized in th ezone corresponding to subfield CA1a after WGA-HRP injections into TEav and TEpv, but were not observed anywhere in th ehippocampus after injections into TEad or TEpd (Figure 13.1).\" (p. 132)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of Lorente de Nó (1934), because L34 has been used for the description of label in subfield CA1."
+    },
+    {
+      "ID": 8931,
+      "BrainSite_A": "YTHI90-CA2",
+      "BrainSite_B": "L34-CA2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"The hippocampal formation contains the dentate gyrus (DG), the hippocampus proper (fields (CA1-4), the prosubiculum (PoS), and the subiculum (S) (Figure 13.1). ...The labeling in field CA1 was localized in th ezone corresponding to subfield CA1a after WGA-HRP injections into TEav and TEpv, but were not observed anywhere in th ehippocampus after injections into TEad or TEpd (Figure 13.1).\" (p. 132)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of Lorente de Nó (1934), because L34 has been used for the description of label in subfield CA1."
+    },
+    {
+      "ID": 8932,
+      "BrainSite_A": "YTHI90-CA3",
+      "BrainSite_B": "L34-CA3",
+      "RelationCode": "I",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"The hippocampal formation contains the dentate gyrus (DG), the hippocampus proper (fields (CA1-4), the prosubiculum (PoS), and the subiculum (S) (Figure 13.1). ...The labeling in field CA1 was localized in th ezone corresponding to subfield CA1a after WGA-HRP injections into TEav and TEpv, but were not observed anywhere in th ehippocampus after injections into TEad or TEpd (Figure 13.1).\" (p. 132)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of Lorente de Nó (1934), because L34 has been used for the description of label in subfield CA1."
+    },
+    {
+      "ID": 8933,
+      "BrainSite_A": "YTHI90-CA4",
+      "BrainSite_B": "L34-CA4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"The hippocampal formation contains the dentate gyrus (DG), the hippocampus proper (fields (CA1-4), the prosubiculum (PoS), and the subiculum (S) (Figure 13.1). ...The labeling in field CA1 was localized in th ezone corresponding to subfield CA1a after WGA-HRP injections into TEav and TEpv, but were not observed anywhere in th ehippocampus after injections into TEad or TEpd (Figure 13.1).\" (p. 132)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of Lorente de Nó (1934), because L34 has been used for the description of label in subfield CA1."
+    },
+    {
+      "ID": 8934,
+      "BrainSite_A": "YTHI90-DG",
+      "BrainSite_B": "L34-FD",
+      "RelationCode": "I",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"The hippocampal formation contains the dentate gyrus (DG), the hippocampus proper (fields (CA1-4), the prosubiculum (PoS), and the subiculum (S) (Figure 13.1). ...The labeling in field CA1 was localized in th ezone corresponding to subfield CA1a after WGA-HRP injections into TEav and TEpv, but were not observed anywhere in th ehippocampus after injections into TEad or TEpd (Figure 13.1).\" (p. 132)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of Lorente de Nó (1934), because L34 has been used for the description of label in subfield CA1."
+    },
+    {
+      "ID": 8935,
+      "BrainSite_A": "YTHI90-PaS",
+      "BrainSite_B": "L34-A.par.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"The hippocampal formation contains the dentate gyrus (DG), the hippocampus proper (fields (CA1-4), the prosubiculum (PoS), and the subiculum (S) (Figure 13.1). ...The labeling in field CA1 was localized in th ezone corresponding to subfield CA1a after WGA-HRP injections into TEav and TEpv, but were not observed anywhere in th ehippocampus after injections into TEad or TEpd (Figure 13.1).\" (p. 132)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of Lorente de Nó (1934), because L34 has been used for the description of label in subfield CA1."
+    },
+    {
+      "ID": 8936,
+      "BrainSite_A": "YTHI90-PoS",
+      "BrainSite_B": "L34-Pros.",
+      "RelationCode": "I",
+      "BrainSite_B_text": "L34-ProS.",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"The hippocampal formation contains the dentate gyrus (DG), the hippocampus proper (fields (CA1-4), the prosubiculum (PoS), and the subiculum (S) (Figure 13.1). ...The labeling in field CA1 was localized in th ezone corresponding to subfield CA1a after WGA-HRP injections into TEav and TEpv, but were not observed anywhere in th ehippocampus after injections into TEad or TEpd (Figure 13.1).\" (p. 132)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of Lorente de Nó (1934), because L34 has been used for the description of label in subfield CA1."
+    },
+    {
+      "ID": 8937,
+      "BrainSite_A": "YTHI90-PrS",
+      "BrainSite_B": "L34-A.pres.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"The hippocampal formation contains the dentate gyrus (DG), the hippocampus proper (fields (CA1-4), the prosubiculum (PoS), and the subiculum (S) (Figure 13.1). ...The labeling in field CA1 was localized in th ezone corresponding to subfield CA1a after WGA-HRP injections into TEav and TEpv, but were not observed anywhere in th ehippocampus after injections into TEad or TEpd (Figure 13.1).\" (p. 132)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of Lorente de Nó (1934), because L34 has been used for the description of label in subfield CA1."
+    },
+    {
+      "ID": 8938,
+      "BrainSite_A": "YTHI90-S",
+      "BrainSite_B": "L34-Sub.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"The hippocampal formation contains the dentate gyrus (DG), the hippocampus proper (fields (CA1-4), the prosubiculum (PoS), and the subiculum (S) (Figure 13.1). ...The labeling in field CA1 was localized in th ezone corresponding to subfield CA1a after WGA-HRP injections into TEav and TEpv, but were not observed anywhere in th ehippocampus after injections into TEad or TEpd (Figure 13.1).\" (p. 132)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of Lorente de Nó (1934), because L34 has been used for the description of label in subfield CA1."
+    },
+    {
+      "ID": 8939,
+      "BrainSite_A": "YTHI90-EC",
+      "BrainSite_B": "IY87-EC",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 132-133",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"Following WGA-HRP injections into TEav and TEpv, labeled cells and terminals were seen in all the parahippocampal areas: the presubiculum (PrS), parasubiculum (PaS), entorhinal cortex (EC), prorhinal cortex (PR), perirhinal cortex, and areas TF and TH (Figure 13.1).\" (pp. 132-133)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of IY87, because Iwai and Yukie are authors of both papers."
+    },
+    {
+      "ID": 8940,
+      "BrainSite_A": "YTHI90-Per",
+      "BrainSite_B": "IY88-35",
+      "RelationCode": "I",
+      "BrainSite_A_text": "YTHI90-PeR",
+      "Reference_Text": "pp. 132-133",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"Following WGA-HRP injections into TEav and TEpv, labeled cells and terminals were seen in all the parahippocampal areas: the presubiculum (PrS), parasubiculum (PaS), entorhinal cortex (EC), prorhinal cortex (PR), perirhinal cortex, and areas TF and TH (Figure 13.1).\" (pp. 132-133)",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of IY87, because Iwai and Yukie are authors of both papers."
+    },
+    {
+      "ID": 8941,
+      "BrainSite_A": "YTHI90-TE",
+      "BrainSite_B": "BB47-TE",
+      "RelationCode": "I",
+      "Reference_Text": "p. 129",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"It is well known that severe impairment of visual memory is caused by lesions of inferotemporal area TE [1] as well by combined amygdalo-hippocampal lesions.[2,3]\" (p. 129) [1= Bonin and Bailey, 1947]"
+    },
+    {
+      "ID": 8942,
+      "BrainSite_A": "YTHI90-TF",
+      "BrainSite_B": "BB47-TF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 129",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"It is well known that severe impairment of visual memory is caused by lesions of inferotemporal area TE [1] as well by combined amygdalo-hippocampal lesions.[2,3]\" (p. 129) [1= Bonin and Bailey, 1947]"
+    },
+    {
+      "ID": 8943,
+      "BrainSite_A": "YTHI90-TH",
+      "BrainSite_B": "BB47-TH",
+      "RelationCode": "I",
+      "Reference_Text": "p. 129",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"It is well known that severe impairment of visual memory is caused by lesions of inferotemporal area TE [1] as well by combined amygdalo-hippocampal lesions.[2,3]\" (p. 129) [1= Bonin and Bailey, 1947]"
+    },
+    {
+      "ID": 8944,
+      "BrainSite_A": "YTHI90-TE",
+      "BrainSite_B": "YI88-TE",
+      "RelationCode": "I",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of IY87, because Iwai and Yukie are authors of both papers."
+    },
+    {
+      "ID": 8945,
+      "BrainSite_A": "YTHI90-TEd",
+      "BrainSite_B": "IY88-TEd",
+      "RelationCode": "I",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of IY87, because Iwai and Yukie are authors of both papers."
+    },
+    {
+      "ID": 8946,
+      "BrainSite_A": "YTHI90-TEv",
+      "BrainSite_B": "IY88-TEv",
+      "RelationCode": "I",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is not stated from which parcellation has been used, but it seems that it equals that of IY87, because Iwai and Yukie are authors of both papers."
+    },
+    {
+      "ID": 8947,
+      "BrainSite_A": "YTHI90-TE",
+      "BrainSite_B": "YTHI90-TEd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 8948,
+      "BrainSite_A": "YTHI90-TE",
+      "BrainSite_B": "YTHI90-TEv",
+      "RelationCode": "L",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 8949,
+      "BrainSite_A": "YTHI90-TEd",
+      "BrainSite_B": "YTHI90-TEpd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 8950,
+      "BrainSite_A": "YTHI90-TEad",
+      "BrainSite_B": "YTHI90-TEd",
+      "RelationCode": "S",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 8951,
+      "BrainSite_A": "YTHI90-TEav",
+      "BrainSite_B": "YTHI90-TEv",
+      "RelationCode": "S",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 8952,
+      "BrainSite_A": "YTHI90-TEpv",
+      "BrainSite_B": "YTHI90-TEv",
+      "RelationCode": "S",
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "13.1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 744,
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Comments": "It was said that 5 japanese and 2 rhesus monkeys were used. It is additionally said that not only WGA-HRP, but also free HRP was used.\r\nUnfortunately,  it is not clearly stated if for the two macaque species both tracer substances were used or not.",
+      "Animals": {
+        "ID": 744,
+        "Nbr_AllAnimals": "7",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Comments": "5 Macaca fuscata and 2 Macaca mulatta were used.",
+        "Details": [
+          {
+            "ID": 767,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "M",
+            "Nbr": "?"
+          },
+          {
+            "ID": 768,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "M",
+            "Nbr": "?"
+          }
+        ]
+      }
+    },
+    {
+      "ID": 745,
+      "Reference_Text": "p. 130",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Comments": "It was said that 5 japanese and 2 rhesus monkeys were used. It is additionally said that not only WGA-HRP, but also free HRP was used.\r\nUnfortunately,  it is not clearly stated if for the two macaque species both tracer substances were used or not.",
+      "Animals": {
+        "ID": 745,
+        "Nbr_AllAnimals": "7",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Comments": "5 Macaca fuscata and 2 Macaca mulatta were used.",
+        "Details": [
+          {
+            "ID": 769,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "5"
+          },
+          {
+            "ID": 770,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 3276,
+          "BrainSite": "YTHI90-TEad",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 130, 132",
+          "Reference_Figures": "Fig. 13.1 A",
+          "Citation": "\"...injections into one of the four regions within area TE: the anterodorsal (TEad), posterodorsal (TEpd), anteroventral (TEav), or posteroventral (TEpv) regions (Figure 13.1A). The dorso-ventral demarcation was the anterior middle temporal sulcus (amt) and its caudal extension, and the anterior-posterior border was a vertical line crossing the tip of the amt (Figure 13.1A).\" (p. 130)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3853,
+              "Reference_Text": "pp. 132-133",
+              "Reference_Figures": "Fig. 13.1",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 43551,
+                  "BrainSite": "YTHI90-Pr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43552,
+                  "BrainSite": "IY87-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43553,
+                  "BrainSite": "YTHI90-PoS",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43554,
+                  "BrainSite": "YTHI90-Per",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43555,
+                  "BrainSite": "IY87-A",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43556,
+                  "BrainSite": "YTHI90-DG",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43557,
+                  "BrainSite": "YTHI90-PrS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43558,
+                  "BrainSite": "YTHI90-CA2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43559,
+                  "BrainSite": "YTHI90-EC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43560,
+                  "BrainSite": "YTHI90-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43561,
+                  "BrainSite": "IY87-L",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43562,
+                  "BrainSite": "IY87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43563,
+                  "BrainSite": "YTHI90-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43564,
+                  "BrainSite": "YTHI90-CA4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43565,
+                  "BrainSite": "YTHI90-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43566,
+                  "BrainSite": "YTHI90-CA1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43567,
+                  "BrainSite": "IY87-CE",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43568,
+                  "BrainSite": "IY87-AB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43569,
+                  "BrainSite": "IY87-Co",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43570,
+                  "BrainSite": "IY87-MB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43571,
+                  "BrainSite": "YTHI90-CA3",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43572,
+                  "BrainSite": "IY87-pam",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43573,
+                  "BrainSite": "YTHI90-S",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 3854,
+              "Reference_Text": "pp. 132-133",
+              "Reference_Figures": "Fig. 13.1",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 43574,
+                  "BrainSite": "IY87-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43575,
+                  "BrainSite": "YTHI90-CA4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43576,
+                  "BrainSite": "IY87-Co",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43577,
+                  "BrainSite": "YTHI90-EC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43578,
+                  "BrainSite": "IY87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43579,
+                  "BrainSite": "YTHI90-Pr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43580,
+                  "BrainSite": "YTHI90-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43581,
+                  "BrainSite": "YTHI90-Per",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43582,
+                  "BrainSite": "IY87-A",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43583,
+                  "BrainSite": "IY87-pam",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43584,
+                  "BrainSite": "IY87-MB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43585,
+                  "BrainSite": "YTHI90-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43586,
+                  "BrainSite": "IY87-AB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43587,
+                  "BrainSite": "YTHI90-S",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43588,
+                  "BrainSite": "YTHI90-CA2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43589,
+                  "BrainSite": "YTHI90-PoS",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43590,
+                  "BrainSite": "IY87-CE",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43591,
+                  "BrainSite": "YTHI90-PrS",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43592,
+                  "BrainSite": "YTHI90-CA1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43593,
+                  "BrainSite": "YTHI90-DG",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43594,
+                  "BrainSite": "IY87-L",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43595,
+                  "BrainSite": "YTHI90-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43596,
+                  "BrainSite": "YTHI90-CA3",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3277,
+          "BrainSite": "YTHI90-TEav",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 130, 132",
+          "Reference_Figures": "Fig. 13.1 A",
+          "Citation": "\"...injections into one of the four regions within area TE: the anterodorsal (TEad), posterodorsal (TEpd), anteroventral (TEav), or posteroventral (TEpv) regions (Figure 13.1A). The dorso-ventral demarcation was the anterior middle temporal sulcus (amt) and its caudal extension, and the anterior-posterior border was a vertical line crossing the tip of the amt (Figure 13.1A).\" (p. 130)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3855,
+              "Reference_Text": "pp. 132-133",
+              "Reference_Figures": "Fig. 13.1A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 43597,
+                  "BrainSite": "IY87-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43598,
+                  "BrainSite": "YTHI90-DG",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43599,
+                  "BrainSite": "IY87-L",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43600,
+                  "BrainSite": "IY87-ME",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43601,
+                  "BrainSite": "IY87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43602,
+                  "BrainSite": "YTHI90-TH",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43603,
+                  "BrainSite": "YTHI90-CA2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43604,
+                  "BrainSite": "IY87-CE",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43605,
+                  "BrainSite": "L34-CA1a",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43606,
+                  "BrainSite": "IY87-A",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43607,
+                  "BrainSite": "YTHI90-CA1-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43608,
+                  "BrainSite": "IY87-pam",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43609,
+                  "BrainSite": "YTHI90-Pr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43610,
+                  "BrainSite": "YTHI90-PoS",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43611,
+                  "BrainSite": "YTHI90-EC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43612,
+                  "BrainSite": "YTHI90-PrS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43613,
+                  "BrainSite": "YTHI90-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43614,
+                  "BrainSite": "YTHI90-CA3",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43615,
+                  "BrainSite": "YTHI90-CA1-SP",
+                  "PDC_Site": "D",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43616,
+                  "BrainSite": "YTHI90-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43617,
+                  "BrainSite": "IY87-AB",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43618,
+                  "BrainSite": "YTHI90-CA4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43619,
+                  "BrainSite": "IY87-Co",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43620,
+                  "BrainSite": "YTHI90-S",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43621,
+                  "BrainSite": "YTHI90-Per",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43622,
+                  "BrainSite": "YTHI90-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 3856,
+              "Reference_Text": "pp. 132-133",
+              "Reference_Figures": "Fig. 13.1 A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 43623,
+                  "BrainSite": "IY87-Co",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43624,
+                  "BrainSite": "YTHI90-CA4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43625,
+                  "BrainSite": "IY87-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43626,
+                  "BrainSite": "YTHI90-CA2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43627,
+                  "BrainSite": "YTHI90-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43628,
+                  "BrainSite": "YTHI90-Per",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43629,
+                  "BrainSite": "YTHI90-PrS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43630,
+                  "BrainSite": "YTHI90-S",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43631,
+                  "BrainSite": "YTHI90-CA1-SP",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43632,
+                  "BrainSite": "YTHI90-EC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43633,
+                  "BrainSite": "IY87-L",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43634,
+                  "BrainSite": "IY87-AB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43635,
+                  "BrainSite": "YTHI90-DG",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43636,
+                  "BrainSite": "YTHI90-PoS",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43637,
+                  "BrainSite": "IY87-pam",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43638,
+                  "BrainSite": "YTHI90-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43639,
+                  "BrainSite": "YTHI90-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43640,
+                  "BrainSite": "YTHI90-Pr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43641,
+                  "BrainSite": "YTHI90-CA3",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43642,
+                  "BrainSite": "IY87-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43643,
+                  "BrainSite": "IY87-CE",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43644,
+                  "BrainSite": "YTHI90-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43645,
+                  "BrainSite": "IY87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43646,
+                  "BrainSite": "IY87-A",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43647,
+                  "BrainSite": "L34-CA1a",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43648,
+                  "BrainSite": "YTHI90-CA1-SM",
+                  "PDC_Site": "D",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3278,
+          "BrainSite": "YTHI90-TEpd",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 130, 132",
+          "Reference_Figures": "Fig. 13.1 A",
+          "Citation": "\"...injections into one of the four regions within area TE: the anterodorsal (TEad), posterodorsal (TEpd), anteroventral (TEav), or posteroventral (TEpv) regions (Figure 13.1A). The dorso-ventral demarcation was the anterior middle temporal sulcus (amt) and its caudal extension, and the anterior-posterior border was a vertical line crossing the tip of the amt (Figure 13.1A).\" (p. 130)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3857,
+              "Reference_Text": "pp. 132-133",
+              "Reference_Figures": "Fig. 13.1A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 43649,
+                  "BrainSite": "IY87-pam",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43650,
+                  "BrainSite": "YTHI90-S",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43651,
+                  "BrainSite": "IY87-AB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43652,
+                  "BrainSite": "YTHI90-DG",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43653,
+                  "BrainSite": "YTHI90-Pr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43654,
+                  "BrainSite": "YTHI90-CA1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43655,
+                  "BrainSite": "YTHI90-EC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43656,
+                  "BrainSite": "YTHI90-Per",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43657,
+                  "BrainSite": "IY87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43658,
+                  "BrainSite": "IY87-Co",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43659,
+                  "BrainSite": "IY87-L",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43660,
+                  "BrainSite": "IY87-CE",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43661,
+                  "BrainSite": "YTHI90-PoS",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43662,
+                  "BrainSite": "IY87-A",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43663,
+                  "BrainSite": "YTHI90-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43664,
+                  "BrainSite": "IY87-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43665,
+                  "BrainSite": "YTHI90-CA4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43666,
+                  "BrainSite": "YTHI90-CA3",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43667,
+                  "BrainSite": "YTHI90-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43668,
+                  "BrainSite": "YTHI90-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43669,
+                  "BrainSite": "YTHI90-CA2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43670,
+                  "BrainSite": "YTHI90-PrS",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43671,
+                  "BrainSite": "IY87-MB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 3858,
+              "Reference_Text": "pp. 132-133",
+              "Reference_Figures": "Fig. 13.1A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 43672,
+                  "BrainSite": "YTHI90-EC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43673,
+                  "BrainSite": "IY87-pam",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43674,
+                  "BrainSite": "IY87-A",
+                  "PDC_Site": "E",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43675,
+                  "BrainSite": "IY87-MB",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43676,
+                  "BrainSite": "IY87-L",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43677,
+                  "BrainSite": "IY87-Co",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43678,
+                  "BrainSite": "YTHI90-S",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43679,
+                  "BrainSite": "IY87-CE",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43680,
+                  "BrainSite": "YTHI90-Pr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43681,
+                  "BrainSite": "YTHI90-PrS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43682,
+                  "BrainSite": "IY87-ME",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43683,
+                  "BrainSite": "YTHI90-Per",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43684,
+                  "BrainSite": "YTHI90-DG",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43685,
+                  "BrainSite": "YTHI90-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43686,
+                  "BrainSite": "YTHI90-CA2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43687,
+                  "BrainSite": "IY87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43688,
+                  "BrainSite": "YTHI90-CA4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43689,
+                  "BrainSite": "YTHI90-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43690,
+                  "BrainSite": "YTHI90-PoS",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43691,
+                  "BrainSite": "YTHI90-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43692,
+                  "BrainSite": "IY87-AB",
+                  "PDC_Site": "D",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43693,
+                  "BrainSite": "YTHI90-CA1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43694,
+                  "BrainSite": "YTHI90-CA3",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3279,
+          "BrainSite": "YTHI90-TEpv",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 130, 132",
+          "Reference_Figures": "Fig. 13.1 A",
+          "Citation": "\"...injections into one of the four regions within area TE: the anterodorsal (TEad), posterodorsal (TEpd), anteroventral (TEav), or posteroventral (TEpv) regions (Figure 13.1A). The dorso-ventral demarcation was the anterior middle temporal sulcus (amt) and its caudal extension, and the anterior-posterior border was a vertical line crossing the tip of the amt (Figure 13.1A).\" (p. 130)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3859,
+              "Reference_Text": "pp. 132-133",
+              "Reference_Figures": "Fig. 13.1A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 43695,
+                  "BrainSite": "YTHI90-Pr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43696,
+                  "BrainSite": "YTHI90-CA2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43697,
+                  "BrainSite": "IY87-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43698,
+                  "BrainSite": "IY87-AB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43699,
+                  "BrainSite": "YTHI90-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43700,
+                  "BrainSite": "YTHI90-CA1-SP",
+                  "PDC_Site": "D",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43701,
+                  "BrainSite": "YTHI90-CA3",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43702,
+                  "BrainSite": "IY87-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43703,
+                  "BrainSite": "L34-CA1a",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43704,
+                  "BrainSite": "IY87-A",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43705,
+                  "BrainSite": "YTHI90-CA1-SM",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43706,
+                  "BrainSite": "YTHI90-CA4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43707,
+                  "BrainSite": "YTHI90-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43708,
+                  "BrainSite": "YTHI90-PoS",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43709,
+                  "BrainSite": "IY87-L",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43710,
+                  "BrainSite": "YTHI90-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43711,
+                  "BrainSite": "YTHI90-Per",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43712,
+                  "BrainSite": "IY87-pam",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43713,
+                  "BrainSite": "IY87-CE",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43714,
+                  "BrainSite": "YTHI90-S",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43715,
+                  "BrainSite": "IY87-Co",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43716,
+                  "BrainSite": "YTHI90-EC",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43717,
+                  "BrainSite": "YTHI90-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43718,
+                  "BrainSite": "YTHI90-DG",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43719,
+                  "BrainSite": "YTHI90-PrS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43720,
+                  "BrainSite": "IY87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 3860,
+              "Reference_Text": "pp. 132-133",
+              "Reference_Figures": "Fig. 13.1A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 43721,
+                  "BrainSite": "YTHI90-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43722,
+                  "BrainSite": "YTHI90-S",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43723,
+                  "BrainSite": "YTHI90-CA3",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43724,
+                  "BrainSite": "YTHI90-PoS",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43725,
+                  "BrainSite": "YTHI90-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43726,
+                  "BrainSite": "IY87-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43727,
+                  "BrainSite": "YTHI90-CA2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43728,
+                  "BrainSite": "YTHI90-Pr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43729,
+                  "BrainSite": "YTHI90-CA1-SM",
+                  "PDC_Site": "D",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43730,
+                  "BrainSite": "YTHI90-CA1-SP",
+                  "PDC_Site": "C",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43731,
+                  "BrainSite": "IY87-AB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43732,
+                  "BrainSite": "YTHI90-PrS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43733,
+                  "BrainSite": "L34-CA1a",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43734,
+                  "BrainSite": "YTHI90-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43735,
+                  "BrainSite": "YTHI90-CA4",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43736,
+                  "BrainSite": "IY87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43737,
+                  "BrainSite": "IY87-Co",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43738,
+                  "BrainSite": "IY87-A",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43739,
+                  "BrainSite": "IY87-L",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43740,
+                  "BrainSite": "YTHI90-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43741,
+                  "BrainSite": "IY87-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43742,
+                  "BrainSite": "YTHI90-EC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43743,
+                  "BrainSite": "IY87-CE",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43744,
+                  "BrainSite": "IY87-pam",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43745,
+                  "BrainSite": "YTHI90-DG",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 43746,
+                  "BrainSite": "YTHI90-Per",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

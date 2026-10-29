@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 191,
+  "TextID": "KK75",
+  "Summary": "Kievit, J et al. (KK75)",
+  "Title": "Subcortical Afferents to the Frontal Lobe in the Rhesus Monkey",
+  "Abstract": "",
+  "Year": 1975,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Kievit, J",
+    "Kuypers, HGJM"
+  ],
+  "JournalArticle": {
+    "ID": 183,
+    "PMID": 1111842,
+    "Journal": "Brain Res.",
+    "Volume": "85",
+    "Pages": "261-266"
+  },
+  "BrainMap": {
+    "ID": 191,
+    "BrainMap": "KK75",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 1,
+    "UnspecificAdoption": {
+      "ID": 86
+    },
+    "BrainSites": [
+      {
+        "ID": 3606,
+        "BrainSite": "KK75-Vim",
+        "Acronym": "VIM - NUCLEUS VENTRALIS INTERMEDIUS, THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4537,
+      "BrainSite_A": "KK75-Vim",
+      "BrainSite_B": "O52-VPLo",
+      "RelationCode": "I",
+      "BrainSite_A_text": "KK75-VIM",
+      "Reference_Text": "p. 262",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"... the VIM (nucleus ventralis intermedius - which corresponds to the nucleus ventralis posterior lateralis pars oralis of Olszewski)...\""
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 335,
+      "Reference_Text": "p. 261",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "3 d",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 335,
+        "Nbr_AllAnimals": "14",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 370,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "14"
+          }
+        ]
+      }
+    }
+  ]
+}

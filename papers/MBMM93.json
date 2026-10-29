@@ -1,0 +1,153 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 223,
+  "TextID": "MBMM93",
+  "Summary": "Meunier, M et al. (MBMM93)",
+  "Title": "Effects on visual recognition of combined and seperate ablations of the entorhinal cortex in Rhesus monkeys",
+  "Abstract": "\"Performance on visual delayed nonmatching-to-sample was assessed in rhesus monkeys with combined and separate ablations of the perirhinal and entorhinal cortex, as well as in unoperated controls. Combined (i.e., rhinal cortex) lesions\r\nyielded a striking impairment on this task, one almost as severe as that seen after combined amygdalohippocampal removals\r\nthat included some of this subjacent cortex (Mishkin, 1978; Murray and Mishkin, 1984). Ablations of the perirhinal cortex alone produced a deficit nearly as severe as that found after rhinal cortex lesions, whereas ablations of the entorhinal cortex\r\nalone produced only a mild deficit. Contrary to the conclusion from an earlier study (Murray and Mishkin, 1986), the present\r\nresults demonstrate not only that damage limited to the rhinal cortex is sufficient to produce a severe loss in visual recognition, but also that such damage leads to a far greater loss than damage to any other single structure in the medial part of the temporal lobe\"",
+  "Year": 1993,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Meunier, M",
+    "Bachevalier, J",
+    "Mishkin, M",
+    "Murray, EA"
+  ],
+  "JournalArticle": {
+    "ID": 214,
+    "PMID": 8254384,
+    "Journal": "J. Neurosci.",
+    "Volume": "13",
+    "Pages": "5418-5432"
+  },
+  "BrainMap": {
+    "ID": 223,
+    "BrainMap": "MBMM93",
+    "Delineation_BrainSites": 9,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 154
+    },
+    "Methods": [
+      {
+        "ID": 243,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "thionin stain",
+        "Reference_Text": "p. 5419"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 3997,
+        "BrainSite": "MBMM93-ERh",
+        "Acronym": "ERH - ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3998,
+        "BrainSite": "MBMM93-PaS",
+        "Acronym": "PAS - PARASUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3999,
+        "BrainSite": "MBMM93-PreS",
+        "Acronym": "PRES - PRESUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4000,
+        "BrainSite": "MBMM93-PRh",
+        "Acronym": "PRH - PERIRHINAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4001,
+        "BrainSite": "MBMM93-Rh",
+        "Acronym": "RH - RHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4002,
+        "BrainSite": "MBMM93-TE",
+        "Acronym": "TE - INFEROTEMPORAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4003,
+        "BrainSite": "MBMM93-TF",
+        "Acronym": "TF - TEMPORAL AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4004,
+        "BrainSite": "MBMM93-TG",
+        "Acronym": "TG - TEMPOROPOLAR AREA TG",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4005,
+        "BrainSite": "MBMM93-TH",
+        "Acronym": "TH - TEMPORAL AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4860,
+      "BrainSite_A": "MBMM93-TE",
+      "BrainSite_B": "BB47-TE",
+      "RelationCode": "I",
+      "Reference_Text": "p. 5419,legend to Figure 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The rhinal cortex, located on the ventromedial aspect of the temporal lobe of the monkey brain, comprises both banks of the rhinal sulcus as well as some medially and laterally adjacent tissue (see Fig. 1). It is bordered rostrally by the temporal polar area TG, caudally by areas TF and TH of the parahippocampal gyrus, laterally by the visual area TE, which occupies the remainder of the inferior temporal cortex, and medially by the periamygdaloid and piriform cortices at anterior levels and the parasubiculum at posterior levels (von Bonin and Bailey, 1947).\""
+    },
+    {
+      "ID": 4861,
+      "BrainSite_A": "MBMM93-TF",
+      "BrainSite_B": "BB47-TF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 5419,legend to Figure 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The rhinal cortex, located on the ventromedial aspect of the temporal lobe of the monkey brain, comprises both banks of the rhinal sulcus as well as some medially and laterally adjacent tissue (see Fig. 1). It is bordered rostrally by the temporal polar area TG, caudally by areas TF and TH of the parahippocampal gyrus, laterally by the visual area TE, which occupies the remainder of the inferior temporal cortex, and medially by the periamygdaloid and piriform cortices at anterior levels and the parasubiculum at posterior levels (von Bonin and Bailey, 1947).\""
+    },
+    {
+      "ID": 4862,
+      "BrainSite_A": "MBMM93-TG",
+      "BrainSite_B": "BB47-TG",
+      "RelationCode": "I",
+      "Reference_Text": "p. 5419,legend to Figure 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The rhinal cortex, located on the ventromedial aspect of the temporal lobe of the monkey brain, comprises both banks of the rhinal sulcus as well as some medially and laterally adjacent tissue (see Fig. 1). It is bordered rostrally by the temporal polar area TG, caudally by areas TF and TH of the parahippocampal gyrus, laterally by the visual area TE, which occupies the remainder of the inferior temporal cortex, and medially by the periamygdaloid and piriform cortices at anterior levels and the parasubiculum at posterior levels (von Bonin and Bailey, 1947).\""
+    },
+    {
+      "ID": 4863,
+      "BrainSite_A": "MBMM93-TH",
+      "BrainSite_B": "BB47-TH",
+      "RelationCode": "I",
+      "Reference_Text": "p. 5419,legend to Figure 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The rhinal cortex, located on the ventromedial aspect of the temporal lobe of the monkey brain, comprises both banks of the rhinal sulcus as well as some medially and laterally adjacent tissue (see Fig. 1). It is bordered rostrally by the temporal polar area TG, caudally by areas TF and TH of the parahippocampal gyrus, laterally by the visual area TE, which occupies the remainder of the inferior temporal cortex, and medially by the periamygdaloid and piriform cortices at anterior levels and the parasubiculum at posterior levels (von Bonin and Bailey, 1947).\""
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 429,
+  "TextID": "WF46",
+  "Summary": "Woolsey, CN et al. (WF46)",
+  "Title": "Contralateral, ipsilateral and bilateral representation of cutaneous receptors in somatic area I and II of the cerebral cortex of pig, sheep and other mammals",
+  "Abstract": "",
+  "Year": 1946,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Woolsey, CN",
+    "Fairman, D"
+  ],
+  "JournalArticle": {
+    "ID": 399,
+    "PMID": 0,
+    "Journal": "Surgery",
+    "Volume": "19",
+    "Pages": "684-702"
+  },
+  "BrainMap": {
+    "ID": 429,
+    "BrainMap": "WF46",
+    "Delineation_BrainSites": 4,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 306,
+      "Region_Parcellation": "Sensory and acoustic cortex",
+      "RelatedMaps": "See also W43, W44"
+    },
+    "Methods": [
+      {
+        "ID": 435,
+        "Criterion": "Electrophysiology"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 7924,
+        "BrainSite": "WF46-AI",
+        "Acronym": "AI - PRIMARY AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7925,
+        "BrainSite": "WF46-AII",
+        "Acronym": "AII - SECONDARY AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7926,
+        "BrainSite": "WF46-SI",
+        "Acronym": "SI - PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7927,
+        "BrainSite": "WF46-SII",
+        "Acronym": "SII - SECONDARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8605,
+      "BrainSite_A": "WF46-SII",
+      "BrainSite_B": "W43-SII",
+      "RelationCode": "I",
+      "Reference_Text": "p. 684",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8606,
+      "BrainSite_A": "WF46-SII",
+      "BrainSite_B": "W44-SII",
+      "RelationCode": "I",
+      "Reference_Text": "p. 684",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8607,
+      "BrainSite_A": "WF46-AI",
+      "BrainSite_B": "AF42-AI",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "WF46 is missing from our archive!"
+    }
+  ]
+}

@@ -1,0 +1,1613 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 277,
+  "TextID": "PCG81",
+  "Summary": "Porrino, LJ et al. (PCG81)",
+  "Title": "Direct and indirect pathways from the amygdala to the frontal lobe in rhesus monkeys.",
+  "Abstract": "To elucidate the anatomical relationships between the frontal association cortex and the limbic system in primates, projections from the amygdala to frontal cortex were studied in the rhesus monkey using retrograde and anterograde tracing methods. Following injections of horseradish peroxidase (HRP) into the orbital prefrontal cortex, the gyrus rectus, the superior frontal gyrus, and the anterior cingulate gyrus of the frontal lobe, labeled neurons were found in the basolateral, basomedial, or basal accessory nuclei of the amygdala. None of these nuclei contained labeled neurons following HRP injections into the principal sulcus or the lateral inferior convexity of the frontal lobe. This selective distribution of amygdala connections was confirmed by injection tritiated amino acids into the amygdala. Silver grains were present only over the orbital cortex and gyrus rectus on the ventral surface of the frontal lobe and over the superior prefrontal gyrus and anterior cingulate gyrus on the medial wall of the hemisphere, while the dorsolateral prefrontal cortex was free of radioactivity. The isotope injection of the amygdala also revealed a projection to the magnocellular moiety of the mediodorsal nucleus (MDmc) which is known to innervate the same ventromedial regions of the frontal lobe that receive direct connections from the amygdala. Although MDmc and amygdala project to the same cortical regions, their terminal fields are different. The direct amygdala input terminates in layer 1 in orbital cortex and gyrus rectus and layer 2 in the dorsomedial cortex and cingulate gyrus, while the thalamic input is primarily to layer 3 and, in some areas, also the superficial half of layer 1. These findings indicate that the frontal lobe of rhesus monkeys can be subdivided into two separable cortical regions: 1) A ventromedial region including the anterior cingulate gyrus which receives both direct (amygdalo-cortical) and indirect (amygdalo-thalamo- cortical) input from the amygdala; and 2) a dorsolateral frontal region which is essentially devoid of either direct or indirect amygdalofugal axons. On the basis of its selective relationship with the amygdala, the ventromedial region may be considered the \"limbic\" portion of the frontal association cortex.",
+  "Year": 1981,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Porrino, LJ",
+    "Crane, AM",
+    "Goldman-Rakic, PS"
+  ],
+  "JournalArticle": {
+    "ID": 266,
+    "PMID": 6164704,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "198",
+    "Pages": "121-136"
+  },
+  "BrainMap": {
+    "ID": 277,
+    "BrainMap": "PCG81",
+    "Delineation_BrainSites": 7,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 193,
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "Fig. 2",
+      "Region_Parcellation": "Amygdala",
+      "Citation": "\"In order to describe and discuss the present findings, it is essential to define the cytoarchitectonic boundaries of the amygdaloid complex used in the present study. In the rhesus monkey, as in most other mammalian species, the amygdaloid complex is situated in an anteromedial position in the temporal lobe, separated from medial-temporal cortical fields by fibers from the external capsule. For purposes of presentation, we adopted the nomenclature for the amygdaloid complex used by Crosby and Humphrey ('41) and Jimenez- Castellanos ('49). ...\"   (p. 125)",
+      "RelatedMaps": "J49"
+    },
+    "BrainSites": [
+      {
+        "ID": 4820,
+        "BrainSite": "PCG81-ABa",
+        "Acronym": "ABA - ACCESSORY BASAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4821,
+        "BrainSite": "PCG81-ABl",
+        "Acronym": "ABL - BASOLATERAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4822,
+        "BrainSite": "PCG81-ABm",
+        "Acronym": "ABM - BASOMEDIAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4823,
+        "BrainSite": "PCG81-AC",
+        "Acronym": "AC - CORTICAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4824,
+        "BrainSite": "PCG81-AL",
+        "Acronym": "AL - LATERAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4825,
+        "BrainSite": "PCG81-AM",
+        "Acronym": "AM - MEDIAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4826,
+        "BrainSite": "PCG81-amg",
+        "Acronym": "AMG - AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5634,
+      "BrainSite_A": "APPC92-AB",
+      "BrainSite_B": "PCG81-ABa",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 5635,
+      "BrainSite_A": "APPC92-CE",
+      "BrainSite_B": "PCG81-AC",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 5636,
+      "BrainSite_A": "APPC92-L",
+      "BrainSite_B": "PCG81-AL",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 5637,
+      "BrainSite_A": "APPC92-M",
+      "BrainSite_B": "PCG81-AM",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 5638,
+      "BrainSite_A": "APPC92-B",
+      "BrainSite_B": "PCG81-ABl",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 5639,
+      "BrainSite_A": "APPC92-B",
+      "BrainSite_B": "PCG81-ABm",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 5640,
+      "BrainSite_A": "PCG81-ABa",
+      "BrainSite_B": "J49-APM",
+      "RelationCode": "I",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In order to describe and discuss the present findings, it is essential to define the cytoarchitectonic boundaries of the amygdaloid complex used in the present study. In the rhesus monkey, as in most other mammalian species, the amygdaloid complex is situated in an anteromedial position in the temporal lobe, separated from medial-temporal cortical fields by fibers from the external capsule. For purposes of presentation, we adopted the nomenclature for the amygdaloid complex used by Crosby and Humphrey ('41) and Jimenez- Castellanos ('49). ...\" (p. 125)"
+    },
+    {
+      "ID": 5641,
+      "BrainSite_A": "PCG81-ABl",
+      "BrainSite_B": "J49-API",
+      "RelationCode": "I",
+      "BrainSite_A_text": "PCG81-ABL",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In order to describe and discuss the present findings, it is essential to define the cytoarchitectonic boundaries of the amygdaloid complex used in the present study. In the rhesus monkey, as in most other mammalian species, the amygdaloid complex is situated in an anteromedial position in the temporal lobe, separated from medial-temporal cortical fields by fibers from the external capsule. For purposes of presentation, we adopted the nomenclature for the amygdaloid complex used by Crosby and Humphrey ('41) and Jimenez- Castellanos ('49). ...\" (p. 125)"
+    },
+    {
+      "ID": 5642,
+      "BrainSite_A": "PCG81-ABm",
+      "BrainSite_B": "J49-APV",
+      "RelationCode": "I",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In order to describe and discuss the present findings, it is essential to define the cytoarchitectonic boundaries of the amygdaloid complex used in the present study. In the rhesus monkey, as in most other mammalian species, the amygdaloid complex is situated in an anteromedial position in the temporal lobe, separated from medial-temporal cortical fields by fibers from the external capsule. For purposes of presentation, we adopted the nomenclature for the amygdaloid complex used by Crosby and Humphrey ('41) and Jimenez- Castellanos ('49). ...\" (p. 125)"
+    },
+    {
+      "ID": 5643,
+      "BrainSite_A": "PCG81-AL",
+      "BrainSite_B": "J49-APL",
+      "RelationCode": "I",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In order to describe and discuss the present findings, it is essential to define the cytoarchitectonic boundaries of the amygdaloid complex used in the present study. In the rhesus monkey, as in most other mammalian species, the amygdaloid complex is situated in an anteromedial position in the temporal lobe, separated from medial-temporal cortical fields by fibers from the external capsule. For purposes of presentation, we adopted the nomenclature for the amygdaloid complex used by Crosby and Humphrey ('41) and Jimenez- Castellanos ('49). ...\" (p. 125)"
+    },
+    {
+      "ID": 5644,
+      "BrainSite_A": "PCG81-AM",
+      "BrainSite_B": "J49-sAsf",
+      "RelationCode": "I",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In order to describe and discuss the present findings, it is essential to define the cytoarchitectonic boundaries of the amygdaloid complex used in the present study. In the rhesus monkey, as in most other mammalian species, the amygdaloid complex is situated in an anteromedial position in the temporal lobe, separated from medial-temporal cortical fields by fibers from the external capsule. For purposes of presentation, we adopted the nomenclature for the amygdaloid complex used by Crosby and Humphrey ('41) and Jimenez- Castellanos ('49). ...\" (p. 125)"
+    },
+    {
+      "ID": 5645,
+      "BrainSite_A": "PCG81-AC",
+      "BrainSite_B": "J49-Asf",
+      "RelationCode": "L",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In order to describe and discuss the present findings, it is essential to define the cytoarchitectonic boundaries of the amygdaloid complex used in the present study. In the rhesus monkey, as in most other mammalian species, the amygdaloid complex is situated in an anteromedial position in the temporal lobe, separated from medial-temporal cortical fields by fibers from the external capsule. For purposes of presentation, we adopted the nomenclature for the amygdaloid complex used by Crosby and Humphrey ('41) and Jimenez- Castellanos ('49). ...\" (p. 125)"
+    },
+    {
+      "ID": 5646,
+      "BrainSite_A": "PCG81-AC",
+      "BrainSite_B": "J49-pA",
+      "RelationCode": "L",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In order to describe and discuss the present findings, it is essential to define the cytoarchitectonic boundaries of the amygdaloid complex used in the present study. In the rhesus monkey, as in most other mammalian species, the amygdaloid complex is situated in an anteromedial position in the temporal lobe, separated from medial-temporal cortical fields by fibers from the external capsule. For purposes of presentation, we adopted the nomenclature for the amygdaloid complex used by Crosby and Humphrey ('41) and Jimenez- Castellanos ('49). ...\" (p. 125)"
+    },
+    {
+      "ID": 5647,
+      "BrainSite_A": "PCG81-ABa",
+      "BrainSite_B": "PCG81-amg",
+      "RelationCode": "S",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "F",
+      "Citation": "-"
+    },
+    {
+      "ID": 5648,
+      "BrainSite_A": "PCG81-ABl",
+      "BrainSite_B": "PCG81-amg",
+      "RelationCode": "S",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "F",
+      "Citation": "-"
+    },
+    {
+      "ID": 5649,
+      "BrainSite_A": "PCG81-ABm",
+      "BrainSite_B": "PCG81-amg",
+      "RelationCode": "S",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "F",
+      "Citation": "-"
+    },
+    {
+      "ID": 5650,
+      "BrainSite_A": "PCG81-AC",
+      "BrainSite_B": "PCG81-amg",
+      "RelationCode": "S",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "F",
+      "Citation": "-"
+    },
+    {
+      "ID": 5651,
+      "BrainSite_A": "PCG81-AL",
+      "BrainSite_B": "PCG81-amg",
+      "RelationCode": "S",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "F",
+      "Citation": "-"
+    },
+    {
+      "ID": 5652,
+      "BrainSite_A": "PCG81-AM",
+      "BrainSite_B": "PCG81-amg",
+      "RelationCode": "S",
+      "Reference_Text": "p. 125",
+      "Reference_Figures": "-",
+      "PDC_Relation": "F",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 487,
+      "Reference_Text": "p. 123",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "6-21 d",
+      "Thickness_Sections": "20",
+      "Animals": {
+        "ID": 487,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 522,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 134,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "50-200",
+          "SpecificActivity": "?",
+          "Ratio": "50"
+        },
+        {
+          "ID": 135,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "50-200",
+          "SpecificActivity": "?",
+          "Ratio": "50"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 1981,
+          "BrainSite": "PCG81-amg",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "pp. 126-127",
+          "Reference_Figures": "Figs. 3-7",
+          "Citation": "\"In order to expose the full extent of amygdalo-cortical projections more directly, the amygdala was injected with tritiated amino acids. Examination of the injection site indicated that radioactivity was spread over all nuclear components of t eamygdala. The dense concentration of silver grains in the emulsion overlying the injected area was visible without the aid of a microscope and was traced directly from sections that were phhotographically enlarged (Fig. 3). Other adjacent structures including anterior portions of the hippocampus and the overlying mediotemporal and entorhinal cortex alsocontained some label by diffusion of the radioactive isotope. However, none of these mesotemporal structures have significant projections to prefrontal cortex in monkey (Van Hoesen and Pandya, '75; Potter and Nauta, '79), a conclusion which is borne out as well by our own retrograde transport data in which few if any labeled cells were found in the mesotemporal cortex in the vicinityof the amygdala. It is important to note that anterolateral temporal cortices areas on the inferior and superior temporal gyri which do project to the prefrontal cortex via the uncinate fasciculus (Nauta, '71; Pandya and Kuypers, '69) were not labeled (See A in Fig. 3). \" (125-126)",
+          "Hemisphere": "?",
+          "EC": "C",
+          "PDC_EC": "E",
+          "Volume": "5.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "It is said that some allocortical structures are affected by the injection, but the authors say that they have no pregnant consequences.",
+          "Results": [
+            {
+              "ID": 2442,
+              "Reference_Text": "p. 130",
+              "Reference_Figures": "-",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 28895,
+                  "BrainSite": "O52-PT",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28896,
+                  "BrainSite": "O52-Cdc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28897,
+                  "BrainSite": "O52-Pa",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28898,
+                  "BrainSite": "O52-Re",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28899,
+                  "BrainSite": "O52-Cif",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28900,
+                  "BrainSite": "O52-AM",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28901,
+                  "BrainSite": "O52-Cim",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 2443,
+              "Reference_Text": "pp. 126, 128-130",
+              "Reference_Figures": "Figs. 3-4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "The text on pages 126-130 does not explicitly say which areas of the prefrontal cortex are labeled or not. For comparison on page 133 (discussion) you can find more detailed information about (un-) labeled prefrontal areas.",
+              "LabelledSites": [
+                {
+                  "ID": 28902,
+                  "BrainSite": "O52-PT",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28903,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3967,
+                      "Laminae": "?X????",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28904,
+                  "BrainSite": "O52-Cif",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28905,
+                  "BrainSite": "O52-MDmc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28906,
+                  "BrainSite": "O52-Li",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28907,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28908,
+                  "BrainSite": "O52-Re",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28909,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3968,
+                      "Laminae": "X????X",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28910,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28911,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28912,
+                  "BrainSite": "O52-MDpc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28913,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28914,
+                  "BrainSite": "W40-24",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3969,
+                      "Laminae": "?X????",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28915,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28916,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3970,
+                      "Laminae": "X????X",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28917,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3971,
+                      "Laminae": "?X????",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28918,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28919,
+                  "BrainSite": "O52-Cdc",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28920,
+                  "BrainSite": "O52-LD",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28921,
+                  "BrainSite": "O52-AM",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28922,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3972,
+                      "Laminae": "X????X",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28923,
+                  "BrainSite": "O52-Cim",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28924,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3973,
+                      "Laminae": "?X????",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28925,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3974,
+                      "Laminae": "?X????",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 28926,
+                  "BrainSite": "O52-Pa",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1982,
+          "BrainSite": "O52-MDmc",
+          "PDC_Site": "F",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 130",
+          "Reference_Figures": "F",
+          "Citation": "\"Radioactive amino acids were next injected into the mediodorsal nucleus of the thalamus in order to verify the amygdala's indirect loop to the cortex and to demonstrate the laminar pattern of termination of MD in the prefrontal cortex. The injection site was centered in the posterior portions of MD and involved both the magnocellular and parvocellular components of the nucleus. \" (p. 130)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "1.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 869,
+              "BrainSite": "O52-MDpc",
+              "PDC_Site": "F",
+              "SiteType": "Nucl_SubCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2444,
+              "Reference_Text": "pp. 130-131, 133",
+              "Reference_Figures": "Figs. 8-9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 488,
+      "Reference_Text": "pp. 122-123",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "48 h",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 488,
+        "Nbr_AllAnimals": "7",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "2-4 kg",
+        "Details": [
+          {
+            "ID": 523,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "7"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1983,
+          "BrainSite": "W40-10",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 122-123, 125",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\" Seven rhesus monkeys of both sexes ranging in weight from        2-4kg received intracerebral injections of horseradish peroxidase (HRP) into one of six prefrontal association cortical fields: 1) the superior prefrontal gyrus on the dorsomedial wall of the hemisphere; 2) the dorsal bank of the principal sulcus and adjacent dorsal convexity; 3) the ventral bank of the principal sulcus; 4) the lateral inferior convexity; 5) the medial orbital and rectus gyri; and 6) the frontal pole (Fig. 1). Because of its anatomical relationship to prefrontal cortex , the anterior cingulate gyrus was also injected. The sites together comprise all major cytoarchitectonic territories of the prefrontal association and adjacent limbic cortex defined in Walker ('40).\"  (p. 122)\r\n\"Localization of HRP injection sites\r\nThe full extent of each injection site is shown in Figure 1. The dorsomedial injection was concentrated to the superior prefrontal gyrus on the dorsomedial aspect of the hemisphere bordering the dorsal margin of the callosal marginal sulcus. Rostrally it encompassed the medial part of Walker 's ('40) area 9 which begins at the anterior limit of the callosal  marginal sulcus. Caudally the injection extended into Walker 's area 8B and the anterior portion of area 6 behind the genu of the corpus callosum. The injection in the dorsal bank of the principal sulcus labeled the rim and depth of the dorsal bank of the principal sulcus along its rostral-caudal extent (Walker 'sarea 46). A similar injection in the ventral bank of the principal sulcus, also area 46, likewise extended along the entire rostral-caudal limits of the sulcus. The injection of the inferior convexity of the lobe extended from the inferior frontal gyrus on the lateral convexity to the lateral orbital sulcus on the ventral surface of the lobe. The labeled area, which is co-extensive with Walker 's area 12, ws comparatively large, spreading caudally almost to the level of the insula. The smallest injection was that made in the posterior medial orbital cortex (Walker 's area 13).The medial boundary of this injection was the gyrus rectus; laterally the injection bordered the lateral orbital sulcus. The frontal pole injection covered Walker 's area 10 but extended caudally into the gyrus rectus (area 14) on the ventral and medial surfaces of the hemisphere. The injection of the cingulate gyrus labeled approximately the anterior fifth of this cortex beginning rostral to the genu of the corpus callosum. This region corresponds to Walker 's area 24.\r\nThe area of labeling in all seven injections was mainly confined to the cortex , but there was some involvement of white matter in the larger injection fields. In no case was there any labeling of subcortical structure.\" (pp. 123, 125)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.2-0.3",
+          "Concentration": "20-50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "This case has been called the \"frontal pole injection\" by the authors.",
+          "Results": [
+            {
+              "ID": 2445,
+              "Reference_Text": "pp. 6-9",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S"
+            }
+          ]
+        },
+        {
+          "ID": 1984,
+          "BrainSite": "W40-8B",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 122-123, 125",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\" Seven rhesus monkeys of both sexes ranging in weight from        2-4kg received intracerebral injections of horseradish peroxidase (HRP) into one of six prefrontal association cortical fields: 1) the superior prefrontal gyrus on the dorsomedial wall of the hemisphere; 2) the dorsal bank of the principal sulcus and adjacent dorsal convexity; 3) the ventral bank of the principal sulcus; 4) the lateral inferior convexity; 5) the medial orbital and rectus gyri; and 6) the frontal pole (Fig. 1). Because of its anatomical relationship to prefrontal cortex , the anterior cingulate gyrus was also injected. The sites together comprise all major cytoarchitectonic territories of the prefrontal association and adjacent limbic cortex defined in Walker ('40).\"  (p. 122)\r\n\"Localization of HRP injection sites\r\nThe full extent of each injection site is shown in Figure 1. The dorsomedial injection was concentrated to the superior prefrontal gyrus on the dorsomedial aspect of the hemisphere bordering the dorsal margin of the callosal marginal sulcus. Rostrally it encompassed the medial part of Walker 's ('40) area 9 which begins at the anterior limit of the callosal  marginal sulcus. Caudally the injection extended into Walker 's area 8B and the anterior portion of area 6 behind the genu of the corpus callosum. The injection in the dorsal bank of the principal sulcus labeled the rim and depth of the dorsal bank of the principal sulcus along its rostral-caudal extent (Walker 'sarea 46). A similar injection in the ventral bank of the principal sulcus, also area 46, likewise extended along the entire rostral-caudal limits of the sulcus. The injection of the inferior convexity of the lobe extended from the inferior frontal gyrus on the lateral convexity to the lateral orbital sulcus on the ventral surface of the lobe. The labeled area, which is co-extensive with Walker 's area 12, ws comparatively large, spreading caudally almost to the level of the insula. The smallest injection was that made in the posterior medial orbital cortex (Walker 's area 13).The medial boundary of this injection was the gyrus rectus; laterally the injection bordered the lateral orbital sulcus. The frontal pole injection covered Walker 's area 10 but extended caudally into the gyrus rectus (area 14) on the ventral and medial surfaces of the hemisphere. The injection of the cingulate gyrus labeled approximately the anterior fifth of this cortex beginning rostral to the genu of the corpus callosum. This region corresponds to Walker 's area 24.\r\nThe area of labeling in all seven injections was mainly confined to the cortex , but there was some involvement of white matter in the larger injection fields. In no case was there any labeling of subcortical structure.\" (pp. 123, 125)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.2-0.3",
+          "Concentration": "20-50%",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "Comments": "This case has been called the \"dorsomedial injection\" by the authors.",
+          "AffectedSites": [
+            {
+              "ID": 870,
+              "BrainSite": "W40-6",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "C"
+            },
+            {
+              "ID": 871,
+              "BrainSite": "W40-9",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2446,
+              "Reference_Text": "pp. 125, 130",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28927,
+                  "BrainSite": "PCG81-ABl",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28928,
+                  "BrainSite": "PCG81-ABm",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28929,
+                  "BrainSite": "PCG81-AM",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28930,
+                  "BrainSite": "PCG81-ABa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28931,
+                  "BrainSite": "PCG81-AL",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28932,
+                  "BrainSite": "PCG81-AC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1985,
+          "BrainSite": "W40-46",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 122-123, 125",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\" Seven rhesus monkeys of both sexes ranging in weight from        2-4kg received intracerebral injections of horseradish peroxidase (HRP) into one of six prefrontal association cortical fields: 1) the superior prefrontal gyrus on the dorsomedial wall of the hemisphere; 2) the dorsal bank of the principal sulcus and adjacent dorsal convexity; 3) the ventral bank of the principal sulcus; 4) the lateral inferior convexity; 5) the medial orbital and rectus gyri; and 6) the frontal pole (Fig. 1). Because of its anatomical relationship to prefrontal cortex , the anterior cingulate gyrus was also injected. The sites together comprise all major cytoarchitectonic territories of the prefrontal association and adjacent limbic cortex defined in Walker ('40).\"  (p. 122)\r\n\"Localization of HRP injection sites\r\nThe full extent of each injection site is shown in Figure 1. The dorsomedial injection was concentrated to the superior prefrontal gyrus on the dorsomedial aspect of the hemisphere bordering the dorsal margin of the callosal marginal sulcus. Rostrally it encompassed the medial part of Walker 's ('40) area 9 which begins at the anterior limit of the callosal  marginal sulcus. Caudally the injection extended into Walker 's area 8B and the anterior portion of area 6 behind the genu of the corpus callosum. The injection in the dorsal bank of the principal sulcus labeled the rim and depth of the dorsal bank of the principal sulcus along its rostral-caudal extent (Walker 'sarea 46). A similar injection in the ventral bank of the principal sulcus, also area 46, likewise extended along the entire rostral-caudal limits of the sulcus. The injection of the inferior convexity of the lobe extended from the inferior frontal gyrus on the lateral convexity to the lateral orbital sulcus on the ventral surface of the lobe. The labeled area, which is co-extensive with Walker 's area 12, ws comparatively large, spreading caudally almost to the level of the insula. The smallest injection was that made in the posterior medial orbital cortex (Walker 's area 13).The medial boundary of this injection was the gyrus rectus; laterally the injection bordered the lateral orbital sulcus. The frontal pole injection covered Walker 's area 10 but extended caudally into the gyrus rectus (area 14) on the ventral and medial surfaces of the hemisphere. The injection of the cingulate gyrus labeled approximately the anterior fifth of this cortex beginning rostral to the genu of the corpus callosum. This region corresponds to Walker 's area 24.\r\nThe area of labeling in all seven injections was mainly confined to the cortex , but there was some involvement of white matter in the larger injection fields. In no case was there any labeling of subcortical structure.\" (pp. 123, 125)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2-0.3",
+          "Concentration": "20-50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "This case has been called the \"dorsal principal sulcus injection\" by the authors.",
+          "Results": [
+            {
+              "ID": 2447,
+              "Citation": "\" No HRP-positive cells were found following HRP injections into dorsal principal sulcus, ventral principal sulcus, or inferior convexity sites.\" (p. 124, description of figure 2)",
+              "Reference_Text": "pp. 124-125",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28933,
+                  "BrainSite": "PCG81-ABl",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28934,
+                  "BrainSite": "PCG81-AC",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28935,
+                  "BrainSite": "PCG81-AL",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28936,
+                  "BrainSite": "PCG81-AM",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28937,
+                  "BrainSite": "PCG81-ABm",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28938,
+                  "BrainSite": "PCG81-amg",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28939,
+                  "BrainSite": "PCG81-ABa",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1986,
+          "BrainSite": "W40-46",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 122-123, 125",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\" Seven rhesus monkeys of both sexes ranging in weight from        2-4kg received intracerebral injections of horseradish peroxidase (HRP) into one of six prefrontal association cortical fields: 1) the superior prefrontal gyrus on the dorsomedial wall of the hemisphere; 2) the dorsal bank of the principal sulcus and adjacent dorsal convexity; 3) the ventral bank of the principal sulcus; 4) the lateral inferior convexity; 5) the medial orbital and rectus gyri; and 6) the frontal pole (Fig. 1). Because of its anatomical relationship to prefrontal cortex , the anterior cingulate gyrus was also injected. The sites together comprise all major cytoarchitectonic territories of the prefrontal association and adjacent limbic cortex defined in Walker ('40).\"  (p. 122)\r\n\"Localization of HRP injection sites\r\nThe full extent of each injection site is shown in Figure 1. The dorsomedial injection was concentrated to the superior prefrontal gyrus on the dorsomedial aspect of the hemisphere bordering the dorsal margin of the callosal marginal sulcus. Rostrally it encompassed the medial part of Walker 's ('40) area 9 which begins at the anterior limit of the callosal  marginal sulcus. Caudally the injection extended into Walker 's area 8B and the anterior portion of area 6 behind the genu of the corpus callosum. The injection in the dorsal bank of the principal sulcus labeled the rim and depth of the dorsal bank of the principal sulcus along its rostral-caudal extent (Walker 'sarea 46). A similar injection in the ventral bank of the principal sulcus, also area 46, likewise extended along the entire rostral-caudal limits of the sulcus. The injection of the inferior convexity of the lobe extended from the inferior frontal gyrus on the lateral convexity to the lateral orbital sulcus on the ventral surface of the lobe. The labeled area, which is co-extensive with Walker 's area 12, ws comparatively large, spreading caudally almost to the level of the insula. The smallest injection was that made in the posterior medial orbital cortex (Walker 's area 13).The medial boundary of this injection was the gyrus rectus; laterally the injection bordered the lateral orbital sulcus. The frontal pole injection covered Walker 's area 10 but extended caudally into the gyrus rectus (area 14) on the ventral and medial surfaces of the hemisphere. The injection of the cingulate gyrus labeled approximately the anterior fifth of this cortex beginning rostral to the genu of the corpus callosum. This region corresponds to Walker 's area 24.\r\nThe area of labeling in all seven injections was mainly confined to the cortex , but there was some involvement of white matter in the larger injection fields. In no case was there any labeling of subcortical structure.\" (pp. 123, 125)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2-0.3",
+          "Concentration": "20-50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "This case has been called the \"ventral principal sulcus injection\" by the authors.",
+          "Results": [
+            {
+              "ID": 2448,
+              "Citation": "\" No HRP-positive cells were found following HRP injections into dorsal principal sulcus, ventral principal sulcus, or inferior convexity sites.\" (p. 124, description of figure 2)",
+              "Reference_Text": "pp. 124-125",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28940,
+                  "BrainSite": "PCG81-ABa",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28941,
+                  "BrainSite": "PCG81-AL",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28942,
+                  "BrainSite": "PCG81-ABm",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28943,
+                  "BrainSite": "PCG81-AM",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28944,
+                  "BrainSite": "PCG81-amg",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28945,
+                  "BrainSite": "PCG81-ABl",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28946,
+                  "BrainSite": "PCG81-AC",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1987,
+          "BrainSite": "W40-12",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 122-123, 125",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\" Seven rhesus monkeys of both sexes ranging in weight from        2-4kg received intracerebral injections of horseradish peroxidase (HRP) into one of six prefrontal association cortical fields: 1) the superior prefrontal gyrus on the dorsomedial wall of the hemisphere; 2) the dorsal bank of the principal sulcus and adjacent dorsal convexity; 3) the ventral bank of the principal sulcus; 4) the lateral inferior convexity; 5) the medial orbital and rectus gyri; and 6) the frontal pole (Fig. 1). Because of its anatomical relationship to prefrontal cortex , the anterior cingulate gyrus was also injected. The sites together comprise all major cytoarchitectonic territories of the prefrontal association and adjacent limbic cortex defined in Walker ('40).\"  (p. 122)\r\n\"Localization of HRP injection sites\r\nThe full extent of each injection site is shown in Figure 1. The dorsomedial injection was concentrated to the superior prefrontal gyrus on the dorsomedial aspect of the hemisphere bordering the dorsal margin of the callosal marginal sulcus. Rostrally it encompassed the medial part of Walker 's ('40) area 9 which begins at the anterior limit of the callosal  marginal sulcus. Caudally the injection extended into Walker 's area 8B and the anterior portion of area 6 behind the genu of the corpus callosum. The injection in the dorsal bank of the principal sulcus labeled the rim and depth of the dorsal bank of the principal sulcus along its rostral-caudal extent (Walker 'sarea 46). A similar injection in the ventral bank of the principal sulcus, also area 46, likewise extended along the entire rostral-caudal limits of the sulcus. The injection of the inferior convexity of the lobe extended from the inferior frontal gyrus on the lateral convexity to the lateral orbital sulcus on the ventral surface of the lobe. The labeled area, which is co-extensive with Walker 's area 12, ws comparatively large, spreading caudally almost to the level of the insula. The smallest injection was that made in the posterior medial orbital cortex (Walker 's area 13).The medial boundary of this injection was the gyrus rectus; laterally the injection bordered the lateral orbital sulcus. The frontal pole injection covered Walker 's area 10 but extended caudally into the gyrus rectus (area 14) on the ventral and medial surfaces of the hemisphere. The injection of the cingulate gyrus labeled approximately the anterior fifth of this cortex beginning rostral to the genu of the corpus callosum. This region corresponds to Walker 's area 24.\r\nThe area of labeling in all seven injections was mainly confined to the cortex , but there was some involvement of white matter in the larger injection fields. In no case was there any labeling of subcortical structure.\" (pp. 123, 125)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.2-0.3",
+          "Concentration": "20-50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "This case has been called the \"inferior convexity injection\" by the authors.",
+          "Results": [
+            {
+              "ID": 2449,
+              "Citation": "\" No HRP-positive cells were found following HRP injections into dorsal principal sulcus, ventral principal sulcus, or inferior convexity sites.\" (p. 124, description of figure 2)",
+              "Reference_Text": "pp. 124-125",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28947,
+                  "BrainSite": "PCG81-ABa",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28948,
+                  "BrainSite": "PCG81-AM",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28949,
+                  "BrainSite": "PCG81-ABm",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28950,
+                  "BrainSite": "PCG81-amg",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28951,
+                  "BrainSite": "PCG81-AL",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28952,
+                  "BrainSite": "PCG81-AC",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28953,
+                  "BrainSite": "PCG81-ABl",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1988,
+          "BrainSite": "W40-13",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 122-123, 125",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\" Seven rhesus monkeys of both sexes ranging in weight from        2-4kg received intracerebral injections of horseradish peroxidase (HRP) into one of six prefrontal association cortical fields: 1) the superior prefrontal gyrus on the dorsomedial wall of the hemisphere; 2) the dorsal bank of the principal sulcus and adjacent dorsal convexity; 3) the ventral bank of the principal sulcus; 4) the lateral inferior convexity; 5) the medial orbital and rectus gyri; and 6) the frontal pole (Fig. 1). Because of its anatomical relationship to prefrontal cortex , the anterior cingulate gyrus was also injected. The sites together comprise all major cytoarchitectonic territories of the prefrontal association and adjacent limbic cortex defined in Walker ('40).\"  (p. 122)\r\n\"Localization of HRP injection sites\r\nThe full extent of each injection site is shown in Figure 1. The dorsomedial injection was concentrated to the superior prefrontal gyrus on the dorsomedial aspect of the hemisphere bordering the dorsal margin of the callosal marginal sulcus. Rostrally it encompassed the medial part of Walker 's ('40) area 9 which begins at the anterior limit of the callosal  marginal sulcus. Caudally the injection extended into Walker 's area 8B and the anterior portion of area 6 behind the genu of the corpus callosum. The injection in the dorsal bank of the principal sulcus labeled the rim and depth of the dorsal bank of the principal sulcus along its rostral-caudal extent (Walker 'sarea 46). A similar injection in the ventral bank of the principal sulcus, also area 46, likewise extended along the entire rostral-caudal limits of the sulcus. The injection of the inferior convexity of the lobe extended from the inferior frontal gyrus on the lateral convexity to the lateral orbital sulcus on the ventral surface of the lobe. The labeled area, which is co-extensive with Walker 's area 12, ws comparatively large, spreading caudally almost to the level of the insula. The smallest injection was that made in the posterior medial orbital cortex (Walker 's area 13).The medial boundary of this injection was the gyrus rectus; laterally the injection bordered the lateral orbital sulcus. The frontal pole injection covered Walker 's area 10 but extended caudally into the gyrus rectus (area 14) on the ventral and medial surfaces of the hemisphere. The injection of the cingulate gyrus labeled approximately the anterior fifth of this cortex beginning rostral to the genu of the corpus callosum. This region corresponds to Walker 's area 24.\r\nThe area of labeling in all seven injections was mainly confined to the cortex , but there was some involvement of white matter in the larger injection fields. In no case was there any labeling of subcortical structure.\" (pp. 123, 125)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.2-0.3",
+          "Concentration": "20-50%",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "Comments": "This case has been called the \"medial orbital injection\" by the authors.",
+          "AffectedSites": [
+            {
+              "ID": 872,
+              "BrainSite": "W40-11",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            },
+            {
+              "ID": 873,
+              "BrainSite": "W40-14",
+              "PDC_Site": "K",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "J"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2450,
+              "Reference_Text": "p. 125",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28954,
+                  "BrainSite": "PCG81-AL",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28955,
+                  "BrainSite": "PCG81-ABl",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28956,
+                  "BrainSite": "PCG81-AC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28957,
+                  "BrainSite": "PCG81-ABa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28958,
+                  "BrainSite": "PCG81-AM",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28959,
+                  "BrainSite": "PCG81-ABm",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1989,
+          "BrainSite": "W40-10",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 122-123, 125",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\" Seven rhesus monkeys of both sexes ranging in weight from        2-4kg received intracerebral injections of horseradish peroxidase (HRP) into one of six prefrontal association cortical fields: 1) the superior prefrontal gyrus on the dorsomedial wall of the hemisphere; 2) the dorsal bank of the principal sulcus and adjacent dorsal convexity; 3) the ventral bank of the principal sulcus; 4) the lateral inferior convexity; 5) the medial orbital and rectus gyri; and 6) the frontal pole (Fig. 1). Because of its anatomical relationship to prefrontal cortex , the anterior cingulate gyrus was also injected. The sites together comprise all major cytoarchitectonic territories of the prefrontal association and adjacent limbic cortex defined in Walker ('40).\"  (p. 122)\r\n\"Localization of HRP injection sites\r\nThe full extent of each injection site is shown in Figure 1. The dorsomedial injection was concentrated to the superior prefrontal gyrus on the dorsomedial aspect of the hemisphere bordering the dorsal margin of the callosal marginal sulcus. Rostrally it encompassed the medial part of Walker 's ('40) area 9 which begins at the anterior limit of the callosal  marginal sulcus. Caudally the injection extended into Walker 's area 8B and the anterior portion of area 6 behind the genu of the corpus callosum. The injection in the dorsal bank of the principal sulcus labeled the rim and depth of the dorsal bank of the principal sulcus along its rostral-caudal extent (Walker 'sarea 46). A similar injection in the ventral bank of the principal sulcus, also area 46, likewise extended along the entire rostral-caudal limits of the sulcus. The injection of the inferior convexity of the lobe extended from the inferior frontal gyrus on the lateral convexity to the lateral orbital sulcus on the ventral surface of the lobe. The labeled area, which is co-extensive with Walker 's area 12, ws comparatively large, spreading caudally almost to the level of the insula. The smallest injection was that made in the posterior medial orbital cortex (Walker 's area 13).The medial boundary of this injection was the gyrus rectus; laterally the injection bordered the lateral orbital sulcus. The frontal pole injection covered Walker 's area 10 but extended caudally into the gyrus rectus (area 14) on the ventral and medial surfaces of the hemisphere. The injection of the cingulate gyrus labeled approximately the anterior fifth of this cortex beginning rostral to the genu of the corpus callosum. This region corresponds to Walker 's area 24.\r\nThe area of labeling in all seven injections was mainly confined to the cortex , but there was some involvement of white matter in the larger injection fields. In no case was there any labeling of subcortical structure.\" (pp. 123, 125)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.2-0.3",
+          "Concentration": "20-50%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "This case has been called the \"frontal pole injection\" by the authors.",
+          "AffectedSites": [
+            {
+              "ID": 874,
+              "BrainSite": "W40-14",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2451,
+              "Reference_Text": "p. 125",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28960,
+                  "BrainSite": "PCG81-ABa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28961,
+                  "BrainSite": "PCG81-ABl",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28962,
+                  "BrainSite": "PCG81-AM",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28963,
+                  "BrainSite": "PCG81-AC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28964,
+                  "BrainSite": "PCG81-ABm",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28965,
+                  "BrainSite": "PCG81-AL",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1990,
+          "BrainSite": "W40-24",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 122-123, 125",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\" Seven rhesus monkeys of both sexes ranging in weight from        2-4kg received intracerebral injections of horseradish peroxidase (HRP) into one of six prefrontal association cortical fields: 1) the superior prefrontal gyrus on the dorsomedial wall of the hemisphere; 2) the dorsal bank of the principal sulcus and adjacent dorsal convexity; 3) the ventral bank of the principal sulcus; 4) the lateral inferior convexity; 5) the medial orbital and rectus gyri; and 6) the frontal pole (Fig. 1). Because of its anatomical relationship to prefrontal cortex , the anterior cingulate gyrus was also injected. The sites together comprise all major cytoarchitectonic territories of the prefrontal association and adjacent limbic cortex defined in Walker ('40).\"  (p. 122)\r\n\"Localization of HRP injection sites\r\nThe full extent of each injection site is shown in Figure 1. The dorsomedial injection was concentrated to the superior prefrontal gyrus on the dorsomedial aspect of the hemisphere bordering the dorsal margin of the callosal marginal sulcus. Rostrally it encompassed the medial part of Walker 's ('40) area 9 which begins at the anterior limit of the callosal  marginal sulcus. Caudally the injection extended into Walker 's area 8B and the anterior portion of area 6 behind the genu of the corpus callosum. The injection in the dorsal bank of the principal sulcus labeled the rim and depth of the dorsal bank of the principal sulcus along its rostral-caudal extent (Walker 'sarea 46). A similar injection in the ventral bank of the principal sulcus, also area 46, likewise extended along the entire rostral-caudal limits of the sulcus. The injection of the inferior convexity of the lobe extended from the inferior frontal gyrus on the lateral convexity to the lateral orbital sulcus on the ventral surface of the lobe. The labeled area, which is co-extensive with Walker 's area 12, ws comparatively large, spreading caudally almost to the level of the insula. The smallest injection was that made in the posterior medial orbital cortex (Walker 's area 13).The medial boundary of this injection was the gyrus rectus; laterally the injection bordered the lateral orbital sulcus. The frontal pole injection covered Walker 's area 10 but extended caudally into the gyrus rectus (area 14) on the ventral and medial surfaces of the hemisphere. The injection of the cingulate gyrus labeled approximately the anterior fifth of this cortex beginning rostral to the genu of the corpus callosum. This region corresponds to Walker 's area 24.\r\nThe area of labeling in all seven injections was mainly confined to the cortex , but there was some involvement of white matter in the larger injection fields. In no case was there any labeling of subcortical structure.\" (pp. 123, 125)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "0.2-0.3",
+          "Concentration": "20-50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "This case has been called the \"cingulate gyrus injection\" by the authors.",
+          "Results": [
+            {
+              "ID": 2452,
+              "Reference_Text": "p. 125",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28966,
+                  "BrainSite": "PCG81-AC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28967,
+                  "BrainSite": "PCG81-ABl",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28968,
+                  "BrainSite": "PCG81-ABm",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28969,
+                  "BrainSite": "PCG81-AM",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28970,
+                  "BrainSite": "PCG81-ABa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28971,
+                  "BrainSite": "PCG81-AL",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 111,
+  "TextID": "FXM97",
+  "Summary": "Felleman, DJ et al. (FXM97)",
+  "Title": "Modular Organisation of Occipito-Temporal Pathways: Cortical Connections between Visual Area 4 and Visual Area 2 and Posterior Inferotemporal Ventral Area in Macaque Monkeys",
+  "Abstract": "The modular organization of cortical pathways linking visual area 4 (V4) with occipital visual area 2 (V2) and inferotemporal posterior inferotemporal ventral area (PITv) was investigated through an analysis of the patterns of retrogradely labeled cell bodies after injections of tracers into V4 and PITv. Although cytochrome oxidase or other stains have failed to yield reliable independent anatomical markers for cortical modules beyond V1 and V2, V4 and PITv seem to have modular compartments with specific patterns of cortico-cortical connectivity. Tracer injections of V4 labeled cells in V2 (1) thin stripes exclusively, (2) interstripes exclusively, or (3) specific combinations of interstripe and thin stripe subcompartments. These labeling patterns suggest (1) that there is a complicated organization of inputs to V4, (2) that projections from V2 to V4 display a submodular selectivity, and (3) that projections from V2 to V4 display some degree of cross-stream convergence. Consistent with this framework, extensive regions of PITv provide feedback projections to interstripe-recipient portions of V4, whereas more restricted portions of PITv provide feedback to thin stripe-recipient portions of V4. Similarly, the feedforward projection from V4 to PITv often arose from multiple cell clusters across a wide expanse of V4. When distinguishable fluorescent tracers were injected into two PITv sites separated by 3-5 mm, a variety of projection patterns was observed in V4. In most cases, labeled cells were found in multiple, interdigitating, nonoverlapping clusters of 1-3 mm width, whereas in other cases the two labeled fields were highly intermixed. These results suggest that V4 and PITv contain functional modules that can be characterized by the specific patterns of segregated and convergent projections they receive from lower cortical areas. These specific patterns of intercortical input, in conjunction with intrinsic cortical circuitry, may endow extrastriate cortical neurons with new and more complex receptive field properties.",
+  "Year": 1997,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Felleman, DJ",
+    "Xiao, Y",
+    "Mc Clendon, E"
+  ],
+  "JournalArticle": {
+    "ID": 107,
+    "PMID": 9096153,
+    "Journal": "J. Neurosci.",
+    "Volume": "17",
+    "Pages": "3185-3200"
+  },
+  "BrainMap": {
+    "ID": 111,
+    "BrainMap": "FXM97",
+    "Delineation_BrainSites": 15,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 85,
+      "Reference_Text": "pp. 3187-3189",
+      "Reference_Figures": "Fig. 1",
+      "Region_Parcellation": "occipito-temporal cortex"
+    },
+    "Methods": [
+      {
+        "ID": 132,
+        "Criterion": "Myeloarchitecture",
+        "MethodicalDetails": "Gallyas (1979)",
+        "Reference_Text": "p. 3186"
+      },
+      {
+        "ID": 133,
+        "Criterion": "Histochemistry",
+        "MethodicalDetails": "cytochrome oxidase",
+        "Reference_Text": "p. 3186"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 2261,
+        "BrainSite": "FXM97-CITd",
+        "Acronym": "CITD - CENTRAL INFEROTEMPORAL AREA (DORSAL)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2262,
+        "BrainSite": "FXM97-CITv",
+        "Acronym": "CITV - CENTRAL INFEROTEMPORAL AREA (VENTRAL)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2263,
+        "BrainSite": "FXM97-V3A",
+        "Acronym": "V3A - VISUAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2264,
+        "BrainSite": "FXM97-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2265,
+        "BrainSite": "FXM97-V4t",
+        "Acronym": "V4T - V4 TRANSITIONAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2266,
+        "BrainSite": "FXM97-VOT",
+        "Acronym": "VOT - VENTRAL OCCIPITOTEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2267,
+        "BrainSite": "FXM97-VP",
+        "Acronym": "VP - VENTRAL POSTERIOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2268,
+        "BrainSite": "FXM97-DM",
+        "Acronym": "DM - DORSOMEDIAL VISUAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2269,
+        "BrainSite": "FXM97-FST",
+        "Acronym": "FST - FLOOR OF SUPERIOR TEMPORAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2270,
+        "BrainSite": "FXM97-MT",
+        "Acronym": "MT - MIDDLE TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2271,
+        "BrainSite": "FXM97-PITd",
+        "Acronym": "PITD - POSTERIOR INFEROTEMPORAL AREA (DORSAL)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2272,
+        "BrainSite": "FXM97-PITv",
+        "Acronym": "PITV - POSTERIOR INFEROTEMPORAL AREA (VENTRAL)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2273,
+        "BrainSite": "FXM97-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2274,
+        "BrainSite": "FXM97-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2275,
+        "BrainSite": "FXM97-V3",
+        "Acronym": "V3 - VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "Methods": [
+    {
+      "ID": 191,
+      "Reference_Text": "pp.3186-3189",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2-7d",
+      "Thickness_Sections": "31 (horizontal material), 50 (tangential material)",
+      "Animals": {
+        "ID": 191,
+        "Nbr_AllAnimals": "15",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 182,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 183,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 184,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      }
+    },
+    {
+      "ID": 192,
+      "Reference_Text": "pp. 3186-3189",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2-7d",
+      "Thickness_Sections": "31 (horizontal material), 50 (tangential material)",
+      "Animals": {
+        "ID": 192,
+        "Nbr_AllAnimals": "15",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 185,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 186,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 187,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      }
+    },
+    {
+      "ID": 193,
+      "Reference_Text": "pp. 3186-3189",
+      "Reference_Figures": "-",
+      "TracerSubstance": "Bis",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2-7d",
+      "Thickness_Sections": "31 (horizontal material), 50 (tangential material)",
+      "Comments": "\"Bis\" is an abbrevation for bisbenzimide, which is an synonym for bisbenzamide. In this article the abbrevation for bisbenzamide is \"BB\", but we used \"Bis\", because it`s already inclouded in our database.",
+      "Animals": {
+        "ID": 193,
+        "Nbr_AllAnimals": "15",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 188,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 189,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 190,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      }
+    },
+    {
+      "ID": 194,
+      "Reference_Text": "pp. 3186-3189",
+      "Reference_Figures": "-",
+      "TracerSubstance": "NY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2-7d",
+      "Thickness_Sections": "31 (horizontal material), 50 (tangential material)",
+      "Animals": {
+        "ID": 194,
+        "Nbr_AllAnimals": "15",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 191,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 192,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 193,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      }
+    },
+    {
+      "ID": 195,
+      "Reference_Text": "pp. 3186-3189",
+      "Reference_Figures": "-",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2-7d",
+      "Thickness_Sections": "31 (horizontal material), 50 (tangential material)",
+      "Animals": {
+        "ID": 195,
+        "Nbr_AllAnimals": "15",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 194,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 195,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 196,
+            "MacaqueSpecies": "Macaca nemestrina",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      }
+    }
+  ]
+}

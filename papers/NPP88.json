@@ -1,0 +1,213 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 265,
+  "TextID": "NPP88",
+  "Summary": "Neal, JW et al. (NPP88)",
+  "Title": "The cortico-cortical connections within the parieto-temporal lobe of area PG,7a, in the monkey",
+  "Abstract": "The distribution of labelled cells and of extracellular granules in the cortex of area 5 of the parietal lobe of the monkey has been studied after injections of horseradish peroxidase into area 7. Area 5 is related only to area 7b (PF) and not to area 7a (PG). The corticocortical connections between area 5 and 7b are reciprocal and well organized so that the same representations in each area are interconnected. No corticocortical fibres pass between areas 7a (PG) and 7b (PF).",
+  "Year": 1988,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Neal, JW",
+    "Pearson, RCA",
+    "Powell, TPS"
+  ],
+  "JournalArticle": {
+    "ID": 256,
+    "PMID": 2449933,
+    "Journal": "Brain Res.",
+    "Volume": "438",
+    "Pages": "343-350"
+  },
+  "BrainMap": {
+    "ID": 265,
+    "BrainMap": "NPP88",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 4,
+    "Delineation": {
+      "ID": 183
+    },
+    "UnspecificAdoption": {
+      "ID": 127
+    },
+    "Methods": [
+      {
+        "ID": 281,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "thionin staining",
+        "Reference_Text": "p. 343"
+      },
+      {
+        "ID": 282,
+        "Criterion": "Myeloarchitecture",
+        "MethodicalDetails": "Gallyas stain",
+        "Reference_Text": "p. 345"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 4562,
+        "BrainSite": "NPP88-PG",
+        "Acronym": "PG - CAUDAL INFERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4563,
+        "BrainSite": "NPP88-23",
+        "Acronym": "23 - AREA 23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4564,
+        "BrainSite": "NPP88-24",
+        "Acronym": "24 - ANTERIOR CINGULATE AREA 24",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4565,
+        "BrainSite": "NPP88-7a",
+        "Acronym": "7A - AREA 7A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4566,
+        "BrainSite": "NPP88-RSpC",
+        "Acronym": "RSPC - RETROSPLENIAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5421,
+      "BrainSite_A": "NPP88-7a",
+      "BrainSite_B": "NPP88-PG",
+      "RelationCode": "I",
+      "Reference_Text": "p. 343",
+      "Reference_Figures": "fig. 2",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5422,
+      "BrainSite_A": "NPP88-7a",
+      "BrainSite_B": "VV19-7a",
+      "RelationCode": "I",
+      "Reference_Text": "p. 343",
+      "Reference_Figures": "2",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 5423,
+      "BrainSite_A": "NPP88-PG",
+      "BrainSite_B": "BB47-PG",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 343-344",
+      "Reference_Figures": "2",
+      "PDC_Relation": "H",
+      "Citation": "\"The limits of the architectonic areas described by Bonin and Bailey [3] have been used for several reasons:...; our own studies of the cytoarchitecture of this region confirm the descriptions and limits of PG and PF; ...\" (p. 344)"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 475,
+      "Reference_Text": "p. 343",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "24-72 h",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 475,
+        "Nbr_AllAnimals": "12",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 511,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "12"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1911,
+          "BrainSite": "NPP88-PG",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 346",
+          "Reference_Figures": "Figs. 1, 4",
+          "Citation": "\"After an injection of moderate size involving the cortex of area PG on the surface and posterior bank of the intaparietal sulcus, at about the middle of its medio-lateral extent (Fig. 1), ...\" (p. 345)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "15%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2374,
+              "Citation": "\"On the medial surface cell labeling is seen in areas OA and PE, in the retrosplenial area and in area 23 and the posterior part of area 24 of the cingulate cortex.\" (p. 345)",
+              "Reference_Text": "p. 345",
+              "Reference_Figures": "Fig. 4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28087,
+                  "BrainSite": "NPP88-RSpC",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28088,
+                  "BrainSite": "NPP88-23",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28089,
+                  "BrainSite": "NPP88-24",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

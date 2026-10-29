@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 300,
+  "TextID": "PVD73",
+  "Summary": "Pandya, DN et al. (PVD73)",
+  "Title": "A cingulo-amygdaloid projection in the rhesus monkey",
+  "Abstract": "",
+  "Year": 1973,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Pandya, DN",
+    "Van Hoesen, GW",
+    "Domesick, VB"
+  ],
+  "JournalArticle": {
+    "ID": 284,
+    "PMID": 4204126,
+    "Journal": "Brain Res.",
+    "Volume": "61",
+    "Pages": "369-373"
+  },
+  "BrainMap": {
+    "ID": 300,
+    "BrainMap": "PVD73",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 8,
+    "UnspecificAdoption": {
+      "ID": 141,
+      "Reference_Text": "legend of figure 1",
+      "Comments": "There were no acronyms given.\r\nTherefore, we chose the acronyms of HV76, which correponds to the locations and the full names of the amygdaloid nuclei."
+    },
+    "BrainSites": [
+      {
+        "ID": 5566,
+        "BrainSite": "PVD73-AB",
+        "Acronym": "AB - ACCESSORY BASAL NUCLEUS (AMYGDALA)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 5567,
+        "BrainSite": "PVD73-C",
+        "Acronym": "C - CENTRAL NUCLEUS, AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 5568,
+        "BrainSite": "PVD73-Co",
+        "Acronym": "CO - CORTICAL NUCLEUS (AMYGDALA)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 5569,
+        "BrainSite": "PVD73-CTA",
+        "Acronym": "CTA - CORTICOAMYGDALAR TRANSITION AREA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 5570,
+        "BrainSite": "PVD73-LB",
+        "Acronym": "LB - LATERAL BASAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 5571,
+        "BrainSite": "PVD73-LT",
+        "Acronym": "LT - LATERAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 5572,
+        "BrainSite": "PVD73-M",
+        "Acronym": "M - MEDIAL NUCLEUS, AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 5573,
+        "BrainSite": "PVD73-MB",
+        "Acronym": "MB - MEDIAL BASAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 6369,
+      "BrainSite_A": "APPC92-Co",
+      "BrainSite_B": "PVD73-Co",
+      "RelationCode": "I",
+      "BrainSite_A_text": "APPC92-CO",
+      "BrainSite_B_text": "PVD73-CO",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 398,
+  "TextID": "UDGM84",
+  "Summary": "Ungerleider, LG et al. (UDGM84)",
+  "Title": "Subcortical projections of area MT in the macaque",
+  "Abstract": "Area MT is a visuotopically organized area in extrastriate cortex of primates that appears to be specialized for the analysis of visual motion. To examine the full extent and topographic organization of the subcortical projections of MT in the macaque, we injected tritiated amino acids in five cynomolgus monkeys and processed the brains for autoradiography. The injection sites, which we identified electrophysiologically, ranged from the representation of central through peripheral vision in both the upper and lower visual fields and included, collectively, most of MT. Projections from MT to the superior colliculus are topographically organized and in register with projections from striate cortex to the colliculus. Unlike projections from striate cortex, those from MT are not limited to the upper layer of the stratum griseum superficiale but rather extend ventrally from the upper through the lower layer of the stratum griseum superficiale and even include the stratum opticum. Projections from MT to the pulvinar are organized into three separate fields. One field (P1) is located primarily in the inferior pulvinar but extends into a portion of the adjacent lateral pulvinar. The second field (P2) partially surrounds the first and is located entirely in the lateral pulvinar. The third and heaviest projection field (P3) is located posteromedially in the inferior pulvinar but also includes small portions of the lateral and medial pulvinar that lie dorsal to the brachium of the superior colliculus. While projections from MT to P1 and P2 are topographically organized, there appears to be a convergence of MT inputs to P3. Projections from MT to the reticular nucleus of the thalamus are located in the ventral portion of the nucleus, approximately at the level of the caudal pulvinar. There was some evidence that MT sites representing central vision project more caudally than do those representing peripheral vision. Projections from MT to the caudate, putamen, and claustrum are localized to small, limited zones in each structure. Those to the caudate terminate within the most caudal portion of the body and the tail. Similarly, projections to the putamen are always to its most caudal portion, where the structure appears as nuclear islands. Projections to the claustrum are located ventrally, approximately at the level of the anterior part of the dorsal lateral geniculate nucleus. Projections from MT to the pons terminate rostrally in the dorsolateral nucleus, the lateral nucleus, and the dorsolateral portion of the peduncular nucleus.(ABSTRACT TRUNCATED AT 400 WORDS)",
+  "Year": 1984,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Ungerleider, LG",
+    "Desimone, R",
+    "Galkin, TW",
+    "Mishkin, M"
+  ],
+  "JournalArticle": {
+    "ID": 374,
+    "PMID": 6323553,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "223",
+    "Pages": "368-386"
+  },
+  "BrainMap": {
+    "ID": 398,
+    "BrainMap": "UDGM84",
+    "Delineation_BrainSites": 6,
+    "UnspecificAdoption_BrainSites": 20,
+    "Delineation": {
+      "ID": 278,
+      "Reference_Text": "p. 370",
+      "Reference_Figures": "Fig. 2",
+      "Region_Parcellation": "superior temporal sulcus",
+      "RelatedMaps": "GG81, VMB81"
+    },
+    "UnspecificAdoption": {
+      "ID": 191
+    },
+    "Methods": [
+      {
+        "ID": 411,
+        "Criterion": "Myeloarchitecture",
+        "MethodicalDetails": "myelin (Gallyas, `79)",
+        "Reference_Text": "p. 369"
+      },
+      {
+        "ID": 412,
+        "Criterion": "Autoradiography",
+        "Reference_Text": "p. 369"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 7573,
+        "BrainSite": "UDGM84-MT",
+        "Acronym": "MT - MIDDLE TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7574,
+        "BrainSite": "UDGM84-MT-1",
+        "Acronym": "MT-1 - MIDDLE TEMPORAL AREA, FOVEAL",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7575,
+        "BrainSite": "UDGM84-MT-2",
+        "Acronym": "MT-2 - MIDDLE TEMPORAL AREA, CENTRAL VISUAL FIELD ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7576,
+        "BrainSite": "UDGM84-MT-3",
+        "Acronym": "MT-3 - MIDDLE TEMPORAL AREA, CENTRAL VISUAL FIELD ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7577,
+        "BrainSite": "UDGM84-MT-4",
+        "Acronym": "MT-4 - MIDDLE TEMPORAL AREA, PERIPHERAL VISUAL FIE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7578,
+        "BrainSite": "UDGM84-MT-5",
+        "Acronym": "MT-5 - MIDDLE TEMPORAL AREA, PERIPHERAL VISUAL FIE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7579,
+        "BrainSite": "UDGM84-Cd",
+        "Acronym": "CD - NUCLEUS CAUDATUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7580,
+        "BrainSite": "UDGM84-CL",
+        "Acronym": "CL - CLAUSTRUM",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7581,
+        "BrainSite": "UDGM84-R",
+        "Acronym": "R - NUCLEUS RETICULARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7582,
+        "BrainSite": "UDGM84-SC",
+        "Acronym": "SC - SUPERIOR COLLICULUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7583,
+        "BrainSite": "UDGM84-SC_LSGS",
+        "Acronym": "SC_LSGS - LOWER SGS OF THE SUPERIOR COLLICULUS",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7584,
+        "BrainSite": "UDGM84-SC_SGI",
+        "Acronym": "SC_SGI - STRATUM GRISEUM INTERMEDIALE OF THE SUPER",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7585,
+        "BrainSite": "UDGM84-SC_SGS",
+        "Acronym": "SC_SGS - STRATUM GRISEUM SUPERFICIALE OF THE SUPER",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7586,
+        "BrainSite": "UDGM84-SC_SO",
+        "Acronym": "SC_SO - STRATUM OPTICUM OF THE SUPERIOR COLLICULUS",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7587,
+        "BrainSite": "UDGM84-SC_USGS",
+        "Acronym": "SC_USGS - UPPER SGS OF THE SUPERIOR COLLICULUS",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7588,
+        "BrainSite": "UDGM84-VL",
+        "Acronym": "VL - VENTRAL LATERAL NUCLEUS (THALAMUS)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7589,
+        "BrainSite": "UDGM84-VPI",
+        "Acronym": "VPI - NUCLEUS VENTRALIS POSTERIOR INFERIOR THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7590,
+        "BrainSite": "UDGM84-VPL",
+        "Acronym": "VPL - AENTRAL POSTERIOR LATERAL NUCLEUS (THALAMUS)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7591,
+        "BrainSite": "UDGM84-GLd",
+        "Acronym": "GLD - NUCLEUS GENICULATUS LATERALIS DORSALIS THALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7592,
+        "BrainSite": "UDGM84-GM",
+        "Acronym": "GM - NUCLEUS GENICULATUS MEDIALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7593,
+        "BrainSite": "UDGM84-PI",
+        "Acronym": "PI - NUCLEUS PULVINARIS INFERIOR THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7594,
+        "BrainSite": "UDGM84-PL",
+        "Acronym": "PL - NUCLEUS PULVINARIS LATERALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7595,
+        "BrainSite": "UDGM84-PM",
+        "Acronym": "PM - NUCLEUS PULVINARIS MEDIALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7596,
+        "BrainSite": "UDGM84-PO",
+        "Acronym": "PO - NUCLEUS PULVINARIS THALAMI, PARS ORALIS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7597,
+        "BrainSite": "UDGM84-Pul",
+        "Acronym": "PUL - NUCLEUS PULVINARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7598,
+        "BrainSite": "UDGM84-Put",
+        "Acronym": "PUT - NUCLEUS PUTAMEN",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8336,
+      "BrainSite_A": "UDGM84-GLd",
+      "BrainSite_B": "O52-GLd",
+      "RelationCode": "I",
+      "Reference_Text": "p. 382",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8337,
+      "BrainSite_A": "UDGM84-GM",
+      "BrainSite_B": "O52-GM",
+      "RelationCode": "I",
+      "Reference_Text": "p. 382",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8338,
+      "BrainSite_A": "UDGM84-Pul",
+      "BrainSite_B": "O52-Pul",
+      "RelationCode": "I",
+      "Reference_Text": "p. 382",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8339,
+      "BrainSite_A": "UDGM84-R",
+      "BrainSite_B": "O52-R",
+      "RelationCode": "I",
+      "Reference_Text": "p. 382",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8340,
+      "BrainSite_A": "UDGM84-MT",
+      "BrainSite_B": "GG81-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 370",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8341,
+      "BrainSite_A": "UDGM84-MT",
+      "BrainSite_B": "VMB81-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 370",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8342,
+      "BrainSite_A": "UDGM84-VL",
+      "BrainSite_B": "O52-VL",
+      "RelationCode": "I",
+      "Reference_Text": "p. 372",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8343,
+      "BrainSite_A": "UDGM84-VPL",
+      "BrainSite_B": "O52-VPL",
+      "RelationCode": "I",
+      "Reference_Text": "p. 372",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8344,
+      "BrainSite_A": "UDGM84-MT",
+      "BrainSite_B": "UDGM84-MT-1",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 369-370",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8345,
+      "BrainSite_A": "UDGM84-MT",
+      "BrainSite_B": "UDGM84-MT-2",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 369-370",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8346,
+      "BrainSite_A": "UDGM84-MT",
+      "BrainSite_B": "UDGM84-MT-3",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 369-370",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8347,
+      "BrainSite_A": "UDGM84-MT",
+      "BrainSite_B": "UDGM84-MT-4",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 369-370",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8348,
+      "BrainSite_A": "UDGM84-MT",
+      "BrainSite_B": "UDGM84-MT-5",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 369-370",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 8349,
+      "BrainSite_A": "UDGM84-SC_SGS",
+      "BrainSite_B": "UDGM84-SC_USGS",
+      "RelationCode": "L",
+      "Reference_Text": "p. 373",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8350,
+      "BrainSite_A": "UDGM84-SC_LSGS",
+      "BrainSite_B": "UDGM84-SC_SGS",
+      "RelationCode": "S",
+      "Reference_Text": "p. 373",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 685,
+      "Reference_Text": "pp. 369-370",
+      "Reference_Figures": "Figs. 1, 2, 3",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "6 d",
+      "Thickness_Sections": "30",
+      "Animals": {
+        "ID": 685,
+        "Nbr_AllAnimals": "5",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "3.5- 4.5 kg",
+        "Details": [
+          {
+            "ID": 711,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "5"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 200,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "-",
+          "SpecificActivity": "100-140",
+          "Ratio": "-"
+        },
+        {
+          "ID": 201,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "-",
+          "SpecificActivity": "100-140",
+          "Ratio": "-"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2944,
+          "BrainSite": "UDGM84-MT-1",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 369-370",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"As indicated in the figure, the visual field representations of the injection sites included the center of gaze (MT-1) and position ranging from approximately 7° (MT-2 and MT-3) to 23° (MT-4 and MT-5) in the upper and lower visual field.\" pp. 369-370",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "L",
+          "Volume": "0.15",
+          "Concentration": "50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Comments": "In Case MT-1 and MT-4 the lable appeard to spread to a border of MT.",
+          "Laminae": [
+            {
+              "ID": 2944,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3452,
+              "Reference_Text": "pp. 370 - 382",
+              "Reference_Figures": "Figs. 6, 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T"
+            }
+          ]
+        },
+        {
+          "ID": 2945,
+          "BrainSite": "UDGM84-MT-2",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 369-370",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"As indicated in the figure, the visual field representations of the injection sites included the center of gaze (MT-1) and position ranging from approximately 7° (MT-2 and MT-3) to 23° (MT-4 and MT-5) in the upper and lower visual field.\" pp. 369-370",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "L",
+          "Volume": "0.15",
+          "Concentration": "50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Laminae": [
+            {
+              "ID": 2945,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3453,
+              "Reference_Text": "pp. 370 - 382",
+              "Reference_Figures": "Figs. 6, 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T"
+            }
+          ]
+        },
+        {
+          "ID": 2946,
+          "BrainSite": "UDGM84-MT-3",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 369-370",
+          "Reference_Figures": "Figs. 2, 3",
+          "Citation": "\"As indicated in the figure, the visual field representations of the injection sites included the center of gaze (MT-1) and position ranging from approximately 7° (MT-2 and MT-3) to 23° (MT-4 and MT-5) in the upper and lower visual field.\" pp. 369-370",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "L",
+          "Volume": "0.15",
+          "Concentration": "50",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Laminae": [
+            {
+              "ID": 2946,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3454,
+              "Reference_Text": "pp. 370 - 382",
+              "Reference_Figures": "Figs. 6, 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T"
+            }
+          ]
+        },
+        {
+          "ID": 2947,
+          "BrainSite": "UDGM84-MT-4",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 369-370",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"As indicated in the figure, the visual field representations of the injection sites included the center of gaze (MT-1) and position ranging from approximately 7° (MT-2 and MT-3) to 23° (MT-4 and MT-5) in the upper and lower visual field.\" pp. 369-370",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "L",
+          "Volume": "0.15",
+          "Concentration": "50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Comments": "In Case MT-1 and MT-4 the lable appeard to spread to a border of MT.",
+          "Laminae": [
+            {
+              "ID": 2947,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3455,
+              "Reference_Text": "pp. 370 - 382",
+              "Reference_Figures": "Figs. 5, 6, 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 39655,
+                  "BrainSite": "UDGM84-GLd",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39656,
+                  "BrainSite": "UDGM84-R",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39657,
+                  "BrainSite": "UDGM84-GM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39658,
+                  "BrainSite": "UDGM84-SC_SO",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39659,
+                  "BrainSite": "UDGM84-PI",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39660,
+                  "BrainSite": "UDGM84-SC_LSGS",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39661,
+                  "BrainSite": "UDGM84-SC_USGS",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39662,
+                  "BrainSite": "UDGM84-SC_SGI",
+                  "PDC_Site": "H",
+                  "SiteType": "Lamina_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2948,
+          "BrainSite": "UDGM84-MT-5",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 369-370",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"As indicated in the figure, the visual field representations of the injection sites included the center of gaze (MT-1) and position ranging from approximately 7° (MT-2 and MT-3) to 23° (MT-4 and MT-5) in the upper and lower visual field.\" pp. 369-370",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "L",
+          "Volume": "0.15",
+          "Concentration": "50%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Laminae": [
+            {
+              "ID": 2948,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3456,
+              "Reference_Text": "pp. 370 - 382",
+              "Reference_Figures": "Figs. 6, 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

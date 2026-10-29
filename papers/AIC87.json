@@ -1,0 +1,854 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 14,
+  "TextID": "AIC87",
+  "Summary": "Amaral, DG et al. (AIC87)",
+  "Title": "The entorhinal cortex of the monkey: I. Cytoarchitectonic organization",
+  "Abstract": "As an essential preliminary to a series of experimental studies of the afferent and efferent connections of the monkey\r\nentorhinal cortex, we have carried out a detailed analysis of its cytoarchitectonic organization. Primarily on the basis of\r\nfeatures observed in Nissl- and fiber-stained preparations, supplemented with Golgi-stained material and preparations stained for heavy metals by Timm's method and histochemically for acetylcholinesterase, the entorhinal cortex has been divided into seven fields that are named according to their rostrocaudal and mediolateral positions except for one rostrally located field\r\nthat is named for the prominent input that it receives from the olfactory bulb. At rostral levels, the entorhinal cortex is marked\r\nby a number of morphological inhomogeneities. The neurons tend to be organized in patches that are surrounded by large,\r\nthick, radially oriented bundles of fibers. At caudal levels, the entorhinal cortex has a more distinctly laminated appearance,\r\nreminiscent of that in the neocortex, and most of the neurons and fiber fascicles are arranged in discrete radial columns. The\r\ncortical region adjoining the entorhinal cortex laterally, which is commonly known as the \"perirhinal cortex,\" is in fact\r\ncomposed of two separate fields corresponding to areas 35 and 36 of Brodmann. Area 35 occupies the fundus and part of\r\nthe lateral aspect of the rhinal sulcus. Area 36 extends from the lateral bank of the rhinal sulcus into the inferior temporal\r\ngyrus, where it borders fields TA and TE rostrally, and field TF of the parahippocampal gyrus caudally. The surface extents\r\nof each of the entorhinal fields have been determined by making \"unfolded\" two-dimensional maps of the region and\r\nmeasuring the areas with a computerized digitizing system.",
+  "Year": 1987,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Amaral, DG",
+    "Insausti, R",
+    "Cowan, WM"
+  ],
+  "JournalArticle": {
+    "ID": 14,
+    "PMID": 2445795,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "264",
+    "Pages": "326-355"
+  },
+  "BrainMap": {
+    "ID": 14,
+    "BrainMap": "AIC87",
+    "Delineation_BrainSites": 42,
+    "UnspecificAdoption_BrainSites": 1,
+    "Delineation": {
+      "ID": 11,
+      "Reference_Text": "pp. 330-331, 338, 340, 342, 344-345, 347, 349",
+      "Reference_Figures": "Figs. 5-6, 10-13",
+      "Region_Parcellation": "Entorhinal + perirhinal cortex",
+      "Citation": "\" We have taken as our starting point the cytoarchitectonic\r\nfeatures emphasized by Van Hoesen and Pandya ('75) in their study of the rhesus monkey enthorhinal cortex (Fig. 4D)......However, when we attempted to apply these cytoarchitectonic criteria to these fascicularis monkey, we found that by themselves they were inadequate, in large part because there seems to be a number of subtle differences in the organization of the entorhinal in thetwo allopatric species. It is for this reason, rather than any fundamental disagreement with Van Hoesen and Pandya's ('75a) description, that we have departed from their account. Indeed, our own observations on the rhesus monkey entorhinal cortex tend to support their analysis and have brought to light a number of differences in the two species......The various subfields of the entorhinal cortex that we have identified in the fascicularis monkey are illustrated in Fig. 5, ...To indicate the relative areal extents of the various fields, an unfolded map of the entire entorhinal cortex, together with areas 35 and 36, is shown in Figure 10. \" (p. 340, 342)",
+      "RelatedMaps": "VP75",
+      "Comments": "Each subdivision of the entorhinal cortex is explicitly described textually."
+    },
+    "UnspecificAdoption": {
+      "ID": 8
+    },
+    "Methods": [
+      {
+        "ID": 14,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "Nissl stain",
+        "Reference_Text": "p.328-330"
+      },
+      {
+        "ID": 15,
+        "Criterion": "Myeloarchitecture",
+        "MethodicalDetails": "Gallyas method ('79)",
+        "Reference_Text": "p.328-330"
+      },
+      {
+        "ID": 16,
+        "Criterion": "Enzyme Distributions",
+        "MethodicalDetails": "AChE stain",
+        "Reference_Text": "p.328-330"
+      },
+      {
+        "ID": 17,
+        "Criterion": "Heavy metal staining",
+        "MethodicalDetails": "Timm's method (modified by Van der Loos, '56)",
+        "Reference_Text": "p.328-330"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 237,
+        "BrainSite": "AIC87-35",
+        "Acronym": "35 - AREA 35",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 238,
+        "BrainSite": "AIC87-35-I",
+        "Acronym": "35-I - PERIRHINAL AREA 35, LAMINA I",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 239,
+        "BrainSite": "AIC87-36-III",
+        "Acronym": "36-III - PERIRHINAL AREA 36, LAMINA III",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 240,
+        "BrainSite": "AIC87-36-IV",
+        "Acronym": "36-IV - PERIRHINAL AREA 36, LAMINA IV",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 241,
+        "BrainSite": "AIC87-36-V",
+        "Acronym": "36-V - PEIRHINAL AREA 36, LAMINA V",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 242,
+        "BrainSite": "AIC87-36-VI",
+        "Acronym": "36-VI - PEIRHINAL AREA 36, LAMINA VI",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 243,
+        "BrainSite": "AIC87-36c",
+        "Acronym": "36C - CAUDAL PART OF AREA 36",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 244,
+        "BrainSite": "AIC87-36c-I",
+        "Acronym": "36C-I - CAUDAL PART OF PERIRHINAL AREA 36, LAMINA ",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 245,
+        "BrainSite": "AIC87-36c-II",
+        "Acronym": "36C-II - CAUDAL PART OF PERIRHINAL AREA 36, LAMINA",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 246,
+        "BrainSite": "AIC87-36c-III",
+        "Acronym": "36C-III - CAUDAL PART OF PERIRHINAL AREA 36, LAMIN",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 247,
+        "BrainSite": "AIC87-36c-IV",
+        "Acronym": "36C-IV - CAUDAL PART OF PERIRHINAL AREA 36, LAMINA",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 248,
+        "BrainSite": "AIC87-36c-V",
+        "Acronym": "36C-V - CAUDAL PART OF PERIRHINAL AREA 36, LAMINA ",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 249,
+        "BrainSite": "AIC87-35-II",
+        "Acronym": "35-II - PERIRHINAL AREA 35, LAMINA II",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 250,
+        "BrainSite": "AIC87-36c-VI",
+        "Acronym": "36C-VI - CAUDAL PART OF PERIRHINAL AREA 36, LAMINA",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 251,
+        "BrainSite": "AIC87-36r",
+        "Acronym": "36R - ROSTRAL PART OF AREA 36",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 252,
+        "BrainSite": "AIC87-36r-I",
+        "Acronym": "36R-I - ROSTRAL PART OF PERIRHINAL AREA 36, LAMINA",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 253,
+        "BrainSite": "AIC87-36r-II",
+        "Acronym": "36R-II - ROSTRAL PART OF PERIRHINAL AREA 36, LAMIN",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 254,
+        "BrainSite": "AIC87-36r-III",
+        "Acronym": "36R-III - ROSTRAL PART OF PERIRHINAL AREA 36, LAMI",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 255,
+        "BrainSite": "AIC87-36r-IV",
+        "Acronym": "36R-IV - ROSTRAL PART OF PERIRHINAL AREA 36, LAMIN",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 256,
+        "BrainSite": "AIC87-36r-V",
+        "Acronym": "36R-V - ROSTRAL PART OF PERIRHINAL AREA 36, LAMINA",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 257,
+        "BrainSite": "AIC87-36r-VI",
+        "Acronym": "36R-VI - ROSTRAL PART OF PERIRHINAL AREA 36, LAMIN",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 258,
+        "BrainSite": "AIC87-51",
+        "Acronym": "51 - AREA 51",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 259,
+        "BrainSite": "AIC87-DG",
+        "Acronym": "DG - DENTATE GYRUS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 260,
+        "BrainSite": "AIC87-35-III",
+        "Acronym": "35-III - PERIRHINAL AREA 35, LAMINA III",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 261,
+        "BrainSite": "AIC87-E",
+        "Acronym": "E - ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 262,
+        "BrainSite": "AIC87-EC",
+        "Acronym": "EC - CAUDAL FIELD OF ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 263,
+        "BrainSite": "AIC87-ECL",
+        "Acronym": "ECL - CAUDAL LIMITING FIELD OF ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 264,
+        "BrainSite": "AIC87-EI",
+        "Acronym": "EI - INTERMEDIATE FIELD OF ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 265,
+        "BrainSite": "AIC87-EL",
+        "Acronym": "EL - LATERAL FIELD OF ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 266,
+        "BrainSite": "AIC87-ELc",
+        "Acronym": "ELC - LATERAL FIELD (CAUDAL PART) OF ENTORHINAL CO",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 267,
+        "BrainSite": "AIC87-ELr",
+        "Acronym": "ELR - LATERAL FIELD (ROSTRAL PART) OF ENTORHINAL C",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 268,
+        "BrainSite": "AIC87-EO",
+        "Acronym": "EO - OLFACTORY FIELD OF ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 269,
+        "BrainSite": "AIC87-ER",
+        "Acronym": "ER - ROSTRAL FIELD OF ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 270,
+        "BrainSite": "AIC87-PaS",
+        "Acronym": "PAS - PARASUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 271,
+        "BrainSite": "AIC87-35-IV",
+        "Acronym": "35-IV - PERIRHINAL AREA 35, LAMINA IV",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 272,
+        "BrainSite": "AIC87-PrS",
+        "Acronym": "PRS - PRESUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 273,
+        "BrainSite": "AIC87-S",
+        "Acronym": "S - SUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 274,
+        "BrainSite": "AIC87-35-V",
+        "Acronym": "35-V - PERIRHINAL AREA 35, LAMINA V",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 275,
+        "BrainSite": "AIC87-35-VI",
+        "Acronym": "35-VI - PERIRHINAL AREA 35, LAMINA VI",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 276,
+        "BrainSite": "AIC87-36",
+        "Acronym": "36 - AREA 36",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 277,
+        "BrainSite": "AIC87-36-I",
+        "Acronym": "36-I - PERIRHINAL AREA 36, LAMINA I",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 278,
+        "BrainSite": "AIC87-36-II",
+        "Acronym": "36-II - PERIRHINAL AREA 36, LAMINA II",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 279,
+        "BrainSite": "AIC87-PAC",
+        "Acronym": "PAC - PERIAMYGDALOID CORTEX",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 305,
+      "BrainSite_A": "AIC87-35",
+      "BrainSite_B": "AIC87-35-I",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 306,
+      "BrainSite_A": "AIC87-35",
+      "BrainSite_B": "AIC87-35-II",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 307,
+      "BrainSite_A": "AIC87-36",
+      "BrainSite_B": "AIC87-36-V",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 308,
+      "BrainSite_A": "AIC87-36",
+      "BrainSite_B": "AIC87-36-VI",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 309,
+      "BrainSite_A": "AIC87-36c",
+      "BrainSite_B": "AIC87-36c-I",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 310,
+      "BrainSite_A": "AIC87-36c",
+      "BrainSite_B": "AIC87-36c-II",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 311,
+      "BrainSite_A": "AIC87-36c",
+      "BrainSite_B": "AIC87-36c-III",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 312,
+      "BrainSite_A": "AIC87-36c",
+      "BrainSite_B": "AIC87-36c-IV",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 313,
+      "BrainSite_A": "AIC87-36c",
+      "BrainSite_B": "AIC87-36c-V",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 314,
+      "BrainSite_A": "AIC87-36c",
+      "BrainSite_B": "AIC87-36c-VI",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 315,
+      "BrainSite_A": "AIC87-36r",
+      "BrainSite_B": "AIC87-36r-I",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 316,
+      "BrainSite_A": "AIC87-36r",
+      "BrainSite_B": "AIC87-36r-II",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 317,
+      "BrainSite_A": "AIC87-35",
+      "BrainSite_B": "AIC87-35-III",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 318,
+      "BrainSite_A": "AIC87-36r",
+      "BrainSite_B": "AIC87-36r-III",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 319,
+      "BrainSite_A": "AIC87-36r",
+      "BrainSite_B": "AIC87-36r-IV",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 320,
+      "BrainSite_A": "AIC87-36r",
+      "BrainSite_B": "AIC87-36r-V",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 321,
+      "BrainSite_A": "AIC87-36r",
+      "BrainSite_B": "AIC87-36r-VI",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 322,
+      "BrainSite_A": "AIC87-35",
+      "BrainSite_B": "AIC87-35-IV",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 323,
+      "BrainSite_A": "AIC87-35",
+      "BrainSite_B": "AIC87-35-V",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 324,
+      "BrainSite_A": "AIC87-35",
+      "BrainSite_B": "AIC87-35-VI",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 325,
+      "BrainSite_A": "AIC87-36",
+      "BrainSite_B": "AIC87-36-I",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 326,
+      "BrainSite_A": "AIC87-36",
+      "BrainSite_B": "AIC87-36-II",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 327,
+      "BrainSite_A": "AIC87-36",
+      "BrainSite_B": "AIC87-36-III",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 328,
+      "BrainSite_A": "AIC87-36",
+      "BrainSite_B": "AIC87-36-IV",
+      "RelationCode": "E",
+      "Reference_Text": "pp. 345,347,349",
+      "Reference_Figures": "9",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 329,
+      "BrainSite_A": "AIC87-35",
+      "BrainSite_B": "B09-35",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 347,354 / p. 354",
+      "Reference_Figures": "- / 4,10",
+      "PDC_Relation": "H",
+      "Citation": "\"We have also analyzed the cytoarchitectonic fields that occupy the lateral bank of the rhinal sulcus. Taken together these fields are often called the perirhinal cortex. Brodmann ('09) initially identified two cortical fields within this region, areas 35 and 36. Van Hoesen and Pandya ('75) have also recognized two fields in this region but refer to them as areas 35a and 35b. In our judgement area 35 is quite distinct from area 36 and for this reason we have followed Brodmann's ('09) terminology.\" (p. 354)",
+      "Comments": "Brodmann ('09) describes both areas 35 and 36 for the human brain, but only an area 35 for the monkey brain.\r\nBecause of that it would be wrong to say, that B09-36 is identical to AIC87-36, because he didn't describe area 36 for the monkey brain."
+    },
+    {
+      "ID": 330,
+      "BrainSite_A": "AIC87-35",
+      "BrainSite_B": "VP75-35a",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 347,354 / p. 354",
+      "Reference_Figures": "- / 4,10",
+      "PDC_Relation": "E",
+      "Citation": "\"We have also analyzed the cytoarchitectonic fields that occupy the lateral bank of the rhinal sulcus. Taken together these fields are often called the perirhinal cortex. Brodmann ('09) initially identified two cortical fields within this region, areas 35 and 36. Van Hoesen and Pandya ('75) have also recognized two fields in this region but refer to them as areas 35a and 35b. In our judgement area 35 is quite distinct from area 36 and for this reason we have followed Brodmann's ('09) terminology.\" (p. 354)"
+    },
+    {
+      "ID": 331,
+      "BrainSite_A": "AIC87-36",
+      "BrainSite_B": "VP75-35b",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 347,354 / p. 354",
+      "Reference_Figures": "- / 4,10",
+      "PDC_Relation": "E",
+      "Citation": "\"We have also analyzed the cytoarchitectonic fields that occupy the lateral bank of the rhinal sulcus. Taken together these fields are often called the perirhinal cortex. Brodmann ('09) initially identified two cortical fields within this region, areas 35 and 36. Van Hoesen and Pandya ('75) have also recognized two fields in this region but refer to them as areas 35a and 35b. In our judgement area 35 is quite distinct from area 36 and for this reason we have followed Brodmann's ('09) terminology.\" (p. 354)"
+    },
+    {
+      "ID": 332,
+      "BrainSite_A": "AIC87-E",
+      "BrainSite_B": "AIC87-EL",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 342,354",
+      "Reference_Figures": "5,10",
+      "PDC_Relation": "A",
+      "Citation": "\"...We have referred to this area as the lateral entorhinal field (EL), and have further subdivided into rostral (ELr) and caudal (ELc) subdivisions.\" (p. 354)"
+    },
+    {
+      "ID": 333,
+      "BrainSite_A": "AIC87-E",
+      "BrainSite_B": "AIC87-EO",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 342,354",
+      "Reference_Figures": "5,10",
+      "PDC_Relation": "A",
+      "Citation": "\"EO (the olfactory field of the entorhinal cortex) ... Topographically, EO is located at the rostral pole of the entorhinal cortex; here it adjoins the ventral part of the piriform cortex.\" (p. 342) \" The only entorhinal field that is not named for its topographic position is the olfactory portion of the entorhinal cortex (EO).\" (p. 354)"
+    },
+    {
+      "ID": 334,
+      "BrainSite_A": "AIC87-E",
+      "BrainSite_B": "AIC87-ER",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 342,354",
+      "Reference_Figures": "5,10",
+      "PDC_Relation": "A",
+      "Citation": "\"ER (the rostral entorhinal cortex). Field ER is present only in the rostral third of the entorhinal cortex, where it is placed between eO and ELr.\" (p. 342)"
+    },
+    {
+      "ID": 335,
+      "BrainSite_A": "AIC87-EL",
+      "BrainSite_B": "AIC87-ELc",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 342,344,354 / pp. 342,354",
+      "Reference_Figures": "4",
+      "PDC_Relation": "A",
+      "Citation": "\"Because there appear to be significant differences in the morphology of this field along its rostrocaudal dimension, we have divided it into rostral (ELr) and caudal (ELc) divisions.\" (p. 342)"
+    },
+    {
+      "ID": 336,
+      "BrainSite_A": "AIC87-EL",
+      "BrainSite_B": "AIC87-ELr",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 342,344,354 / pp. 342,354",
+      "Reference_Figures": "4",
+      "PDC_Relation": "A",
+      "Citation": "\"Because there appear to be significant differences in the morphology of this field along its rostrocaudal dimension, we have divided it into rostral (ELr) and caudal (ELc) divisions.\" (p. 342)"
+    },
+    {
+      "ID": 337,
+      "BrainSite_A": "AIC87-51",
+      "BrainSite_B": "AIC87-PAC",
+      "RelationCode": "I",
+      "Reference_Text": "p. 330",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"Most rostrally, it borders the piriform cortex, which it closely resembles; further caudally the entorhinal cortex adjoins the periamygdaloid cortex (area51), from which it is separated by a shallow groove (the sulcus semiannularis); ...\" (p. 330)"
+    },
+    {
+      "ID": 338,
+      "BrainSite_A": "AIC87-E",
+      "BrainSite_B": "B09-28",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 326-327,",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The term entorhinal area seems to have been introduced by Brodmann ('09) for the cortical field medial to the rhinal sulcus, which he designated area 28 and distinguished as a separated cytoarchitectonic zone from the more laterally located perirhinal cortex (his area 35) and the ectorhinal cortex (area 36).\" (p. 326)"
+    },
+    {
+      "ID": 339,
+      "BrainSite_A": "AIC87-EL",
+      "BrainSite_B": "VP75-Pr",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 342,344,354 / p. 344",
+      "Reference_Figures": "4,10",
+      "PDC_Relation": "C",
+      "Citation": "\"In agreement with Van Hoesen and Pandya ('75), we have found that the entorhinal cortex along the medial bank of the rhinal sulcus is distinct from the more medial fields. However, ... , we have not followed them in designating this area \" the prorhinal cortex \".Because there appear to be significant differences in the morphology of this field along its rostrocaudal dimension, we have divided it into rostral (ELr) and caudal (ELc) divisions.\" (p. 342) \" The increase in cell density is particulary noticeable in ELc, where there is an evident increase in the number of small cells that fill in the gaps seen in ELr and ER. In our fiber preparations, there is a dense meshwork of in layer III that continues intolayers II and I. This is in contrast to the radially disposed bundles seen in ER and EI. A similar dense fiber plexus was reported by Van Hoesen and Pandya ('75) in thier region Pr2.\" (p. 344) \" In agreement with Van Hoesen and Pandya ('75a) we have also recognized that the portion of the entorhinal cortex that borders the medial bank of the rhinal sulcus is distinct from the more medially situated fields. However, unlike Van Hoesen and Pandya ('75a), who identified this area as the 'prorhinal cortex' (and hence considered it to be quite separate from the rest of the entorhinal cortex), we consider it to be a subdivision of the entorhinal cortex since, as our experimental studies have shown, it project sto the dentate gyrus as do all other entorhinal fields.We have referred to this area as the lateral entorhinal field (EL), and have further subdivided into rostral (ELr) and caudal (ELc) subdivisions.\" (p. 354)"
+    },
+    {
+      "ID": 340,
+      "BrainSite_A": "AIC87-ELc",
+      "BrainSite_B": "VP75-Pr2",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 342,344,354 / p. 344",
+      "Reference_Figures": "4,10",
+      "PDC_Relation": "E",
+      "Citation": "\"In agreement with Van Hoesen and Pandya ('75), we have found that the entorhinal cortex along the medial bank of the rhinal sulcus is distinct from the more medial fields. However, ... , we have not followed them in designating this area \" the prorhinal cortex \".Because there appear to be significant differences in the morphology of this field along its rostrocaudal dimension, we have divided it into rostral (ELr) and caudal (ELc) divisions.\" (p. 342) \" The increase in cell density is particulary noticeable in ELc, where there is an evident increase in the number of small cells that fill in the gaps seen in ELr and ER. In our fiber preparations, there is a dense meshwork of in layer III that continues intolayers II and I. This is in contrast to the radially disposed bundles seen in ER and EI. A similar dense fiber plexus was reported by Van Hoesen and Pandya ('75) in thier region Pr2.\" (p. 344) \" In agreement with Van Hoesen and Pandya ('75a) we have also recognized that the portion of the entorhinal cortex that borders the medial bank of the rhinal sulcus is distinct from the more medially situated fields. However, unlike Van Hoesen and Pandya ('75a), who identified this area as the 'prorhinal cortex' (and hence considered it to be quite separate from the rest of the entorhinal cortex), we consider it to be a subdivision of the entorhinal cortex since, as our experimental studies have shown, it project sto the dentate gyrus as do all other entorhinal fields.We have referred to this area as the lateral entorhinal field (EL), and have further subdivided into rostral (ELr) and caudal (ELc) subdivisions.\" (p. 354)"
+    },
+    {
+      "ID": 341,
+      "BrainSite_A": "AIC87-ELr",
+      "BrainSite_B": "VP75-Pr1",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 342,344,354 / p. 344",
+      "Reference_Figures": "4,10",
+      "PDC_Relation": "E",
+      "Citation": "\"In agreement with Van Hoesen and Pandya ('75), we have found that the entorhinal cortex along the medial bank of the rhinal sulcus is distinct from the more medial fields. However, ... , we have not followed them in designating this area \" the prorhinal cortex \".Because there appear to be significant differences in the morphology of this field along its rostrocaudal dimension, we have divided it into rostral (ELr) and caudal (ELc) divisions.\" (p. 342) \" The increase in cell density is particulary noticeable in ELc, where there is an evident increase in the number of small cells that fill in the gaps seen in ELr and ER. In our fiber preparations, there is a dense meshwork of in layer III that continues intolayers II and I. This is in contrast to the radially disposed bundles seen in ER and EI. A similar dense fiber plexus was reported by Van Hoesen and Pandya ('75) in thier region Pr2.\" (p. 344) \" In agreement with Van Hoesen and Pandya ('75a) we have also recognized that the portion of the entorhinal cortex that borders the medial bank of the rhinal sulcus is distinct from the more medially situated fields. However, unlike Van Hoesen and Pandya ('75a), who identified this area as the 'prorhinal cortex' (and hence considered it to be quite separate from the rest of the entorhinal cortex), we consider it to be a subdivision of the entorhinal cortex since, as our experimental studies have shown, it project sto the dentate gyrus as do all other entorhinal fields.We have referred to this area as the lateral entorhinal field (EL), and have further subdivided into rostral (ELr) and caudal (ELc) subdivisions.\" (p. 354)"
+    },
+    {
+      "ID": 342,
+      "BrainSite_A": "AIC87-PAC",
+      "BrainSite_B": "AP84-PAC",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Area PAC (periamygdaloid cortex) seems to be identical in both papers, because  they have a common author (D.G.Amaral)and approximately the same location."
+    },
+    {
+      "ID": 343,
+      "BrainSite_A": "AIC87-S",
+      "BrainSite_B": "AP84-S",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Area S ( subiculum) seems to be identical in both papers, because (i) they have a common author (D.G.Amaral) and (ii) both areas have the same abbreviation."
+    },
+    {
+      "ID": 344,
+      "BrainSite_A": "SA94a-PaS",
+      "BrainSite_B": "AIC87-PaS",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Area PaS (Parasubiculum) seems to be identical in both papers, because (i) they have a common author (D.G.Amaral) and (ii) both areas have the same abbreviation."
+    },
+    {
+      "ID": 345,
+      "BrainSite_A": "AIC87-36",
+      "BrainSite_B": "AIC87-36c",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 327,347,349",
+      "Reference_Figures": "5,10",
+      "PDC_Relation": "A",
+      "Citation": "\"Layer II in the caudal part of area 36 (36c) has the same bilaminate appearance as the rostral part of the field (36r) but has a more uniform appearance and lacks the dense population of satellite glia.\" (p. 349)"
+    },
+    {
+      "ID": 346,
+      "BrainSite_A": "AIC87-36",
+      "BrainSite_B": "AIC87-36r",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 327,347,349",
+      "Reference_Figures": "5,10",
+      "PDC_Relation": "A",
+      "Citation": "\"Layer II in the caudal part of area 36 (36c) has the same bilaminate appearance as the rostral part of the field (36r) but has a more uniform appearance and lacks the dense population of satellite glia.\" (p. 349)"
+    },
+    {
+      "ID": 347,
+      "BrainSite_A": "AIC87-E",
+      "BrainSite_B": "AIC87-EC",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 344,354",
+      "Reference_Figures": "5,10",
+      "PDC_Relation": "A",
+      "Citation": "\"EC (caudal entorhinal cortex). This field lies immediately behind field EI (Fig. 10). \" (p. 344)"
+    },
+    {
+      "ID": 348,
+      "BrainSite_A": "AIC87-E",
+      "BrainSite_B": "AIC87-ECL",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 344,354",
+      "Reference_Figures": "5,10",
+      "PDC_Relation": "A",
+      "Citation": "\"ECL (caudal limiting field of the entorhinal cortex). This field forms the caudal boundary of the entorhinal cortex and was named after Sgonina ('38).\" (p. 344)"
+    },
+    {
+      "ID": 349,
+      "BrainSite_A": "AIC87-E",
+      "BrainSite_B": "AIC87-EI",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 344,354",
+      "Reference_Figures": "5,10",
+      "PDC_Relation": "A",
+      "Citation": "\"EI (the intermediate entorhinal cortex). This field is located at the mid-rostrocaudal levels of the entorhinal cortex (Fig. 10) \" (p. 344)"
+    }
+  ]
+}

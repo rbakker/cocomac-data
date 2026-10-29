@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 152,
+  "TextID": "HPS91",
+  "Summary": "Holsapple, JW et al. (HPS91)",
+  "Title": "The origin of thalamic inputs to the \"hand\" representation in the primary motor cortex",
+  "Abstract": "\"We used retrograde transport of WGA-HRP to examine the origin of thalamic inputs to the \"hand\" representation in the primary motor cortex of macaques (Macaca nemestrina). Injections were placed in either the crest of the precentral gyrus or the rostral bank of the central sulcus. The sites for injection in the sulcus were determined by using intracortical stimulation to map the location of hand representation. We found that the precentral gyrus and central sulcus receive their predominant input from different subdivisions of the ventrolateral thalamus. Ventralis posterior lateralis pars oralis (VPLo) provides the most substantial input to a portion of the hand representation on the gyrus. In contrast, Ventralis lateralis pars oralis (VLo) provides the most substantial input to a portion of the hand representation in the sulcus. Prior studies have shown that VPLo is a major site of termination of cerebellar efferents and that VLo is a major site of termination of pallidal efferents. Thus, our results indicate that both the basal ganglia and the cerebellum \"directly\" influence the \"hand\" representation of the primary motor cortex.\"",
+  "Year": 1991,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "This article is only entered for the relations of VLc in K94.",
+  "Authors": [
+    "Holsapple, JW",
+    "Preston, JB",
+    "Strick, PL"
+  ],
+  "JournalArticle": {
+    "ID": 146,
+    "PMID": 1715388,
+    "Journal": "J. Neurosci.",
+    "Volume": "11",
+    "Pages": "2644-2654"
+  },
+  "BrainMap": {
+    "ID": 152,
+    "BrainMap": "HPS91",
+    "Delineation_BrainSites": 3,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 114
+    },
+    "BrainSites": [
+      {
+        "ID": 3001,
+        "BrainSite": "HPS91-VLc",
+        "Acronym": "VLC - NUCLEUS VENTRALIS LATERALIS THALAMI, PARS CA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3002,
+        "BrainSite": "HPS91-VLcc",
+        "Acronym": "VLCC - NUCLEUS VENTRALIS LATERALIS THALAMI, PARS C",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3003,
+        "BrainSite": "HPS91-VLcr",
+        "Acronym": "VLCR - NUCLEUS VENTRALIS LATERALIS THALAMI, PARS C",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4069,
+      "BrainSite_A": "HPS91-VLc",
+      "BrainSite_B": "HPS91-VLcc",
+      "RelationCode": "L",
+      "Reference_Text": "?",
+      "Reference_Figures": "?",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 4070,
+      "BrainSite_A": "HPS91-VLc",
+      "BrainSite_B": "HPS91-VLcr",
+      "RelationCode": "L",
+      "Reference_Text": "?",
+      "Reference_Figures": "?",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    }
+  ]
+}

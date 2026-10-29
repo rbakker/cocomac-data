@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 9,
+  "TextID": "AF42",
+  "Summary": "Ades, HW et al. (AF42)",
+  "Title": "The acoustic area of the monkey (Macaca mulatta)",
+  "Abstract": "",
+  "Year": 1942,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Ades, HW",
+    "Felder, R"
+  ],
+  "JournalArticle": {
+    "ID": 9,
+    "PMID": 0,
+    "Journal": "J. Neurophysiol.",
+    "Volume": "5",
+    "Pages": "49-54"
+  },
+  "BrainMap": {
+    "ID": 9,
+    "BrainMap": "AF42",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 0,
+    "Comments": "As AF do not use an abbreviation, but refer to an \"acoustic area\" only, the term \"AI\" as used in subsequent publications, has been chosen.",
+    "Delineation": {
+      "ID": 7,
+      "Region_Parcellation": "Primary acoustic cortex",
+      "Comments": "As AF do not use an abbreviation, but refer to an \"acoustic area\" only, the term \"AI\" as used in subsequent publications, has been chosen."
+    },
+    "Methods": [
+      {
+        "ID": 11,
+        "Criterion": "Electrophysiology"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 169,
+        "BrainSite": "AF42-AI",
+        "Acronym": "AI - PRIMARY AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  }
+}

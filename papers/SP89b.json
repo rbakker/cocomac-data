@@ -1,0 +1,772 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 364,
+  "TextID": "SP89b",
+  "Summary": "Seltzer, B et al. (SP89b)",
+  "Title": "Intrinsic connections and architectonics of the superior temporal sulcus in the rhesus monkey.",
+  "Abstract": "The intrinsic connections of the superior temporal sulcus (STS) in the rhesus monkey were studied by anterograde and retrograde tracer techniques and correlated with a reevaluation of cortical cytoarchitecture. The polymodal region in the upper bank (area TPO) is divisible into four rostral-to-caudal architectonic sectors, exhibiting increasing degrees of laminar differentiation and cellularity as one proceeds caudally. These sectors, including the sulcal proisocortex (area Pro), are tied together in a sequence of reciprocal connections. Each rostrocaudal sector of area TPO also has reciprocal connections with the laterally adjacent area TAa, at the upper rim of the sulcus, and medially adjacent areas PGa and IPa, near the depth. A similar arachitectonic/connectional organization exists for unimodal vision-related cortex in the lower bank of the STS. Here a rostrocaudal sequence of reciprocal connections unites area Pro, rostral and caudal divisions of area TEa, and the extrastriate visual area OAa (MT). Area TEa also has reciprocal connections with adjacent segments of area TEm laterally, at the lower rim of the sulcus, and area IPa, medially, in the depth. In both upper and lower banks, caudal-to-rostral \"forwardgoing\" connections begin in supragranular layers of cortex and terminate in and around layer IV. Reciprocal, \"backgoing\" connections take origin from cells in infragranular layers and terminate mainly over the first layer of the caudally adjacent target zone. Orthogonally directed, \"side-to-side\" projections originate in both supra- and infragranular layers and terminate diffusely over all layers of cortex.",
+  "Year": 1989,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Seltzer, B",
+    "Pandya, DN"
+  ],
+  "JournalArticle": {
+    "ID": 341,
+    "PMID": 2482305,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "290",
+    "Pages": "451-471"
+  },
+  "BrainMap": {
+    "ID": 364,
+    "BrainMap": "SP89b",
+    "Delineation_BrainSites": 25,
+    "UnspecificAdoption_BrainSites": 7,
+    "Delineation": {
+      "ID": 252,
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "Figs. 1-3",
+      "Region_Parcellation": "Superior temporal sulcus and gyrus",
+      "Citation": "\"Fig. 1   A: Above, diagrams of the lateral and ventral surfaces of the  cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1)\r\n\"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456)\r\n\"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)",
+      "ImportantNewBrainSites": "TPO 1-4",
+      "RelatedMaps": "SP78, PS73"
+    },
+    "UnspecificAdoption": {
+      "ID": 170,
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81).\r\n... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    "Methods": [
+      {
+        "ID": 379,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "Nissl stain",
+        "Reference_Text": "pp. 452, 456, legend of figure 2"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 6809,
+        "BrainSite": "SP89b-IPa",
+        "Acronym": "IPA - INTRAPARIETAL SULCUS ASSOCIATED AREA IN THE ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6810,
+        "BrainSite": "SP89b-MT",
+        "Acronym": "MT - MIDDLE TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6811,
+        "BrainSite": "SP89b-TE2",
+        "Acronym": "TE2 - TEMPORAL AREA TE2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6812,
+        "BrainSite": "SP89b-TE3",
+        "Acronym": "TE3 - TEMPORAL AREA TE3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6813,
+        "BrainSite": "SP89b-TEa",
+        "Acronym": "TEA - ANTERIOR PART OF AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6814,
+        "BrainSite": "SP89b-TEm",
+        "Acronym": "TEM - CORTICAL AREA TEM",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6815,
+        "BrainSite": "SP89b-TF",
+        "Acronym": "TF - TEMPORAL AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6816,
+        "BrainSite": "SP89b-TH",
+        "Acronym": "TH - TEMPORAL AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6817,
+        "BrainSite": "SP89b-TPO",
+        "Acronym": "TPO - TEMPORAL PARIETOOCCIPITAL ASSOCIATED AREA IN",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6818,
+        "BrainSite": "SP89b-TPO1",
+        "Acronym": "TPO1 - PART OF THE TEMPORAL PARIETOOCCIPITAL ASSOC",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6819,
+        "BrainSite": "SP89b-TPO2",
+        "Acronym": "TPO2 - PART OF THE TEMPORAL PARIETOOCCIPITAL ASSOC",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6820,
+        "BrainSite": "SP89b-TPO3",
+        "Acronym": "TPO3 - PART OF THE TEMPORAL PARIETOOCCIPITAL ASSOC",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6821,
+        "BrainSite": "SP89b-OA",
+        "Acronym": "OA - EXTRASTRIATE AREA OA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6822,
+        "BrainSite": "SP89b-TPO4",
+        "Acronym": "TPO4 - PART OF THE TEMPORAL PARIETOOCCIPITAL ASSOC",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6823,
+        "BrainSite": "SP89b-Tpt",
+        "Acronym": "TPT - TEMPOROPARIETAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6824,
+        "BrainSite": "SP89b-Ts1",
+        "Acronym": "TS1 - AREA TEMPORALIS SUPERIOR 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6825,
+        "BrainSite": "SP89b-Ts2",
+        "Acronym": "TS2 - AREA TEMPORALIS SUPERIOR 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6826,
+        "BrainSite": "SP89b-Ts3",
+        "Acronym": "TS3 - AREA TEMPORALIS SUPERIOR 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6827,
+        "BrainSite": "SP89b-OAa",
+        "Acronym": "OAA - CORTICAL AREA OAA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6828,
+        "BrainSite": "SP89b-paAlt",
+        "Acronym": "PAALT - LATERAL AUDITORY PARAKONIOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6829,
+        "BrainSite": "SP89b-PG",
+        "Acronym": "PG - CAUDAL INFERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6830,
+        "BrainSite": "SP89b-PGa",
+        "Acronym": "PGA - CORTICAL AREA PGA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6831,
+        "BrainSite": "SP89b-Pro",
+        "Acronym": "PRO - PROISOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6832,
+        "BrainSite": "SP89b-TAa",
+        "Acronym": "TAA - TEMPORAL AREA TAA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6833,
+        "BrainSite": "SP89b-TE1",
+        "Acronym": "TE1 - TEMPORAL AREA TE1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6834,
+        "BrainSite": "SP89b-17",
+        "Acronym": "17 - AREA 17",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6835,
+        "BrainSite": "SP89b-18",
+        "Acronym": "18 - AREA 18",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6836,
+        "BrainSite": "SP89b-19",
+        "Acronym": "19 - AREA 19",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6837,
+        "BrainSite": "SP89b-FST",
+        "Acronym": "FST - FLOOR OF SUPERIOR TEMPORAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6838,
+        "BrainSite": "SP89b-MST",
+        "Acronym": "MST - MEDIAL SUPERIOR TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6839,
+        "BrainSite": "SP89b-OB",
+        "Acronym": "OB - EXTRASTRIATE AREA OB",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6840,
+        "BrainSite": "SP89b-OC",
+        "Acronym": "OC - STRIATE CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 7573,
+      "BrainSite_A": "SP89b-17",
+      "BrainSite_B": "SP89b-OC",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81).\" (p. 456) "
+    },
+    {
+      "ID": 7574,
+      "BrainSite_A": "SP89b-18",
+      "BrainSite_B": "SP89b-OB",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81).\" (p. 456) "
+    },
+    {
+      "ID": 7575,
+      "BrainSite_A": "SP89b-19",
+      "BrainSite_B": "SP89b-OA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81).\" (p. 456) "
+    },
+    {
+      "ID": 7576,
+      "BrainSite_A": "SP89b-FST",
+      "BrainSite_B": "DU86-FST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7577,
+      "BrainSite_A": "SP89b-FST",
+      "BrainSite_B": "UD86a-FST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7578,
+      "BrainSite_A": "SP89b-MT",
+      "BrainSite_B": "UD86b-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7579,
+      "BrainSite_A": "SP89b-MT",
+      "BrainSite_B": "VMB81-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7580,
+      "BrainSite_A": "SP89b-MST",
+      "BrainSite_B": "SP89b-PGa",
+      "RelationCode": "O",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7581,
+      "BrainSite_A": "SP89b-MST",
+      "BrainSite_B": "SP89b-TPO",
+      "RelationCode": "O",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7582,
+      "BrainSite_A": "SP89b-FST",
+      "BrainSite_B": "SP89b-OAa",
+      "RelationCode": "S",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7583,
+      "BrainSite_A": "SP89b-MT",
+      "BrainSite_B": "SP89b-OAa",
+      "RelationCode": "S",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7584,
+      "BrainSite_A": "SP89b-FST",
+      "BrainSite_B": "UD86b-FST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7585,
+      "BrainSite_A": "SP89b-MST",
+      "BrainSite_B": "DU86-MST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7586,
+      "BrainSite_A": "SP89b-MST",
+      "BrainSite_B": "MV83-MST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7587,
+      "BrainSite_A": "SP89b-MST",
+      "BrainSite_B": "UD86a-MST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7588,
+      "BrainSite_A": "SP89b-MST",
+      "BrainSite_B": "UD86b-MST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7589,
+      "BrainSite_A": "SP89b-MT",
+      "BrainSite_B": "DU86-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7590,
+      "BrainSite_A": "SP89b-MT",
+      "BrainSite_B": "MV83-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7591,
+      "BrainSite_A": "SP89b-MT",
+      "BrainSite_B": "UD86a-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...The caudal lower bank and depth of the sulcus, by contrast, receive input from both primary visual cortex (area 17 or OC and visual asscociation cortexes (areas 18 and 19; or OB and OA). This region, given the architectonic designation \"OAa,\" is therefore considered to correspond to the extrastriate visual area MT, as well as \"FST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b; Van Essen et al., '81). ... Caudal portions of areas TPO and PGa fall within what other authors have termed area \"MST\" (Desimone and Ungerleider, '86; Maunsell and Van Essen, '83; Ungerleider and Desimone, '86a,b)\" (p. 456)"
+    },
+    {
+      "ID": 7592,
+      "BrainSite_A": "SP89b-IPa",
+      "BrainSite_B": "SP78-IPa",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7593,
+      "BrainSite_A": "SP89b-OA",
+      "BrainSite_B": "SP78-OA",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7594,
+      "BrainSite_A": "SP89b-TE3",
+      "BrainSite_B": "SP78-TE3",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7595,
+      "BrainSite_A": "SP89b-TEa",
+      "BrainSite_B": "SP78-TEa",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7596,
+      "BrainSite_A": "SP89b-TEm",
+      "BrainSite_B": "SP78-TEm",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7597,
+      "BrainSite_A": "SP89b-TF",
+      "BrainSite_B": "SP78-TF",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7598,
+      "BrainSite_A": "SP89b-TH",
+      "BrainSite_B": "SP78-TH",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7599,
+      "BrainSite_A": "SP89b-TPO",
+      "BrainSite_B": "SP78-TPO",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7600,
+      "BrainSite_A": "SP89b-Tpt",
+      "BrainSite_B": "SP78-Tpt",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7601,
+      "BrainSite_A": "SP89b-Ts1",
+      "BrainSite_B": "SP78-Ts1",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7602,
+      "BrainSite_A": "SP89b-Ts2",
+      "BrainSite_B": "SP78-Ts2",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7603,
+      "BrainSite_A": "SP89b-Ts3",
+      "BrainSite_B": "SP78-Ts3",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7604,
+      "BrainSite_A": "SP89b-OAa",
+      "BrainSite_B": "SP78-OAa",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7605,
+      "BrainSite_A": "SP89b-paAlt",
+      "BrainSite_B": "SP78-paAlt",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7606,
+      "BrainSite_A": "SP89b-PG",
+      "BrainSite_B": "SP78-PG",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7607,
+      "BrainSite_A": "SP89b-PGa",
+      "BrainSite_B": "SP78-PGa",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7608,
+      "BrainSite_A": "SP89b-Pro",
+      "BrainSite_B": "SP78-Pro",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7609,
+      "BrainSite_A": "SP89b-TAa",
+      "BrainSite_B": "SP78-TAa",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7610,
+      "BrainSite_A": "SP89b-TE1",
+      "BrainSite_B": "SP78-TE1",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7611,
+      "BrainSite_A": "SP89b-TE2",
+      "BrainSite_B": "SP78-TE2",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 452,456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"Fig. 1 A: Above, diagrams of the lateral and ventral surfaces of the cerebral hemisphere in Macaca Mulatta to show the architectonic parcellation of the superior temporal sulcus (STS) (enclosed within heavy darklines), superior temporal gyrus, and inferotemporal region, according to the studies of Seltzer and Pandya ('78) and Pandya and Sanides ('73). ...\" (p. 452, legend of figure 1) \"Architectonic data were obtained by examining serial coronal sections of the STS in four unoperated hemispheres stained for cells by the Nissl method. The nomenclature used to designate architectonic regions is the same as that of a previous report (Seltzer and Pandya, '78).\" (p. 456) \"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    },
+    {
+      "ID": 7612,
+      "BrainSite_A": "SP89b-Tpt",
+      "BrainSite_B": "PS73-Tpt",
+      "RelationCode": "I",
+      "Reference_Text": "p. 452 (list of abbreviations)",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 7613,
+      "BrainSite_A": "SP89b-OAa",
+      "BrainSite_B": "DU86-FST",
+      "RelationCode": "L",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 7614,
+      "BrainSite_A": "SP89b-OAa",
+      "BrainSite_B": "DU86-MT",
+      "RelationCode": "L",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 7615,
+      "BrainSite_A": "SP89b-PGa",
+      "BrainSite_B": "DU86-MST",
+      "RelationCode": "O",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 7616,
+      "BrainSite_A": "SP89b-TPO",
+      "BrainSite_B": "DU86-MST",
+      "RelationCode": "O",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 7617,
+      "BrainSite_A": "SP89b-TPO",
+      "BrainSite_B": "SP89b-TPO1",
+      "RelationCode": "L",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7618,
+      "BrainSite_A": "SP89b-TPO",
+      "BrainSite_B": "SP89b-TPO2",
+      "RelationCode": "L",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7619,
+      "BrainSite_A": "SP89b-TPO",
+      "BrainSite_B": "SP89b-TPO3",
+      "RelationCode": "L",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7620,
+      "BrainSite_A": "SP89b-TPO",
+      "BrainSite_B": "SP89b-TPO4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7621,
+      "BrainSite_A": "SP89b-TAa",
+      "BrainSite_B": "PS73-Ts3",
+      "RelationCode": "S",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "1-3",
+      "PDC_Relation": "I",
+      "Citation": "\"...According to a previous study (Seltzer and Pandya, '78), most of the upper lip of the STS is occupied by a strip of cortex, termed area TAa, which corresponds to the ventral portion of area Ts3 of the superior temporal gyrus (Pandya and Sanides, '73).\" (p. 456)"
+    }
+  ]
+}

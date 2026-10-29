@@ -1,0 +1,3837 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 197,
+  "TextID": "KSP05",
+  "Summary": "Kondo, H et al. (KSP05)",
+  "Title": "Differential connections of the perirhinal and parahippocampal cortex with the orbital and medial prefrontal networks in macaque monkeys",
+  "Abstract": "Previous anatomical studies indicate that the orbital and medial prefrontal cortex (OMPFC) of monkeys is organized into an orbital network, which appears to be related to feeding and reward, and a medial network, related to visceral control and emotion. In this study, we examined the connections of the orbital and medial prefrontal networks with the perirhinal (areas 35 and 36) and parahippocampal (areas TF and TH) cortex with anterograde and retrograde axonal tracers. The perirhinal cortex is reciprocally connected with orbital network areas Iapm, Iam, Ial, 13m, 13l, 12r, and 11l. In contrast, the parahippocampal cortex is reciprocally connected with the medial network, especially areas around the corpus callosum (areas 24a/b, caudal 32, and 25), and with area 11m. Projections from the parahippocampal cortex also extend to areas 10m, 10o, Iai, and rostral area 32, as well as to dorsolateral areas 9 and 46. In addition, both the perirhinal and parahippocampal cortex are reciprocally connected with areas that are intermediate between the orbital and medial networks (areas 13a, 13b, and 14c) and with the supracallosal area 24a/b. Outside the frontal cortex, the perirhinal cortex and the orbital prefrontal network are both interconnected with the ventral part of the temporal pole (TG), area TE and the ventral bank and fundus of the superior temporal sulcus (STS), and the dysgranular insula. In contrast, the parahippocampal cortex and the medial prefrontal network are connected with the dorsal TG, the rostral superior temporal gyrus (STG) and dorsal bank of STS, and the retrosplenial cortex.",
+  "Year": 2005,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Kondo, H",
+    "Saleem, KS",
+    "Price, JL"
+  ],
+  "JournalArticle": {
+    "ID": 188,
+    "PMID": 16304624,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "493",
+    "Number": "",
+    "Pages": "479-509"
+  },
+  "BrainMap": {
+    "ID": 197,
+    "BrainMap": "KSP05",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 0
+  },
+  "Methods": [
+    {
+      "ID": 345,
+      "Reference_Text": "p.481, 483, 498",
+      "Reference_Figures": "Fig.2,4B,16A",
+      "TracerSubstance": "Ctb",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 345,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "1",
+        "AgeRange": "",
+        "WeightRange": "2.5-3.75",
+        "Comments": "Monkeys are described as \"young adult\", no specific information about the age.",
+        "Details": [
+          {
+            "ID": 377,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "$",
+            "Nbr": "3"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1401,
+          "BrainSite": "ST96-36",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.483",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"In case OM62, the injection was located in the mid-to-rostral part of area 36. \"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.5",
+          "Concentration": "1",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM62",
+          "Results": [
+            {
+              "ID": 1841,
+              "Citation": "\"Retrogradely labeled cells were mainly observed in areas of the orbital prefrontal network, especially areas Ial, Iam, Iapm, 13m, 13b, and 11l (Figs. 2, 4). A few cells were also labeled in areas 13l, 12l, 12m, and 12r. There were also labeled cells in intermediate areas 13a and 14c and in anterior cingulate area 24a/b. There were almost no labeled cells in the medial network areas 32, 10m, 14r, 11m, and 10o. In most areas the cells were found in both superficial and deep layers, without any obvious laminar pattern.\"",
+              "Reference_Text": "p.483",
+              "Reference_Figures": "Fig.2,4B",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20884,
+                  "BrainSite": "CP94-Ial",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20885,
+                  "BrainSite": "CP94-Iam",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20886,
+                  "BrainSite": "CP94-13a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20887,
+                  "BrainSite": "CP94-14c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20888,
+                  "BrainSite": "VVFB05-24a´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20889,
+                  "BrainSite": "VVFB05-24b´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20890,
+                  "BrainSite": "CP94-Iapm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20891,
+                  "BrainSite": "CP94-13M",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20892,
+                  "BrainSite": "CP94-13b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20893,
+                  "BrainSite": "CP94-11l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20894,
+                  "BrainSite": "CP94-13L",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20895,
+                  "BrainSite": "CP94-12l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20896,
+                  "BrainSite": "CP94-12m",
+                  "PDC_Site": "B",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "B",
+                  "Density": "1",
+                  "PDC_Density": "B",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20897,
+                  "BrainSite": "CP94-12r",
+                  "PDC_Site": "B",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "B",
+                  "Density": "1",
+                  "PDC_Density": "B",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1402,
+          "BrainSite": "CP94-25",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.498 table 3",
+          "Reference_Figures": "-",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "G",
+          "Volume": "0.3",
+          "Concentration": "1",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM53",
+          "Results": [
+            {
+              "ID": 1842,
+              "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b. This label was confined to area TF proper and did not extend into the caudal granular area TFO (Fig. 9).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20898,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20899,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1403,
+          "BrainSite": "CP94-14c",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.498 Table 3",
+          "Reference_Figures": "-",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.3",
+          "Concentration": "1",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "No specific description for injection of ctb in 14c, Fig. 15 gives overall resultst for retrograde tracers injected into the ompfc. Case OM73"
+        }
+      ]
+    },
+    {
+      "ID": 346,
+      "Reference_Text": "p.481,483,491",
+      "Reference_Figures": "Fig.3A,4A, 5, 7B,9D,14A,15",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 346,
+        "Nbr_AllAnimals": "14",
+        "Nbr_AllFemaleAnimals": "2",
+        "AgeRange": "",
+        "WeightRange": "1.9-5.5",
+        "Comments": "",
+        "Details": [
+          {
+            "ID": 378,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "$",
+            "Nbr": "14"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1404,
+          "BrainSite": "ST96-35",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.483",
+          "Reference_Figures": "Fig.3,4",
+          "Citation": "\"In cases OM60 and OM66, the injections involved both areas 36 and 35 (Figs. 3, 4),\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.6",
+          "Concentration": "2",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Injection is made in 35/36, not only in 35, Case OM60",
+          "AffectedSites": [
+            {
+              "ID": 675,
+              "BrainSite": "ST96-36",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "D"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1843,
+              "Citation": "\"The distribution of labeled cells in these cases was similar to that in case OM62. Labeled cells were concentrated mainly in caudal areas of the orbital network (Iapm, Iam, and Ial) and areas intermediate between the two networks (14c, 13a, and 13b; Figs. 3, 4). A few cells were also present in area 24a/b and in ventrolateral prefrontal areas 45 and 46. Some cells were also labeled in the caudal edge of area 25 in case OM66, possibly due to slight involvement of the amygdala or entorhinal cortex along the pipette track (Figs. 3, 4).\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "Fig.3A,4A",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20900,
+                  "BrainSite": "CP94-Iapm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20901,
+                  "BrainSite": "CP94-Iam",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20902,
+                  "BrainSite": "CP94-11l",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20903,
+                  "BrainSite": "CP94-Ial",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20904,
+                  "BrainSite": "CP94-14c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20905,
+                  "BrainSite": "CP94-13a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20906,
+                  "BrainSite": "CP94-13b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20907,
+                  "BrainSite": "VVFB05-24a´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20908,
+                  "BrainSite": "VVFB05-24b´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20909,
+                  "BrainSite": "CP94-45",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20910,
+                  "BrainSite": "CP94-46",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1405,
+          "BrainSite": "ST96-TF",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.487",
+          "Reference_Figures": "Fig.5",
+          "Citation": "\"Four retrograde tracer injections (Table 1) were made in area TF within the parahippocampal cortex (Figs. 5-7). There was also involvement of area TH in cases OM58 and OM60\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.6",
+          "Concentration": "2",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM58",
+          "AffectedSites": [
+            {
+              "ID": 676,
+              "BrainSite": "ST96-TH",
+              "PDC_Site": "B",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "B"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1844,
+              "Citation": "\"The greatest concentration of retrogradely labeled neurons was found in two regions: areas around the corpus callosum (areas 24a/b, 24a,b, 25, and the caudal part of 32) and areas at the medial edge of the orbital surface (areas 13a, 13b, 14c, and 11m; Figs. 5-7). In these areas the cells were generally found in both superficial and deep layers. There were few if any labeled cells in the rostral part of the medial network (rostral area 10m and 10o), or in most areas of the orbital network (areas 11l, 12r, 12m, 12l, 13m, and 13l). There were also moderate numbers of labeled cells in the deep layers of areas Iapm and Iam, although many of these may reflect overlap between the cortex and the claustrum, which contained many labeled neurons (Figs. 5-7).\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "Fig.5",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20911,
+                  "BrainSite": "CP94-24a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20912,
+                  "BrainSite": "CP94-24b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20913,
+                  "BrainSite": "CP94-10m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20914,
+                  "BrainSite": "CP94-11l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20915,
+                  "BrainSite": "CP94-13M",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20916,
+                  "BrainSite": "CP94-13L",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20917,
+                  "BrainSite": "CP94-Iapm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "Laminae": [
+                    {
+                      "ID": 2791,
+                      "Laminae": "000011",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 20918,
+                  "BrainSite": "CP94-Iam",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "Laminae": [
+                    {
+                      "ID": 2792,
+                      "Laminae": "XX0011",
+                      "PDC_Laminae": "A",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 20919,
+                  "BrainSite": "VVFB05-24a´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20920,
+                  "BrainSite": "VVFB05-24b´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20921,
+                  "BrainSite": "CP94-25",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20922,
+                  "BrainSite": "CP94-32",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20923,
+                  "BrainSite": "CP94-13a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20924,
+                  "BrainSite": "CP94-13b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20925,
+                  "BrainSite": "CP94-14c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20926,
+                  "BrainSite": "CP94-11m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1406,
+          "BrainSite": "CP94-13M",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491",
+          "Reference_Figures": "Fig.15A,B",
+          "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.1",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 1845,
+              "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15A,B",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20927,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "A",
+                  "SiteType": "$_$",
+                  "EC": "X",
+                  "PDC_EC": "$",
+                  "Density": "X",
+                  "PDC_Density": "$",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 20928,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "A",
+                  "SiteType": "$_$",
+                  "EC": "X",
+                  "PDC_EC": "$",
+                  "Density": "X",
+                  "PDC_Density": "$",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 20929,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "$",
+                  "SiteType": "$_$",
+                  "EC": "X",
+                  "PDC_EC": "$",
+                  "Density": "X",
+                  "PDC_Density": "$",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 20930,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "$",
+                  "SiteType": "$_$",
+                  "EC": "X",
+                  "PDC_EC": "$",
+                  "Density": "X",
+                  "PDC_Density": "$",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1407,
+          "BrainSite": "CP94-Ial",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491",
+          "Reference_Figures": "Fig.15A",
+          "Citation": "",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.1",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 1846,
+              "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15A",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20931,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "A",
+                  "SiteType": "$_$",
+                  "EC": "X",
+                  "PDC_EC": "$",
+                  "Density": "X",
+                  "PDC_Density": "$",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 20932,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "A",
+                  "SiteType": "$_$",
+                  "EC": "X",
+                  "PDC_EC": "$",
+                  "Density": "X",
+                  "PDC_Density": "$",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1408,
+          "BrainSite": "CP94-Iam",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491,498 table 3",
+          "Reference_Figures": "Fig.15A",
+          "Citation": "",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.2",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 1847,
+              "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15A",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20933,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "A",
+                  "SiteType": "$_$",
+                  "EC": "X",
+                  "PDC_EC": "$",
+                  "Density": "X",
+                  "PDC_Density": "$",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 20934,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "A",
+                  "SiteType": "$_$",
+                  "EC": "X",
+                  "PDC_EC": "$",
+                  "Density": "X",
+                  "PDC_Density": "$",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1409,
+          "BrainSite": "CP94-10m",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.491",
+          "Reference_Figures": "Fig.14",
+          "Citation": "\"Twenty-eight injections of retrograde tracers made into the several areas of the OMPFC were available for analysis of labeling in the perirhinal and parahippocampal cortex (Table 3). Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15). In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.6-0.8",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Cases OM53 and OM64, figures only for OM53",
+          "Results": [
+            {
+              "ID": 1848,
+              "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b. This label was confined to area TF proper and did not extend into the caudal granular area TFO (Fig. 9).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.9D,14A,15B,C",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20935,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20936,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20937,
+                  "BrainSite": "CP95a-CA1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1410,
+          "BrainSite": "CP94-32",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.491",
+          "Reference_Figures": "-",
+          "Citation": "\"Twenty-eight injections of retrograde tracers made into the several areas of the OMPFC were available for analysis of labeling in the perirhinal and parahippocampal cortex (Table 3). Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15). In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b. This label was confined to area TF proper and did not extend into the caudal granular area TFO (Fig. 9). Finally, the cases with injections in the intermediate areas 13a, 13b, and 14, or in the supracallosal area 24a/b, had retrogradely labeled cells in both the perirhinal and parahippocampal cortex (Figs 14, 15). \"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM4",
+          "Results": [
+            {
+              "ID": 1849,
+              "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b. This label was confined to area TF proper and did not extend into the caudal granular area TFO (Fig. 9)\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20938,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20939,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20940,
+                  "BrainSite": "CP95a-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1411,
+          "BrainSite": "CP94-24a",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.491, 498 Table 3",
+          "Reference_Figures": "-",
+          "Citation": "\"Twenty-eight injections of retrograde tracers made into the several areas of the OMPFC were available for analysis of labeling in the perirhinal and parahippocampal cortex (Table 3). Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15). In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "G",
+          "Volume": "0.6",
+          "Concentration": "2",
+          "AffectedNeighbours": 3,
+          "MethodicalProblems": 0,
+          "Comments": "This injection also included areas 10m, 32, 14r; Case OM66",
+          "AffectedSites": [
+            {
+              "ID": 677,
+              "BrainSite": "CP94-10m",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "G"
+            },
+            {
+              "ID": 678,
+              "BrainSite": "CP94-32",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "G"
+            },
+            {
+              "ID": 679,
+              "BrainSite": "CP94-14r",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "G"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1850,
+              "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b. This label was confined to area TF proper and did not extend into the caudal granular area TFO (Fig. 9).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "No exact data on labelled sites given in the text or in figures"
+            }
+          ]
+        },
+        {
+          "ID": 1412,
+          "BrainSite": "CP94-11m",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.491",
+          "Reference_Figures": "-",
+          "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.2",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM13",
+          "Results": [
+            {
+              "ID": 1851,
+              "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b. This label was confined to area TF proper and did not extend into the caudal granular area TFO (Fig. 9).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15B,C",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "No exact data on labelled sites given in the text or in figures ",
+              "LabelledSites": [
+                {
+                  "ID": 20941,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20942,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20943,
+                  "BrainSite": "CP95a-CA1",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1413,
+          "BrainSite": "CP94-10o",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.491",
+          "Reference_Figures": "-",
+          "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.2",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM19",
+          "Results": [
+            {
+              "ID": 1852,
+              "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b. This label was confined to area TF proper and did not extend into the caudal granular area TFO (Fig. 9).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15B,C",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "No exact data on labelled sites given in the text or in figures ",
+              "LabelledSites": [
+                {
+                  "ID": 20944,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20945,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20946,
+                  "BrainSite": "CP95a-CA1",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1414,
+          "BrainSite": "CP94-12o",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.498 Table 3",
+          "Reference_Figures": "Fig.15",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.1-0.2",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Cases OM7 and OM14",
+          "Results": [
+            {
+              "ID": 1853,
+              "Citation": "",
+              "Reference_Text": "",
+              "Reference_Figures": "Fig.15B",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Injection is not mentioned in text, Fig.15 gives information about labelling",
+              "LabelledSites": [
+                {
+                  "ID": 20947,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20948,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "I",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1415,
+          "BrainSite": "CP94-12l",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491,498 table 3",
+          "Reference_Figures": "Fig.15",
+          "Citation": "\"Twenty-eight injections of retrograde tracers made into the several areas of the OMPFC were available for analysis of labeling in the perirhinal and parahippocampal cortex (Table 3).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.2",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM20",
+          "Results": [
+            {
+              "ID": 1854,
+              "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15)\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15A",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20949,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20950,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1416,
+          "BrainSite": "CP94-11l",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491",
+          "Reference_Figures": "Fig.15A",
+          "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.6",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM67",
+          "Results": [
+            {
+              "ID": 1855,
+              "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15A",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20951,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20952,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 347,
+      "Reference_Text": "p.481,483 (+table 1), 487",
+      "Reference_Figures": "Fig.6A,7A,9F,14C",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 347,
+        "Nbr_AllAnimals": "9",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "",
+        "WeightRange": "1.9-3.3",
+        "Comments": "Young adult monkeys, sex of OM7 unknown, thus unknown number of female animals",
+        "Details": [
+          {
+            "ID": 379,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "9"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1417,
+          "BrainSite": "ST96-35",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.483 (+table 1)",
+          "Reference_Figures": "",
+          "Citation": "\"In cases OM60 and OM66, the injections involved both areas 36 and 35 (Figs. 3, 4), whereas in OM63 the injection was in the caudal part of area 35 (not illustrated).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0.6",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM63",
+          "Results": [
+            {
+              "ID": 1856,
+              "Citation": "\"he distribution of labeled cells in these cases was similar to that in case OM62. Labeled cells were concentrated mainly in caudal areas of the orbital network (Iapm, Iam, and Ial) and areas intermediate between the two networks (14c, 13a, and 13b; Figs. 3, 4). A few cells were also present in area 24a/b and in ventrolateral prefrontal areas 45 and 46\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "No specific description of labelled cells in text or figures"
+            }
+          ]
+        },
+        {
+          "ID": 1418,
+          "BrainSite": "ST96-TF",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.487; 497",
+          "Reference_Figures": "Fig.6, 7",
+          "Citation": "\"Four retrograde tracer injections (Table 1) were made in area TF within the parahippocampal cortex (Figs. 5-7). \"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.6",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM56",
+          "Results": [
+            {
+              "ID": 1857,
+              "Citation": "\"The greatest concentration of retrogradely labeled neurons was found in two regions: areas around the corpus callosum (areas 24a/b, 24a,b, 25, and the caudal part of 32) and areas at the medial edge of the orbital surface (areas 13a, 13b, 14c, and 11m; Figs. 5-7). In these areas the cells were generally found in both superficial and deep layers. There were few if any labeled cells in the rostral part of the medial network (rostral area 10m and 10o), or in most areas of the orbital network (areas 11l, 12r, 12m, 12l, 13m, and 13l). There were also moderate numbers of labeled cells in the deep layers of areas Iapm and Iam, although many of these may reflect overlap between the cortex and the claustrum, which contained many labeled neurons (Figs. 5-7).\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "Fig.6A,7A",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20953,
+                  "BrainSite": "CP94-24a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20954,
+                  "BrainSite": "CP94-24b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20955,
+                  "BrainSite": "CP94-13L",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20956,
+                  "BrainSite": "CP94-Iam",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20957,
+                  "BrainSite": "VVFB05-24a´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20958,
+                  "BrainSite": "VVFB05-24b´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20959,
+                  "BrainSite": "CP94-25",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20960,
+                  "BrainSite": "CP94-13a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20961,
+                  "BrainSite": "CP94-13b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20962,
+                  "BrainSite": "CP94-14c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20963,
+                  "BrainSite": "CP94-11m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20964,
+                  "BrainSite": "CP94-13M",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1419,
+          "BrainSite": "CP94-13M",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.491",
+          "Reference_Figures": "Fig.9F, 14C",
+          "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15)\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "1.3",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM66 (deleted 'amts' and 'ots' from labelled sites as they are sulci not brainsites; the paper does not provide nomenclature for the labelled regions in Fig 14C, right of areas 36 and TF - RB)",
+          "Results": [
+            {
+              "ID": 1858,
+              "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.9F,14C15A,B",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20965,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20966,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20967,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20968,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1420,
+          "BrainSite": "CP94-Iapm",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491",
+          "Reference_Figures": "",
+          "Citation": "\"Twenty-eight injections of retrograde tracers made into the several areas of the OMPFC were available for analysis of labeling in the perirhinal and parahippocampal cortex (Table 3).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 1859,
+              "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15A",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20969,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20970,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1421,
+          "BrainSite": "CP94-32",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491 (+table 3)",
+          "Reference_Figures": "Fig.15B,C",
+          "Citation": "\"Twenty-eight injections of retrograde tracers made into the several areas of the OMPFC were available for analysis of labeling in the perirhinal and parahippocampal cortex (Table 3). \"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "E",
+          "Volume": "0.2",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM7",
+          "Results": [
+            {
+              "ID": 1860,
+              "Citation": "\"Retrograde cell label was found in the perirhinal areas 35 and 36, with little or no label in the parahippocampal cortex, in the cases with injections in the orbital network areas Iam, Iapm, Ial, 13m, 13l, 12l, and 11l (Figs. 14, 15).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15B,C",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20971,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20972,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20973,
+                  "BrainSite": "CP95a-CA1",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1422,
+          "BrainSite": "CP94-24a",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491 (+table 3)",
+          "Reference_Figures": "Fig.15B",
+          "Citation": "",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.1",
+          "Concentration": "4",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM11",
+          "AffectedSites": [
+            {
+              "ID": 680,
+              "BrainSite": "CP95a-24b",
+              "PDC_Site": "B",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "B"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1861,
+              "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b. This label was confined to area TF proper and did not extend into the caudal granular area TFO (Fig. 9).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15B",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20974,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20975,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1423,
+          "BrainSite": "CP94-11m",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.491, 498 Table 3",
+          "Reference_Figures": "-",
+          "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM13",
+          "Results": [
+            {
+              "ID": 1862,
+              "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b. This label was confined to area TF proper and did not extend into the caudal granular area TFO (Fig. 9).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15B,C",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20976,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20977,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20978,
+                  "BrainSite": "CP95a-CA1",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1424,
+          "BrainSite": "CP94-10o",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491 (+table 3)",
+          "Reference_Figures": "Fig.15B,C",
+          "Citation": "\"n contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "1.2",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM64",
+          "Results": [
+            {
+              "ID": 1863,
+              "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b.\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15B,C",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20979,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20980,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20981,
+                  "BrainSite": "CP95a-CA1",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1425,
+          "BrainSite": "CP94-14r",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491 (+table 3)",
+          "Reference_Figures": "Fig.15B,C",
+          "Citation": "\"n contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.3",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM19",
+          "Results": [
+            {
+              "ID": 1864,
+              "Citation": "\"In contrast, cell label was found in the parahippocampal cortex, with little or no label in the perirhinal cortex, in those cases with injections that involved medial network areas 25, 32, 10m, 10o 14r, and 11m and the pregenual part of area 24a/b.\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.15B,C",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20982,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20983,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20984,
+                  "BrainSite": "CP95a-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 348,
+      "Reference_Text": "p.481,487,491 (table 2)",
+      "Reference_Figures": "Fig.8A/C,9A/C",
+      "TracerSubstance": "BDA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 348,
+        "Nbr_AllAnimals": "12",
+        "Nbr_AllFemaleAnimals": "6",
+        "AgeRange": "",
+        "WeightRange": "1.7-3.9",
+        "Comments": "Young adults, at least 6 female animals, some genders unknown",
+        "Details": [
+          {
+            "ID": 380,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "$",
+            "Nbr": "12"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1426,
+          "BrainSite": "CP94-25",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.487; 491 Table 2",
+          "Reference_Figures": "Fig.8A, 9A",
+          "Citation": "\"Ten injections were made into areas within the medial network, including injections in areas 25, 32, 10m, 10o, 11m, 14r, Iai, and 12o (Table 2).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.3",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Cases OM32 and OM49, Figures only for OM32",
+          "Results": [
+            {
+              "ID": 1865,
+              "Citation": "\"Of these, the injections in areas 25, 11m, and Iai produced plexuses of labeled axons and axonal varicosities across all cell layers of areas TF and TH (Figs. 8A, 9A). In contrast, there was almost no label in the more caudal area TFO, or in areas 35 and 36. \"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "Fig.8A,9A",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20985,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20986,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1427,
+          "BrainSite": "CP94-32",
+          "Reference_Text": "p.487,491 (table 2)",
+          "Reference_Figures": "-",
+          "Citation": "\"Ten injections were made into areas within the medial network, including injections in areas 25, 32, 10m, 10o, 11m, 14r, Iai, and 12o (Table 2).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.4",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "Comments": "Case OM35"
+        },
+        {
+          "ID": 1428,
+          "BrainSite": "CP94-10m",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.487,491 (table 2)",
+          "Reference_Figures": "-",
+          "Citation": "\"Ten injections were made into areas within the medial network, including injections in areas 25, 32, 10m, 10o, 11m, 14r, Iai, and 12o (Table 2). \"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.3-0.4",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Cases OM36 and OM38"
+        },
+        {
+          "ID": 1429,
+          "BrainSite": "CP94-Iai",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.487,491 (table 2)",
+          "Reference_Figures": "-",
+          "Citation": "\"Ten injections were made into areas within the medial network, including injections in areas 25, 32, 10m, 10o, 11m, 14r, Iai, and 12o (Table 2). \"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "10",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM28",
+          "AffectedSites": [
+            {
+              "ID": 681,
+              "BrainSite": "CP94-13L",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "G"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1866,
+              "Citation": "\"Of these, the injections in areas 25, 11m, and Iai produced plexuses of labeled axons and axonal varicosities across all cell layers of areas TF and TH (Figs. 8A, 9A).\"[...] \"The other injections, in rostral area 32, caudal 10m, rostral 10m, 10o, 12o, and 14r (and one of the injections in Iai), did not label axons in either areas 35/36 or TF/TH.\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "One labelling following an injection of an anterograde tracer is mentioned, there is also said that one other does not label areas of interest. It is not specified which tracer produced labelling and which did not."
+            }
+          ]
+        },
+        {
+          "ID": 1430,
+          "BrainSite": "CP94-11m",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.487,491 (table 2)",
+          "Reference_Figures": "-",
+          "Citation": "\"Ten injections were made into areas within the medial network, including injections in areas 25, 32, 10m, 10o, 11m, 14r, Iai, and 12o (Table 2). \"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.3",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM40",
+          "Results": [
+            {
+              "ID": 1867,
+              "Citation": "\"Of these, the injections in areas 25, 11m, and Iai produced plexuses of labeled axons and axonal varicosities across all cell layers of areas TF and TH (Figs. 8A, 9A).\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20987,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20988,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1431,
+          "BrainSite": "CP94-10o",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.487, 491 (table 2)",
+          "Reference_Figures": "-",
+          "Citation": "\"Ten injections were made into areas within the medial network, including injections in areas 25, 32, 10m, 10o, 11m, 14r, Iai, and 12o (Table 2). \"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.3",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM38",
+          "Results": [
+            {
+              "ID": 1868,
+              "Citation": "\"The other injections, in rostral area 32, caudal 10m, rostral 10m, 10o, 12o, and 14r (and one of the injections in Iai), did not label axons in either areas 35/36 or TF/TH.\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "The only information given is that this injection does not produce any labelling in areas of interest.",
+              "LabelledSites": [
+                {
+                  "ID": 20989,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "F",
+                  "Density": "0",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20990,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "F",
+                  "Density": "0",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20991,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "F",
+                  "Density": "0",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20992,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "F",
+                  "Density": "0",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1432,
+          "BrainSite": "CP94-12o",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.487,491 (table 2)",
+          "Reference_Figures": "",
+          "Citation": "\"Ten injections were made into areas within the medial network, including injections in areas 25, 32, 10m, 10o, 11m, 14r, Iai, and 12o (Table 2).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 1869,
+              "Citation": "\"The other injections, in rostral area 32, caudal 10m, rostral 10m, 10o, 12o, and 14r (and one of the injections in Iai), did not label axons in either areas 35/36 or TF/TH.\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "The only information given is that this injection does not produce any labelling in areas of interest.",
+              "LabelledSites": [
+                {
+                  "ID": 20993,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "F",
+                  "Density": "0",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20994,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "F",
+                  "Density": "0",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20995,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "F",
+                  "Density": "0",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 20996,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "F",
+                  "Density": "0",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1433,
+          "BrainSite": "CP94-13L",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.487, 491 Table 2",
+          "Reference_Figures": "Fig.8C",
+          "Citation": "\"Four injections of anterograde tracers (BDA and FR) were made in areas 12r, 12m, 13l, and Iam (Table 2).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.3",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM42",
+          "Results": [
+            {
+              "ID": 1870,
+              "Citation": "\"The injection of BDA in areas 13l and Iam labeled axonal terminals in the rostral part of the perirhinal cortex (Figs. 8C, 9C). The axons were distributed throughout all layers of the cortex. In contrast, there was no axonal label in areas TF and TH.\"",
+              "Reference_Text": "P.487",
+              "Reference_Figures": "Fig.8c,9c",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 20997,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "D",
+                  "SiteType": "$_$",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2793,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 20998,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "D",
+                  "SiteType": "$_$",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 2794,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 20999,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "A",
+                  "Density": "0",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21000,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "A",
+                  "Density": "0",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1434,
+          "BrainSite": "CP94-12r",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.487,491 (table 2)",
+          "Reference_Figures": "-",
+          "Citation": "\"Four injections of anterograde tracers (BDA and FR) were made in areas 12r, 12m, 13l, and Iam (Table 2). \"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM29",
+          "Results": [
+            {
+              "ID": 1871,
+              "Citation": "\"Injections into areas 12r and 12m produced no labeled terminals in either areas 35/36 or TF/TH.\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "The only information given is that this injection does not produce any labelling in areas of interest."
+            }
+          ]
+        },
+        {
+          "ID": 1435,
+          "BrainSite": "CP94-12m",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.487,491 (table 2)",
+          "Reference_Figures": "-",
+          "Citation": "\"Four injections of anterograde tracers (BDA and FR) were made in areas 12r, 12m, 13l, and Iam (Table 2)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM30",
+          "Results": [
+            {
+              "ID": 1872,
+              "Citation": "\"Injections into areas 12r and 12m produced no labeled terminals in either areas 35/36 or TF/TH.\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "The only information given is that this injection does not produce any labelling in areas of interest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 349,
+      "Reference_Text": "p.481,491 (table 2)",
+      "Reference_Figures": "",
+      "TracerSubstance": "[3H]-leucine",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 349
+      },
+      "Injections": [
+        {
+          "ID": 1436,
+          "BrainSite": "CP94-13a",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491 (table 2)",
+          "Reference_Figures": "",
+          "Citation": "\"One anterograde and one bidirectional tracer injection was made in areas 13a and 13b (Table 2)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "1-2",
+          "AffectedNeighbours": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 1873,
+              "Citation": "\"Both injections produced patches of dense axonal label in all layers of the rostral part of areas TF and TH (Figs. 8B, 9B). In contrast to the cases described above, there was also axonal label in areas 35 and 36, although it was lighter than the label in the parahippocampal cortex. Interestingly, there were almost no labeled axons in the cortex immediately lateral to area TF or in area TFO (Fig. 8B).\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 21001,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21002,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21003,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21004,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 350,
+      "Reference_Text": "p.481, 483,487,491",
+      "Reference_Figures": "Fig.3B,4C,6B,7C,8B,9B/E,10,12A/B,13,14B",
+      "TracerSubstance": "LY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 350,
+        "Nbr_AllAnimals": "4",
+        "Nbr_AllFemaleAnimals": "1",
+        "AgeRange": "",
+        "WeightRange": "2.8-3.3",
+        "Comments": "",
+        "Details": [
+          {
+            "ID": 381,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "$",
+            "Nbr": "4"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1437,
+          "BrainSite": "ST96-36",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.483 Table 1, 487",
+          "Reference_Figures": "Fig.10,12A",
+          "Citation": "\"In case OM66, the bidirectional tracer LY was injected into the middle to rostral part of areas 36 and 35 (Fig. 10).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.3",
+          "Concentration": "10",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM66",
+          "AffectedSites": [
+            {
+              "ID": 682,
+              "BrainSite": "ST96-35",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1874,
+              "Citation": "\"The distribution of labeled cells in these cases was similar to that in case OM62. Labeled cells were concentrated mainly in caudal areas of the orbital network (Iapm, Iam, and Ial) and areas intermediate between the two networks (14c, 13a, and 13b; Figs. 3, 4). A few cells were also present in area 24a/b and in ventrolateral prefrontal areas 45 and 46. Some cells were also labeled in the caudal edge of area 25 in case OM66, possibly due to slight involvement of the amygdala or entorhinal cortex along the pipette track (Figs. 3, 4).\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "Fig.3B,4C,13",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 21005,
+                  "BrainSite": "CP94-Iapm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21006,
+                  "BrainSite": "CP94-Iam",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21007,
+                  "BrainSite": "CP94-12o",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21008,
+                  "BrainSite": "CP94-12l",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21009,
+                  "BrainSite": "CP94-Ial",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21010,
+                  "BrainSite": "CP94-14c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21011,
+                  "BrainSite": "CP94-13a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21012,
+                  "BrainSite": "CP94-13b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21013,
+                  "BrainSite": "CP94-25",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21014,
+                  "BrainSite": "VVFB05-24a´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21015,
+                  "BrainSite": "VVFB05-24b´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21016,
+                  "BrainSite": "CP94-13M",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            },
+            {
+              "ID": 1875,
+              "Citation": "\"In case OM66, the bidirectional tracer LY was injected into the middle to rostral part of areas 36 and 35 (Fig. 10). The general pattern of anterograde axonal label corresponded to the pattern of retrograde cell labeling described above. Many labeled axons and axonal varicosities were observed in all layers of orbital network areas Iam, Iapm, Ial, 13l, 13m, 11l, 12m, 12l, and 12r (Figs. 10, 12, 13D,E). Labeled axons were also found in the intermediate areas 13a, 13b, and 14c on the gyrus rectus and in area 12o, which is also associated with both networks. In addition, there was axonal label in the medial network area 24a/b, including in the region dorsal to the genu of the corpus callosum (area 24a/b). \"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "Fig.10,12A,13D/E",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 21017,
+                  "BrainSite": "CP94-Iam",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21018,
+                  "BrainSite": "CP94-Iapm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21019,
+                  "BrainSite": "CP94-13b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21020,
+                  "BrainSite": "CP94-14c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21021,
+                  "BrainSite": "CP94-12o",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21022,
+                  "BrainSite": "CP94-24a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21023,
+                  "BrainSite": "CP94-24b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21024,
+                  "BrainSite": "VVFB05-24a´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21025,
+                  "BrainSite": "VVFB05-24b´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21026,
+                  "BrainSite": "CP94-Ial",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21027,
+                  "BrainSite": "CP94-13L",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21028,
+                  "BrainSite": "CP94-13M",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21029,
+                  "BrainSite": "CP94-11l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21030,
+                  "BrainSite": "CP94-12m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21031,
+                  "BrainSite": "CP94-12l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21032,
+                  "BrainSite": "CP94-12r",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21033,
+                  "BrainSite": "CP94-13a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1438,
+          "BrainSite": "ST96-TF",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.483 Table 1, 487",
+          "Reference_Figures": "Fig.7C, 11,12",
+          "Citation": "\"In case OM60, the bidirectional tracer LY was injected in areas TF and TH (Fig. 11).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.6",
+          "Concentration": "10",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM60",
+          "AffectedSites": [
+            {
+              "ID": 683,
+              "BrainSite": "ST96-TH",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1876,
+              "Citation": "\"The pattern of retrogradely labeled cells in the OMPFC in these experiments was shifted medially in comparison with the pattern seen following perirhinal injections. The greatest concentration of retrogradely labeled neurons was found in two regions: areas around the corpus callosum (areas 24a/b, 24a,b, 25, and the caudal part of 32) and areas at the medial edge of the orbital surface (areas 13a, 13b, 14c, and 11m; Figs. 5-7). In these areas the cells were generally found in both superficial and deep layers. There were few if any labeled cells in the rostral part of the medial network (rostral area 10m and 10o), or in most areas of the orbital network (areas 11l, 12r, 12m, 12l, 13m, and 13l). There were also moderate numbers of labeled cells in the deep layers of areas Iapm and Iam, although many of these may reflect overlap between the cortex and the claustrum, which contained many labeled neurons (Figs. 5-7). \"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "6B,7C",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 21034,
+                  "BrainSite": "CP94-24a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21035,
+                  "BrainSite": "CP94-24b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21036,
+                  "BrainSite": "VVFB05-24a´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21037,
+                  "BrainSite": "VVFB05-24b´",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21038,
+                  "BrainSite": "CP94-25",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21039,
+                  "BrainSite": "CP94-32",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21040,
+                  "BrainSite": "CP94-13a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21041,
+                  "BrainSite": "CP94-13b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21042,
+                  "BrainSite": "CP94-14c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21043,
+                  "BrainSite": "CP94-11m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            },
+            {
+              "ID": 1877,
+              "Citation": "\"The areas that contain retrogradely labeled cells (areas 24a, 24b, 13a, 13b, 11m, and caudal area 32; Figs. 6B, 7C) also have a substantial density of anterogradely labeled axons and terminals, distributed in all layers of the cortex (Figs. 11-13A-C). In addition, many labeled axons and terminals were found in other areas of the medial network, including rostral area 32 and areas 10m, 25, Iai, 12o, and 10o (Figs. 11, 12). Label was also found in areas 12l and Iam as well as in areas 9 and 46 in the dorsolateral prefrontal cortex. In contrast, there were few labeled axons in orbital network areas Ial, Iapm, 11l, 12r, 12m, 13l, and 13m (Figs. 11, 12).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.11,12",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 21044,
+                  "BrainSite": "CP94-24a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21045,
+                  "BrainSite": "CP94-24b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21046,
+                  "BrainSite": "CP94-10o",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21047,
+                  "BrainSite": "CP94-12l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21048,
+                  "BrainSite": "CP94-Iam",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21049,
+                  "BrainSite": "CP94-9",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21050,
+                  "BrainSite": "CP94-46",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21051,
+                  "BrainSite": "CP94-Ial",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21052,
+                  "BrainSite": "CP94-Iapm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21053,
+                  "BrainSite": "CP94-11l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21054,
+                  "BrainSite": "CP94-12r",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21055,
+                  "BrainSite": "CP94-12m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21056,
+                  "BrainSite": "CP94-13a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21057,
+                  "BrainSite": "CP94-13L",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21058,
+                  "BrainSite": "CP94-13M",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21059,
+                  "BrainSite": "CP94-13b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21060,
+                  "BrainSite": "CP94-11m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21061,
+                  "BrainSite": "CP94-32",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21062,
+                  "BrainSite": "CP94-10m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21063,
+                  "BrainSite": "CP94-25",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21064,
+                  "BrainSite": "CP94-Iai",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21065,
+                  "BrainSite": "CP94-12o",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1439,
+          "BrainSite": "CP94-13b",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.491 Table 2, 498 Table 3, 48",
+          "Reference_Figures": "Fig.8B,9B,9E,14B",
+          "Citation": "\"One anterograde and one bidirectional tracer injection was made in areas 13a and 13b (Table 2).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.3",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM65",
+          "Results": [
+            {
+              "ID": 1878,
+              "Citation": "\"One anterograde and one bidirectional tracer injection was made in areas 13a and 13b (Table 2). Both injections produced patches of dense axonal label in all layers of the rostral part of areas TF and TH (Figs. 8B, 9B). In contrast to the cases described above, there was also axonal label in areas 35 and 36, although it was lighter than the label in the parahippocampal cortex. Interestingly, there were almost no labeled axons in the cortex immediately lateral to area TF or in area TFO (Fig. 8B).\"",
+              "Reference_Text": "p.487",
+              "Reference_Figures": "Fig.8B,9B",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 21066,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "Laminae": [
+                    {
+                      "ID": 2795,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 21067,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "Laminae": [
+                    {
+                      "ID": 2796,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 21068,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21069,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21070,
+                  "BrainSite": "BPR03-TFO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            },
+            {
+              "ID": 1879,
+              "Citation": "\"Finally, the cases with injections in the intermediate areas 13a, 13b, and 14, or in the supracallosal area 24a/b, had retrogradely labeled cells in both the perirhinal and parahippocampal cortex (Figs 14, 15).\"",
+              "Reference_Text": "p.491",
+              "Reference_Figures": "Fig.9E,14B",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 21071,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21072,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21073,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 21074,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 351,
+      "Reference_Text": "p.483 (table 1), p.491 (table 2)",
+      "Reference_Figures": "",
+      "TracerSubstance": "FR",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "",
+      "Comments": "Tracer injections are only mentioned in the tables, no further details in text or figures",
+      "Animals": {
+        "ID": 351,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "0",
+        "AgeRange": "",
+        "WeightRange": "2.4-4",
+        "Comments": "Young adult monkeys"
+      },
+      "Injections": [
+        {
+          "ID": 1440,
+          "BrainSite": "ST96-TF",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.483 (table 1)",
+          "Reference_Figures": "",
+          "Citation": "\"Four retrograde tracer injections (Table 1) were made in area TF within the parahippocampal cortex (Figs. 5-7).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.6",
+          "Concentration": "10",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM58",
+          "AffectedSites": [
+            {
+              "ID": 684,
+              "BrainSite": "ST96-TH",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "G"
+            }
+          ]
+        },
+        {
+          "ID": 1441,
+          "BrainSite": "CP94-Iam",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.491 Table 2",
+          "Reference_Figures": "",
+          "Citation": "",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case OM20"
+        },
+        {
+          "ID": 1442,
+          "BrainSite": "VVFB05-24a´",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.491 (table 2), p.498 (table ",
+          "Reference_Figures": "",
+          "Citation": "",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "G",
+          "Volume": "0.2",
+          "Concentration": "10",
+          "AffectedNeighbours": 1,
+          "Comments": "In this case, anterograde and retrograde labelling is mentioned",
+          "AffectedSites": [
+            {
+              "ID": 685,
+              "BrainSite": "VVFB05-24b´",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "G"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2007 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 252,
+  "TextID": "MPP99a",
+  "Summary": "Morris, R et al. (MPP99a)",
+  "Title": "Fiber system linking the mid-dorsolateral frontal cortex with the retrosplenial/presubicular region in the Rhesus monkey",
+  "Abstract": "\"The present study investigated the origin, course, and terminations of the association fiber system linking the frontal cortex with the hippocampal system by means of the cingulum bundle. Injections of tritiated amino acids were placed within individual cytoarchitectonic areas of the frontal cortex in the rhesus monkey. It was demonstrated that the mid-dorsolateral frontal cortex (areas 46, 9/46, and 9) and its medial extension (medial areas 9 and 9/32) is the origin of a specific fiber pathway, running posteriorly as part of the cingulum bundle, and terminating mainly in the retrosplenial area 30 and the posterior presubiculum. This fiber bundle therefore provides the anatomical substrate of a functional interaction between the mid-dorsolateral frontal cortex and the hippocampal memory system for the monitoring of information within working memory.\"",
+  "Year": 1999,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Morris, R",
+    "Pandya, DN",
+    "Petrides, M"
+  ],
+  "JournalArticle": {
+    "ID": 243,
+    "PMID": 10213090,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "407",
+    "Pages": "183-192"
+  },
+  "BrainMap": {
+    "ID": 252,
+    "BrainMap": "MPP99a",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 8,
+    "Delineation": {
+      "ID": 171,
+      "Reference_Text": "p. 184",
+      "Reference_Figures": "Fig. 3 on p. 187",
+      "Region_Parcellation": "Cingulate region",
+      "Citation": "\"A series of coronal sections of the individual hemispheres in which an injection had been placed were examined microscopically under darkfield illumination. The labeled fibers in the white matter and the terminal labeling in the gray matter were recorded with the aid of an X-Y plotter coupled to the stage of the microscope. This information was then used to reconstruct the injection and termination sites, as well as the path of the labeled fibers, onto drawings of the surface of the brain\"",
+      "ImportantNewBrainSites": "Cingulum bundle (CINGB), 30d, 30pv",
+      "Comments": "Here the concept is put forward that area 30 is divided into a dorsal part (=VPR87-30) and a posteroventral part (=MPP96)."
+    },
+    "UnspecificAdoption": {
+      "ID": 120,
+      "Reference_Text": "p. 184",
+      "Citation": "\"In the present investigation, the architectonic delineation of the frontal cortex was determined according to the criteria of Petrides and Pandya (1994). The parcellation of the cingulate cortex, and that of the retrosplenial cortex, which lies on the dorsal aspect of the corpus callosum follows Vogt et al. (1987). For the posteroventral aspect of the retrosplenial cortex, the recent architectonic study of these areas by Morris et al. (1996) was used. Subdivision of the posterior hippocampal region, including the hippocampal formation and the entorhinal and perirhinal cortex follows that of Rosene and Van Hoesen (1977) and Suzuki and Amaral (1994).\"",
+      "Comments": "Areas 24 and 25 occur in both PP94 and VPR87.\r\nArea 9/32 occurs in none of the cited references, but is found in PHT99. Same for 29a-c, which is, however, related to the three individual areas in VPR87\r\nArea 6 is shown but not delineated  in PP94 or in VPR87.\r\nArea 30 (part of retrosplenial cortex) is clearly subdivided into a dorsal segment (VPR87) and a posteroventral segment (MPP96).\r\nThere is additional information on fiber tracts (cingulum bundle, uncinate bundle, superficial presubicular path)."
+    },
+    "Methods": [
+      {
+        "ID": 266,
+        "Criterion": "Autoradiography",
+        "MethodicalDetails": "[3H]leucine and [3H]proline",
+        "Reference_Text": "p. 184"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 4413,
+        "BrainSite": "MPP99a-CINGB",
+        "Acronym": "CINGB - CINGULUM BUNDLE",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4414,
+        "BrainSite": "MPP99a-24",
+        "Acronym": "24 - ANTERIOR CINGULATE AREA 24",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4415,
+        "BrainSite": "MPP99a-25",
+        "Acronym": "25 - AREA 25",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4416,
+        "BrainSite": "MPP99a-29a-c",
+        "Acronym": "29A-C - CORTICAL AREA 29A-C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4417,
+        "BrainSite": "MPP99a-30",
+        "Acronym": "30 - RETROSPLENIAL AREA 30",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4418,
+        "BrainSite": "MPP99a-30d",
+        "Acronym": "30D - DORSAL SEGMENT OF RETROSPLENIAL AREA 30",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4419,
+        "BrainSite": "MPP99a-30pv",
+        "Acronym": "30PV - POSTEROVENTRAL SEGMENT OF RETROSPLENIAL ARE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4420,
+        "BrainSite": "MPP99a-6",
+        "Acronym": "6 - AREA 6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4421,
+        "BrainSite": "MPP99a-9/32",
+        "Acronym": "9/32 - CORTICAL AREA 9/32",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5272,
+      "BrainSite_A": "MPP99a-24",
+      "BrainSite_B": "PP94-24",
+      "RelationCode": "I",
+      "Reference_Text": "p. 184",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In the present investigation, the architectonic delineation of the frontal cortex was determined according to the criteria of Petrides and Pandya (1994).\"",
+      "Comments": "Both VPR87 and PP94 delineate an area 24.\r\n\"The parcellation of the cingulate cortex ... follows Vogt et al. 1987\""
+    },
+    {
+      "ID": 5273,
+      "BrainSite_A": "MPP99a-25",
+      "BrainSite_B": "PP94-25",
+      "RelationCode": "I",
+      "Reference_Text": "p. 184",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"In the present investigation, the architectonic delineation of the frontal cortex was determined according to the criteria of Petrides and Pandya (1994).\"",
+      "Comments": "Both VPR87 and PP94 delineate an area 25.\r\n\"The parcellation of the cingulate cortex ... follows Vogt et al. 1987\""
+    },
+    {
+      "ID": 5274,
+      "BrainSite_A": "MPP99a-24",
+      "BrainSite_B": "VPR87-24",
+      "RelationCode": "I",
+      "Reference_Text": "p. 184",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The parcellation of the cingulate cortex ... follows Vogt et al. 1987\"",
+      "Comments": "Both VPR87 and PP94 delineate an area 24.\r\n\"In the present investigation, the architectonic delineation of the frontal cortex was determined according to the criteria of Petrides and Pandya (1994).\""
+    },
+    {
+      "ID": 5275,
+      "BrainSite_A": "MPP99a-25",
+      "BrainSite_B": "VPR87-25",
+      "RelationCode": "I",
+      "Reference_Text": "p. 184",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The parcellation of the cingulate cortex ... follows Vogt et al. 1987\"",
+      "Comments": "Both VPR87 and PP94 delineate an area 25.\r\n\"In the present investigation, the architectonic delineation of the frontal cortex was determined according to the criteria of Petrides and Pandya (1994).\""
+    },
+    {
+      "ID": 5276,
+      "BrainSite_A": "MPP99a-30d",
+      "BrainSite_B": "VPR87-30",
+      "RelationCode": "I",
+      "Reference_Text": "p. 184",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "\"The parcellation ... of the retrosplenial cortex, which lies on the dorsal aspect of the corpus callosum, follows Vogt et al. (1987).\"",
+      "Comments": "It seems that area 30 of VPR87 is restricted to the dorsal aspect of the corpus callosum, whereas MPP96 does not state the relative position of area 30."
+    },
+    {
+      "ID": 5277,
+      "BrainSite_A": "MPP99a-30pv",
+      "BrainSite_B": "MPP96-30",
+      "RelationCode": "I",
+      "Reference_Text": "p. 184",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "\"For the posteroventral aspect of the retrosplenial cortex, the recent architectonic study of these areas by Morris et al. (1996) [MPP96] was used.\"",
+      "Comments": "It seems that area 30 of VPR87 is restricted to the dorsal aspect of the corpus callosum, whereas MPP96 does not state the relative position of area 30."
+    },
+    {
+      "ID": 5278,
+      "BrainSite_A": "MPP99a-6",
+      "BrainSite_B": "B09-6",
+      "RelationCode": "I",
+      "Reference_Text": "p. 185",
+      "Reference_Figures": "1",
+      "PDC_Relation": "P",
+      "Citation": "\"ventral aspects of area 6\"",
+      "Comments": "area 6 is indicated both in figures of the cited refs. VPR87 and PP94, but none of them defines it any further."
+    },
+    {
+      "ID": 5279,
+      "BrainSite_A": "PHT00-29a-c",
+      "BrainSite_B": "MPP99a-29a-c",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "The summary area 29a-c is used to describe labeling in the present paper. VPR87 delineate individual areas 29a, 29b, 29c. An area 29a-c is used in PHT99, where Pandya & Petrides contributed the parcellation and nomenclature of the frontal lobe."
+    },
+    {
+      "ID": 5280,
+      "BrainSite_A": "PHT00-9/32",
+      "BrainSite_B": "MPP99a-9/32",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "An area 9/32 is not defined in the present paper or in any of the cited references. However, it is shown in PHT99, where Pandya & Petrides contributed the parcellation and nomenclature of the frontal lobe."
+    },
+    {
+      "ID": 5281,
+      "BrainSite_A": "MPP99a-30",
+      "BrainSite_B": "MPP99a-30d",
+      "RelationCode": "L",
+      "Reference_Text": "p. 184",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "\"The parcellation ... of the retrosplenial cortex, which lies on the dorsal aspect of the corpus callosum, follows Vogt et al. (1987). For the posteroventral aspect of the retrosplenial cortex, the recent architectonic study of these areas by Morris et al. (1996) [MPP96] was used.\""
+    },
+    {
+      "ID": 5282,
+      "BrainSite_A": "MPP99a-30",
+      "BrainSite_B": "MPP99a-30pv",
+      "RelationCode": "L",
+      "Reference_Text": "p. 184",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "\"The parcellation ... of the retrosplenial cortex, which lies on the dorsal aspect of the corpus callosum, follows Vogt et al. (1987). For the posteroventral aspect of the retrosplenial cortex, the recent architectonic study of these areas by Morris et al. (1996) [MPP96] was used.\""
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 457,
+      "Reference_Text": "p. 184",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "7-10 d",
+      "Thickness_Sections": "?",
+      "Animals": {
+        "ID": 457,
+        "Nbr_AllAnimals": "18",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 493,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "18"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 130,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "40-80",
+          "SpecificActivity": "?",
+          "Ratio": "?"
+        },
+        {
+          "ID": 131,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "40-80",
+          "SpecificActivity": "?",
+          "Ratio": "?"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 1842,
+          "BrainSite": "PP94-9/46d",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Figs. 1-2",
+          "Citation": "\"The first isotope injection (see Fig. 1A, injection 1 and Fig. 2) was placed in area 9/46d (see Petrides and Pandya, 1994) in the upper bank of the posterior part of the sulcus principalis (Fig. 2, section 1 and Fig. 3A).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2300,
+              "Citation": "\"On the medial surface of the frontal lobe, the labeled terminals were noted in areas 9 and 8B. Labeled fibers leaving the injection site were observed to take a medial course to enter the cingulum bundle. These fibers coursed posteriorly, within the cingulum bundle, along the full extent of the cingulate gyrus (Fig. 2, sections 2-4 and Fig. 3B). Along its course, this fiber system gave rise to a number of labeled terminals in the posterior cingulate areas 23 and 31 and in the rostral part of the retrosplenial cortical areas 30 and 29, both its medial (29d) and lateral (29a-c) subdivision (Fig. 2, sections 4 and 5). The terminations targeted layer I, as well as the deeper layers. Further posteriorly, this contingent of fibers turned ventrally, in an arch-like manner, around the splenium (Fig. 3, C and D) to terminate in the posteroventral segment of the retrosplenial area 30 (Fig. 3E). An appreciable portion of these fibers continues further ventrally and courses into the medullary core of the posterior parahippocampal gyrus to terminate primarily in layer II of the caudal portion of the presubiculum (Fig. 2, section 5 and Fig. 4). At that level, a small portion of these fibers, which form part of the white matter of the posterior parahippocampal gyrus, perforate the pyramidal cell layers of the presubiculum and gather into layer I (Fig. 4C) in the so-called superficial presubicular path (Rosene and Van Hoesen, 1987).\"",
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Figs. 2,3,4",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27577,
+                  "BrainSite": "VPR87-29d",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3765,
+                      "Laminae": "X?????",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 27578,
+                  "BrainSite": "PP94-9",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27579,
+                  "BrainSite": "PP94-8B",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27580,
+                  "BrainSite": "PP94-32",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "Fig. 2"
+                },
+                {
+                  "ID": 27581,
+                  "BrainSite": "MPP99a-25",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "Fig. 2"
+                },
+                {
+                  "ID": 27582,
+                  "BrainSite": "MPP99a-30pv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27583,
+                  "BrainSite": "PP94-10",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "Fig. 2"
+                },
+                {
+                  "ID": 27584,
+                  "BrainSite": "MPP99a-CINGB",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27585,
+                  "BrainSite": "MPP99a-24",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "Fig. 2: patchy label near area 24"
+                },
+                {
+                  "ID": 27586,
+                  "BrainSite": "VPR87-23",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27587,
+                  "BrainSite": "MPP99a-29a-c",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3766,
+                      "Laminae": "X?????",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 27588,
+                  "BrainSite": "MPP99a-30d",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3767,
+                      "Laminae": "X?????",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 27589,
+                  "BrainSite": "VPR87-31",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27590,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1843,
+          "BrainSite": "PP94-10",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 185",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The injections were placed ... in area 10 at the frontal pole (case 10)...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2301,
+              "Citation": "\"The remaining 13 cases (cases 6-18) shown in Fig. 1B) did not project to the retrosplenial region or the posterior parahippocampal region.\"",
+              "Reference_Text": "p. 189",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27591,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27592,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27593,
+                  "BrainSite": "MPP99a-30",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27594,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1844,
+          "BrainSite": "PP94-45B",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 185",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The injections were placed ... in area 45B (case 11)...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2302,
+              "Citation": "\"The remaining 13 cases (cases 6-18) shown in Fig. 1B) did not project to the retrosplenial region or the posterior parahippocampal region.\"",
+              "Reference_Text": "p. 189",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27595,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27596,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27597,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27598,
+                  "BrainSite": "MPP99a-30",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1845,
+          "BrainSite": "PP94-44",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 185",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The injections were placed ... in area 44, slightly encroaching upon area 45B (case 12)...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 838,
+              "BrainSite": "PP94-45B",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "G"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2303,
+              "Citation": "\"The remaining 13 cases (cases 6-18) shown in Fig. 1B) did not project to the retrosplenial region or the posterior parahippocampal region.\"",
+              "Reference_Text": "p. 189",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27599,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27600,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27601,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27602,
+                  "BrainSite": "MPP99a-30",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1846,
+          "BrainSite": "MPP99a-6",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 185",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The injections were placed ... in the rostralmost part of the ventral aspect of area 6 (case 13), in ventral area 6 (case 14)...\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "G",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2304,
+              "Citation": "\"The remaining 13 cases (cases 6-18) shown in Fig. 1B) did not project to the retrosplenial region or the posterior parahippocampal region.\"",
+              "Reference_Text": "p. 189",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27603,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27604,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27605,
+                  "BrainSite": "MPP99a-30",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27606,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1847,
+          "BrainSite": "PP94-32",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 185",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The injections were placed ... in area 32 (case 15)...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2305,
+              "Citation": "\"The remaining 13 cases (cases 6-18) shown in Fig. 1B) did not project to the retrosplenial region or the posterior parahippocampal region.\"",
+              "Reference_Text": "p. 189",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27607,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27608,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27609,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27610,
+                  "BrainSite": "MPP99a-30",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1848,
+          "BrainSite": "MPP99a-24",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 185",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The injections were placed ... in area 24 (case 16)...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2306,
+              "Citation": "\"The remaining 13 cases (cases 6-18) shown in Fig. 1B) did not project to the retrosplenial region or the posterior parahippocampal region.\"",
+              "Reference_Text": "p. 189",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27611,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27612,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27613,
+                  "BrainSite": "MPP99a-30",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27614,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1849,
+          "BrainSite": "PP94-47/12",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 185",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The injections were placed ... in the caudalmost aspect of the convexity, at the border between area 47/12 and area 6 (case 17) ...\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "G",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 839,
+              "BrainSite": "MPP99a-6",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "G"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2307,
+              "Citation": "\"The remaining 13 cases (cases 6-18) shown in Fig. 1B) did not project to the retrosplenial region or the posterior parahippocampal region.\"",
+              "Reference_Text": "p. 189",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27615,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27616,
+                  "BrainSite": "MPP99a-30",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27617,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27618,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1850,
+          "BrainSite": "PP94-11",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 185",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The injections were placed ... in area 11 (case 18).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2308,
+              "Citation": "\"The remaining 13 cases (cases 6-18) shown in Fig. 1B) did not project to the retrosplenial region or the posterior parahippocampal region.\"",
+              "Reference_Text": "p. 189",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27619,
+                  "BrainSite": "MPP99a-30",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27620,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27621,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27622,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1851,
+          "BrainSite": "PP94-9",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 184",
+          "Reference_Figures": "Figs. 1+5",
+          "Citation": "\"The second isotope injection (see Fig. 1A, injection 2 and Fig. 5) was placed in the rostral part of lateral area 9, and it also involved the dorsalmost part of medial area 9.\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2309,
+              "Citation": "\"In the vicinity of the injection, labeled terminals were observed in areas 10, 14, 24, and 32 located on the medial surface of the frontal lobe. As in the previous case, the labeled fibers gathered in the cingulum bundle. The labeled fibers in the cingulum bundle continued caudally up to the level of the splenium of the corpus callosum. Unlike the previous case, the labeled grains in areas 24 and 23 were extensive. Additional terminals were observed in area 31 of the posterior cingulate gyrus, and into the dorsal and the posteroventral aspects of both areas 29 and 30. The terminations were predominantly in the deeper layers with some in layer I. Terminals were observed in both the medial (29d) and lateral (29a-c) subdivisions of are[a] 29. A few labeled terminals were noted into the caudal part of the presubiculum.\"",
+              "Reference_Text": "p. 185-186",
+              "Reference_Figures": "Figs. 1+5",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27623,
+                  "BrainSite": "VPR87-23",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27624,
+                  "BrainSite": "PP94-10",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27625,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27626,
+                  "BrainSite": "MPP99a-29a-c",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27627,
+                  "BrainSite": "MPP99a-24",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27628,
+                  "BrainSite": "PP94-14",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27629,
+                  "BrainSite": "MPP99a-CINGB",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27630,
+                  "BrainSite": "VPR87-31",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27631,
+                  "BrainSite": "MPP99a-25",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "Fig. 3"
+                },
+                {
+                  "ID": 27632,
+                  "BrainSite": "PP94-32",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27633,
+                  "BrainSite": "MPP99a-30pv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27634,
+                  "BrainSite": "VPR87-29d",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27635,
+                  "BrainSite": "MPP99a-30d",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1852,
+          "BrainSite": "PP94-9",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 186",
+          "Reference_Figures": "Figs. 1+6",
+          "Citation": "\"The third isotope injection (see Fig. 1, injection 3, and Fig. 6) was placed in the rostral part of area 9, involving its medial and dorsalmost aspects.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2310,
+              "Citation": "\"Near the injection site, labeled grains were observed in areas 10, 32, 24, 25, and 14 on the medial surface of the frontal lobe. This injection gave rise to labeled fibers, which course medially in the cingulum bundle, Labeled fibers running as part of the cingulum bundle continued caudally as far as the splenium of the corpus callosum. These fibers terminated in both the dorsal and posteroventral parts of retrosplenial areas 30. These fibers terminated predominantly in the deeper layers, with a few terminals in layer I. Additionally, the terminal label occurred in areas 31 and 23 of the cingulate region, and in areas TF of the posterior parahippocampal gyrus. \"",
+              "Reference_Text": "p. 186",
+              "Reference_Figures": "Figs. 1+6",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27636,
+                  "BrainSite": "MPP99a-30pv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27637,
+                  "BrainSite": "PP94-10",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27638,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27639,
+                  "BrainSite": "PP94-14",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27640,
+                  "BrainSite": "MPP99a-30d",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27641,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27642,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "conspicuous absence of label in area of interest"
+                },
+                {
+                  "ID": 27643,
+                  "BrainSite": "PP94-32",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27644,
+                  "BrainSite": "MPP99a-25",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27645,
+                  "BrainSite": "MPP99a-24",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27646,
+                  "BrainSite": "VPR87-31",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27647,
+                  "BrainSite": "VPR87-23",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27648,
+                  "BrainSite": "MPP99a-CINGB",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1853,
+          "BrainSite": "PP94-9",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 186",
+          "Reference_Figures": "Figs. 1+7",
+          "Citation": "\"The fourth isotope injection (see Fig. 1, injection 4 and Fig. 7) was placed in area 9 on the medial surface of the hemisphere, just above the cingulate sulcus. The injection invaded partially the portion of area 9/32 that lies in the upper bank of the rostral part of the cingulate sulcus (see Petrides and Pandya, 1994).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 840,
+              "BrainSite": "MPP99a-9/32",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "E"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2311,
+              "Citation": "\"Near the injection site, labeled grains were noted in the anterior portion of the cingulate gyrus, in areas 24 and 32, as well as in area 10. In this case, the labeled fibers took a ventromedial course to join the cingulum bundle. Labeled fibers were observed around the full length of the cingulum bundle. At the level of the splenium of the corpus callosium, the fiber pathway terminated [in] the posterior cingulate area 23, located dorsal to the commissure, as well as in the dorsal and the posteroventral retrosplenial area 30. The termination in the latter area were predominantly in layer I, with a few in the deeper layers. A small number of labeled grains were noted in area TF of the posterior parahippocampal gyrus. \"\r\n\"In cases 4 and 5, in addition to the fibers contained in the cingulum bundle, there was an additional fiber pathway that coursed ventromedially toward the uncinate bundle (see Figs. 7,8).\"...[These fibers] \"terminated in the entorhinal cortex and the amygdala.\"",
+              "Reference_Text": "p. 186",
+              "Reference_Figures": "Figs. 1+7",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27649,
+                  "BrainSite": "RV77-ENT",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "via uncinate bundle"
+                },
+                {
+                  "ID": 27650,
+                  "BrainSite": "PP94-10",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27651,
+                  "BrainSite": "MPP99a-30pv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27652,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27653,
+                  "BrainSite": "RV77-Amyg",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "via uncinate bundle"
+                },
+                {
+                  "ID": 27654,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27655,
+                  "BrainSite": "MPP99a-25",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "Fig. 7"
+                },
+                {
+                  "ID": 27656,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27657,
+                  "BrainSite": "MPP99a-30d",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27658,
+                  "BrainSite": "VPR87-23",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27659,
+                  "BrainSite": "PP94-32",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27660,
+                  "BrainSite": "MPP99a-24",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27661,
+                  "BrainSite": "MPP99a-CINGB",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1854,
+          "BrainSite": "PP94-32",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 187",
+          "Reference_Figures": "Figs. 1+8",
+          "Citation": "\"The fifth isotope injection (see Fig. 1, injection 5 and Fig. 8) was placed in the most rostral and dorsal portion of area 32. This injection also involved the adjacent part of aera 9/32.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 841,
+              "BrainSite": "MPP99a-9/32",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "E"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2312,
+              "Citation": "\"Labeled terminals were present in nearby areas 10, 24, 32, 25, 14, and medial areas 9 and 8. The cingulum bundle contained labeled fibers up to the level of the splenium of the corpus callosum. Along its course, the labeled terminals were present in areas 24b and in the rostral part of area 23b. Labeled terminals were also observed in the dorsal and in the posteroventral aspects of retrosplenial ares 30 and the medial subdivision of area 29 (i.e., 29d). The terminations in area 30 were observed in all layers with a predilection for layer I. In area 29, the terminations were observed in all layers with a predilection for layer I. In area 29, the terminations were observed in both the deeper and upper layers. some of the labeled fibers continued around the splenium to terminate into the caudal part of the presubiculum.\"\r\n\"In cases 4 and 5, in addition to the fibers contained in the cingulum bundle, there was an additional fiber pathway that coursed ventromedially toward the uncinate bundle (see Figs. 7,8).\"...[These fibers] \"terminated in the entorhinal cortex and the amygdala.\"",
+              "Reference_Text": "p. 187",
+              "Reference_Figures": "Figs. 1+8",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27662,
+                  "BrainSite": "MPP99a-30pv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3768,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 27663,
+                  "BrainSite": "VPR87-29d",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27664,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27665,
+                  "BrainSite": "RV77-ENT",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27666,
+                  "BrainSite": "PP94-10",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27667,
+                  "BrainSite": "PP94-8",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27668,
+                  "BrainSite": "VPR87-23b",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27669,
+                  "BrainSite": "PP94-14",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27670,
+                  "BrainSite": "PP94-32",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27671,
+                  "BrainSite": "MPP99a-29a-c",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27672,
+                  "BrainSite": "MPP99a-30d",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 3769,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "G",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 27673,
+                  "BrainSite": "PP94-9",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27674,
+                  "BrainSite": "RV77-Amyg",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27675,
+                  "BrainSite": "VPR87-24b",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27676,
+                  "BrainSite": "MPP99a-24",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27677,
+                  "BrainSite": "MPP99a-25",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27678,
+                  "BrainSite": "MPP99a-CINGB",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1855,
+          "BrainSite": "PP94-8Ad",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 185+189",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The injections were placed in area 8Ad (case 6)...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2313,
+              "Citation": "\"The remaining 13 cases (cases 6-18) shown in Fig. 1B) did not project to the retrosplenial region or the posterior parahippocampal region.\"",
+              "Reference_Text": "p. 189",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27679,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27680,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27681,
+                  "BrainSite": "MPP99a-30",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27682,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1856,
+          "BrainSite": "PP94-9/46v",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 185",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The injections were placed ... in area 9/46v (case 7), in area 9/46v, below the principal sulcus, at two slightly different anteroposterior levels (case 8), in the caudal part of area 9/46v (case 9)...",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "G",
+          "Volume": "0.4-1.2 µl",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2314,
+              "Citation": "\"The remaining 13 cases (cases 6-18) shown in Fig. 1B) did not project to the retrosplenial region or the posterior parahippocampal region.\"",
+              "Reference_Text": "p. 189",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27683,
+                  "BrainSite": "SA94a-TF",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27684,
+                  "BrainSite": "MPP99a-30",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27685,
+                  "BrainSite": "RV77-PreS",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27686,
+                  "BrainSite": "VPR87-29",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 30,
+  "TextID": "B92",
+  "Summary": "Barbas, H (B92)",
+  "Title": "Architecture and cortical connections of the prefrontal cortex in the Rhesus monkey",
+  "Abstract": "",
+  "Year": 1992,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Barbas, H"
+  ],
+  "JournalArticle": {
+    "ID": 28,
+    "PMID": 1543090,
+    "Journal": "Adv. Neurol.",
+    "Volume": "57",
+    "Pages": "91-115"
+  },
+  "BrainMap": {
+    "ID": 30,
+    "BrainMap": "B92",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 3,
+    "Comments": "This article is only entered as reference article for RGBG97.",
+    "UnspecificAdoption": {
+      "ID": 15
+    },
+    "BrainSites": [
+      {
+        "ID": 745,
+        "BrainSite": "B92-24",
+        "Acronym": "24 - ANTERIOR CINGULATE AREA 24",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 746,
+        "BrainSite": "B92-25",
+        "Acronym": "25 - AREA 25",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 747,
+        "BrainSite": "B92-32",
+        "Acronym": "32 - AREA 32",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 1015,
+      "BrainSite_A": "B92-24",
+      "BrainSite_B": "BP89-24",
+      "RelationCode": "I",
+      "Reference_Text": "p. 93",
+      "Reference_Figures": "1 right",
+      "PDC_Relation": "P",
+      "Citation": "\"Architectonic differentiation within the prefrontal cortex of the rhesus monkey can be traced along a basoventral and a mediodorsal axis (Barbas and Pandya, 1989).\"",
+      "Comments": "The articles show exactly the same brainmap, this and the fact that BP89 is mentioned as a reference, leads to the assumption that these two areas are identical."
+    },
+    {
+      "ID": 1016,
+      "BrainSite_A": "B92-25",
+      "BrainSite_B": "BP89-25",
+      "RelationCode": "I",
+      "Reference_Text": "p. 93",
+      "Reference_Figures": "1 right",
+      "PDC_Relation": "P",
+      "Citation": "\"Architectonic differentiation within the prefrontal cortex of the rhesus monkey can be traced along a basoventral and a mediodorsal axis (Barbas and Pandya, 1989).\"",
+      "Comments": "The articles show exactly the same brainmap, this and the fact that BP89 is mentioned as a reference, leads to the assumption that these two areas are identical."
+    },
+    {
+      "ID": 1017,
+      "BrainSite_A": "B92-32",
+      "BrainSite_B": "BP89-32",
+      "RelationCode": "I",
+      "Reference_Text": "p. 93",
+      "Reference_Figures": "1 right",
+      "PDC_Relation": "P",
+      "Citation": "\"Architectonic differentiation within the prefrontal cortex of the rhesus monkey can be traced along a basoventral and a mediodorsal axis (Barbas and Pandya, 1989).\"",
+      "Comments": "The articles show exactly the same brainmap, this and the fact that BP89 is mentioned as a reference, leads to the assumption that these two areas are identical."
+    }
+  ]
+}

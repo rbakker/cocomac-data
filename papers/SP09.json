@@ -1,0 +1,1308 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 358,
+  "TextID": "SP09",
+  "Summary": "Seltzer, B et al. (SP09)",
+  "Title": "Posterior cingulate and retrosplenial cortex connections of the caudal superior temporal region in the rhesus monkey ",
+  "Abstract": "The rostral part of the superior temporal gyrus (STG) is known to project to ventral temporal cortex, but analogous paralimbic connections of the caudal STG have received comparatively less attention. The present study of the connections of the STG with medial paralimbic cortex showed that the caudal part of the STG (area Tpt and caudal area paAlt) and adjacent cortex of the upper bank of the superior temporal sulcus (caudal area TPO) have reciprocal connections with the caudal cingulate gyrus (areas 23a, b and c), retrosplenial cortex (area 30), and area 31. By contrast, cortex of the rostral-to-mid STG (areas Ts2, Ts3, and the rostral part of area paAlt) and adjacent upper bank of the STS (mid-area TPO) have few, if any, such interconnections. It is suggested that this connectional pattern of the caudal STG is consistent with its putative role of localizing sounds in space as proposed in recent studies",
+  "Year": 2009,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Seltzer, B",
+    "Pandya, DN"
+  ],
+  "JournalArticle": {
+    "ID": 335,
+    "PMID": 19381619,
+    "Journal": "Exp. Brain Res.",
+    "Volume": "",
+    "Number": "195",
+    "Pages": "325-334"
+  },
+  "BrainMap": {
+    "ID": 358,
+    "BrainMap": "SP09",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 0
+  },
+  "Methods": [
+    {
+      "ID": 614,
+      "Reference_Text": "p.328",
+      "Reference_Figures": "Figs. 2, 3, 4, 5, 6",
+      "TracerSubstance": "3H labelled leucine and 3H labelled proline",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "Thickness_Sections": "40",
+      "Comments": "",
+      "Animals": {
+        "ID": 614
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 172,
+          "TracerSubstance": "3H-Proline",
+          "Activity": "40-80",
+          "SpecificActivity": "",
+          "Ratio": ""
+        },
+        {
+          "ID": 173,
+          "TracerSubstance": "3H-leucine",
+          "Activity": "40-80",
+          "SpecificActivity": "",
+          "Ratio": ""
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2570,
+          "BrainSite": "PS73-Tpt",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 328",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"In case 1, the injection was on the crown of the gyrus, largely involving area Tpt with some spread of isotope in area paAlt.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.4-1.0",
+          "Concentration": "",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Case 1",
+          "AffectedSites": [
+            {
+              "ID": 1148,
+              "BrainSite": "PS73-paAlt",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3094,
+              "Citation": "\"On the medial surface of the hemisphere, resulting foci of labeled terminal fibers were observed over the caudal cingulate gyrus and lower bank of the cingulate sulcus, within architectonic areas 23b, c and, to a lesser extent, 23a. Label was also found over area 31 and retrosplenial cortex at the rostral tip of the calcarine fissure (areas 29 and 30) (Fig. 4). \"",
+              "Reference_Text": "p. 328",
+              "Reference_Figures": "Fig. 2, 4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35915,
+                  "BrainSite": "MCSGP04-23b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35916,
+                  "BrainSite": "MCSGP04-23c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35917,
+                  "BrainSite": "MCSGP04-23a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35918,
+                  "BrainSite": "MCSGP04-31",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35919,
+                  "BrainSite": "MCSGP04-29",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35920,
+                  "BrainSite": "MCSGP04-30",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2571,
+          "BrainSite": "PS73-Tpt",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 328",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"In case 2, the injection involved the caudal portion of area Tpt as well as adjacent area paAc in the lower bank of the lateral sulcus.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.4-1.0",
+          "Concentration": "",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Case 2",
+          "AffectedSites": [
+            {
+              "ID": 1149,
+              "BrainSite": "PS73-paAc",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "D"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3095,
+              "Citation": "\"This injection produced terminal labeling on the medial surface of the hemisphere that was located over the caudal cingulate gyrus (area 23b), lower bank of the cingulate sulcus [areas 23c and PEci (Pandya and Seltzer 1982)] as well as area 31. Foci of label were also situated within retrosplenial cortex (area 30) dorsal to the splenium of the corpus callosum and in the banks of the rostralmost segment of the calcarine fissure (Fig. 2).\"",
+              "Reference_Text": "p. 328",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35921,
+                  "BrainSite": "MCSGP04-23b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35922,
+                  "BrainSite": "MCSGP04-23c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35923,
+                  "BrainSite": "PS82-PEci",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35924,
+                  "BrainSite": "MCSGP04-31",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35925,
+                  "BrainSite": "MCSGP04-30",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2572,
+          "BrainSite": "PS73-Tpt",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 328",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"In case 3, the injection was primarily in area Tpt, with some involvement of the adjacent caudal part of area paAlt in the STG. There was also minor spread to the lower bank of the STS (area V4t, Desimone and Ungerleider 1986; not shown on the lateral view in Fig. 3).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.4-1.0",
+          "Concentration": "",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "Comments": "Case 3",
+          "AffectedSites": [
+            {
+              "ID": 1150,
+              "BrainSite": "PS73-paAlt",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            },
+            {
+              "ID": 1151,
+              "BrainSite": "DU86-V4t",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3096,
+              "Citation": "\"In this hemisphere, labeling was found in the caudal cingulate region (areas 23a, b and, to a lesser extent, 23c), area 31, and retrosplenial cortex (area 30). Additional terminal labeling was located in medial occipital cortex, corresponding to part of area V2 and area V1 in the upper bank and depth of the calcarine fissure (Fig. 3; the V2 and V1 projections probably due to spread of isotope into area V4t). \"",
+              "Reference_Text": "p. 328",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35926,
+                  "BrainSite": "MCSGP04-23a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35927,
+                  "BrainSite": "MCSGP04-23b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35928,
+                  "BrainSite": "MCSGP04-23c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35929,
+                  "BrainSite": "MCSGP04-31",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35930,
+                  "BrainSite": "MCSGP04-30",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35931,
+                  "BrainSite": "UD86b-V2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35932,
+                  "BrainSite": "UD86b-V1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2573,
+          "BrainSite": "SP94-TPO",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 329",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"Case 4 had an injection of radiolabeled amino acids in the caudal upper bank of the STS (area TPO) that spread into area Tpt. \"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.4-1.0",
+          "Concentration": "",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "Comments": "Case 4",
+          "AffectedSites": [
+            {
+              "ID": 1152,
+              "BrainSite": "PS73-Tpt",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            },
+            {
+              "ID": 1153,
+              "BrainSite": "SP94-MT",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "F"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3097,
+              "Citation": "\"In this monkey, medial hemispheric cortical labeling was seen in areas 23a and b, 31, and rostral sectors of V1 and V2 in and around the calcarine sulcus (Fig. 3).\"",
+              "Reference_Text": "p.329",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35933,
+                  "BrainSite": "MCSGP04-23a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35934,
+                  "BrainSite": "MCSGP04-23b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35935,
+                  "BrainSite": "MCSGP04-31",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35936,
+                  "BrainSite": "FV91-V1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35937,
+                  "BrainSite": "FV91-V2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2574,
+          "BrainSite": "SP94-TPO",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 329",
+          "Reference_Figures": "Fig. 5",
+          "Citation": "\"In case 5, the injection primarily involved middle-to-caudal segments of area TPO in the upper bank of the STS and lower part of the STG (area Ts3, equivalent to the “parabelt” area CPB of Hackett et al. 1998a), with some additional involvement of area Tpt (Fig. 5).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.4-1.0",
+          "Concentration": "",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "Comments": "Case 5",
+          "AffectedSites": [
+            {
+              "ID": 1154,
+              "BrainSite": "PS73-Ts3",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            },
+            {
+              "ID": 1155,
+              "BrainSite": "PS73-Tpt",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3098,
+              "Citation": "\"This case displayed a moderate amount of labeling over areas 23a, b, and c and the sector of area 23 located around the splenium of the corpus callosum.\"",
+              "Reference_Text": "p. 329",
+              "Reference_Figures": "Fig. 5",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35938,
+                  "BrainSite": "MCSGP04-23a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35939,
+                  "BrainSite": "MCSGP04-23b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35940,
+                  "BrainSite": "MCSGP04-23c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35941,
+                  "BrainSite": "MCSGP04-23",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2575,
+          "BrainSite": "PS73-Ts3",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 329",
+          "Reference_Figures": "Fig. 5",
+          "Citation": "\"The injection in case 6, which primarily involved the middle portion of both the STG (areas Ts3 and paAlt) and upper bank of the STS (area TPO)\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.4-1.0",
+          "Concentration": "",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "Comments": "Case 6",
+          "AffectedSites": [
+            {
+              "ID": 1156,
+              "BrainSite": "PS73-paAlt",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            },
+            {
+              "ID": 1157,
+              "BrainSite": "SP94-TPO",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3099,
+              "Citation": "\"The injection in case 6, which primarily involved the middle portion of both the STG (areas Ts3 and paAlt) and upper bank of the STS (area TPO), resulted in a small amount of labeling over area 23b and the retrosplenial sector of area 23 adjacent to area 30 (Fig. 5).\"",
+              "Reference_Text": "p. 329",
+              "Reference_Figures": "Fig. 5",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35942,
+                  "BrainSite": "MCSGP04-23b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35943,
+                  "BrainSite": "MCSGP04-23",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2576,
+          "BrainSite": "PS73-Tpt",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 329",
+          "Reference_Figures": "Fig. 6",
+          "Citation": "\"In case 10, the injection involved the caudalmost part of area Tpt with some spread ventrally into the adjacent STS (areas TPO and MST) and dorsally into the caudal lateral sulcus (area paAc) and ventral part of the inferior parietal lobule (area PG)\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.4-1.0",
+          "Concentration": "",
+          "AffectedNeighbours": 4,
+          "MethodicalProblems": 0,
+          "Comments": "Case 10",
+          "AffectedSites": [
+            {
+              "ID": 1158,
+              "BrainSite": "SP94-TPO",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "D"
+            },
+            {
+              "ID": 1159,
+              "BrainSite": "DU86-MST",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            },
+            {
+              "ID": 1160,
+              "BrainSite": "PS73-paAc",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "D"
+            },
+            {
+              "ID": 1161,
+              "BrainSite": "PS82-PG",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "D"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3100,
+              "Citation": "\"Resulting terminal labeling on the medial surface of the hemisphere was observed over caudal area 23c in the lower bank of the cingulate sulcus and, more caudally, area PEci corresponding to the supplementary somatic sensory area (Murray and Coulter 1981). There was also a focus of labeled terminal fibers over area PGm, but the remainder of the cingulate region and retrosplenial cortex (area 30) was devoid of label.\"",
+              "Reference_Text": "p. 329",
+              "Reference_Figures": "Fig. 6",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35944,
+                  "BrainSite": "MCSGP04-23c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35945,
+                  "BrainSite": "PS82-PEci",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35946,
+                  "BrainSite": "PS82-PGm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2577,
+          "BrainSite": "PS82-PG",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 329",
+          "Reference_Figures": "Fig. 6",
+          "Citation": "\"In case 11, the bulk of the injection was in the ventral inferior parietal lobule (area PG) with some spread into the caudalmost sector of the upper bank of the STS (areas TPO and MST).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.4-1.0",
+          "Concentration": "",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "Comments": "Case 11",
+          "AffectedSites": [
+            {
+              "ID": 1162,
+              "BrainSite": "SP94-TPO",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "D"
+            },
+            {
+              "ID": 1163,
+              "BrainSite": "DU86-MST",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "D"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3101,
+              "Citation": "\"This injection resulted in terminal label in the cingulate gyrus at the junction of areas 23 and 24, and over area 31. There was also label over medial parietal [areas PEc, PEci, and PGm (Pandya and Seltzer 1982)] and medial occipital [areas PO, V2, and V3 (Felleman and Van Essen 1991)] cortex. \"",
+              "Reference_Text": "p. 329",
+              "Reference_Figures": "Fig. 6",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35947,
+                  "BrainSite": "MCSGP04-23",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35948,
+                  "BrainSite": "MCSGP04-24",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35949,
+                  "BrainSite": "MCSGP04-31",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35950,
+                  "BrainSite": "PS82-PEc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35951,
+                  "BrainSite": "PS82-PEci",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35952,
+                  "BrainSite": "PS82-PGm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35953,
+                  "BrainSite": "FV91-PO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35954,
+                  "BrainSite": "FV91-V2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35955,
+                  "BrainSite": "FV91-V3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 615,
+      "Reference_Text": "p.326, 330",
+      "Reference_Figures": "Fig. 7; 8",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "Thickness_Sections": "40",
+      "Comments": "",
+      "Animals": {
+        "ID": 615
+      },
+      "Injections": [
+        {
+          "ID": 2578,
+          "BrainSite": "PS73-paAlt",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 330",
+          "Reference_Figures": "Fig. 7",
+          "Citation": "\"The injection in case 23 was located at the border between areas paAlt and Tpt.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.5-2.5",
+          "Concentration": "3",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case 23",
+          "Results": [
+            {
+              "ID": 3102,
+              "Citation": "\"Resulting cells were noted in the retrosplenial sector of area 23, the caudal portion of the cingulate gyrus (areas 23a and b), and in dorsal and ventral sectors of area 30 (Fig. 7). \"",
+              "Reference_Text": "p. 330",
+              "Reference_Figures": "Fig. 7",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35956,
+                  "BrainSite": "MCSGP04-23",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35957,
+                  "BrainSite": "MCSGP04-23a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35958,
+                  "BrainSite": "MCSGP04-23b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35959,
+                  "BrainSite": "MCSGP04-30",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 616,
+      "Reference_Text": "p. 327, 330",
+      "Reference_Figures": "Fig. 7; 8",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "Thickness_Sections": "40",
+      "Comments": "",
+      "Animals": {
+        "ID": 616
+      },
+      "Injections": [
+        {
+          "ID": 2579,
+          "BrainSite": "PS73-Ts3",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 330",
+          "Reference_Figures": "Fig. 7",
+          "Citation": "\"Four other STG injections (cases 18–21) were placed more caudally, primarily in areas Ts3 and paAlt, but with some involvement of area Tpt in case 21.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "0.5-2.5",
+          "Concentration": "3",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Case 20",
+          "AffectedSites": [
+            {
+              "ID": 1164,
+              "BrainSite": "PS73-paAlt",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "D"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3103,
+              "Citation": "\"As shown in Fig. 7, which illustrates case 20, these injections produced retrogradely labeled cells in caudal cingulate areas 23a and b and the retrosplenial sector of area 23. Labeled neurons were also seen in dorsal and ventral sectors of area 30. \"",
+              "Reference_Text": "p. 330",
+              "Reference_Figures": "Fig. 7",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35960,
+                  "BrainSite": "MCSGP04-23a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35961,
+                  "BrainSite": "MCSGP04-23b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35962,
+                  "BrainSite": "MCSGP04-23",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35963,
+                  "BrainSite": "MCSGP04-30",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2580,
+          "BrainSite": "PS73-Tpt",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 330",
+          "Reference_Figures": "Fig. 8",
+          "Citation": "\"Case 24 had an injection of FB in rostral area Tpt.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.5-2.5",
+          "Concentration": "3",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case 24",
+          "Results": [
+            {
+              "ID": 3104,
+              "Citation": "\"On the medial surface of the hemisphere, labeled cells were encountered in areas 23a, b, and c and area 30 (Fig. 8). \"",
+              "Reference_Text": "p. 330",
+              "Reference_Figures": "Fig. 8",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35964,
+                  "BrainSite": "MCSGP04-23a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35965,
+                  "BrainSite": "MCSGP04-23b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35966,
+                  "BrainSite": "MCSGP04-23c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35967,
+                  "BrainSite": "MCSGP04-30",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2581,
+          "BrainSite": "PS73-Tpt",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 330",
+          "Reference_Figures": "Fig. 8",
+          "Citation": "\"Finally, case 25, with a small injection of FB in the caudal portion of area Tpt,\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.5-2.5",
+          "Concentration": "3",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case 25",
+          "Results": [
+            {
+              "ID": 3105,
+              "Citation": "\"Finally, case 25, with a small injection of FB in the caudal portion of area Tpt, produced labeling of cells in areas 23a, b and c, ventral and dorsal sectors of area 30, and area 31 (Fig. 8). \"",
+              "Reference_Text": "p. 330",
+              "Reference_Figures": "Fig. 8",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 35968,
+                  "BrainSite": "MCSGP04-23a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35969,
+                  "BrainSite": "MCSGP04-23b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35970,
+                  "BrainSite": "MCSGP04-23c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35971,
+                  "BrainSite": "MCSGP04-30",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 35972,
+                  "BrainSite": "MCSGP04-31",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

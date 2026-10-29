@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 10,
+  "TextID": "AF45",
+  "Summary": "Ades, HW et al. (AF45)",
+  "Title": "The acoustic projection system: A comparative study",
+  "Abstract": "",
+  "Year": 1945,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "Its one of the first descriptions of the Auditory Koniocortex.",
+  "Authors": [
+    "Ades, HW",
+    "Felder, R"
+  ],
+  "JournalArticle": {
+    "ID": 10,
+    "PMID": 0,
+    "Journal": "J. Neurophysiol.",
+    "Volume": "8",
+    "Pages": "463-470"
+  },
+  "BrainMap": {
+    "ID": 10,
+    "BrainMap": "AF45",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 0,
+    "Comments": "As AF do not use an abbreviation, but refer to an \"auditory konicortex\", \"auditory area\" only, the term \"AI\" as used in subsequent publications, has been chosen.",
+    "Delineation": {
+      "ID": 8,
+      "Reference_Text": "p. 463",
+      "Reference_Figures": "-",
+      "Region_Parcellation": "Auditory Cortex",
+      "ImportantNewBrainSites": "AI"
+    },
+    "BrainSites": [
+      {
+        "ID": 170,
+        "BrainSite": "AF45-AI",
+        "Acronym": "AI - PRIMARY AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  }
+}

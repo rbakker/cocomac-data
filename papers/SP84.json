@@ -1,0 +1,1822 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 361,
+  "TextID": "SP84",
+  "Summary": "Seltzer, B et al. (SP84)",
+  "Title": "Further observations on parieto-temporal connections in the rhesus monkey",
+  "Abstract": "The origin, course, and termination of parieto-temporal connections in the rhesus monkey were studied by autoradiographic techniques. The caudal third of the inferior parietal lobule (including the adjacent lower bank of the intraparietal sulcus) is the chief source of these projections. It projects to three separate architectonic areas in the superior temporal sulcus and to three different areas on the ventral surface of the temporal lobe: the parahippocampal gyrus, presubiculum, and perirhinal cortex. The mid-inferior parietal lobule and medial surface of the parietal lobe, by contrast, project only to the caudal upper bank of the superior temporal sulcus. The rostral inferior parietal lobule and the superior parietal lobule, as well as the postcentral gyrus and rostral parietal operculum, do not project to the temporal lobe. Fibers travel from the posterior parietal region to temporal cortex by way of several different routes. One fiber bundle courses in the superior temporal gyrus and terminates in the superior temporal sulcus. Another proceeds ventrally, between the depth of the superior temporal sulcus and the geniculocalcarine tract, to the parahippocampal area. A separate bundle, coursing part of the way in the company of the cingulum bundle, conveys posterior parietal fibers to the presubiculum.",
+  "Year": 1984,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Seltzer, B",
+    "Pandya, DN"
+  ],
+  "JournalArticle": {
+    "ID": 338,
+    "PMID": 6745368,
+    "Journal": "Exp. Brain Res.",
+    "Volume": "55",
+    "Pages": "301-312"
+  },
+  "BrainMap": {
+    "ID": 361,
+    "BrainMap": "SP84",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 3,
+    "UnspecificAdoption": {
+      "ID": 168,
+      "Reference_Text": "p. 304"
+    },
+    "BrainSites": [
+      {
+        "ID": 6758,
+        "BrainSite": "SP84-27",
+        "Acronym": "27 - AREA 27 (PRESUBICULUM)",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6759,
+        "BrainSite": "SP84-35a",
+        "Acronym": "35A - AREA 35A",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6760,
+        "BrainSite": "SP84-35b",
+        "Acronym": "35B - AREA 35B",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "Methods": [
+    {
+      "ID": 619,
+      "Reference_Text": "p. 301-302",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "7-10 d",
+      "Thickness_Sections": "?",
+      "Animals": {
+        "ID": 619,
+        "Nbr_AllAnimals": "19",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 641,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "19"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 178,
+          "TracerSubstance": "[2H]-proline",
+          "Activity": "30-80",
+          "SpecificActivity": "-",
+          "Ratio": "?"
+        },
+        {
+          "ID": 179,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "30-80",
+          "SpecificActivity": "-",
+          "Ratio": "?"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2596,
+          "BrainSite": "PS82-PEc",
+          "PDC_Site": "I",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 302",
+          "Reference_Figures": "Fig. 1,2",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Comments": "Sections on Fig. 2 show, that this injection effects white matter",
+          "Results": [
+            {
+              "ID": 3120,
+              "Citation": "p. 302: \"Within thethe target zones, labeling was disposed in columnar fashion over all six layers of cortex with terminal label concentrated in and around layer IV.\" We interpreted this as strong labeling in lamina IV and existent but unknown labeling in remaining laminae (XXX3XX).",
+              "Reference_Text": "p. 302",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 35994,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4969,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 35995,
+                  "BrainSite": "SP78-PGa",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4970,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2597,
+          "BrainSite": "PS82-PFG",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 304",
+          "Reference_Figures": "Fig. 1,2",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1168,
+              "BrainSite": "PS82-PG",
+              "PDC_Site": "E",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3121,
+              "Reference_Text": "p. 304",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "On page 304 it is stated, that laminar pattern is the same as for case 8 on p. 302: \"Within thethe target zones, labeling was disposed in columnar fashion over all six layers of cortex with terminal label concentrated in and around layer IV.\" We interpreted this as strong labeling in lamina IV and existent but unknown labeling in remaining laminae (XXX3XX).",
+              "LabelledSites": [
+                {
+                  "ID": 35996,
+                  "BrainSite": "RP83-TH",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 35997,
+                  "BrainSite": "SP78-PGa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 35998,
+                  "BrainSite": "SP78-IPa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 35999,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36000,
+                  "BrainSite": "SP78-TEa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36001,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4971,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36002,
+                  "BrainSite": "SP78-TEm",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36003,
+                  "BrainSite": "SP78-TE3",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36004,
+                  "BrainSite": "SP78-OAa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2598,
+          "BrainSite": "PS82-PFG",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 304",
+          "Reference_Figures": "Fig. 1,2",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": -1,
+          "Comments": "Sections on Fig. 2 show, that this injection effects white matter",
+          "AffectedSites": [
+            {
+              "ID": 1169,
+              "BrainSite": "PS82-PG",
+              "PDC_Site": "E",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3122,
+              "Reference_Text": "p. 304",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "On page 304 it is stated, that laminar pattern is the same as for case 8 on p. 302: \"Within thethe target zones, labeling was disposed in columnar fashion over all six layers of cortex with terminal label concentrated in and around layer IV.\" We interpreted this as strong labeling in lamina IV and existent but unknown labeling in remaining laminae (XXX3XX).",
+              "LabelledSites": [
+                {
+                  "ID": 36005,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4972,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2599,
+          "BrainSite": "PS82-PG",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 304",
+          "Reference_Figures": "Fig. 1,2",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "Comments": "Sections on Fig. 2 show, that this injection effects white matter",
+          "AffectedSites": [
+            {
+              "ID": 1170,
+              "BrainSite": "PS82-PFG",
+              "PDC_Site": "E",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1171,
+              "BrainSite": "PS82-POa",
+              "PDC_Site": "E",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3123,
+              "Reference_Text": "p. 304",
+              "Reference_Figures": "Fig. 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "On page 304 it is stated, that laminar pattern is the same as for case 8 on p. 302: \"Within thethe target zones, labeling was disposed in columnar fashion over all six layers of cortex with terminal label concentrated in and around layer IV.\" We interpreted this as strong labeling in lamina IV and existent but unknown labeling in remaining laminae (XXX3XX).",
+              "LabelledSites": [
+                {
+                  "ID": 36006,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4973,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36007,
+                  "BrainSite": "SP78-IPa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4974,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2600,
+          "BrainSite": "PS82-POa",
+          "PDC_Site": "P",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 304",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "p. 304: \"In this case, the injection involved the lower limp of the intraparietal sulcus slightly cudal to the injection site of case 14.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3124,
+              "Reference_Text": "p. 304",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "On page 304 it is stated, that laminar pattern is the same as for case 8 on p. 302: \"Within thethe target zones, labeling was disposed in columnar fashion over all six layers of cortex with terminal label concentrated in and around layer IV.\" We interpreted this as strong labeling in lamina IV and existent but unknown labeling in remaining laminae (XXX3XX).",
+              "LabelledSites": [
+                {
+                  "ID": 36008,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4975,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 36009,
+                  "BrainSite": "SP78-IPa",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4976,
+                      "Laminae": "XXX3XX",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2601,
+          "BrainSite": "PS82-PG",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 304",
+          "Reference_Figures": "Fig. 1, 3",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": -1,
+          "AffectedSites": [
+            {
+              "ID": 1172,
+              "BrainSite": "PS82-Opt",
+              "PDC_Site": "D",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3125,
+              "Reference_Text": "p. 304",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36010,
+                  "BrainSite": "SP78-TEm",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36011,
+                  "BrainSite": "SP78-PGa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36012,
+                  "BrainSite": "PS73-Tpt",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36013,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "C",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36014,
+                  "BrainSite": "SP84-35a",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36015,
+                  "BrainSite": "BB47-OA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36016,
+                  "BrainSite": "RP83-TH",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36017,
+                  "BrainSite": "RP83-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36018,
+                  "BrainSite": "SP84-35b",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36019,
+                  "BrainSite": "SP78-IPa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36020,
+                  "BrainSite": "RP83-TL",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36021,
+                  "BrainSite": "SP78-OAa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36022,
+                  "BrainSite": "SP78-TEa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36023,
+                  "BrainSite": "SP84-27",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36024,
+                  "BrainSite": "SP78-TE3",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36025,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2602,
+          "BrainSite": "PS82-PG",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 304",
+          "Reference_Figures": "Fig. 1, 3",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1173,
+              "BrainSite": "PS82-Opt",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3126,
+              "Reference_Text": "p. 306",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36026,
+                  "BrainSite": "RP83-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36027,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36028,
+                  "BrainSite": "SP78-TEm",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36029,
+                  "BrainSite": "RP83-TL",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36030,
+                  "BrainSite": "SP84-27",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36031,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36032,
+                  "BrainSite": "SP84-35a",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36033,
+                  "BrainSite": "SP78-OAa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36034,
+                  "BrainSite": "RP83-TH",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36035,
+                  "BrainSite": "BB47-OA",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36036,
+                  "BrainSite": "SP78-PGa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36037,
+                  "BrainSite": "SP78-TEa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36038,
+                  "BrainSite": "SP78-IPa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36039,
+                  "BrainSite": "SP84-35b",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36040,
+                  "BrainSite": "SP78-TE3",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2603,
+          "BrainSite": "PS82-PG",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 304",
+          "Reference_Figures": "Fig. 1, 3",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1174,
+              "BrainSite": "PS82-Opt",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3127,
+              "Reference_Text": "p. 305",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36041,
+                  "BrainSite": "SP78-IPa",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36042,
+                  "BrainSite": "SP84-35a",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36043,
+                  "BrainSite": "BB47-OA",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36044,
+                  "BrainSite": "RP83-TL",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36045,
+                  "BrainSite": "SP84-35b",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36046,
+                  "BrainSite": "SP78-PGa",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36047,
+                  "BrainSite": "SP84-27",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36048,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36049,
+                  "BrainSite": "RP83-TF",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2604,
+          "BrainSite": "PS82-Opt",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 304",
+          "Reference_Figures": "Fig. 1, 3",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1175,
+              "BrainSite": "BB47-OA",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1176,
+              "BrainSite": "PS82-POa",
+              "PDC_Site": "D",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3128,
+              "Reference_Text": "p. 306",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 36050,
+                  "BrainSite": "SP78-IPa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36051,
+                  "BrainSite": "SP84-35a",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36052,
+                  "BrainSite": "SP78-PGa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36053,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36054,
+                  "BrainSite": "SP84-35b",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36055,
+                  "BrainSite": "PS73-Tpt",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36056,
+                  "BrainSite": "RP83-TL",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36057,
+                  "BrainSite": "BB47-OA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36058,
+                  "BrainSite": "RP83-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36059,
+                  "BrainSite": "RP83-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36060,
+                  "BrainSite": "SP78-OAa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36061,
+                  "BrainSite": "SP84-27",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2605,
+          "BrainSite": "PS82-PE",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 302",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "[p. 302] Five (cases 1-5) had had injections of the superior parietal lobule and/or upper bank of the intraparietal sulcus (areas PE and PEa). All these injections failed to show evidence of terminal labelling in the temporal lobe.",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "There was one overal statemet given, that PE and PEa injections didn't result in to label in the temporal lobe. This Injection represents cases 1-5.",
+          "Results": [
+            {
+              "ID": 3129,
+              "Citation": "[p. 302] Five (cases 1-5) had had injections of the superior parietal lobule and/or upper bank of the intraparietal sulcus (areas PE and PEa). All these injections failed to show evidence of terminal labelling in the temporal lobe.",
+              "Reference_Text": "p. 302",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "There was one overal statemet given, that PE and PEa injections didn't result in to label in the temporal lobe. All in other cases investigated BrainSites are entered to the database as without lable. This Injection represents cases 1-5.",
+              "LabelledSites": [
+                {
+                  "ID": 36062,
+                  "BrainSite": "RP83-TH",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36063,
+                  "BrainSite": "SP78-PGa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36064,
+                  "BrainSite": "SP84-27",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36065,
+                  "BrainSite": "SP78-Ts3",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36066,
+                  "BrainSite": "SP78-Ts2",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36067,
+                  "BrainSite": "BB47-OA",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36068,
+                  "BrainSite": "SP78-TE1",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36069,
+                  "BrainSite": "SP78-OAa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36070,
+                  "BrainSite": "SP78-TE2",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36071,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36072,
+                  "BrainSite": "SP84-35a",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36073,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36074,
+                  "BrainSite": "SP78-IPa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36075,
+                  "BrainSite": "SP78-Pro",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36076,
+                  "BrainSite": "RP83-TL",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36077,
+                  "BrainSite": "SP78-TE3",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36078,
+                  "BrainSite": "PS73-Tpt",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36079,
+                  "BrainSite": "SP78-TEm",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36080,
+                  "BrainSite": "SP78-TEa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36081,
+                  "BrainSite": "RP83-TF",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36082,
+                  "BrainSite": "SP78-Ts1",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36083,
+                  "BrainSite": "SP78-paAlt",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36084,
+                  "BrainSite": "SP84-35b",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2606,
+          "BrainSite": "PS82-PE",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 302",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "[p. 302] Five (cases 1-5) had had injections of the superior parietal lobule and/or upper bank of the intraparietal sulcus (areas PE and PEa). All these injections failed to show evidence of terminal labelling in the temporal lobe.",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,4-1,0",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "There was one overal statemet given, that PE and PEa injections didn't result in to label in the temporal lobe. This Injection represents cases 1-5.",
+          "AffectedSites": [
+            {
+              "ID": 1177,
+              "BrainSite": "PS82-PE",
+              "PDC_Site": "E",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3130,
+              "Citation": "[p. 302] Five (cases 1-5) had had injections of the superior parietal lobule and/or upper bank of the intraparietal sulcus (areas PE and PEa). All these injections failed to show evidence of terminal labelling in the temporal lobe.",
+              "Reference_Text": "p. 302",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "There was one overal statemet given, that PE and PEa injections didn't result in to label in the temporal lobe. All in other cases investigated BrainSites are entered to the database as without lable. This Injection represents cases 1-5.",
+              "LabelledSites": [
+                {
+                  "ID": 36085,
+                  "BrainSite": "SP78-paAlt",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36086,
+                  "BrainSite": "SP84-35b",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36087,
+                  "BrainSite": "SP78-TE2",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36088,
+                  "BrainSite": "SP78-TEa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36089,
+                  "BrainSite": "SP78-Ts3",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36090,
+                  "BrainSite": "SP78-TE3",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36091,
+                  "BrainSite": "SP78-OAa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36092,
+                  "BrainSite": "SP78-TE1",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36093,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36094,
+                  "BrainSite": "RP83-TH",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36095,
+                  "BrainSite": "SP78-TEm",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36096,
+                  "BrainSite": "BB47-OA",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36097,
+                  "BrainSite": "PS73-Tpt",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36098,
+                  "BrainSite": "RP83-TF",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36099,
+                  "BrainSite": "SP78-Ts1",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36100,
+                  "BrainSite": "SP84-35a",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36101,
+                  "BrainSite": "SP84-27",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36102,
+                  "BrainSite": "SP78-PGa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36103,
+                  "BrainSite": "RP83-TL",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36104,
+                  "BrainSite": "SP78-Pro",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36105,
+                  "BrainSite": "SP78-Ts2",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36106,
+                  "BrainSite": "SP78-IPa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 36107,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

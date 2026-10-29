@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 262,
+  "TextID": "NMV80",
+  "Summary": "Newsome, WT et al. (NMV80)",
+  "Title": "Areal boundaries and topographic organization of the ventral posterior area (VP) of the macaque monkey.",
+  "Abstract": "",
+  "Year": 1980,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Newsome, WT",
+    "Maunsell, JHR",
+    "Van Essen, DC"
+  ],
+  "JournalArticle": {
+    "ID": 253,
+    "PMID": 0,
+    "Journal": "Soc. Neurosci. Abstr.",
+    "Volume": "6",
+    "Pages": "579"
+  },
+  "BrainMap": {
+    "ID": 262,
+    "BrainMap": "NMV80",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 0,
+    "Comments": "This is the SocNeurosci-abstract of NMV86.",
+    "Delineation": {
+      "ID": 180,
+      "Region_Parcellation": "Visual area VP",
+      "Comments": "This is the SocNeurosci-abstract of NMV86."
+    },
+    "Methods": [
+      {
+        "ID": 278,
+        "Criterion": "Cytoarchitecture"
+      },
+      {
+        "ID": 279,
+        "Criterion": "Connectivity"
+      },
+      {
+        "ID": 280,
+        "Criterion": "Electrophysiology"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 4546,
+        "BrainSite": "NMV80-VP",
+        "Acronym": "VP - VENTRAL POSTERIOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5408,
+      "BrainSite_A": "FV91-VP",
+      "BrainSite_B": "BB47-OA",
+      "RelationCode": "S",
+      "Reference_Text": "p. 579",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"...because of the difference in connections with V1 and also a difference in myeloarchitecture, it seems most reasonable to regard VP as a visual area distinct from V3.\" (p. 579)"
+    }
+  ]
+}

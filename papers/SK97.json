@@ -1,0 +1,170 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 353,
+  "TextID": "SK97",
+  "Summary": "Stepniewska, I et al. (SK97)",
+  "Title": "Architectonic subdivisions of the inferior pulvinar in New World and Old World monkeys",
+  "Abstract": "Architectonic subdivisions of the inferior pulvinar (PI) complex were delineated in New World owl and squirrel\r\nmonkeys and Old World macaque monkeys. Brain sections were processed for Nissl substance, myelin, cytochrome\r\noxidase (CO), acetylcholinesterase (AChE), calbindin-D28K (Cb), or with the monoclonal antibody Cat-301. In all\r\nthree primates, we identified the posterior nucleus (PIp) and the medial nucleus (PIm) of previous reports, and divided\r\nthe previously recognized central nucleus (PIc) into two subdivisions, medial (PIcM) and lateral (PIcL). Each nucleus\r\nhad several features that allowed it to be readily distinguished. (1) PIp was dark in Cb, and moderately dark in AChE\r\nand CO preparations. (2) PIm was Cb light, and AChE and CO dark. (3) PIcM was Cb dark, and AChE and CO light.\r\n(4) PIcL was Cb moderate with a scattering of dark neurons, and moderately dark for AChE and CO. (5) In sections\r\nprocessed for Cat-301, PIm in macaque monkeys and PIcM and PIp in squirrel monkeys stained darkly, while little\r\nstaining was apparent in owl monkeys. The results allowed subdivisions of the inferior pulvinar to be more clearly\r\ndefined, homologized, and compared across taxa. All monkeys appear to have the same four subdivisions of the PI,\r\nalthough properties vary.",
+  "Year": 1997,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Stepniewska, I",
+    "Kaas, JH"
+  ],
+  "JournalArticle": {
+    "ID": 331,
+    "PMID": 9447687,
+    "Journal": "Vis. Neuroscience",
+    "Volume": "14",
+    "Pages": "1043-1060"
+  },
+  "BrainMap": {
+    "ID": 353,
+    "BrainMap": "SK97",
+    "Delineation_BrainSites": 8,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 244,
+      "Region_Parcellation": "Pulvinar",
+      "ImportantNewBrainSites": "PIcm, PIcl"
+    },
+    "Methods": [
+      {
+        "ID": 364,
+        "Criterion": "Chemoarchitecture",
+        "MethodicalDetails": "cytochrome oxidase"
+      },
+      {
+        "ID": 365,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "Nissl"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 6465,
+        "BrainSite": "SK97-PI",
+        "Acronym": "PI - NUCLEUS PULVINARIS INFERIOR THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6466,
+        "BrainSite": "SK97-PIcl",
+        "Acronym": "PICL - NUCLEUS PULVINARIS INFERIOR THALAMI, PARS C",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6467,
+        "BrainSite": "SK97-PIcm",
+        "Acronym": "PICM - NUCLEUS PULVINARIS INFERIOR THALAMI, PARS C",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6468,
+        "BrainSite": "SK97-PIm",
+        "Acronym": "PIM - NUCLEUS PULVINARIS INFERIOR THALAMI, PARS ME",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6469,
+        "BrainSite": "SK97-PIp",
+        "Acronym": "PIP - NUCLEUS PULVINARIS INFERIOR THALAMI, POSTERI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6470,
+        "BrainSite": "SK97-PL",
+        "Acronym": "PL - NUCLEUS PULVINARIS LATERALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6471,
+        "BrainSite": "SK97-PM",
+        "Acronym": "PM - NUCLEUS PULVINARIS MEDIALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6472,
+        "BrainSite": "SK97-Pul",
+        "Acronym": "PUL - NUCLEUS PULVINARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 7451,
+      "BrainSite_A": "SK97-PI",
+      "BrainSite_B": "SK97-PIcl",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7452,
+      "BrainSite_A": "SK97-PI",
+      "BrainSite_B": "SK97-PIcm",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7453,
+      "BrainSite_A": "SK97-PI",
+      "BrainSite_B": "SK97-PIm",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7454,
+      "BrainSite_A": "SK97-PI",
+      "BrainSite_B": "SK97-PIp",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7455,
+      "BrainSite_A": "SK97-PI",
+      "BrainSite_B": "SK97-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7456,
+      "BrainSite_A": "SK97-PL",
+      "BrainSite_B": "SK97-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ]
+}

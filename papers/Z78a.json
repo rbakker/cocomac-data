@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 455,
+  "TextID": "Z78a",
+  "Summary": "Zeki, S (Z78a)",
+  "Title": "The cortical projections of foveal striate cortex in the rhesus monkey.",
+  "Abstract": "",
+  "Year": 1978,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Zeki, S"
+  ],
+  "JournalArticle": {
+    "ID": 424,
+    "PMID": 418174,
+    "Journal": "J. Physiol. (Lond)",
+    "Volume": "277",
+    "Pages": "227-244"
+  },
+  "BrainMap": {
+    "ID": 455,
+    "BrainMap": "Z78a",
+    "Delineation_BrainSites": 5,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 324
+    },
+    "BrainSites": [
+      {
+        "ID": 8375,
+        "BrainSite": "Z78a-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8376,
+        "BrainSite": "Z78a-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8377,
+        "BrainSite": "Z78a-V3",
+        "Acronym": "V3 - VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8378,
+        "BrainSite": "Z78a-V3A",
+        "Acronym": "V3A - VISUAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8379,
+        "BrainSite": "Z78a-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8953,
+      "BrainSite_A": "VZ78-V1",
+      "BrainSite_B": "Z78a-V1",
+      "RelationCode": "I",
+      "Reference_Text": "p. 230",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "VZ78 and Z78a-c are companion articles."
+    },
+    {
+      "ID": 8954,
+      "BrainSite_A": "VZ78-V2",
+      "BrainSite_B": "Z78a-V2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 230",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "VZ78 and Z78a-c are companion articles."
+    },
+    {
+      "ID": 8955,
+      "BrainSite_A": "VZ78-V3",
+      "BrainSite_B": "Z78a-V3",
+      "RelationCode": "I",
+      "Reference_Text": "p. 230",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "VZ78 and Z78a-c are companion articles."
+    },
+    {
+      "ID": 8956,
+      "BrainSite_A": "VZ78-V3A",
+      "BrainSite_B": "Z78a-V3A",
+      "RelationCode": "I",
+      "Reference_Text": "p. 230",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "VZ78 and Z78a-c are companion articles."
+    },
+    {
+      "ID": 8957,
+      "BrainSite_A": "VZ78-V4",
+      "BrainSite_B": "Z78a-V4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 230",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "VZ78 and Z78a-c are companion articles."
+    },
+    {
+      "ID": 8958,
+      "BrainSite_A": "Z78a-V1",
+      "BrainSite_B": "B05-17",
+      "RelationCode": "I",
+      "Reference_Text": "p. 230",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"In this paper, the terms striate cortex, V1 and area 17 are used interchangeably.\" (p. 230)"
+    }
+  ]
+}

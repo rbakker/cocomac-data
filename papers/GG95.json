@@ -1,0 +1,1589 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 125,
+  "TextID": "GG95",
+  "Summary": "Ghosh, S et al. (GG95)",
+  "Title": "A comparison of the ipsilateral cortical projections to the dorsal and ventral subdivisions of the macaque premotor cortex.",
+  "Abstract": "The cortical connections of the dorsal (PMd) and ventral (PMv) subdivisions of the premotor area (PM, lateral area 6) were studied in four monkeys (Macaca fascicularis) through the use of retrograde tracers. In two animals, tracer was injected ventral to the arcuate sulcus (PMv), in a region from which forelimb movements could be elicited by intracortical microstimulation (ICMS). Tracer injections dorsal to the arcuate sulcus (PMd) were made in two locations. In one animal, tracer was injected caudal to the genu of the arcuate sulcus (in caudal PMd [cPMd], where ICMS was effective in eliciting forelimb movements); in another animal, it was injected rostral to the genu of the arcuate sulcus (in rostral PMd [rPMd], where ICMS was ineffective in eliciting movements). Retrogradely labeled neurons were counted in the ipsilateral hemisphere and located in cytoarchitectonically identified areas of the frontal and parietal lobes. Although both PMv and PMd were found to receive inputs from other motor areas, the prefrontal cortex, and the parietal cortex, there were differences in the topography and the relative strength of projections from these areas. There were few common inputs to PMv and PMd; only the supplementary eye fields projected to all three areas studied. Interconnections within PMd or PMv appeared to link hindlimb and forelimb representations, and forelimb and face representations; however, connections between PMd and PMv were sparse. Areas cPMd and PMv were found to receive inputs from other motor areas--the primary motor area, the supplementary motor area, and the cingulate motor area--but the topography and strength of projections from these areas varied. Area rPMd was found to receive sparse inputs, if any, from these motor areas. The frontal eye field (area 8a) was found to project to PMv and rPMd, and area 46 was labeled substantially only from rPMd. Parietal projections to PMv were found to originate from a variety of somatosensory and visual areas, including the second somatosensory cortex and related areas in the parietal operculum of the lateral sulcus, as well as areas 5, 7a, and 7b, and the anterior intraparietal area. By contrast, projections to cPMd arose only from area 5. Visual areas 7m and the medial intraparietal area were labeled from rPMd. Relatively more parietal neurons were labeled after tracer injections in PMv than in PMd. Thus, PMv and PMd appear to be parts of separate, parallel networks for movement control.",
+  "Year": 1995,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Ghosh, S",
+    "Gattera, R"
+  ],
+  "JournalArticle": {
+    "ID": 121,
+    "PMID": 8834308,
+    "Journal": "Somatosens Mot Res.",
+    "Volume": "12",
+    "Pages": "359-378"
+  },
+  "BrainMap": {
+    "ID": 125,
+    "BrainMap": "GG95",
+    "Delineation_BrainSites": 2,
+    "UnspecificAdoption_BrainSites": 23,
+    "Delineation": {
+      "ID": 94,
+      "Reference_Text": "p.364",
+      "Reference_Figures": "Fig.2",
+      "Region_Parcellation": "PMd",
+      "ImportantNewBrainSites": "rPMd, cPMd"
+    },
+    "UnspecificAdoption": {
+      "ID": 60,
+      "Reference_Text": "pp.361-363, Legend Fig.2",
+      "Citation": "\"The broad subdivisions of the agranular frontal area (areas 4, 6v, 6m, 6d) and posterior parietal area (area5, 5m,7a, 7b, 7m, and 7op, secondary somatosensory cortex (SII) and retroinsular are based on Preuss and Goldman-Rakic (1991a,b).\""
+    },
+    "BrainSites": [
+      {
+        "ID": 2371,
+        "BrainSite": "GG95-cPMd",
+        "Acronym": "CPMD - CAUDAL PART OF THE DORSAL PREMOTOR CORTEX A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2372,
+        "BrainSite": "GG95-rPMd",
+        "Acronym": "RPMD - ROSTRAL PART OF THE DORSAL PREMOTOR CORTEX ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2373,
+        "BrainSite": "GG95-1",
+        "Acronym": "1 - AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2374,
+        "BrainSite": "GG95-2",
+        "Acronym": "2 - LGN LAYER 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2375,
+        "BrainSite": "GG95-MI",
+        "Acronym": "MI - PRIMARY MOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2376,
+        "BrainSite": "GG95-MI-face",
+        "Acronym": "MI-FACE - FACE REGION OF THE PRIMARY MOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2377,
+        "BrainSite": "GG95-MI-forelimb",
+        "Acronym": "MI-FORELIMB - FORELIMB REGION OF THE PRIMARY MOTOR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2378,
+        "BrainSite": "GG95-MI-hindlimb",
+        "Acronym": "MI-HINDLIMB - HINDLIMB REPRESENTATION OF MI",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2379,
+        "BrainSite": "GG95-MIP",
+        "Acronym": "MIP - MEDIAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2380,
+        "BrainSite": "GG95-PM",
+        "Acronym": "PM - PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2381,
+        "BrainSite": "GG95-PMd",
+        "Acronym": "PMD - PREMOTOR CORTEX, DORSAL ASPECT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2382,
+        "BrainSite": "GG95-PMv",
+        "Acronym": "PMV - PREMOTOR CORTEX, VENTRAL ASPECT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2383,
+        "BrainSite": "GG95-pre-SMA",
+        "Acronym": "PRE-SMA - SUPPLEMENTARY MOTOR AREA (=F6)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2384,
+        "BrainSite": "GG95-Ri",
+        "Acronym": "RI - RETROINSULAR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2385,
+        "BrainSite": "GG95-3a",
+        "Acronym": "3A - POSTCENTRAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2386,
+        "BrainSite": "GG95-SEF",
+        "Acronym": "SEF - SUPPLEMENTARY EYE FIELD",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2387,
+        "BrainSite": "GG95-SMA",
+        "Acronym": "SMA - SUPPLEMENTARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2388,
+        "BrainSite": "GG95-VIP",
+        "Acronym": "VIP - VENTRAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2389,
+        "BrainSite": "GG95-3b",
+        "Acronym": "3B - POSTCENTRAL AREA 3B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2390,
+        "BrainSite": "GG95-5m",
+        "Acronym": "5M - MEDIAL AREA 5 AS DEFINED IN GG95",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2391,
+        "BrainSite": "GG95-6D",
+        "Acronym": "6D - PREMOTOR AREA 6 (DORSAL PART)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2392,
+        "BrainSite": "GG95-6M",
+        "Acronym": "6M - MEDIAL PREMOTOR AREA 6M",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2393,
+        "BrainSite": "GG95-6V",
+        "Acronym": "6V - AREA 6 (VENTRAL PART)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2394,
+        "BrainSite": "GG95-AIP",
+        "Acronym": "AIP - ANTERIOR INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2395,
+        "BrainSite": "GG95-LIP",
+        "Acronym": "LIP - LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 3140,
+      "BrainSite_A": "GG95-3a",
+      "BrainSite_B": "PG91b-3a",
+      "RelationCode": "I",
+      "Reference_Text": "p. 361",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "\"Parietal areas were based on those of Preuss and Golgman-Rakic (1991a,b).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3141,
+      "BrainSite_A": "GG95-3b",
+      "BrainSite_B": "PG91b-3b",
+      "RelationCode": "I",
+      "Reference_Text": "p. 361",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "\"Parietal areas were based on those of Preuss and Golgman-Rakic (1991a,b).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3142,
+      "BrainSite_A": "GG95-1",
+      "BrainSite_B": "PG91b-1-2",
+      "RelationCode": "S",
+      "Reference_Text": "p. 361",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "\"Parietal areas were based on those of Preuss and Golgman-Rakic (1991a,b).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3143,
+      "BrainSite_A": "GG95-2",
+      "BrainSite_B": "PG91b-1-2",
+      "RelationCode": "S",
+      "Reference_Text": "p. 361",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "\"Parietal areas were based on those of Preuss and Golgman-Rakic (1991a,b).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3144,
+      "BrainSite_A": "GG95-6D",
+      "BrainSite_B": "GG95-PMd",
+      "RelationCode": "I",
+      "Reference_Text": "p. 364",
+      "Reference_Figures": "2",
+      "PDC_Relation": "D",
+      "Citation": "\"PM has been subdivided into PMd (dorsal area 6, 6d) and PMv (ventral area 6, 6v).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3145,
+      "BrainSite_A": "GG95-6V",
+      "BrainSite_B": "GG95-PMv",
+      "RelationCode": "I",
+      "Reference_Text": "p. 364",
+      "Reference_Figures": "2",
+      "PDC_Relation": "D",
+      "Citation": "\"PM has been subdivided into PMd (dorsal area 6, 6d) and PMv (ventral area 6, 6v).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3146,
+      "BrainSite_A": "GG95-PM",
+      "BrainSite_B": "GG95-PMd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 364",
+      "Reference_Figures": "2",
+      "PDC_Relation": "A",
+      "Citation": "\"PM has been subdivided into PMd (dorsal area 6, 6d) and PMv (ventral area 6, 6v).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3147,
+      "BrainSite_A": "GG95-PM",
+      "BrainSite_B": "GG95-PMv",
+      "RelationCode": "L",
+      "Reference_Text": "p. 364",
+      "Reference_Figures": "2",
+      "PDC_Relation": "A",
+      "Citation": "\"PM has been subdivided into PMd (dorsal area 6, 6d) and PMv (ventral area 6, 6v).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3148,
+      "BrainSite_A": "GG95-MI",
+      "BrainSite_B": "GG95-MI-face",
+      "RelationCode": "L",
+      "Reference_Text": "p. 365,366",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "This site is an electrophysiologically defined subare of MI."
+    },
+    {
+      "ID": 3149,
+      "BrainSite_A": "GG95-MI",
+      "BrainSite_B": "GG95-MI-forelimb",
+      "RelationCode": "L",
+      "Reference_Text": "p. 365,366",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "This site is an electrophysiologically defined subare of MI."
+    },
+    {
+      "ID": 3150,
+      "BrainSite_A": "GG95-MI",
+      "BrainSite_B": "GG95-MI-hindlimb",
+      "RelationCode": "L",
+      "Reference_Text": "p. 365,366",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "This site is an electrophysiologically defined subare of MI."
+    },
+    {
+      "ID": 3151,
+      "BrainSite_A": "GG95-PMd",
+      "BrainSite_B": "GG95-rPMd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 365",
+      "Reference_Figures": "2",
+      "PDC_Relation": "A",
+      "Citation": "\"Rostral and caudal subfields can be distinguished within PMd (rPMd, cPMd)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3152,
+      "BrainSite_A": "GG95-cPMd",
+      "BrainSite_B": "GG95-PMd",
+      "RelationCode": "S",
+      "Reference_Text": "p. 365",
+      "Reference_Figures": "2",
+      "PDC_Relation": "A",
+      "Citation": "\"Rostral and caudal subfields can be distinguished within PMd (rPMd, cPMd)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3153,
+      "BrainSite_A": "GG95-5m",
+      "BrainSite_B": "PG91b-5",
+      "RelationCode": "S",
+      "Reference_Text": "p. 364",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "\"The broad subdivisions of..and posterior parietal area (area5, 5m,..)..are based on Preuss and Goldman-Rakic (1991a,b).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3154,
+      "BrainSite_A": "GG95-6D",
+      "BrainSite_B": "PG91a-6D",
+      "RelationCode": "I",
+      "BrainSite_B_text": "PG91a-6d",
+      "Reference_Text": "p. 364",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The broad subdivisions of the agranular frontal area (areas 4, 6v, 6m, 6d)..are based on Preuss and Goldman-Rakic (1991a,b).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3155,
+      "BrainSite_A": "GG95-6M",
+      "BrainSite_B": "PG91a-6M",
+      "RelationCode": "I",
+      "BrainSite_B_text": "PG91a-6m",
+      "Reference_Text": "p. 364",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The broad subdivisions of the agranular frontal area (areas 4, 6v, 6m, 6d)..are based on Preuss and Goldman-Rakic (1991a,b).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3156,
+      "BrainSite_A": "GG95-6V",
+      "BrainSite_B": "PG91a-6Va",
+      "RelationCode": "L",
+      "Reference_Text": "p. 364",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The broad subdivisions of the agranular frontal area (areas 4, 6v, 6m, 6d)..are based on Preuss and Goldman-Rakic (1991a,b).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3157,
+      "BrainSite_A": "GG95-6V",
+      "BrainSite_B": "PG91a-6Vb",
+      "RelationCode": "L",
+      "Reference_Text": "p. 364",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The broad subdivisions of the agranular frontal area (areas 4, 6v, 6m, 6d)..are based on Preuss and Goldman-Rakic (1991a,b).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3158,
+      "BrainSite_A": "GG95-AIP",
+      "BrainSite_B": "PG91b-AIP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 361",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"Parietal areas were based on those of Preuss and Goldman-Rakic.\"",
+      "Comments": "The relation for this area is not clearly stated, therefore entered as an assumption."
+    },
+    {
+      "ID": 3159,
+      "BrainSite_A": "GG95-LIP",
+      "BrainSite_B": "CDG93-LIP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 361",
+      "Reference_Figures": "2",
+      "PDC_Relation": "I",
+      "Citation": "\"A number of new visual areas have been described in the parietal cortex (..Colby et al., 1993).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3160,
+      "BrainSite_A": "GG95-VIP",
+      "BrainSite_B": "CDG93-VIP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 361",
+      "Reference_Figures": "2",
+      "PDC_Relation": "I",
+      "Citation": "\"A number of new visual areas have been described in the parietal cortex (..Colby et al., 1993).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3161,
+      "BrainSite_A": "GG95-pre-SMA",
+      "BrainSite_B": "MLR91-F6",
+      "RelationCode": "I",
+      "Reference_Text": "p. 363",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"Area 6m includes several functional areas: SMA, pre-SMA and the supplementary eye fields (SEF)..(Matelli et al.,1991)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3162,
+      "BrainSite_A": "GG95-SMA",
+      "BrainSite_B": "MLR91-F3",
+      "RelationCode": "I",
+      "Reference_Text": "p. 363",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"Area 6m includes several functional areas: SMA, pre-SMA and the supplementary eye fields (SEF)..(Matelli et al.,1991)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3163,
+      "BrainSite_A": "GG95-SEF",
+      "BrainSite_B": "SS87-SEF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 363",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "\"..and the supplementary eye fields (Schlag and Schlag-Rey, 1987)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3164,
+      "BrainSite_A": "GM-M1",
+      "BrainSite_B": "GG95-MI",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "Q",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 3165,
+      "BrainSite_A": "GG95-6M",
+      "BrainSite_B": "GG95-pre-SMA",
+      "RelationCode": "L",
+      "BrainSite_A_text": "GG95-6m",
+      "Reference_Text": "p. 363",
+      "Reference_Figures": "2",
+      "PDC_Relation": "A",
+      "Citation": "\"Area 6m includes several functional areas: SMA, pre-SMA and the supplementary eye fields (SEF)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3166,
+      "BrainSite_A": "GG95-6M",
+      "BrainSite_B": "GG95-SEF",
+      "RelationCode": "L",
+      "BrainSite_A_text": "GG95-6m",
+      "Reference_Text": "p. 363",
+      "Reference_Figures": "2",
+      "PDC_Relation": "A",
+      "Citation": "\"Area 6m includes several functional areas: SMA, pre-SMA and the supplementary eye fields (SEF)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3167,
+      "BrainSite_A": "GG95-6M",
+      "BrainSite_B": "GG95-SMA",
+      "RelationCode": "L",
+      "Reference_Text": "p. 363",
+      "Reference_Figures": "2",
+      "PDC_Relation": "A",
+      "Citation": "\"Area 6m includes several functional areas: SMA, pre-SMA and the supplementary eye fields (SEF)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3168,
+      "BrainSite_A": "GG95-6V",
+      "BrainSite_B": "BB47-FBA",
+      "RelationCode": "L",
+      "BrainSite_A_text": "GG95-6v",
+      "Reference_Text": "p. 363",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Area 6v includes areas FBA and FCBm of Von Bonin and Bailey (1947) and area PrCO of Roberts and Akert (1963).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3169,
+      "BrainSite_A": "GG95-6V",
+      "BrainSite_B": "BB47-FCBm",
+      "RelationCode": "L",
+      "BrainSite_A_text": "GG95-6v",
+      "Reference_Text": "p. 363",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Area 6v includes areas FBA and FCBm of Von Bonin and Bailey (1947) and area PrCO of Roberts and Akert (1963).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 3170,
+      "BrainSite_A": "GG95-6V",
+      "BrainSite_B": "RA63-PrCO",
+      "RelationCode": "L",
+      "BrainSite_A_text": "GG95-6v",
+      "Reference_Text": "p. 363",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Area 6v includes areas FBA and FCBm of Von Bonin and Bailey (1947) and area PrCO of Roberts and Akert (1963).\"",
+      "Comments": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 212,
+      "Reference_Text": "p.360",
+      "Reference_Figures": "Fig.1",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "14d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 212,
+        "Nbr_AllAnimals": "1",
+        "Nbr_AllFemaleAnimals": "0",
+        "AgeRange": "3y",
+        "WeightRange": "2,0",
+        "Comments": "The monkeys are not adult, but adolescent and their brain structure seem to be as in adult macaques as stated by Prof. Juergens from the german Primate Center, Goettingen.",
+        "Details": [
+          {
+            "ID": 207,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "M",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 942,
+          "BrainSite": "GG95-cPMd",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.360",
+          "Reference_Figures": "Fig.3",
+          "Citation": "\"In the fourth animal (case 2), fast blue was injected into PMd (table 1).\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "30",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1317,
+              "Citation": "\"Following tracer onjection in caudal PMd (cPMd) (case 2), there was profuse labeling of neurons throughout area 6d;\"",
+              "Reference_Text": "pp.365-370",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 15709,
+                  "BrainSite": "GG95-SEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15710,
+                  "BrainSite": "PG91b-5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15711,
+                  "BrainSite": "DS91-24c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15712,
+                  "BrainSite": "GG95-6D",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 903,
+                    "TotalNbr_Neurons": 36079
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1252,
+                    "Percentage": 57.3
+                  }
+                },
+                {
+                  "ID": 15713,
+                  "BrainSite": "GG95-5m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15714,
+                  "BrainSite": "GG95-6V",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 904,
+                    "TotalNbr_Neurons": 1618
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1253,
+                    "Percentage": 2.6
+                  }
+                },
+                {
+                  "ID": 15715,
+                  "BrainSite": "GG95-MIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15716,
+                  "BrainSite": "GG95-pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15717,
+                  "BrainSite": "GG95-MI",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 905,
+                    "TotalNbr_Neurons": 3981
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1254,
+                    "Percentage": 6.3
+                  }
+                },
+                {
+                  "ID": 15718,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15719,
+                  "BrainSite": "GG95-6M",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 906,
+                    "TotalNbr_Neurons": 10781
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1255,
+                    "Percentage": 17.1
+                  }
+                },
+                {
+                  "ID": 15720,
+                  "BrainSite": "GG95-rPMd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15721,
+                  "BrainSite": "DS91-6c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15722,
+                  "BrainSite": "GG95-MI-forelimb",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15723,
+                  "BrainSite": "GG95-MI-face",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15724,
+                  "BrainSite": "GG95-PMv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15725,
+                  "BrainSite": "GG95-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15726,
+                  "BrainSite": "DS91-23c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15727,
+                  "BrainSite": "GG95-MI-hindlimb",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 213,
+      "Reference_Text": "p.360",
+      "Reference_Figures": "Fig.1",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 213,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "1",
+        "AgeRange": "3y",
+        "WeightRange": "2,0-2,9",
+        "Comments": "The monkeys are not adult, but adolescent and their brain structure seem to be as in adult macaques as stated by Prof. Juergens from the german Primate Center, Goettingen.",
+        "Details": [
+          {
+            "ID": 208,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "F",
+            "Nbr": "1"
+          },
+          {
+            "ID": 209,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "M",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 943,
+          "BrainSite": "GG95-PMv",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.360",
+          "Reference_Figures": "Fig.3",
+          "Citation": "\"In three animals, cases 1, 3, and 4 a solution of WGA-HRP..was injected into PMd (case 3) or PMv (cases1, 4)(Table 1).\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "30",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1318,
+              "Citation": "\"Following tracer injections in the forelimb representation of PMv (case1), neurons were labeled in large numbers throughout area 6v,..\"",
+              "Reference_Text": "pp.365-370",
+              "Reference_Figures": "Figs.4,5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 15728,
+                  "BrainSite": "GG95-pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15729,
+                  "BrainSite": "GG95-6V",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 907,
+                    "TotalNbr_Neurons": 22439
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1256,
+                    "Percentage": 28.3
+                  }
+                },
+                {
+                  "ID": 15730,
+                  "BrainSite": "GG95-MI-forelimb",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 908,
+                    "TotalNbr_Neurons": 9358
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1257,
+                    "Percentage": 11.8
+                  }
+                },
+                {
+                  "ID": 15731,
+                  "BrainSite": "GG95-6M",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 909,
+                    "TotalNbr_Neurons": 15109
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1258,
+                    "Percentage": 19.1
+                  }
+                },
+                {
+                  "ID": 15732,
+                  "BrainSite": "GG95-5m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15733,
+                  "BrainSite": "GG95-Ri",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15734,
+                  "BrainSite": "GG95-2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15735,
+                  "BrainSite": "PG91b-S2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15736,
+                  "BrainSite": "GG95-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15737,
+                  "BrainSite": "PG91b-7b",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15738,
+                  "BrainSite": "GG95-MI-hindlimb",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15739,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 910,
+                    "TotalNbr_Neurons": 2528
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1259,
+                    "Percentage": 3.2
+                  }
+                },
+                {
+                  "ID": 15740,
+                  "BrainSite": "GG95-6D",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 911,
+                    "TotalNbr_Neurons": 811
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1260,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 15741,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 912,
+                    "TotalNbr_Neurons": 174
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1261,
+                    "Percentage": 0.2
+                  }
+                },
+                {
+                  "ID": 15742,
+                  "BrainSite": "DS91-24c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15743,
+                  "BrainSite": "GG95-MI-face",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15744,
+                  "BrainSite": "GG95-SEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15745,
+                  "BrainSite": "DS91-23c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15746,
+                  "BrainSite": "GG95-AIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15747,
+                  "BrainSite": "PG91b-7op",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15748,
+                  "BrainSite": "GG95-1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15749,
+                  "BrainSite": "PG91b-7a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15750,
+                  "BrainSite": "DS91-6c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15751,
+                  "BrainSite": "GG95-3a",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 944,
+          "BrainSite": "GG95-rPMd",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.360",
+          "Reference_Figures": "Fig.3",
+          "Citation": "\"In three animals, cases 1, 3, and 4 a solution of WGA-HRP..was injected into PMd (case 3) or PMv (cases1, 4)(Table 1).\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "30",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1319,
+              "Citation": "\"Labeling was not seen in MI in case 3.\"",
+              "Reference_Text": "pp.365-370",
+              "Reference_Figures": "Fig.7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 15752,
+                  "BrainSite": "GG95-5m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15753,
+                  "BrainSite": "GG95-pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15754,
+                  "BrainSite": "PG91b-7m",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15755,
+                  "BrainSite": "GG95-cPMd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15756,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 913,
+                    "TotalNbr_Neurons": 2978
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1262,
+                    "Percentage": 7.3
+                  }
+                },
+                {
+                  "ID": 15757,
+                  "BrainSite": "GG95-MI",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15758,
+                  "BrainSite": "DS91-24c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15759,
+                  "BrainSite": "GG95-MIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15760,
+                  "BrainSite": "DS91-23c",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15761,
+                  "BrainSite": "GG95-PMv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15762,
+                  "BrainSite": "GG95-SEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15763,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 914,
+                    "TotalNbr_Neurons": 3519
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1263,
+                    "Percentage": 8.7
+                  }
+                },
+                {
+                  "ID": 15764,
+                  "BrainSite": "GG95-rPMd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15765,
+                  "BrainSite": "GG95-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 945,
+          "BrainSite": "GG95-PMv",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.360",
+          "Reference_Figures": "Fig.3",
+          "Citation": "\"In three animals, cases 1, 3, and 4 a solution of WGA-HRP..was injected into PMd (case 3) or PMv (cases1, 4)(Table 1).\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "30",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1320,
+              "Citation": "-",
+              "Reference_Text": "p.372, Table 2",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Results are presented only tablewise; it is entered as clear textual information",
+              "LabelledSites": [
+                {
+                  "ID": 15766,
+                  "BrainSite": "PG91b-5",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 915,
+                    "TotalNbr_Neurons": 1146
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1264,
+                    "Percentage": 2.5
+                  }
+                },
+                {
+                  "ID": 15767,
+                  "BrainSite": "GG95-6M",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 916,
+                    "TotalNbr_Neurons": 6741
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1265,
+                    "Percentage": 14.9
+                  }
+                },
+                {
+                  "ID": 15768,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 917,
+                    "TotalNbr_Neurons": 813
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1266,
+                    "Percentage": 1.8
+                  }
+                },
+                {
+                  "ID": 15769,
+                  "BrainSite": "GG95-6V",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 918,
+                    "TotalNbr_Neurons": 15764
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1267,
+                    "Percentage": 34.3
+                  }
+                },
+                {
+                  "ID": 15770,
+                  "BrainSite": "GG95-MI",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "QD_Site_Nbr": {
+                    "ID": 919,
+                    "TotalNbr_Neurons": 6721
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 1268,
+                    "Percentage": 14.6
+                  }
+                },
+                {
+                  "ID": 15771,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 15772,
+                  "BrainSite": "GG95-6D",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

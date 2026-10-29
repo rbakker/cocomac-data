@@ -1,0 +1,1197 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 173,
+  "TextID": "IYSS87",
+  "Summary": "Iwai, E et al. (IYSS87)",
+  "Title": "Amygdalar connections with middle and inferior temporal gyri of the monkey",
+  "Abstract": "The origins and terminations of the amygdalar connections with middle (ITm) and inferior temporal (ITi) gyri of inferotemporal cortex (area TE) were studied in Japanese monkeys by the horseradish peroxidase method. The ITm gyrus received a major projection from the lateral basal nucleus and a minor one from the accessory basal nucleus of the amygdala, whereas it sent a major projection to the lateral nucleus and a minor one to the lateral basal nucleus. The ITi gyrus had only minor amygdalar projections from the medial basal nucleus and to the medial basal and lateral nuclei.",
+  "Year": 1987,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Iwai, E",
+    "Yukie, M",
+    "Suyama, H",
+    "Shirakawa, S"
+  ],
+  "JournalArticle": {
+    "ID": 167,
+    "PMID": 3441299,
+    "Journal": "Neurosci. Lett.",
+    "Volume": "83",
+    "Pages": "25-29"
+  },
+  "BrainMap": {
+    "ID": 173,
+    "BrainMap": "IYSS87",
+    "Delineation_BrainSites": 8,
+    "UnspecificAdoption_BrainSites": 11,
+    "Delineation": {
+      "ID": 126,
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "Fig. 1A(b)",
+      "Region_Parcellation": "Middle and inferior temporal gyrus (ITm & ITi), parahippocampal gyrus (TF & TH), perirhinal cortex (35), temporal pole area TG, area TEO",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. \r\n... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25)\r\n\"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)).\r\n...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "RelatedMaps": "BB47, B05",
+      "Comments": "[17]= Bonin and Bailey (1947)\r\n[2]= Brodmann (1905)"
+    },
+    "UnspecificAdoption": {
+      "ID": 80,
+      "Citation": "\"The nuclear classification of the amygdalar complex was the same as in the previous studies [1, 3, 11]; the  amygdala was divided into 9 nuclei and their positions are shown in Fig. 1B,C.\" (p. 26)",
+      "Comments": "The referred studies are Amaral and Price (1984), Crosby and Humphrey (1941), and Iwai and Yukie (1987).\r\nFigure 1 shows antero-  and retrograde labeling of the amygdaloid nuclei; there is no figure showing the parcellation of the amygdaloid complex without labeling."
+    },
+    "Methods": [
+      {
+        "ID": 195,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "Neutral Red Stain",
+        "Reference_Text": "p. 26"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 3345,
+        "BrainSite": "IYSS87-35",
+        "Acronym": "35 - AREA 35",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3346,
+        "BrainSite": "IYSS87-IT",
+        "Acronym": "IT - INFEROTEMPORAL CORTEX (VISUAL AREA)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3347,
+        "BrainSite": "IYSS87-ITi",
+        "Acronym": "ITI - INFEROTEMPORAL GYRUS, INFERIOR TEMPORAL GYRU",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3348,
+        "BrainSite": "IYSS87-ITm",
+        "Acronym": "ITM - INFEROTEMPORAL GYRUS, MIDDLE TEMPORAL GYRUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3349,
+        "BrainSite": "IYSS87-TEO",
+        "Acronym": "TEO - POSTERIOR INFERIOR TEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3350,
+        "BrainSite": "IYSS87-TF",
+        "Acronym": "TF - TEMPORAL AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3351,
+        "BrainSite": "IYSS87-TG",
+        "Acronym": "TG - TEMPOROPOLAR AREA TG",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3352,
+        "BrainSite": "IYSS87-TH",
+        "Acronym": "TH - TEMPORAL AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3353,
+        "BrainSite": "IYSS87-A",
+        "Acronym": "A - ANTERIOR AMYGDALOID NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3354,
+        "BrainSite": "IYSS87-AB",
+        "Acronym": "AB - ACCESSORY BASAL NUCLEUS (AMYGDALA)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3355,
+        "BrainSite": "IYSS87-pam",
+        "Acronym": "PAM - PERIAMYGDALOID CORTEX",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3356,
+        "BrainSite": "IYSS87-AH",
+        "Acronym": "AH - AMYGDALO-HIPPOCAMPAL AREA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3357,
+        "BrainSite": "IYSS87-CE",
+        "Acronym": "CE - CENTRAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3358,
+        "BrainSite": "IYSS87-Co",
+        "Acronym": "CO - CORTICAL NUCLEUS (AMYGDALA)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3359,
+        "BrainSite": "IYSS87-EC",
+        "Acronym": "EC - ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3360,
+        "BrainSite": "IYSS87-L",
+        "Acronym": "L - LATERAL NUCLEUS, AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3361,
+        "BrainSite": "IYSS87-LB",
+        "Acronym": "LB - LATERAL BASAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3362,
+        "BrainSite": "IYSS87-MB",
+        "Acronym": "MB - MEDIAL BASAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3363,
+        "BrainSite": "IYSS87-ME",
+        "Acronym": "ME - MEDIAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4368,
+      "BrainSite_A": "APPC92-AAA",
+      "BrainSite_B": "IYSS87-A",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 4369,
+      "BrainSite_A": "APPC92-AB",
+      "BrainSite_B": "IYSS87-AB",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 4370,
+      "BrainSite_A": "APPC92-AHA",
+      "BrainSite_B": "IYSS87-AH",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 4371,
+      "BrainSite_A": "APPC92-Bpc",
+      "BrainSite_B": "IYSS87-MB",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 4372,
+      "BrainSite_A": "APPC92-CE",
+      "BrainSite_B": "IYSS87-CE",
+      "RelationCode": "I",
+      "BrainSite_B_text": "IYSS87-Ce",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 4373,
+      "BrainSite_A": "APPC92-L",
+      "BrainSite_B": "IYSS87-L",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 4374,
+      "BrainSite_A": "IYSS87-IT",
+      "BrainSite_B": "BB47-TE",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4375,
+      "BrainSite_A": "APPC92-Bi",
+      "BrainSite_B": "IYSS87-LB",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 4376,
+      "BrainSite_A": "APPC92-Bmc",
+      "BrainSite_B": "IYSS87-LB",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 4377,
+      "BrainSite_A": "IY87-A",
+      "BrainSite_B": "IYSS87-A",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4378,
+      "BrainSite_A": "IY87-AB",
+      "BrainSite_B": "IYSS87-AB",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4379,
+      "BrainSite_A": "IY87-pam",
+      "BrainSite_B": "IYSS87-pam",
+      "RelationCode": "I",
+      "BrainSite_A_text": "IY87-PAM",
+      "BrainSite_B_text": "IYSS87-PAM",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4380,
+      "BrainSite_A": "IYSS87-A",
+      "BrainSite_B": "AP84-AAA",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4381,
+      "BrainSite_A": "IYSS87-AH",
+      "BrainSite_B": "AP84-AHA",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4382,
+      "BrainSite_A": "IYSS87-CE",
+      "BrainSite_B": "AP84-C",
+      "RelationCode": "I",
+      "BrainSite_A_text": "IYSS87-Ce",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4383,
+      "BrainSite_A": "IYSS87-EC",
+      "BrainSite_B": "AP84-EC",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4384,
+      "BrainSite_A": "IYSS87-ITi",
+      "BrainSite_B": "B05-20",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4385,
+      "BrainSite_A": "IYSS87-ITm",
+      "BrainSite_B": "B05-21",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4386,
+      "BrainSite_A": "IYSS87-L",
+      "BrainSite_B": "AP84-L",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4387,
+      "BrainSite_A": "IYSS87-ME",
+      "BrainSite_B": "AP84-M",
+      "RelationCode": "I",
+      "BrainSite_A_text": "IYSS87-Me",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4388,
+      "BrainSite_A": "IYSS87-pam",
+      "BrainSite_B": "AP84-PAC",
+      "RelationCode": "I",
+      "BrainSite_A_text": "IYSS87-Pam",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4389,
+      "BrainSite_A": "IY87-AHA",
+      "BrainSite_B": "IYSS87-AH",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4390,
+      "BrainSite_A": "IYSS87-TEO",
+      "BrainSite_B": "BB47-TEO",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4391,
+      "BrainSite_A": "IYSS87-TF",
+      "BrainSite_B": "BB47-TF",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4392,
+      "BrainSite_A": "IYSS87-TG",
+      "BrainSite_B": "BB47-TG",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4393,
+      "BrainSite_A": "IYSS87-TH",
+      "BrainSite_B": "BB47-TH",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4394,
+      "BrainSite_A": "IYSS87-Co",
+      "BrainSite_B": "AP84-COa",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4395,
+      "BrainSite_A": "IYSS87-Co",
+      "BrainSite_B": "AP84-COp",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4396,
+      "BrainSite_A": "IYSS87-IT",
+      "BrainSite_B": "IYSS87-ITi",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "A",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4397,
+      "BrainSite_A": "IYSS87-IT",
+      "BrainSite_B": "IYSS87-ITm",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "A",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4398,
+      "BrainSite_A": "IYSS87-ITi",
+      "BrainSite_B": "BB47-TE",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4399,
+      "BrainSite_A": "IYSS87-ITm",
+      "BrainSite_B": "BB47-TE",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4400,
+      "BrainSite_A": "IY87-CE",
+      "BrainSite_B": "IYSS87-CE",
+      "RelationCode": "I",
+      "BrainSite_A_text": "IY87-Ce",
+      "BrainSite_B_text": "IYSS87-Ce",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4401,
+      "BrainSite_A": "IY87-Co",
+      "BrainSite_B": "IYSS87-Co",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4402,
+      "BrainSite_A": "IY87-EC",
+      "BrainSite_B": "IYSS87-EC",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4403,
+      "BrainSite_A": "IY87-L",
+      "BrainSite_B": "IYSS87-L",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4404,
+      "BrainSite_A": "IY87-LB",
+      "BrainSite_B": "IYSS87-LB",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4405,
+      "BrainSite_A": "IY87-MB",
+      "BrainSite_B": "IYSS87-MB",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    },
+    {
+      "ID": 4406,
+      "BrainSite_A": "IY87-ME",
+      "BrainSite_B": "IYSS87-ME",
+      "RelationCode": "I",
+      "BrainSite_B_text": "IYSS87-Me",
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "- / 1",
+      "PDC_Relation": "H",
+      "Citation": "\"Middle and inferior temporal (ITm and ITi, respectively) gyri of the macaque monkey are collectively called inferotemporal (IT) cortex. Both the gyri are cytoarchitectonically classified as a unitary area TE [17 ] and ...It is also true, however, that the IT cortex of Cercopitecus is divided into areas 21 and 20 [2] that correspond approximately ITm and ITi gyri, respectively. ... Even a question whether the distributions of amygdalar connections with the ITm (or Brodmann's area 21) and ITi (or area 10) gyri differ from each other has not yet been examined.\" (p. 25) \"The IT cortex was divided into 2 subdivisions of ITm and ITi gyri; their border was established as the anterior middle temporal sulcus and its caudal extension (Fig. 1A(b)). ...\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)\" (p. 26)",
+      "Comments": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 309,
+      "Reference_Text": "pp. 25-26",
+      "Reference_Figures": "Figs. 1A (a-b)",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 309,
+        "Nbr_AllAnimals": "6",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 340,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "6"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1267,
+          "BrainSite": "IYSS87-ITm",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 26",
+          "Reference_Figures": "Figs. 1A (a), 2A",
+          "Citation": "\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0,05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1695,
+              "Reference_Text": "p. 26",
+              "Reference_Figures": "Fig. 1B",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 19646,
+                  "BrainSite": "IYSS87-EC",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19647,
+                  "BrainSite": "IYSS87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "2",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19648,
+                  "BrainSite": "IYSS87-AH",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19649,
+                  "BrainSite": "IYSS87-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19650,
+                  "BrainSite": "IYSS87-Co",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19651,
+                  "BrainSite": "IYSS87-A",
+                  "PDC_Site": "M",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19652,
+                  "BrainSite": "IYSS87-MB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19653,
+                  "BrainSite": "IYSS87-CE",
+                  "PDC_Site": "M",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19654,
+                  "BrainSite": "IYSS87-AB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19655,
+                  "BrainSite": "IYSS87-L",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19656,
+                  "BrainSite": "IYSS87-pam",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1696,
+              "Reference_Text": "p. 26",
+              "Reference_Figures": "Fig. 1B",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19657,
+                  "BrainSite": "IYSS87-CE",
+                  "PDC_Site": "M",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19658,
+                  "BrainSite": "IYSS87-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19659,
+                  "BrainSite": "IYSS87-pam",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19660,
+                  "BrainSite": "IYSS87-AB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "2",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19661,
+                  "BrainSite": "IYSS87-L",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19662,
+                  "BrainSite": "IYSS87-A",
+                  "PDC_Site": "M",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19663,
+                  "BrainSite": "IYSS87-EC",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19664,
+                  "BrainSite": "IYSS87-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19665,
+                  "BrainSite": "IYSS87-Co",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19666,
+                  "BrainSite": "IYSS87-AH",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19667,
+                  "BrainSite": "IYSS87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1268,
+          "BrainSite": "IYSS87-ITi",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 26",
+          "Reference_Figures": "Figs. 1A (a), 2B",
+          "Citation": "\"The loci and extents of HRP injectioon sites in 6 cases are indicated in Fig. 1Aa. Photomicrographs of the injection sites from the ITm case 2 and ITi case 4 are shown in Fig. 2A and B, respectively. ...Each injection site was well localized within either ITm or ITi gyrus. It should be noted here that these injection sites were located within the cytoarchitectonic area TE (Fig. 1Ab), and did not extend into the bordering areas TEO, TG, TF, TH [17] and 35 (perirhinal area) [2], although the injection site of the case 1 extended slightly into area TG.\" (p. 26)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0,05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1697,
+              "Reference_Text": "pp. 26, 28",
+              "Reference_Figures": "Figs. 1C, 2C",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 19668,
+                  "BrainSite": "IYSS87-EC",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19669,
+                  "BrainSite": "IYSS87-L",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "2",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19670,
+                  "BrainSite": "IYSS87-pam",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19671,
+                  "BrainSite": "IYSS87-A",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19672,
+                  "BrainSite": "IYSS87-AB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19673,
+                  "BrainSite": "IYSS87-Co",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19674,
+                  "BrainSite": "IYSS87-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "2",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19675,
+                  "BrainSite": "IYSS87-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19676,
+                  "BrainSite": "IYSS87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19677,
+                  "BrainSite": "IYSS87-CE",
+                  "PDC_Site": "M",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1698,
+              "Reference_Text": "pp. 26, 28",
+              "Reference_Figures": "Figs. 1C, 2C",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19678,
+                  "BrainSite": "IYSS87-EC",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19679,
+                  "BrainSite": "IYSS87-Co",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19680,
+                  "BrainSite": "IYSS87-MB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "2",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19681,
+                  "BrainSite": "IYSS87-AH",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19682,
+                  "BrainSite": "IYSS87-AB",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19683,
+                  "BrainSite": "IYSS87-pam",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19684,
+                  "BrainSite": "IYSS87-L",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19685,
+                  "BrainSite": "IYSS87-CE",
+                  "PDC_Site": "M",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19686,
+                  "BrainSite": "IYSS87-ME",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19687,
+                  "BrainSite": "IYSS87-LB",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19688,
+                  "BrainSite": "IYSS87-A",
+                  "PDC_Site": "O",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

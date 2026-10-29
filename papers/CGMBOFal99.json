@@ -1,0 +1,725 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 76,
+  "TextID": "CGMBOFal99",
+  "Summary": "Caminiti, R et al. (CGMBOFal99)",
+  "Title": "Early coding of reaching: frontal and parietal association connections of parieto-occipital cortex",
+  "Abstract": "The ipsilateral association connections of the cortex of the dorsal part of the rostral bank of the parieto-occipital sulcus and of the adjoining posterior part of the superior parietal lobule were studied by using different retrograde fluorescent tracers. Fluoro-Ruby, Fast blue and Diamidino yellow were injected into visual area V6A, and dorso-caudal (PMdc, F2) and dorso-rostral (PMdr, F7) premotor cortex, respectively. The parietal area of injection had been previously characterized physiologically in behaving monkeys, through a variety of oculomotor and visuomanual tasks. Area V6A is mainly linked by reciprocal projections to parietal areas 7m, MIP (medial intraparietal) and PEa, and, to a lesser extent, to frontal areas PMdr (rostral dorsal premotor cortex, F7) and PMdc (F2). All these areas project to that part of the dorsocaudal premotor cortex that has a direct access to primary motor cortex. V6A is also connected to area F5 and, to a lesser extent, to 7a, ventral (VIP) and lateral (LIP) intraparietal areas. This pattern of association connections may explain the presence of visually-related and eye-position signals in premotor cortex, as well as the influence of information concerning arm position and movement direction on V6A neural activity. Area V6A emerges as a potential 'early' node of the distributed network underlying visually-guided reaching. In this network, reciprocal association connections probably impose, through re-entrant signalling, a recursive property to the operations leading to the composition of eye and hand motor commands.",
+  "Year": 1999,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Caminiti, R",
+    "Genuvesio, A",
+    "Marconi, B",
+    "Battaglia-Mayer, A",
+    "Onorati, P",
+    "Ferraina, S"
+  ],
+  "JournalArticle": {
+    "ID": 73,
+    "PMID": 10510199,
+    "Journal": "Eur. J. Neurosci.",
+    "Volume": "11",
+    "Pages": "3339-3345"
+  },
+  "BrainMap": {
+    "ID": 76,
+    "BrainMap": "CGMBOFal99",
+    "Delineation_BrainSites": 4,
+    "UnspecificAdoption_BrainSites": 19,
+    "Delineation": {
+      "ID": 57,
+      "Reference_Text": "pp. 3342-3344",
+      "Reference_Figures": "Figs. 2, 3"
+    },
+    "UnspecificAdoption": {
+      "ID": 39,
+      "Reference_Text": "p. 3344"
+    },
+    "Methods": [
+      {
+        "ID": 75,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "thionin",
+        "Reference_Text": "p. 3342"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 1630,
+        "BrainSite": "CGMBOFal99-MIP",
+        "Acronym": "MIP - MEDIAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 1631,
+        "BrainSite": "CGMBOFal99-PEa",
+        "Acronym": "PEA - UPPER BANK OF THE INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 1632,
+        "BrainSite": "CGMBOFal99-V6",
+        "Acronym": "V6 - VISUAL AREA 6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 1633,
+        "BrainSite": "CGMBOFal99-V6A",
+        "Acronym": "V6A - VISUAL AREA V6A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 1634,
+        "BrainSite": "CGMBOFal99-24c",
+        "Acronym": "24C - AREA 24C (ROSTRAL PART OF THE CINGULATE SULC",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1635,
+        "BrainSite": "CGMBOFal99-7a",
+        "Acronym": "7A - AREA 7A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1636,
+        "BrainSite": "CGMBOFal99-LIP",
+        "Acronym": "LIP - LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1637,
+        "BrainSite": "CGMBOFal99-M1",
+        "Acronym": "M1 - PRIMARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1638,
+        "BrainSite": "CGMBOFal99-PCD",
+        "Acronym": "PCD - PRECENTRAL DIMPLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1639,
+        "BrainSite": "CGMBOFal99-PEc",
+        "Acronym": "PEC - CAUDAL AND MEDIAL SUPERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1640,
+        "BrainSite": "CGMBOFal99-PMdc",
+        "Acronym": "PMDC - PREMOTOR CORTEX, DORSAL ASPECT (CAUDAL ZONE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1641,
+        "BrainSite": "CGMBOFal99-PMdr",
+        "Acronym": "PMDR - PREMOTOR CORTEX, DORSAL ASPECT (ROSTRAL ZON",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1642,
+        "BrainSite": "CGMBOFal99-preSMA",
+        "Acronym": "PRESMA - PRE-SUPPLEMENTARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1643,
+        "BrainSite": "CGMBOFal99-SMA",
+        "Acronym": "SMA - SUPPLEMENTARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1644,
+        "BrainSite": "CGMBOFal99-VIP",
+        "Acronym": "VIP - VENTRAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1645,
+        "BrainSite": "CGMBOFal99-7b",
+        "Acronym": "7B - AREA 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1646,
+        "BrainSite": "CGMBOFal99-7m",
+        "Acronym": "7M - AREA 7M",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1647,
+        "BrainSite": "CGMBOFal99-CMAd",
+        "Acronym": "CMAD - CAUDAL CINGULATE MOTOR AREA, DORSAL BANK",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1648,
+        "BrainSite": "CGMBOFal99-CMAv",
+        "Acronym": "CMAV - CAUDAL CINGULATE MOTOR AREA, VENTRAL BANK",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1649,
+        "BrainSite": "CGMBOFal99-F2",
+        "Acronym": "F2 - AGRANULAR FRONTAL AREA 2 (= CAUDAL DORSOLATER",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1650,
+        "BrainSite": "CGMBOFal99-F4",
+        "Acronym": "F4 - AGRANULAR FRONTAL AREA 4 (= CAUDAL VENTROLATE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1651,
+        "BrainSite": "CGMBOFal99-F5",
+        "Acronym": "F5 - AGRANULAR FRONTAL AREA 5 (= ROSTRAL VENTROLAT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1652,
+        "BrainSite": "CGMBOFal99-F7",
+        "Acronym": "F7 - AGRANULAR FRONTAL AREA 7 (= ROSTRAL DORSOLATE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "Methods": [
+    {
+      "ID": 129,
+      "Reference_Text": "pp. 3339-3342",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FR",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "20 d",
+      "Thickness_Sections": "40, 80",
+      "Animals": {
+        "ID": 129,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "3.5 and 3.7 kg",
+        "Details": [
+          {
+            "ID": 109,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 588,
+          "BrainSite": "CGMBOFal99-V6A",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 3342",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"Four injections (0,15 µl each) of FluoroRuby (FR, 10% in saline; Molecular Probe, Eugene, OR, USA), were made in V6A, in the dorsal part of the rostral bank of the parieto-occipital sulcus (Fig. 2, brain figurines), at 2 and 4 mm depth.\" p. 3342",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "0.6",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 726,
+              "Citation": "\"Because both the diffusion of tracers at the injection sites and the retrograde labelling were qualitatively similar in the two animals, results from only one of them are illustrated.\" p. 3342",
+              "Reference_Text": "p. 3344",
+              "Reference_Figures": "Figs. 2, 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 9385,
+                  "BrainSite": "CGMBOFal99-PMdc",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9386,
+                  "BrainSite": "CGMBOFal99-7m",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9387,
+                  "BrainSite": "CGMBOFal99-PEa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9388,
+                  "BrainSite": "CGMBOFal99-preSMA",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9389,
+                  "BrainSite": "CGMBOFal99-MIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9390,
+                  "BrainSite": "CGMBOFal99-7a",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9391,
+                  "BrainSite": "CGMBOFal99-PEc",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9392,
+                  "BrainSite": "CGMBOFal99-VIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9393,
+                  "BrainSite": "CGMBOFal99-PMdr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9394,
+                  "BrainSite": "CGMBOFal99-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9395,
+                  "BrainSite": "CGMBOFal99-F5",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 130,
+      "Reference_Text": "pp. 3339-3342",
+      "Reference_Figures": "-",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "26 d",
+      "Thickness_Sections": "40, 80",
+      "Animals": {
+        "ID": 130,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "3.5 and 3.7 kg",
+        "Details": [
+          {
+            "ID": 110,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 589,
+          "BrainSite": "CGMBOFal99-PMdr",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 3342",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"Four injections (0,15 µL each) of Fast blue (FB, 2% in saline; Sigma, St Louis, MO, USA) and Diamidino yellow (DY, 2% in saline; Sigma) were made in PMdr (F7) and PMdc (F2) (Fig. 2, brain figurines), respectively.\" p. 3342",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.6",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 727,
+              "Citation": "\"Because both the diffusion of tracers at the injection sites and the retrograde labelling were qualitatively similar in the two animals, results from only one of them are illustrated.\" p. 3342",
+              "Reference_Text": "p. 3342",
+              "Reference_Figures": "Figs. 2, 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 9396,
+                  "BrainSite": "CGMBOFal99-F5",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9397,
+                  "BrainSite": "CGMBOFal99-CMAv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9398,
+                  "BrainSite": "CGMBOFal99-PMdr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9399,
+                  "BrainSite": "CGMBOFal99-7m",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9400,
+                  "BrainSite": "CGMBOFal99-MIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9401,
+                  "BrainSite": "CGMBOFal99-PEc",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9402,
+                  "BrainSite": "CGMBOFal99-V6A",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9403,
+                  "BrainSite": "CGMBOFal99-preSMA",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9404,
+                  "BrainSite": "CGMBOFal99-PMdc",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9405,
+                  "BrainSite": "CGMBOFal99-7a",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 131,
+      "Reference_Text": "pp. 3339-3342",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "26 d",
+      "Thickness_Sections": "40, 80",
+      "Animals": {
+        "ID": 131,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "3.5 and 3.7 kg",
+        "Details": [
+          {
+            "ID": 111,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 590,
+          "BrainSite": "CGMBOFal99-PMdc",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 3342",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"Four injections (0,15 µL each) of Fast blue (FB, 2% in saline; Sigma, St Louis, MO, USA) and Diamidino yellow (DY, 2% in saline; Sigma) were made in PMdr (F7) and PMdc (F2) (Fig. 2, brain figurines), respectively.\" p. 3342",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.6",
+          "Concentration": "2%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 728,
+              "Citation": "\"Because both the diffusion of tracers at the injection sites and the retrograde labelling were qualitatively similar in the two animals, results from only one of them are illustrated.\" p. 3342",
+              "Reference_Text": "p. 3342",
+              "Reference_Figures": "Figs. 2, 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 9406,
+                  "BrainSite": "CGMBOFal99-CMAd",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9407,
+                  "BrainSite": "CGMBOFal99-F5",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9408,
+                  "BrainSite": "CGMBOFal99-PEc",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9409,
+                  "BrainSite": "CGMBOFal99-MIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9410,
+                  "BrainSite": "CGMBOFal99-PEa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9411,
+                  "BrainSite": "CGMBOFal99-7m",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9412,
+                  "BrainSite": "CGMBOFal99-7b",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9413,
+                  "BrainSite": "CGMBOFal99-SMA",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9414,
+                  "BrainSite": "CGMBOFal99-CMAv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 9415,
+                  "BrainSite": "CGMBOFal99-M1",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3349 @@
+{
+  "name": "cocomac-db",
+  "title": "CoCoMac 2014 (from the MySQL dump)",
+  "resources": [
+    {
+      "name": "abbreviations",
+      "title": "Abbreviations",
+      "type": "table",
+      "path": "data/Abbreviations.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Context",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Abbreviation",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Description",
+            "type": "string",
+            "mysqlType": "longtext"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ]
+      },
+      "rowCount": 131
+    },
+    {
+      "name": "abbreviations_context",
+      "title": "Abbreviations_Context",
+      "type": "table",
+      "path": "data/Abbreviations_Context.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Context",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Head",
+            "type": "string",
+            "mysqlType": "longtext"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ]
+      },
+      "rowCount": 20
+    },
+    {
+      "name": "brainmaps",
+      "title": "BrainMaps",
+      "type": "table",
+      "path": "data/BrainMaps.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Literature",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "BrainMap",
+            "type": "string",
+            "mysqlType": "varchar(16)"
+          },
+          {
+            "name": "Delineation_BrainSites",
+            "type": "integer",
+            "mysqlType": "smallint"
+          },
+          {
+            "name": "UnspecificAdoption_BrainSites",
+            "type": "integer",
+            "mysqlType": "smallint"
+          },
+          {
+            "name": "Comments",
+            "type": "string",
+            "mysqlType": "longtext"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Literature"
+            ],
+            "reference": {
+              "resource": "literature",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 459
+    },
+    {
+      "name": "brainmaps_brainsiteacronyms",
+      "title": "BrainMaps_BrainSiteAcronyms",
+      "type": "table",
+      "path": "data/BrainMaps_BrainSiteAcronyms.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Key",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Summary",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Acronym",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "FullName",
+            "type": "string",
+            "mysqlType": "varchar(100)"
+          },
+          {
+            "name": "LegacyID",
+            "type": "string",
+            "mysqlType": "varchar(20)"
+          },
+          {
+            "name": "BrainInfoID",
+            "type": "string",
+            "mysqlType": "varchar(20)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ]
+      },
+      "rowCount": 2377
+    },
+    {
+      "name": "brainmaps_brainsites",
+      "title": "BrainMaps_BrainSites",
+      "type": "table",
+      "path": "data/BrainMaps_BrainSites.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "BrainSite",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "ID_BrainMaps_BrainSiteAcronym",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "ID_BrainMap",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "SiteClass",
+            "type": "string",
+            "categories": [
+              {
+                "value": "$_$",
+                "label": "(not in BrainMaps_BrainSites_SiteClasses)"
+              },
+              {
+                "value": "Area_AlloCtx",
+                "label": "Area_AlloCtx"
+              },
+              {
+                "value": "Area_IsoCtx",
+                "label": "Area_IsoCtx"
+              },
+              {
+                "value": "Area_isoCtx",
+                "label": "(not in BrainMaps_BrainSites_SiteClasses)"
+              },
+              {
+                "value": "BrainRegion",
+                "label": "BrainRegion"
+              },
+              {
+                "value": "Lamina_Ctx",
+                "label": "Lamina_Ctx"
+              },
+              {
+                "value": "Lamina_SubCtx",
+                "label": "Lamina_SubCtx"
+              },
+              {
+                "value": "Neuron_Ensemble",
+                "label": "Neuron_Ensemble"
+              },
+              {
+                "value": "Nucl_SubCtx",
+                "label": "Nucl_SubCtx"
+              },
+              {
+                "value": "null",
+                "label": "(not in BrainMaps_BrainSites_SiteClasses)"
+              }
+            ],
+            "mysqlType": "varchar(20)"
+          },
+          {
+            "name": "SiteDef_Type",
+            "type": "string",
+            "categories": [
+              "A",
+              "D"
+            ],
+            "description": "D: site delineated in this map; A: adopted from another map",
+            "mysqlType": "varchar(1)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_BrainMaps_BrainSiteAcronym"
+            ],
+            "reference": {
+              "resource": "brainmaps_brainsiteacronyms",
+              "fields": [
+                "ID"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "ID_BrainMap"
+            ],
+            "reference": {
+              "resource": "brainmaps",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 8398
+    },
+    {
+      "name": "brainmaps_brainsites_siteclasses",
+      "title": "BrainMaps_BrainSites_SiteClasses",
+      "type": "table",
+      "path": "data/BrainMaps_BrainSites_SiteClasses.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "SiteClass",
+            "type": "string",
+            "mysqlType": "varchar(20)",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "SiteClass"
+        ]
+      },
+      "rowCount": 10
+    },
+    {
+      "name": "brainmaps_brainsites_sitetypes",
+      "title": "BrainMaps_BrainSites_SiteTypes",
+      "type": "table",
+      "path": "data/BrainMaps_BrainSites_SiteTypes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "SiteType",
+            "type": "string",
+            "mysqlType": "varchar(20)",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Description",
+            "type": "string",
+            "mysqlType": "text"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "SiteType"
+        ]
+      },
+      "rowCount": 13
+    },
+    {
+      "name": "brainmaps_delineation",
+      "title": "BrainMaps_Delineation",
+      "type": "table",
+      "path": "data/BrainMaps_Delineation.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_BrainMap",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Reference_Text",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Reference_Figures",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Region_Parcellation",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "Citation",
+            "type": "string",
+            "mysqlType": "longtext"
+          },
+          {
+            "name": "ImportantNewBrainSites",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "RelatedMaps",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Comments",
+            "type": "string",
+            "mysqlType": "longtext"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_BrainMap"
+            ],
+            "reference": {
+              "resource": "brainmaps",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 328
+    },
+    {
+      "name": "brainmaps_methods",
+      "title": "BrainMaps_Methods",
+      "type": "table",
+      "path": "data/BrainMaps_Methods.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_BrainMap",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Criterion",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "MethodicalDetails",
+            "type": "string",
+            "mysqlType": "longtext"
+          },
+          {
+            "name": "Reference_Text",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_BrainMap"
+            ],
+            "reference": {
+              "resource": "brainmaps",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 445
+    },
+    {
+      "name": "brainmaps_unspecificadoption",
+      "title": "BrainMaps_UnspecificAdoption",
+      "type": "table",
+      "path": "data/BrainMaps_UnspecificAdoption.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_BrainMap",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Reference_Text",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Citation",
+            "type": "string",
+            "mysqlType": "longtext"
+          },
+          {
+            "name": "Comments",
+            "type": "string",
+            "mysqlType": "longtext"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_BrainMap"
+            ],
+            "reference": {
+              "resource": "brainmaps",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 205
+    },
+    {
+      "name": "injections",
+      "title": "Injections",
+      "type": "table",
+      "path": "data/Injections.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Method",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "ID_BrainSite",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "PDC_Site",
+            "type": "string",
+            "categories": [
+              {
+                "value": "A",
+                "label": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures explicity support the text by showing present (or missing) label in areas defined by names and/or borders."
+              },
+              {
+                "value": "B",
+                "label": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures contradict the text by showing present (or missing)label in the respective area defined by names and/or borders."
+              },
+              {
+                "value": "C",
+                "label": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures contain information that neither supports nor contradicts the text, e.g. by showing label in brain regions without areal names or borders."
+              },
+              {
+                "value": "D",
+                "label": "The area is referred to by the author in the text/tables, but its identification is not clear. However, additional figures achieve a clear identification by showing the area with clear name and/or clear borders."
+              },
+              {
+                "value": "E",
+                "label": "The is referred to by the author in the text/tables, but its identification is not clear. Additional figures do not help to achieve a clear identification as they lack clear areal names and borders."
+              },
+              {
+                "value": "F",
+                "label": "The is named explicitly by the author in the  text/tables by its name and identified unambiguously. Figures are not shown."
+              },
+              {
+                "value": "G",
+                "label": "The area is referred to by the author in the text/tables, but identified without certainty. Figures are not shown."
+              },
+              {
+                "value": "H",
+                "label": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area with clear areal names and clear areal borders."
+              },
+              {
+                "value": "I",
+                "label": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area with clear areal names, but unclear/missing areal borders."
+              },
+              {
+                "value": "K",
+                "label": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area without clear areal names and or borders. Assignment is indirect by position and extent."
+              },
+              {
+                "value": "L",
+                "label": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal names and clear areal borders."
+              },
+              {
+                "value": "M",
+                "label": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal names, but unclear/missing areal borders."
+              },
+              {
+                "value": "O",
+                "label": "The area is not referred to by the text/tables. The figures show sections of the regional cortex where the area is situated and depict the area without clear areal names and or borders. Assignment is indirect by position and extent."
+              },
+              {
+                "value": "P",
+                "label": "The author/s do not refer to a delineated brain site by its name or acronym, but \r\n(i) use broad topographic labels to describe data OR \r\n(ii) display data on figures which lack areal names and borders, and for which none of the map(s) defined or adopted in the article is valid."
+              },
+              {
+                "value": "Q",
+                "label": "The information about the area is not from an original research report, but from a review article."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "a",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes decribe the precision of description/identification of a brain site.\r\nThis is not an evaluation of the truth value of the statements or the soundness of the methods.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "SiteType",
+            "type": "string",
+            "categories": [
+              {
+                "value": "$_$",
+                "label": "(not in BrainMaps_BrainSites_SiteTypes)"
+              },
+              {
+                "value": "Area_AlloCtx_2D",
+                "label": "This SiteType is used for the representation of experimental data referring to allocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. see the hippocampal brain sites CA1-CA4 in Blatt and Rosene 1998 and Barbas and Blatt 1995)."
+              },
+              {
+                "value": "Area_AlloCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to allocortical brain sites that are shown within a 3D space (e.g. a labelled area shown by several sections)."
+              },
+              {
+                "value": "Area_IsoCtx_2D",
+                "label": "This SiteType is used for the representation of experimental data referring to isocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. data on visual cortical brain sites shown by Distler et al. 1993)."
+              },
+              {
+                "value": "Area_IsoCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to isocortical BrainSites that are shown within a 3D space (e.g. a labelled area shown by several sections)."
+              },
+              {
+                "value": "Lamina_Ctx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to single cortical laminae that are shown by sections perpendicular or oblique to their main orientation. It should be used for allocortical brain sites that lack the typical six-layered organization of isocortical areas (for example, hippocampal brain sites CA1-CA4 in Yukie 2000) or isocortical brain sites with sublaminae (for example, visual area 17 in Hubel & Wiesel 1972). Each of the laminae in such an area should be represented separately."
+              },
+              {
+                "value": "Lamina_SubCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to single laminae of subcortical brain sites. These are normally shown by sections. This SiteType should be used for subcortical brain sites with laminar organization (e.g. layers of the superior colliculus in Huerta and Kaas 1988 or the superficial amygdaloid nuclei in Amaral et al. 1992). Each lamina of such layered nuclei should be represented separately."
+              },
+              {
+                "value": "Nucl_SubCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to subcortical nuclei and their subparts. These data are usually represented by sections (e.g. amygdaloid nuclei in Amaral et al. 1992 or thalamic nuclei in Olszewski 1952)."
+              },
+              {
+                "value": "Nucleus_SubCtx_3D",
+                "label": "(not in BrainMaps_BrainSites_SiteTypes)"
+              }
+            ],
+            "mysqlType": "varchar(20)"
+          },
+          {
+            "name": "Reference_Text",
+            "type": "string",
+            "mysqlType": "varchar(30)"
+          },
+          {
+            "name": "Reference_Figures",
+            "type": "string",
+            "mysqlType": "varchar(30)"
+          },
+          {
+            "name": "Citation",
+            "type": "string",
+            "mysqlType": "longtext"
+          },
+          {
+            "name": "Hemisphere",
+            "type": "string",
+            "categories": [
+              {
+                "value": "L",
+                "label": "The tracer injection is placed in the left hemisphere."
+              },
+              {
+                "value": "R",
+                "label": "The tracer injection is placed in the right hemisphere."
+              },
+              {
+                "value": "?",
+                "label": "It is unknown whether the tracer injection is placed in the left or right hemisphere."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "B",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "r",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes document the hemispheric localisation of the injected tracer.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "EC",
+            "type": "string",
+            "categories": [
+              {
+                "value": "P",
+                "label": "The injection affects parts of the BrainSite."
+              },
+              {
+                "value": "X",
+                "label": "The injection affects the BrainSite, but the spatial extent is unknown."
+              },
+              {
+                "value": "C",
+                "label": "The injection affects the BrainSite completely (i.e. all parts of it)."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "p",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the spatial extent/coverage of the source site by the injected tracer. Note that in the case of cortical areas these codes refer to the two-dimensional surface view, which differs from a true three-dimensional description.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "PDC_EC",
+            "type": "string",
+            "categories": [
+              {
+                "value": "A",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures support the text by showing clearly indicated label in areas with clear borders."
+              },
+              {
+                "value": "B",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures, showing clearly indicated label in areas with clear borders, contradict the text."
+              },
+              {
+                "value": "C",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures contain information that neither supports nor contradicts the text."
+              },
+              {
+                "value": "D",
+                "label": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nThis is complemented by additional figures showing clearly indicated label in areas with clear borders."
+              },
+              {
+                "value": "E",
+                "label": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nAdditional figures show label in areas without clear borders and thus do not resolve uncertainty completely."
+              },
+              {
+                "value": "F",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures are not shown."
+              },
+              {
+                "value": "G",
+                "label": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nAdditional figures are not shown."
+              },
+              {
+                "value": "H",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label and areas with clear borders. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "I",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show areas that have clear borders, but do not describe the label precisely. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "J",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label, but no clear areal borders. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "K",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures neither support show a precise description ofbthe label nor areas with clear borders. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "L",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label and areas with clear borders. They show brain sections of the regional cortex where the area is situated."
+              },
+              {
+                "value": "M",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show areas that have clear borders, but do not describe the label precisely. They show brain sections of the regional cortex where the area is situated."
+              },
+              {
+                "value": "N",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label, but no clear areal borders. They show brain sections of the regional cortex where the area is situated."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "-",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "c",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the precision of description of the extent of label or tracer substance in a given brain site. \r\nThis is not an evaluation of the truth value of the statements or the soundness of the methods.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "Volume",
+            "type": "string",
+            "mysqlType": "varchar(15)"
+          },
+          {
+            "name": "Concentration",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "AffectedNeighbours",
+            "type": "integer",
+            "mysqlType": "tinyint"
+          },
+          {
+            "name": "MethodicalProblems",
+            "type": "integer",
+            "mysqlType": "tinyint"
+          },
+          {
+            "name": "Comments",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Method"
+            ],
+            "reference": {
+              "resource": "methods",
+              "fields": [
+                "ID"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "ID_BrainSite"
+            ],
+            "reference": {
+              "resource": "brainmaps_brainsites",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 3279
+    },
+    {
+      "name": "injections_affectedsites",
+      "title": "Injections_AffectedSites",
+      "type": "table",
+      "path": "data/Injections_AffectedSites.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Injection",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "ID_AffectedSite",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "PDC_Site",
+            "type": "string",
+            "categories": [
+              {
+                "value": "A",
+                "label": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures explicity support the text by showing present (or missing) label in areas defined by names and/or borders."
+              },
+              {
+                "value": "B",
+                "label": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures contradict the text by showing present (or missing)label in the respective area defined by names and/or borders."
+              },
+              {
+                "value": "C",
+                "label": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures contain information that neither supports nor contradicts the text, e.g. by showing label in brain regions without areal names or borders."
+              },
+              {
+                "value": "D",
+                "label": "The area is referred to by the author in the text/tables, but its identification is not clear. However, additional figures achieve a clear identification by showing the area with clear name and/or clear borders."
+              },
+              {
+                "value": "E",
+                "label": "The is referred to by the author in the text/tables, but its identification is not clear. Additional figures do not help to achieve a clear identification as they lack clear areal names and borders."
+              },
+              {
+                "value": "F",
+                "label": "The is named explicitly by the author in the  text/tables by its name and identified unambiguously. Figures are not shown."
+              },
+              {
+                "value": "G",
+                "label": "The area is referred to by the author in the text/tables, but identified without certainty. Figures are not shown."
+              },
+              {
+                "value": "H",
+                "label": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area with clear areal names and clear areal borders."
+              },
+              {
+                "value": "I",
+                "label": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area with clear areal names, but unclear/missing areal borders."
+              },
+              {
+                "value": "K",
+                "label": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area without clear areal names and or borders. Assignment is indirect by position and extent."
+              },
+              {
+                "value": "L",
+                "label": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal names and clear areal borders."
+              },
+              {
+                "value": "M",
+                "label": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal names, but unclear/missing areal borders."
+              },
+              {
+                "value": "N",
+                "label": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal borders, but unclear/missing areal names."
+              },
+              {
+                "value": "O",
+                "label": "The area is not referred to by the text/tables. The figures show sections of the regional cortex where the area is situated and depict the area without clear areal names and or borders. Assignment is indirect by position and extent."
+              },
+              {
+                "value": "P",
+                "label": "The author/s do not refer to a delineated brain site by its name or acronym, but \r\n(i) use broad topographic labels to describe data OR \r\n(ii) display data on figures which lack areal names and borders, and for which none of the map(s) defined or adopted in the article is valid."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "a",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes decribe the precision of description/identification of a brain site.\r\nThis is not an evaluation of the truth value of the statements or the soundness of the methods.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "SiteType",
+            "type": "string",
+            "categories": [
+              {
+                "value": "$_$",
+                "label": "(not in BrainMaps_BrainSites_SiteTypes)"
+              },
+              {
+                "value": "Area_AlloCtx_2D",
+                "label": "This SiteType is used for the representation of experimental data referring to allocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. see the hippocampal brain sites CA1-CA4 in Blatt and Rosene 1998 and Barbas and Blatt 1995)."
+              },
+              {
+                "value": "Area_AlloCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to allocortical brain sites that are shown within a 3D space (e.g. a labelled area shown by several sections)."
+              },
+              {
+                "value": "Area_IsoCtx_2D",
+                "label": "This SiteType is used for the representation of experimental data referring to isocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. data on visual cortical brain sites shown by Distler et al. 1993)."
+              },
+              {
+                "value": "Area_IsoCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to isocortical BrainSites that are shown within a 3D space (e.g. a labelled area shown by several sections)."
+              },
+              {
+                "value": "Lamina_Ctx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to single cortical laminae that are shown by sections perpendicular or oblique to their main orientation. It should be used for allocortical brain sites that lack the typical six-layered organization of isocortical areas (for example, hippocampal brain sites CA1-CA4 in Yukie 2000) or isocortical brain sites with sublaminae (for example, visual area 17 in Hubel & Wiesel 1972). Each of the laminae in such an area should be represented separately."
+              },
+              {
+                "value": "Lamina_SubCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to single laminae of subcortical brain sites. These are normally shown by sections. This SiteType should be used for subcortical brain sites with laminar organization (e.g. layers of the superior colliculus in Huerta and Kaas 1988 or the superficial amygdaloid nuclei in Amaral et al. 1992). Each lamina of such layered nuclei should be represented separately."
+              },
+              {
+                "value": "Nucl_SubCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to subcortical nuclei and their subparts. These data are usually represented by sections (e.g. amygdaloid nuclei in Amaral et al. 1992 or thalamic nuclei in Olszewski 1952)."
+              },
+              {
+                "value": "Nucleus_SubCtx_3D",
+                "label": "(not in BrainMaps_BrainSites_SiteTypes)"
+              }
+            ],
+            "mysqlType": "varchar(20)"
+          },
+          {
+            "name": "EC",
+            "type": "string",
+            "categories": [
+              {
+                "value": "P",
+                "label": "The injection affects parts of the BrainSite."
+              },
+              {
+                "value": "X",
+                "label": "The injection affects the BrainSite, but the spatial extent is unclear."
+              },
+              {
+                "value": "C",
+                "label": "The injection affects the BrainSite completely (i.e. all parts of it)."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "N",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "n",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the spatial extent/coverage of the neighbours that are affected by the injection of tracer at the source site. Note that in the case of cortical areas these codes refer to the two-dimensional surface view, which differs from a true three-dimensional description.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "PDC_EC",
+            "type": "string",
+            "categories": [
+              {
+                "value": "A",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures support the text by showing clearly indicated label in areas with clear borders."
+              },
+              {
+                "value": "B",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures, showing clearly indicated label in areas with clear borders, contradict the text."
+              },
+              {
+                "value": "C",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures contain information that neither supports nor contradicts the text."
+              },
+              {
+                "value": "D",
+                "label": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nThis is complemented by additional figures showing clearly indicated label in areas with clear borders."
+              },
+              {
+                "value": "E",
+                "label": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nAdditional figures show label in areas without clear borders and thus do not resolve uncertainty completely."
+              },
+              {
+                "value": "F",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures are not shown."
+              },
+              {
+                "value": "G",
+                "label": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nAdditional figures are not shown."
+              },
+              {
+                "value": "H",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label and areas with clear borders. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "J",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label, but no clear areal borders. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "K",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures neither support show a precise description ofbthe label nor areas with clear borders. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "L",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label and areas with clear borders. They show brain sections of the regional cortex where the area is situated."
+              },
+              {
+                "value": "M",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show areas that have clear borders, but do not describe the label precisely. They show brain sections of the regional cortex where the area is situated."
+              },
+              {
+                "value": "N",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label, but no clear areal borders. They show brain sections of the regional cortex where the area is situated."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "-",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "l",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "n",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the precision of description of the extent of label or tracer substance in a given brain site. \r\nThis is not an evaluation of the truth value of the statements or the soundness of the methods.",
+            "mysqlType": "varchar(1)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Injection"
+            ],
+            "reference": {
+              "resource": "injections",
+              "fields": [
+                "ID"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "ID_AffectedSite"
+            ],
+            "reference": {
+              "resource": "brainmaps_brainsites",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 1611
+    },
+    {
+      "name": "injections_laminae",
+      "title": "Injections_Laminae",
+      "type": "table",
+      "path": "data/Injections_Laminae.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Injection",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Laminae",
+            "type": "string",
+            "description": "laminar pattern, one character per layer 1..6 (codebook context 6)",
+            "mysqlType": "varchar(10)"
+          },
+          {
+            "name": "PDC_Laminae",
+            "type": "string",
+            "categories": [
+              {
+                "value": "A",
+                "label": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nAdditional figures support the text by showing label in delineated laminae or by assigning symbols to particular laminar patterns."
+              },
+              {
+                "value": "B",
+                "label": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nAdditional figures clearly contradict the text by showing label in delineated laminae or by assigning specific symbols to particular laminar patterns."
+              },
+              {
+                "value": "C",
+                "label": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nAdditional figures contain ambiguous information that neither clearly supports nor clearly contradicts the text."
+              },
+              {
+                "value": "F",
+                "label": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nFigures contain no information about laminar patterns."
+              },
+              {
+                "value": "G",
+                "label": "The laminar pattern of the projection is stated in the text/tables in a way that requires interpretation. \r\nFigures contain no information about laminar patterns."
+              },
+              {
+                "value": "H",
+                "label": "The laminar pattern of the projection is stated by the figures in an unambiguous way by showing label in delineated laminae or by assigning specific symbols to particular laminar patterns. \r\nText/tables contain no information about laminar patterns."
+              },
+              {
+                "value": "I",
+                "label": "The laminar pattern of the projection is stated by the figures in a way that requires interpretation. \r\nText/tables contain no information about laminar pattern."
+              },
+              {
+                "value": "n",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the precision of description of the laminar pattern of label or tracer substance in an isocortical area. \r\nThis is not an evaluation of the truth value of the statements or the soundness of the methods.",
+            "mysqlType": "varchar(1)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Injection"
+            ],
+            "reference": {
+              "resource": "injections",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 237
+    },
+    {
+      "name": "intermaprelations",
+      "title": "InterMapRelations",
+      "type": "table",
+      "path": "data/InterMapRelations.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_BrainSite_A",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "ID_BrainSite_B",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "RelationCode",
+            "type": "string",
+            "categories": [
+              {
+                "value": "I",
+                "label": "BrainSite A is identical (i.e. co-extensive/synonymous) with BrainSite B."
+              },
+              {
+                "value": "S",
+                "label": "BrainSite A is a sub-structure of BrainSite B (i.e. B includes A)."
+              },
+              {
+                "value": "L",
+                "label": "BrainSite A is a suprastructure of BrainSite B (i.e. A includes B)."
+              },
+              {
+                "value": "O",
+                "label": "BrainSite A overlaps with BrainSite B (i.e. both brain sites contain some brain volume not contained by the other one)."
+              },
+              {
+                "value": "E",
+                "label": "BrainSite A contains a lamina B (The two-dimensional surface view of A is \"expanded\" to a three-dimensional view including the layer B)."
+              },
+              {
+                "value": "C",
+                "label": "BrainSite A is a lamina within BrainSite B (A is \"collapsed\" to become part of a two-dimensional surface view of B)."
+              },
+              {
+                "value": "$_",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "l",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes refer to the degree of overlap between to BrainSites from two different brain maps/partitioning schemes.",
+            "mysqlType": "varchar(2)"
+          },
+          {
+            "name": "BrainSite_A",
+            "type": "string",
+            "mysqlType": "varchar(35)"
+          },
+          {
+            "name": "BrainSite_B",
+            "type": "string",
+            "mysqlType": "varchar(35)"
+          },
+          {
+            "name": "ID_Literature",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Reference_Text",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Reference_Figures",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "PDC_Relation",
+            "type": "string",
+            "categories": [
+              {
+                "value": "A",
+                "label": "The relation of a brain site in the source map to another brain site in the target map is stated by the text/tables in an unambiguous way. \r\nAdditional figures support the text by either showing the two areas projected onto the same brain or by showing them on two juxtaposed figures of the same brain."
+              },
+              {
+                "value": "B",
+                "label": "The relation of a brain site in the source map to another brain site in the target map is stated by the text/tables in an unambiguous way. \r\nAdditional figures contradict the text by either showing the two areas projected onto the same brain or by showing them on two juxtaposed figures of the same brain."
+              },
+              {
+                "value": "C",
+                "label": "The relation of a brain site in the source map to another brain site in the target map is stated by the text/tables in an unambiguous way. \r\nAdditional figures contain ambiguous information that neither supports nor contradicts the text by showing the two maps on two different and not directly comparable brains."
+              },
+              {
+                "value": "D",
+                "label": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation. \r\nThis is complemented by additional figures which either show the two areas projected onto the same brain or show them on two juxtaposed figures of the same brain. The figures thus resolve uncertainty."
+              },
+              {
+                "value": "E",
+                "label": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation. \r\nAdditional figures do neither show the two areas projected onto the same brain nor do they show them on two juxtaposed figures of the same brain. Thus, they do not resolve the uncertainty completely."
+              },
+              {
+                "value": "F",
+                "label": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation. \r\nAdditional figures do neither show the two areas projected onto the same brain nor do they show them on two juxtaposed figures of the same brain. Thus, the figures do not resolve uncertainty completely. \r\nHowever, other articles which are being referred to for this relation eliminate the ambiguity by either clear textual statements or clear figures."
+              },
+              {
+                "value": "G",
+                "label": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation. \r\nAdditional figures do neither show the two areas projected onto the same brain nor do they show them on two juxtaposed figures of the same brain. Thus, the figures do not resolve uncertainty completely. \r\nOther articles which are being referred to for this relation do not eliminate the ambiguity either."
+              },
+              {
+                "value": "H",
+                "label": "The relation of a brain site in the source map to another brain site in the target map is stated by the text/tables in an unambiguous way. \r\nFigures contain no information."
+              },
+              {
+                "value": "I",
+                "label": "The relation of a brain site in the source map to another brain site in the target map is stated by the text/tables in a way that requires interpretation or is explicitly mentioned by the author to be uncertain. Figures contain no information. \r\nThis case includes statements where a given area is simultaneously related to several brain maps or where two areas of different areas are simply juxtaposed without directly mentioning their relation."
+              },
+              {
+                "value": "J",
+                "label": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation or is explicitly mentioned by the author to be uncertain, whilst figures contain no information. \r\nHowever, other articles which are being referred to for this relation eliminate the ambiguity by either clear textual statements or clear figures."
+              },
+              {
+                "value": "K",
+                "label": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation or is explicitly mentioned by the author to be uncertain, whilst figures contain no information. \r\nOther articles which are being referred to for this relation do not eliminate the ambiguity either."
+              },
+              {
+                "value": "L",
+                "label": "The relation of a brain site in the source map to another in the target map is stated by the figures in an unambiguous way, i.e. they either show the two areas projected onto the same brain or show them on two juxtaposed figures of the same brain. \r\nText/tables contain no information."
+              },
+              {
+                "value": "M",
+                "label": "The relation of a brain site in  the source map to another brain site in the target map is stated by the figures in a way that requires interpretation, i.e. they show the two maps on two different and not directly comparable brains. Text/tables contain no information"
+              },
+              {
+                "value": "N",
+                "label": "The relation of a brain site in  the source map to another brain site in the target map is stated by the figures in a way that requires interpretation, i.e. they show the two maps on two different and not directly comparable brains. \r\nText/tables contain no information. However, other articles which are being refered to resolve the uncertainty by either textual or figural information."
+              },
+              {
+                "value": "O",
+                "label": "The relation of a brain site in the source map to another brain site in the target map is stated by the figures in a way that requires interpretation, i.e. they show the two maps on two different and not directly comparable brains. \r\nText/tables contain no information. Other articles which are being referred to do not manage to resolve the uncertainty either."
+              },
+              {
+                "value": "P",
+                "label": "As there is no direct information available, the relation of a brain site in the source map to another brain site in the target map can only be assumed because of its name or by comparing the maps for gross anatomical landmarks."
+              },
+              {
+                "value": "Q",
+                "label": "This code is reserved for relations that contain BrainSites of the General Map (GM). This concerns both (i) relations between BrainSites from original maps (OM) and GM and (ii) relations between BrainSites in GM only."
+              },
+              {
+                "value": "S",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the precision of description of inter-map relations of areas. \r\nThis is not an evaluation of the truth value of the statements or the soundness of the methods.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "Citation",
+            "type": "string",
+            "mysqlType": "longtext"
+          },
+          {
+            "name": "Comments",
+            "type": "string",
+            "mysqlType": "longtext"
+          },
+          {
+            "name": "Corrected_RelationCode",
+            "type": "string",
+            "description": "a curator's correction of RelationCode; '-' switches the relation off (see the view InterMapRelations_clean)",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "Corrected_Why",
+            "type": "string",
+            "description": "the curator's reason for the correction",
+            "mysqlType": "varchar(1024)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_BrainSite_A"
+            ],
+            "reference": {
+              "resource": "brainmaps_brainsites",
+              "fields": [
+                "ID"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "ID_BrainSite_B"
+            ],
+            "reference": {
+              "resource": "brainmaps_brainsites",
+              "fields": [
+                "ID"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "ID_Literature"
+            ],
+            "reference": {
+              "resource": "literature",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 8979
+    },
+    {
+      "name": "labelledsites_data",
+      "title": "LabelledSites_Data",
+      "type": "table",
+      "path": "data/LabelledSites_Data.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Description",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "ID_BrainSite",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "PDC_Site",
+            "type": "string",
+            "categories": [
+              {
+                "value": "A",
+                "label": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures explicity support the text by showing present (or missing) label in areas defined by names and/or borders."
+              },
+              {
+                "value": "B",
+                "label": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures contradict the text by showing present (or missing)label in the respective area defined by names and/or borders."
+              },
+              {
+                "value": "C",
+                "label": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures contain information that neither supports nor contradicts the text, e.g. by showing label in brain regions without areal names or borders."
+              },
+              {
+                "value": "D",
+                "label": "The area is referred to by the author in the text/tables, but its identification is not clear. However, additional figures achieve a clear identification by showing the area with clear name and/or clear borders."
+              },
+              {
+                "value": "E",
+                "label": "The is referred to by the author in the text/tables, but its identification is not clear. Additional figures do not help to achieve a clear identification as they lack clear areal names and borders."
+              },
+              {
+                "value": "F",
+                "label": "The is named explicitly by the author in the  text/tables by its name and identified unambiguously. Figures are not shown."
+              },
+              {
+                "value": "G",
+                "label": "The area is referred to by the author in the text/tables, but identified without certainty. Figures are not shown."
+              },
+              {
+                "value": "H",
+                "label": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area with clear areal names and clear areal borders."
+              },
+              {
+                "value": "I",
+                "label": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area with clear areal names, but unclear/missing areal borders."
+              },
+              {
+                "value": "J",
+                "label": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area with clear areal borders, but unclear/missing areal names."
+              },
+              {
+                "value": "K",
+                "label": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area without clear areal names and or borders. Assignment is indirect by position and extent."
+              },
+              {
+                "value": "L",
+                "label": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal names and clear areal borders."
+              },
+              {
+                "value": "M",
+                "label": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal names, but unclear/missing areal borders."
+              },
+              {
+                "value": "N",
+                "label": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal borders, but unclear/missing areal names."
+              },
+              {
+                "value": "O",
+                "label": "The area is not referred to by the text/tables. The figures show sections of the regional cortex where the area is situated and depict the area without clear areal names and or borders. Assignment is indirect by position and extent."
+              },
+              {
+                "value": "P",
+                "label": "The author/s do not refer to a delineated brain site by its name or acronym, but \r\n(i) use broad topographic labels to describe data OR \r\n(ii) display data on figures which lack areal names and borders, and for which none of the map(s) defined or adopted in the article is valid."
+              },
+              {
+                "value": "Q",
+                "label": "The information about the area is not from an original research report, but from a review article."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "c",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "f",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "g",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "h",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "i",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "l",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes decribe the precision of description/identification of a brain site.\r\nThis is not an evaluation of the truth value of the statements or the soundness of the methods.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "SiteType",
+            "type": "string",
+            "categories": [
+              {
+                "value": "$_$",
+                "label": "(not in BrainMaps_BrainSites_SiteTypes)"
+              },
+              {
+                "value": "Area_AlloCtx_2D",
+                "label": "This SiteType is used for the representation of experimental data referring to allocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. see the hippocampal brain sites CA1-CA4 in Blatt and Rosene 1998 and Barbas and Blatt 1995)."
+              },
+              {
+                "value": "Area_AlloCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to allocortical brain sites that are shown within a 3D space (e.g. a labelled area shown by several sections)."
+              },
+              {
+                "value": "Area_IsoCtx_2D",
+                "label": "This SiteType is used for the representation of experimental data referring to isocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. data on visual cortical brain sites shown by Distler et al. 1993)."
+              },
+              {
+                "value": "Area_IsoCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to isocortical BrainSites that are shown within a 3D space (e.g. a labelled area shown by several sections)."
+              },
+              {
+                "value": "Area_isoCtx_2D",
+                "label": "(not in BrainMaps_BrainSites_SiteTypes)"
+              },
+              {
+                "value": "Band_Ctx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to three-dimensional structurally homogenous bands of tissue across several or all cortical laminae within a cortical area (e.g. thick, thin and pale stripes defined by cytochrome oxidase staining in area V2). In other words, this type refers to \"intra-areal volumes\". Note: this type is restricted to structurally homogenous neuronal populations in the cortex; for subcortical and highly distributed populations of neurons, choose the type \u201cNeuron_Ensemble_3D\u201d instead."
+              },
+              {
+                "value": "BrainRegion_3D",
+                "label": "BrainRegion_3D"
+              },
+              {
+                "value": "Lamina_Ctx_2D",
+                "label": "This SiteType is used for the representation of experimental data referring to single cortical laminae that are shown by 2D views, e.g. sections tangential to their main orientation. It should be used for allocortical brain sites that lack the typical six-layered organization of isocortical areas (for example, hippocampal brain sites CA1-CA4 in Yukie 2000) or isocortical brain sites with sublaminae (for example, visual area 17 in Hubel & Wiesel 1972). Each of the laminae in such an area should be represented separately."
+              },
+              {
+                "value": "Lamina_Ctx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to single cortical laminae that are shown by sections perpendicular or oblique to their main orientation. It should be used for allocortical brain sites that lack the typical six-layered organization of isocortical areas (for example, hippocampal brain sites CA1-CA4 in Yukie 2000) or isocortical brain sites with sublaminae (for example, visual area 17 in Hubel & Wiesel 1972). Each of the laminae in such an area should be represented separately."
+              },
+              {
+                "value": "Lamina_SubCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to single laminae of subcortical brain sites. These are normally shown by sections. This SiteType should be used for subcortical brain sites with laminar organization (e.g. layers of the superior colliculus in Huerta and Kaas 1988 or the superficial amygdaloid nuclei in Amaral et al. 1992). Each lamina of such layered nuclei should be represented separately."
+              },
+              {
+                "value": "Neuron_Ensemble_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to general populations of neurons. These populations can be defined by arbitrary criteria (e.g. all pyramidal cells within a given area, all calbindin-positive cells within a given lamina, all dopaminergic neurons of a given nucleus, etc.). Also, they may consist of spatially distributed neurons or form a continuous block of tissue.  This SiteType thus is the most general type above the single neuron level."
+              },
+              {
+                "value": "Neuron_Soma_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to the soma of a single neuron."
+              },
+              {
+                "value": "Nucl_SubCtx_3D",
+                "label": "This SiteType is used for the representation of experimental data referring to subcortical nuclei and their subparts. These data are usually represented by sections (e.g. amygdaloid nuclei in Amaral et al. 1992 or thalamic nuclei in Olszewski 1952)."
+              },
+              {
+                "value": "Nucleus_SubCtx_3D",
+                "label": "(not in BrainMaps_BrainSites_SiteTypes)"
+              }
+            ],
+            "mysqlType": "varchar(20)"
+          },
+          {
+            "name": "EC",
+            "type": "string",
+            "categories": [
+              {
+                "value": "N",
+                "label": "No label is found at the brain site."
+              },
+              {
+                "value": "P",
+                "label": "Label is found in parts of the brain site."
+              },
+              {
+                "value": "X",
+                "label": "Label is found within the brain site, but the spatial extent is unclear."
+              },
+              {
+                "value": "C",
+                "label": "Label is found in all parts of the brain site (i.e. label affects the brain site completely)."
+              },
+              {
+                "value": "$_",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "nu",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the spatial extent/coverage of the label at the target site following transport of injected tracer. Note that in the case of cortical areas these codes refer to the two-dimensional surface view, which differs from a true three-dimensional description.",
+            "mysqlType": "varchar(2)"
+          },
+          {
+            "name": "PDC_EC",
+            "type": "string",
+            "categories": [
+              {
+                "value": "A",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures support the text by showing clearly indicated label in areas with clear borders."
+              },
+              {
+                "value": "B",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures, showing clearly indicated label in areas with clear borders, contradict the text."
+              },
+              {
+                "value": "C",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures contain information that neither supports nor contradicts the text."
+              },
+              {
+                "value": "D",
+                "label": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nThis is complemented by additional figures showing clearly indicated label in areas with clear borders."
+              },
+              {
+                "value": "E",
+                "label": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nAdditional figures show label in areas without clear borders and thus do not resolve uncertainty completely."
+              },
+              {
+                "value": "F",
+                "label": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures are not shown."
+              },
+              {
+                "value": "G",
+                "label": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nAdditional figures are not shown."
+              },
+              {
+                "value": "H",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label and areas with clear borders. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "I",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show areas that have clear borders, but do not describe the label precisely. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "J",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label, but no clear areal borders. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "K",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures neither support show a precise description ofbthe label nor areas with clear borders. They provide an overview of the regional cortex where the area is situated."
+              },
+              {
+                "value": "L",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label and areas with clear borders. They show brain sections of the regional cortex where the area is situated."
+              },
+              {
+                "value": "M",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show areas that have clear borders, but do not describe the label precisely. They show brain sections of the regional cortex where the area is situated."
+              },
+              {
+                "value": "N",
+                "label": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label, but no clear areal borders. They show brain sections of the regional cortex where the area is situated."
+              },
+              {
+                "value": "O",
+                "label": "The extent of the label within an area is not stated by the text/tables. The figures neither show a precise description of the label nor areas with clear borders. They show brain sections of the regional cortex where the area is situated."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "-",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "c",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "d",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "f",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "g",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "h",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "j",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "l",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "n",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the precision of description of the extent of label or tracer substance in a given brain site. \r\nThis is not an evaluation of the truth value of the statements or the soundness of the methods.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "Density",
+            "type": "string",
+            "categories": [
+              {
+                "value": "0",
+                "label": "No label is found at the brain site."
+              },
+              {
+                "value": "1",
+                "label": "Label is of sparse/low density/strength (relative to label strength in other brain sites labelled by the same injection)."
+              },
+              {
+                "value": "2",
+                "label": "Label is of moderate density/strength (relative to label strength in other brain sites labelled by the same injection)."
+              },
+              {
+                "value": "3",
+                "label": "Label is of strong/heavy/high density/strength (relative to label strength in other brain sites labelled by the same injection)."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "X",
+                "label": "Label is present, but of unknown density/strength."
+              },
+              {
+                "value": "x",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "categoriesOrdered": true,
+            "description": "These codes refer to the density or strength of the label found at a target site (as opposed to the injection site).",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "PDC_Density",
+            "type": "string",
+            "categories": [
+              {
+                "value": "A",
+                "label": "The density of labelling is stated by the text/tables in one of the following terms: dense/heavy, moderate/medium, sparse/light. \r\nInformation provided by figures supports the text."
+              },
+              {
+                "value": "B",
+                "label": "The density of labelling is stated by the text/tables in one of the following terms: dense/heavy, moderate/medium, sparse/light. \r\nInformation provided by figures is contradictory to that of the text."
+              },
+              {
+                "value": "C",
+                "label": "The density of labelling is stated by the text/tables in one of the following terms: dense/heavy, moderate/medium, sparse/light. \r\nInformation provided by figures neither supports nor contradicts the text."
+              },
+              {
+                "value": "D",
+                "label": "The density of labelling is described by the text/tables in an imprecise or ambiguous way. \r\nInformation provided by the figures complements the text."
+              },
+              {
+                "value": "E",
+                "label": "The density of labelling is described by the text/tables in an imprecise or ambiguous way. \r\nInformation provided by the figures does not help to achieve certainty."
+              },
+              {
+                "value": "F",
+                "label": "The density of labelling is stated by the text/tables unambiguously in one of the following terms: dense/heavy, moderate/medium, sparse/light. \r\nFigures contain no information about labelling density."
+              },
+              {
+                "value": "G",
+                "label": "The density of labelling is described by the text/tables in a way that requires interpretation. \r\nFigures contain no information about labelling density."
+              },
+              {
+                "value": "H",
+                "label": "The density of labelling is not described by the text/tables. \r\nThe figures contain unambiguous information."
+              },
+              {
+                "value": "I",
+                "label": "The density of labelling is not described by the text/tables. \r\nFigures contain information that is ambiguous or needs to be interpreted."
+              },
+              {
+                "value": "J",
+                "label": "The density of labelling is not described with reference to a particular projection, but by a general rule.\r\nExample: \"All projections from area MII to prefrontal areas showed dense labelling\"."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "-",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "n",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the precision of description of the extent of label or tracer substance in a given brain site.\r\nThis is not an evaluation of the truth value of the statements or the soundness of the methods.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "QuantitativeData",
+            "type": "integer",
+            "mysqlType": "tinyint(1)"
+          },
+          {
+            "name": "Comments",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Description"
+            ],
+            "reference": {
+              "resource": "labelledsites_descriptions",
+              "fields": [
+                "ID"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "ID_BrainSite"
+            ],
+            "reference": {
+              "resource": "brainmaps_brainsites",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 43746
+    },
+    {
+      "name": "labelledsites_data_laminae",
+      "title": "LabelledSites_Data_Laminae",
+      "type": "table",
+      "path": "data/LabelledSites_Data_Laminae.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_LabelledSites_Data",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Laminae",
+            "type": "string",
+            "description": "laminar pattern, one character per layer 1..6 (codebook context 11)",
+            "mysqlType": "varchar(10)"
+          },
+          {
+            "name": "PDC_Laminae",
+            "type": "string",
+            "categories": [
+              {
+                "value": "A",
+                "label": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nAdditional figures support the text by showing label in delineated laminae or by assigning symbols to particular laminar patterns."
+              },
+              {
+                "value": "B",
+                "label": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nAdditional figures clearly contradict the text by showing label in delineated laminae or by assigning specific symbols to particular laminar patterns."
+              },
+              {
+                "value": "C",
+                "label": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nAdditional figures contain ambiguous information that neither clearly supports nor clearly contradicts the text."
+              },
+              {
+                "value": "D",
+                "label": "Information about the laminar pattern is given by the text/tables in a way that requires interpretation. \r\nThis is complemented by additional figures that show label in delineated laminae or by assigning specific symbols to particular laminar patterns."
+              },
+              {
+                "value": "E",
+                "label": "Information about the laminar pattern of the projection is given by the text/tables in a way that requires interpretation. \r\nAdditional figures do not clearly complement the text."
+              },
+              {
+                "value": "F",
+                "label": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nFigures contain no information about laminar patterns."
+              },
+              {
+                "value": "G",
+                "label": "The laminar pattern of the projection is stated in the text/tables in a way that requires interpretation. \r\nFigures contain no information about laminar patterns."
+              },
+              {
+                "value": "H",
+                "label": "The laminar pattern of the projection is stated by the figures in an unambiguous way by showing label in delineated laminae or by assigning specific symbols to particular laminar patterns. \r\nText/tables contain no information about laminar patterns."
+              },
+              {
+                "value": "I",
+                "label": "The laminar pattern of the projection is stated by the figures in a way that requires interpretation. \r\nText/tables contain no information about laminar pattern."
+              },
+              {
+                "value": "J",
+                "label": "The only source of information about the laminar pattern of the projection is a general rule described in the text."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "c",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "e",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "f",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "j",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the precision of description of the laminar pattern of label or tracer substance in an isocortical area. \r\nThis is not an evaluation of the truth value of the statements or the soundness of the methods.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "Sublaminae",
+            "type": "integer",
+            "mysqlType": "tinyint(1)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_LabelledSites_Data"
+            ],
+            "reference": {
+              "resource": "labelledsites_data",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 5883
+    },
+    {
+      "name": "labelledsites_data_qd_lamina_percent",
+      "title": "LabelledSites_Data_QD_Lamina_Percent",
+      "type": "table",
+      "path": "data/LabelledSites_Data_QD_Lamina_Percent.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_LabelledSites_Data",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Lamina",
+            "type": "string",
+            "mysqlType": "varchar(10)"
+          },
+          {
+            "name": "Percentage",
+            "type": "number",
+            "mysqlType": "double(7,2)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_LabelledSites_Data"
+            ],
+            "reference": {
+              "resource": "labelledsites_data",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 94
+    },
+    {
+      "name": "labelledsites_data_qd_site_nbr",
+      "title": "LabelledSites_Data_QD_Site_Nbr",
+      "type": "table",
+      "path": "data/LabelledSites_Data_QD_Site_Nbr.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_LabelledSites_Data",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "TotalNbr_Neurons",
+            "type": "integer",
+            "mysqlType": "int"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_LabelledSites_Data"
+            ],
+            "reference": {
+              "resource": "labelledsites_data",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 2490
+    },
+    {
+      "name": "labelledsites_data_qd_site_percent",
+      "title": "LabelledSites_Data_QD_Site_Percent",
+      "type": "table",
+      "path": "data/LabelledSites_Data_QD_Site_Percent.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_LabelledSites_Data",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Percentage",
+            "type": "number",
+            "mysqlType": "double(7,2)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_LabelledSites_Data"
+            ],
+            "reference": {
+              "resource": "labelledsites_data",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 2641
+    },
+    {
+      "name": "labelledsites_data_sublaminae",
+      "title": "LabelledSites_Data_Sublaminae",
+      "type": "table",
+      "path": "data/LabelledSites_Data_Sublaminae.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_LabelledSites_Data",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Sublamina",
+            "type": "string",
+            "mysqlType": "varchar(10)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_LabelledSites_Data"
+            ],
+            "reference": {
+              "resource": "labelledsites_data",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 14
+    },
+    {
+      "name": "labelledsites_descriptions",
+      "title": "LabelledSites_Descriptions",
+      "type": "table",
+      "path": "data/LabelledSites_Descriptions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Injection",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Citation",
+            "type": "string",
+            "mysqlType": "longtext"
+          },
+          {
+            "name": "Reference_Text",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Reference_Figures",
+            "type": "string",
+            "mysqlType": "varchar(30)"
+          },
+          {
+            "name": "AddedDescription",
+            "type": "string",
+            "mysqlType": "varchar(100)"
+          },
+          {
+            "name": "Hemisphere",
+            "type": "string",
+            "categories": [
+              {
+                "value": "I",
+                "label": "The hemispheric location of the labelled brain sites is ipsilateral to the injection site."
+              },
+              {
+                "value": "C",
+                "label": "The hemispheric location of the labelled brain sites is contralateral to the injection site."
+              },
+              {
+                "value": "?",
+                "label": "The hemispheric location of the labelled brain sites relative to the injection site is unknown."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes document the hemispheric localisation of the labelled site relative to the injection site.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "Terminal_vs_Soma",
+            "type": "string",
+            "categories": [
+              {
+                "value": "T",
+                "label": "Label is located at the axonal terminals of neurons (= anterograde transport of tracer)."
+              },
+              {
+                "value": "S",
+                "label": "Label is located at the somata of neurons (= retrograde transport of tracer)."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "s",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "t",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the type of the labelled structure, which depends on the direction of transport of the injected tracer.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "Comments",
+            "type": "string",
+            "mysqlType": "longtext"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Injection"
+            ],
+            "reference": {
+              "resource": "injections",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 3860
+    },
+    {
+      "name": "literature",
+      "title": "Literature",
+      "type": "table",
+      "path": "data/Literature.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "TextID",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Summary",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Title",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "Abstract",
+            "type": "string",
+            "mysqlType": "varchar(4095)"
+          },
+          {
+            "name": "Year",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Journal_Chapter_Book",
+            "type": "string",
+            "categories": [
+              "B",
+              "C",
+              "J"
+            ],
+            "description": "J: journal article, C: book chapter, B: book",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "ConnectivityData",
+            "type": "integer",
+            "mysqlType": "tinyint(1)"
+          },
+          {
+            "name": "MappingData",
+            "type": "integer",
+            "mysqlType": "tinyint(1)"
+          },
+          {
+            "name": "Status_DataEntry_TracingData",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "Status_DataEntry_MappingData",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "Status_Proofreading_TracingData",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "Status_Proofreading_MappingData",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "Comments",
+            "type": "string",
+            "mysqlType": "longtext"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ]
+      },
+      "rowCount": 459
+    },
+    {
+      "name": "literature_authors",
+      "title": "Literature_Authors",
+      "type": "table",
+      "path": "data/Literature_Authors.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Key",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Summary",
+            "type": "string",
+            "mysqlType": "varchar(63)"
+          },
+          {
+            "name": "LastName",
+            "type": "string",
+            "mysqlType": "varchar(63)"
+          },
+          {
+            "name": "Initials_FirstName",
+            "type": "string",
+            "mysqlType": "varchar(15)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ]
+      },
+      "rowCount": 475
+    },
+    {
+      "name": "literature_bookchapters",
+      "title": "Literature_BookChapters",
+      "type": "table",
+      "path": "data/Literature_BookChapters.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Literature",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Pages",
+            "type": "string",
+            "mysqlType": "varchar(10)"
+          },
+          {
+            "name": "Editors",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "Title_Book",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "Publisher",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Place",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Literature"
+            ],
+            "reference": {
+              "resource": "literature",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 21
+    },
+    {
+      "name": "literature_books",
+      "title": "Literature_Books",
+      "type": "table",
+      "path": "data/Literature_Books.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Literature",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Title_Book",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "Publisher",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Place",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Literature"
+            ],
+            "reference": {
+              "resource": "literature",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 8
+    },
+    {
+      "name": "literature_journalarticles",
+      "title": "Literature_JournalArticles",
+      "type": "table",
+      "path": "data/Literature_JournalArticles.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Literature",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "PMID",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Journal",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Volume",
+            "type": "string",
+            "mysqlType": "varchar(10)"
+          },
+          {
+            "name": "Number",
+            "type": "string",
+            "mysqlType": "varchar(10)"
+          },
+          {
+            "name": "Pages",
+            "type": "string",
+            "mysqlType": "varchar(10)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Literature"
+            ],
+            "reference": {
+              "resource": "literature",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 428
+    },
+    {
+      "name": "literature_linktable",
+      "title": "Literature_LinkTable",
+      "type": "table",
+      "path": "data/Literature_LinkTable.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Literature",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "ID_Literature_Author",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Position",
+            "type": "integer",
+            "mysqlType": "int"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Literature"
+            ],
+            "reference": {
+              "resource": "literature",
+              "fields": [
+                "ID"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "ID_Literature_Author"
+            ],
+            "reference": {
+              "resource": "literature_authors",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 1249
+    },
+    {
+      "name": "methods",
+      "title": "Methods",
+      "type": "table",
+      "path": "data/Methods.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Literature",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Reference_Text",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Reference_Figures",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "TracerSubstance",
+            "type": "string",
+            "mysqlType": "varchar(70)"
+          },
+          {
+            "name": "BilateralUse_Tracer",
+            "type": "integer",
+            "mysqlType": "tinyint(1)"
+          },
+          {
+            "name": "InjectionMethod",
+            "type": "string",
+            "categories": [
+              {
+                "value": "P",
+                "label": "Tracer substance is applied by pressure injection (e.g. using a Hamilton syringe)."
+              },
+              {
+                "value": "I",
+                "label": "Tracer substance is applied by iontophoretic application."
+              },
+              {
+                "value": "D",
+                "label": "Tracer substance is applied by diffusion (e.g. from gel pads)."
+              },
+              {
+                "value": "?",
+                "label": "The application method of the tracer substance is unknown."
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "These codes describe the method of tracer application.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "SurvivalTime",
+            "type": "string",
+            "mysqlType": "varchar(15)"
+          },
+          {
+            "name": "Thickness_Sections",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Comments",
+            "type": "string",
+            "mysqlType": "longtext"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Literature"
+            ],
+            "reference": {
+              "resource": "literature",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 745
+    },
+    {
+      "name": "methods_animals",
+      "title": "Methods_Animals",
+      "type": "table",
+      "path": "data/Methods_Animals.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Method",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Nbr_AllAnimals",
+            "type": "string",
+            "mysqlType": "varchar(3)"
+          },
+          {
+            "name": "Nbr_AllFemaleAnimals",
+            "type": "string",
+            "mysqlType": "varchar(3)"
+          },
+          {
+            "name": "AgeRange",
+            "type": "string",
+            "mysqlType": "varchar(20)"
+          },
+          {
+            "name": "WeightRange",
+            "type": "string",
+            "mysqlType": "varchar(20)"
+          },
+          {
+            "name": "Comments",
+            "type": "string",
+            "mysqlType": "longtext"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Method"
+            ],
+            "reference": {
+              "resource": "methods",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 745
+    },
+    {
+      "name": "methods_animals_details",
+      "title": "Methods_Animals_Details",
+      "type": "table",
+      "path": "data/Methods_Animals_Details.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Methods_Animals",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "MacaqueSpecies",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Gender",
+            "type": "string",
+            "categories": [
+              {
+                "value": "M",
+                "label": "Male animal(s)."
+              },
+              {
+                "value": "F",
+                "label": "Female animal(s)."
+              },
+              {
+                "value": "?",
+                "label": "Animals(s) of unknown gender."
+              },
+              {
+                "value": "",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "$",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "f",
+                "label": "(not defined in the CoCoMac codebook)"
+              },
+              {
+                "value": "m",
+                "label": "(not defined in the CoCoMac codebook)"
+              }
+            ],
+            "description": "The codes describe the gender of the animals used in the experiments.",
+            "mysqlType": "varchar(1)"
+          },
+          {
+            "name": "Nbr",
+            "type": "string",
+            "mysqlType": "varchar(10)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Methods_Animals"
+            ],
+            "reference": {
+              "resource": "methods_animals",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 770
+    },
+    {
+      "name": "methods_radioactivetracers",
+      "title": "Methods_RadioactiveTracers",
+      "type": "table",
+      "path": "data/Methods_RadioactiveTracers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "ID_Method",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "TracerSubstance",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Activity",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "SpecificActivity",
+            "type": "string",
+            "mysqlType": "varchar(50)"
+          },
+          {
+            "name": "Ratio",
+            "type": "string",
+            "mysqlType": "varchar(3)"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "ID_Method"
+            ],
+            "reference": {
+              "resource": "methods",
+              "fields": [
+                "ID"
+              ]
+            }
+          }
+        ]
+      },
+      "rowCount": 227
+    },
+    {
+      "name": "methods_tracersubstances",
+      "title": "Methods_TracerSubstances",
+      "type": "table",
+      "path": "data/Methods_TracerSubstances.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "integer",
+            "mysqlType": "int",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "Abbreviation",
+            "type": "string",
+            "mysqlType": "varchar(20)"
+          },
+          {
+            "name": "FullName",
+            "type": "string",
+            "mysqlType": "varchar(255)"
+          },
+          {
+            "name": "Anterograde",
+            "type": "integer",
+            "mysqlType": "int"
+          },
+          {
+            "name": "Retrograde",
+            "type": "integer",
+            "mysqlType": "int"
+          }
+        ],
+        "missingValues": [
+          "\\N"
+        ],
+        "primaryKey": [
+          "ID"
+        ]
+      },
+      "rowCount": 55
+    }
+  ]
+}

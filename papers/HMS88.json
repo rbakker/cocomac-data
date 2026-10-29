@@ -1,0 +1,181 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 151,
+  "TextID": "HMS88",
+  "Summary": "Hutchins, KD et al. (HMS88)",
+  "Title": "Corticospinal projections from the medial wall of the hemisphere",
+  "Abstract": "",
+  "Year": 1988,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Hutchins, KD",
+    "Martino, AM",
+    "Strick, PL"
+  ],
+  "JournalArticle": {
+    "ID": 145,
+    "PMID": 2458281,
+    "Journal": "Exp. Brain Res.",
+    "Volume": "71",
+    "Pages": "667-672"
+  },
+  "BrainMap": {
+    "ID": 151,
+    "BrainMap": "HMS88",
+    "Delineation_BrainSites": 8,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 113,
+      "Region_Parcellation": "Cingulate and premotor cortex",
+      "RelatedMaps": "Refers to V85, refined by DS91"
+    },
+    "Methods": [
+      {
+        "ID": 178,
+        "Criterion": "Connectivity"
+      },
+      {
+        "ID": 179,
+        "Criterion": "Cytoarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 2993,
+        "BrainSite": "HMS88-23",
+        "Acronym": "23 - AREA 23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2994,
+        "BrainSite": "HMS88-23c",
+        "Acronym": "23C - AREA 23C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2995,
+        "BrainSite": "HMS88-24",
+        "Acronym": "24 - ANTERIOR CINGULATE AREA 24",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2996,
+        "BrainSite": "HMS88-24c",
+        "Acronym": "24C - AREA 24C (ROSTRAL PART OF THE CINGULATE SULC",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2997,
+        "BrainSite": "HMS88-6",
+        "Acronym": "6 - AREA 6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2998,
+        "BrainSite": "HMS88-CMAc",
+        "Acronym": "CMAC - CAUDAL CINGULATE MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2999,
+        "BrainSite": "HMS88-CMAr",
+        "Acronym": "CMAR - ROSTRAL CINGULATE MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3000,
+        "BrainSite": "HMS88-SMA",
+        "Acronym": "SMA - SUPPLEMENTARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4062,
+      "BrainSite_A": "HMS88-23",
+      "BrainSite_B": "BB47-LC",
+      "RelationCode": "I",
+      "Reference_Text": "p. 668",
+      "Reference_Figures": "-",
+      "PDC_Relation": "L",
+      "Citation": "-"
+    },
+    {
+      "ID": 4063,
+      "BrainSite_A": "HMS88-24",
+      "BrainSite_B": "BB47-LA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 668",
+      "Reference_Figures": "-",
+      "PDC_Relation": "L",
+      "Citation": "-"
+    },
+    {
+      "ID": 4064,
+      "BrainSite_A": "HMS88-23c",
+      "BrainSite_B": "V85a-23c",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 669-671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4065,
+      "BrainSite_A": "HMS88-24c",
+      "BrainSite_B": "VPR87-24c",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 669-671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 4066,
+      "BrainSite_A": "HMS88-CMAc",
+      "BrainSite_B": "V85a-23c",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 669-671",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 4067,
+      "BrainSite_A": "HMS88-6",
+      "BrainSite_B": "B05-6",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 669-670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-",
+      "Corrected_RelationCode": "-",
+      "Corrected_Why": "I don't see how this relation came about, given that HMS88 does not cite B05 at all. Scrap.\n"
+    },
+    {
+      "ID": 4068,
+      "BrainSite_A": "HMS88-SMA",
+      "BrainSite_B": "B05-6",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 669-670",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    }
+  ]
+}

@@ -1,0 +1,3164 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 65,
+  "TextID": "BTWR05",
+  "Summary": "Boussaoud, D et al. (BTWR05)",
+  "Title": "Callosal connections of dorsal versus ventral premotor areas in the macaque monkey: a multiple retrograde tracing study",
+  "Abstract": "Background:\nThe lateral premotor cortex plays a crucial role in visually guided limb movements. It is divided into two main regions, the dorsal (PMd) and ventral (PMv) areas, which are in turn subdivided into functionally and anatomically distinct rostral (PMd-r and PMv-r) and caudal (PMd-c and PMv-c) sub-regions. We analyzed the callosal inputs to these premotor subdivisions following 23 injections of retrograde tracers in eight macaque monkeys. In each monkey, 2–4 distinct tracers were injected in different areas allowing direct comparisons of callosal connectivity in the same brain.\n\nResults:\nBased on large injections covering the entire extent of the corresponding PM area, we found that each area is strongly connected with its counterpart in the opposite hemisphere. Callosal connectivity with the other premotor areas, the primary motor cortex, prefrontal cortex and somatosensory cortex varied from one area to another. The most extensive callosal inputs terminate in PMd-r and PMd-c, with PMd-r strongly connected with prefrontal cortex. Callosal inputs to PMv-c are more extensive than those to PMv-r, whose connections are restricted to its counterpart area. Quantitative analysis of labelled cells confirms these general findings, and allows an assessment of the relative strength of callosal inputs.\n\nConclusion:\nPMd-r and PMv-r receive their strongest callosal inputs from their respective counterpart areas, whereas PMd-c and PMv-c receive strong inputs from heterotopic areas as well (namely from PMd-r and PMv-r, respectively). Finally, PMd-r stands out as the lateral premotor area with the strongest inputs from the prefrontal cortex, and only the PMd-c and PMv-c receive weak callosal inputs from M1.",
+  "Year": 2005,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Boussaoud, D",
+    "Tanne-Gariepy, J",
+    "Wannier, T",
+    "Rouiller, EM"
+  ],
+  "JournalArticle": {
+    "ID": 62,
+    "PMID": 16309550,
+    "Journal": "BMC Neuroscience",
+    "Volume": "6",
+    "Number": "67",
+    "Pages": "1-18 (no e"
+  },
+  "BrainMap": {
+    "ID": 65,
+    "BrainMap": "BTWR05",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 2,
+    "UnspecificAdoption": {
+      "ID": 35
+    },
+    "BrainSites": [
+      {
+        "ID": 1392,
+        "BrainSite": "BTWR05-CgG",
+        "Acronym": "CGG - CINGULATE GYRUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 1393,
+        "BrainSite": "BTWR05-M1",
+        "Acronym": "M1 - PRIMARY MOTOR CORTEX",
+        "SiteClass": "null",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 1745,
+      "BrainSite_A": "GMH99-PMdr",
+      "BrainSite_B": "MLR91-F7",
+      "RelationCode": "O",
+      "Reference_Text": "p. 2",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"More recently, PMd and PMv have been proposed to contain distinct functional areas along the rostro-caudal axis, referred to as PMd-r, PMd-c, PMv-r and PMv-c [5,7-9]. They correspond roughly to areas F7, F2, F5 and F4, respectively, in the nomenclature of Matelli and his co-workers [10-14].\"",
+      "Comments": ""
+    },
+    {
+      "ID": 1746,
+      "BrainSite_A": "GMH99-PMdc",
+      "BrainSite_B": "MLR91-F2",
+      "RelationCode": "O",
+      "Reference_Text": "p. 2",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"More recently, PMd and PMv have been proposed to contain distinct functional areas along the rostro-caudal axis, referred to as PMd-r, PMd-c, PMv-r and PMv-c [5,7-9]. They correspond roughly to areas F7, F2, F5 and F4, respectively, in the nomenclature of Matelli and his co-workers [10-14].\"",
+      "Comments": ""
+    },
+    {
+      "ID": 1747,
+      "BrainSite_A": "GMH99-PMvr",
+      "BrainSite_B": "MLR85-F5",
+      "RelationCode": "O",
+      "Reference_Text": "p. 2",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"More recently, PMd and PMv have been proposed to contain distinct functional areas along the rostro-caudal axis, referred to as PMd-r, PMd-c, PMv-r and PMv-c [5,7-9]. They correspond roughly to areas F7, F2, F5 and F4, respectively, in the nomenclature of Matelli and his co-workers [10-14].\"",
+      "Comments": ""
+    },
+    {
+      "ID": 1748,
+      "BrainSite_A": "GMH99-PMvc",
+      "BrainSite_B": "MLR85-F4",
+      "RelationCode": "O",
+      "Reference_Text": "p. 2",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"More recently, PMd and PMv have been proposed to contain distinct functional areas along the rostro-caudal axis, referred to as PMd-r, PMd-c, PMv-r and PMv-c [5,7-9]. They correspond roughly to areas F7, F2, F5 and F4, respectively, in the nomenclature of Matelli and his co-workers [10-14].\"",
+      "Comments": ""
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 113,
+      "Reference_Text": "p. 11-15; Table 1",
+      "Reference_Figures": "Fig.2",
+      "TracerSubstance": "BDA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 113,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "",
+        "AgeRange": "4-10",
+        "WeightRange": "4-10",
+        "Comments": "The mentioned 3 animals were called Mk1, Mk2, and Mk3; age and weight of these particular animals not specified. Only range of whole group of animals mentioned ",
+        "Details": [
+          {
+            "ID": 93,
+            "MacaqueSpecies": "M. fascicularis or M. mulatta",
+            "Gender": "?",
+            "Nbr": "3"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 539,
+          "BrainSite": "GMH99-PMdr",
+          "Reference_Text": "p.4/18, Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Five injections were made into PMd-r (Table I)\"",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "20",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk2",
+          "Laminae": [
+            {
+              "ID": 539,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 676,
+              "Citation": "\"Figures 5 and 6 (red dots) illustrate the distribution of retrogradely labelled cells in the hemisphere contralateral to the injection site following large injections into PMd-r of two monkeys. As the figures show, PMd-r receives it main callosal projections from the premotor areas anterior to the level of the genu of the arcuate sulcus, and from prefrontal cortex. Within this region, labelling was assigned to PMd-r, Pfc dorsal to the principal sulcus extending to the cingulate sulcus, pre-SMA and rostral cingulate cortex (CMA-r). In the cortex located laterally or caudally to the level of the genu of the arcuate sulcus, labelling was sparse or limited to small patches (Pfc ventral to the principal sulcus, PMv-r, PMd-c, CMA-v).\"",
+              "Reference_Text": "Table 2B (supplemenary data); p.4/18",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8615,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 491,
+                    "TotalNbr_Neurons": 429
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 690,
+                    "Percentage": 13
+                  }
+                },
+                {
+                  "ID": 8616,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 492,
+                    "TotalNbr_Neurons": 106
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 691,
+                    "Percentage": 3
+                  }
+                },
+                {
+                  "ID": 8617,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 493,
+                    "TotalNbr_Neurons": 1330
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 692,
+                    "Percentage": 40
+                  }
+                },
+                {
+                  "ID": 8618,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 494,
+                    "TotalNbr_Neurons": 60
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 693,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8619,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 495,
+                    "TotalNbr_Neurons": 1287
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 694,
+                    "Percentage": 39
+                  }
+                },
+                {
+                  "ID": 8620,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 496,
+                    "TotalNbr_Neurons": 4
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 695,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8621,
+                  "BrainSite": "DS91-CMAd",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 497,
+                    "TotalNbr_Neurons": 2
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 696,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8622,
+                  "BrainSite": "DS91-CMAv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 498,
+                    "TotalNbr_Neurons": 9
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 697,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8623,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 499,
+                    "TotalNbr_Neurons": 16
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 698,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8624,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 500,
+                    "TotalNbr_Neurons": 73
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 699,
+                    "Percentage": 2
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 540,
+          "BrainSite": "GMH99-PMvr",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": " p.4/18, Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Six injections were made in PMv-r of 6 different animals (Table I).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "9",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk1",
+          "Laminae": [
+            {
+              "ID": 540,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 677,
+              "Citation": "\"Six injections were made in PMv-r of 6 different animals (Table I). The key finding is that following these injections, most labelled cells in the contralateral hemisphere were found in the cortex located just behind the inferior arcuate sulcus, anterior to the level of the genu (sections 14–22 in Fig. 5 and 6, grey dots), which corresponds to the counterpart area PMv-r. As one moves anteriorly or posteriorly, the dense labelling in PMv-r moves ventrally, forming a long stripe within the bank of the lateral sulcus (Fig. 5 and 6; see also supplementary figure). At its caudal aspect, this labelling is probably in area S2. Additional labelling was found in pre-SMA, CMA-r and ventral Pfc (Fig. 6). Note that labelling was observed in dorsal premotor areas (Fig. 6, section 22), but this projection was not confirmed in the other cases with similar injections. Finally, there was no labelling in PMv-c, i.e. behind the genu.\"",
+              "Reference_Text": "Table 2A (supplemetary data); p.4/18",
+              "Reference_Figures": "Fig.5",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8625,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 501,
+                    "TotalNbr_Neurons": 2
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 700,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8626,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 502,
+                    "TotalNbr_Neurons": 12
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 701,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8627,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 503,
+                    "TotalNbr_Neurons": 1
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 702,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8628,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "C",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 504,
+                    "TotalNbr_Neurons": 349
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 703,
+                    "Percentage": 58
+                  }
+                },
+                {
+                  "ID": 8629,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 541,
+          "BrainSite": "GMH99-PMvc",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.4/18, Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Five injections were made in PMv-c (Table I).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "6",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk3",
+          "Laminae": [
+            {
+              "ID": 541,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 678,
+              "Citation": "\"These injections gave rise to strong labelling in the contralateral frontal areas, with the core of labelling in PMv-c and PMv-r in all cases.\"",
+              "Reference_Text": "Table 2C",
+              "Reference_Figures": "",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8630,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 505,
+                    "TotalNbr_Neurons": 57
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 704,
+                    "Percentage": 5
+                  }
+                },
+                {
+                  "ID": 8631,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 506,
+                    "TotalNbr_Neurons": 7
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 705,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8632,
+                  "BrainSite": "BTWR05-M1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 507,
+                    "TotalNbr_Neurons": 26
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 706,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8633,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 508,
+                    "TotalNbr_Neurons": 10
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 707,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8634,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 509,
+                    "TotalNbr_Neurons": 501
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 708,
+                    "Percentage": 46
+                  }
+                },
+                {
+                  "ID": 8635,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 510,
+                    "TotalNbr_Neurons": 25
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 709,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8636,
+                  "BrainSite": "DS91-CMAd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 511,
+                    "TotalNbr_Neurons": 5
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 710,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8637,
+                  "BrainSite": "DS91-CMAv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 512,
+                    "TotalNbr_Neurons": 1
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 711,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8638,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 513,
+                    "TotalNbr_Neurons": 16
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 712,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8639,
+                  "BrainSite": "GMH99-PMvc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 514,
+                    "TotalNbr_Neurons": 156
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 713,
+                    "Percentage": 14
+                  }
+                },
+                {
+                  "ID": 8640,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 515,
+                    "TotalNbr_Neurons": 15
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 714,
+                    "Percentage": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 114,
+      "Reference_Text": "p. 11-15; Table 1",
+      "Reference_Figures": "Fig. 2",
+      "TracerSubstance": "CB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 114,
+        "Nbr_AllAnimals": "4",
+        "Nbr_AllFemaleAnimals": "",
+        "AgeRange": "4-10",
+        "WeightRange": "4-10",
+        "Comments": "The mentioned 4 animals were called Mk1, Mk2, Mk3 and Mk4; age and weight of these particular animals not specified. Only range of whole group of animals mentioned ",
+        "Details": [
+          {
+            "ID": 94,
+            "MacaqueSpecies": "M. fascicularis and M. mulatta",
+            "Gender": "$",
+            "Nbr": "4"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 542,
+          "BrainSite": "GMH99-PMdr",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.4/18, Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Five injections were made into PMd-r (Table I)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "7",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk1",
+          "Laminae": [
+            {
+              "ID": 542,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 679,
+              "Citation": "\"Figures 5 and 6 (red dots) illustrate the distribution of retrogradely labelled cells in the hemisphere contralateral to the injection site following large injections into PMd-r of two monkeys. As the figures show, PMd-r receives it main callosal projections from the premotor areas anterior to the level of the genu of the arcuate sulcus, and from prefrontal cortex. Within this region, labelling was assigned to PMd-r, Pfc dorsal to the principal sulcus extending to the cingulate sulcus, pre-SMA and rostral cingulate cortex (CMA-r). In the cortex located laterally or caudally to the level of the genu of the arcuate sulcus, labelling was sparse or limited to small patches (Pfc ventral to the principal sulcus, PMv-r, PMd-c, CMA-v).\"",
+              "Reference_Text": "Table 2A (supplementary data);p4/18",
+              "Reference_Figures": "Fig.5",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8641,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "C",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 516,
+                    "TotalNbr_Neurons": 268
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 715,
+                    "Percentage": 9
+                  }
+                },
+                {
+                  "ID": 8642,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 517,
+                    "TotalNbr_Neurons": 317
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 716,
+                    "Percentage": 11
+                  }
+                },
+                {
+                  "ID": 8643,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "C",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 518,
+                    "TotalNbr_Neurons": 851
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 717,
+                    "Percentage": 29
+                  }
+                },
+                {
+                  "ID": 8644,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 519,
+                    "TotalNbr_Neurons": 50
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 718,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8645,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "C",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 520,
+                    "TotalNbr_Neurons": 977
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 719,
+                    "Percentage": 34
+                  }
+                },
+                {
+                  "ID": 8646,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 521,
+                    "TotalNbr_Neurons": 27
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 720,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8647,
+                  "BrainSite": "DS91-CMAd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 522,
+                    "TotalNbr_Neurons": 14
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 721,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8648,
+                  "BrainSite": "DS91-CMAv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 523,
+                    "TotalNbr_Neurons": 73
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 722,
+                    "Percentage": 3
+                  }
+                },
+                {
+                  "ID": 8649,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 524,
+                    "TotalNbr_Neurons": 27
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 723,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8650,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 525,
+                    "TotalNbr_Neurons": 292
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 724,
+                    "Percentage": 10
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 543,
+          "BrainSite": "GMH99-PMvr",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.4/18, Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Six injections were made in PMv-r of 6 different animals (Table I).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "12",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk2",
+          "Laminae": [
+            {
+              "ID": 543,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 680,
+              "Citation": "\"The key finding is that following these injections, most labelled cells in the contralateral hemisphere were found in the cortex located just behind the inferior arcuate sulcus, anterior to the level of the genu (sections 14–22 in Fig. 5 and 6, grey dots), which corresponds to the counterpart area PMv-r. As one moves anteriorly or posteriorly, the dense labelling in PMv-r moves ventrally, forming a long stripe within the bank of the lateral sulcus (Fig. 5 and 6; see also supplementary figure). At its caudal aspect, this labelling is probably in area S2.\"",
+              "Reference_Text": "Table 2B (supplementary data);p4/18",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8651,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 526,
+                    "TotalNbr_Neurons": 155
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 725,
+                    "Percentage": 9
+                  }
+                },
+                {
+                  "ID": 8652,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 527,
+                    "TotalNbr_Neurons": 268
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 726,
+                    "Percentage": 15
+                  }
+                },
+                {
+                  "ID": 8653,
+                  "BrainSite": "GMH99-PMvc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 528,
+                    "TotalNbr_Neurons": 13
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 727,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8654,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 529,
+                    "TotalNbr_Neurons": 34
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 728,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8655,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 530,
+                    "TotalNbr_Neurons": 68
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 729,
+                    "Percentage": 4
+                  }
+                },
+                {
+                  "ID": 8656,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 531,
+                    "TotalNbr_Neurons": 750
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 730,
+                    "Percentage": 43
+                  }
+                },
+                {
+                  "ID": 8657,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 532,
+                    "TotalNbr_Neurons": 267
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 731,
+                    "Percentage": 15
+                  }
+                },
+                {
+                  "ID": 8658,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 533,
+                    "TotalNbr_Neurons": 4
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 732,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8659,
+                  "BrainSite": "DS91-CMAd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 534,
+                    "TotalNbr_Neurons": 3
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 733,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8660,
+                  "BrainSite": "DS91-CMAv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 535,
+                    "TotalNbr_Neurons": 35
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 734,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8661,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 536,
+                    "TotalNbr_Neurons": 7
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 735,
+                    "Percentage": 0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 544,
+          "BrainSite": "GMH99-PMdc",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.4/18, Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Seven injections were made in PMd-c in 7 animals (Table I)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "9",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk3",
+          "Laminae": [
+            {
+              "ID": 544,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 681,
+              "Citation": "",
+              "Reference_Text": "Table 2C (supplementary data)",
+              "Reference_Figures": "Supplementary Figure 1",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8662,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 537,
+                    "TotalNbr_Neurons": 524
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 736,
+                    "Percentage": 18
+                  }
+                },
+                {
+                  "ID": 8663,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 538,
+                    "TotalNbr_Neurons": 141
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 737,
+                    "Percentage": 5
+                  }
+                },
+                {
+                  "ID": 8664,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 539,
+                    "TotalNbr_Neurons": 142
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 738,
+                    "Percentage": 5
+                  }
+                },
+                {
+                  "ID": 8665,
+                  "BrainSite": "BTWR05-M1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 540,
+                    "TotalNbr_Neurons": 45
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 739,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8666,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "C",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 541,
+                    "TotalNbr_Neurons": 416
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 740,
+                    "Percentage": 14
+                  }
+                },
+                {
+                  "ID": 8667,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 542,
+                    "TotalNbr_Neurons": 285
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 741,
+                    "Percentage": 10
+                  }
+                },
+                {
+                  "ID": 8668,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 543,
+                    "TotalNbr_Neurons": 108
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 742,
+                    "Percentage": 4
+                  }
+                },
+                {
+                  "ID": 8669,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 544,
+                    "TotalNbr_Neurons": 244
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 743,
+                    "Percentage": 8
+                  }
+                },
+                {
+                  "ID": 8670,
+                  "BrainSite": "DS91-CMAd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 545,
+                    "TotalNbr_Neurons": 57
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 744,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8671,
+                  "BrainSite": "DS91-CMAv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 546,
+                    "TotalNbr_Neurons": 147
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 745,
+                    "Percentage": 5
+                  }
+                },
+                {
+                  "ID": 8672,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 547,
+                    "TotalNbr_Neurons": 684
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 746,
+                    "Percentage": 23
+                  }
+                },
+                {
+                  "ID": 8673,
+                  "BrainSite": "GMH99-PMvc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 548,
+                    "TotalNbr_Neurons": 125
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 747,
+                    "Percentage": 4
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 115,
+      "Reference_Text": "p. 11-15, Table 1",
+      "Reference_Figures": "Fig. 2",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 115,
+        "Nbr_AllAnimals": "8",
+        "Nbr_AllFemaleAnimals": "",
+        "AgeRange": "4-10",
+        "WeightRange": "4-10",
+        "Comments": "",
+        "Details": [
+          {
+            "ID": 95,
+            "MacaqueSpecies": "M. fascicularis and M. mulatta",
+            "Gender": "?",
+            "Nbr": "8"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 545,
+          "BrainSite": "GMH99-PMdc",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.4/18, Table 1",
+          "Reference_Figures": "Fig.2,7",
+          "Citation": "\"Seven injections were made in PMd-c in 7 animals (Table I)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "2.7",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk1",
+          "Laminae": [
+            {
+              "ID": 545,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 682,
+              "Citation": "\"As after injections in PMd-r, injections in PMd-c yielded extensive labelling in the dorso-medial frontal cortex of the contralateral hemisphere. The main difference is that here, the labelling was relatively more caudal than following injections in PMd-r (compare red and blue dots). Analysis of the distribution of labelled cells in relation with areal borders shows that the strongest labelling was located in PMd-c, PMd-r and pre-SMA. Moderate or weak labelling was also found in the cingulate motor areas (CMA-r, CMA-v and CMA-d), SMA-proper and M1. The general pattern of labelling was the same in Mk3 where large injections were made, except that the labelling was more predominant in PMd-c than in PMd-r\"",
+              "Reference_Text": "Table 2A (supplementary data); p4/18",
+              "Reference_Figures": "Fig.5",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8674,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 549,
+                    "TotalNbr_Neurons": 420
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 748,
+                    "Percentage": 22
+                  }
+                },
+                {
+                  "ID": 8675,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 550,
+                    "TotalNbr_Neurons": 152
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 749,
+                    "Percentage": 8
+                  }
+                },
+                {
+                  "ID": 8676,
+                  "BrainSite": "BTWR05-M1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 8677,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "C",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 551,
+                    "TotalNbr_Neurons": 600
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 750,
+                    "Percentage": 32
+                  }
+                },
+                {
+                  "ID": 8678,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 552,
+                    "TotalNbr_Neurons": 39
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 751,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8679,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 553,
+                    "TotalNbr_Neurons": 26
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 752,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8680,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 554,
+                    "TotalNbr_Neurons": 86
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 753,
+                    "Percentage": 5
+                  }
+                },
+                {
+                  "ID": 8681,
+                  "BrainSite": "DS91-CMAd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 555,
+                    "TotalNbr_Neurons": 64
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 754,
+                    "Percentage": 3
+                  }
+                },
+                {
+                  "ID": 8682,
+                  "BrainSite": "DS91-CMAv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 556,
+                    "TotalNbr_Neurons": 86
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 755,
+                    "Percentage": 5
+                  }
+                },
+                {
+                  "ID": 8683,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 557,
+                    "TotalNbr_Neurons": 331
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 756,
+                    "Percentage": 18
+                  }
+                },
+                {
+                  "ID": 8684,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 546,
+          "BrainSite": "GMH99-PMvc",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.4/18, Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Five injections were made in PMv-c (Table I).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "3.9",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Mk2",
+          "AffectedSites": [
+            {
+              "ID": 288,
+              "BrainSite": "BTWR05-M1",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "n",
+              "PDC_EC": "n"
+            }
+          ],
+          "Laminae": [
+            {
+              "ID": 546,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 683,
+              "Citation": "\"These injections gave rise to strong labelling in the contralateral frontal areas, with the core of labelling in PMv-c and PMv-r in all cases. Figures 5 and 6 illustrate two representative examples (green dots). As in the cases with injections in PMv-r, callosal labelling following injections in PMv-c is located mainly lateral to the genu of the arcuate sulcus and in mesial cortex. The most extensive labelling was found in the ventral premotor region (including both PMv-r and PMv-c), where it spanned the cortex caudal and anterior to the level of the genu of the arcuate sulcus (sections 18–38 in Fig. 5 and 6). Weak labelling was found consistently in pre-SMA, CMA-r and M1, and in some cases in PMd-r, SMA-proper, CMA-v and CMA-d and PMd-c.\"",
+              "Reference_Text": "Table 2B (supplementary data); p4/18",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8685,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 558,
+                    "TotalNbr_Neurons": 258
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 757,
+                    "Percentage": 9
+                  }
+                },
+                {
+                  "ID": 8686,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 559,
+                    "TotalNbr_Neurons": 154
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 758,
+                    "Percentage": 6
+                  }
+                },
+                {
+                  "ID": 8687,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 560,
+                    "TotalNbr_Neurons": 48
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 759,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8688,
+                  "BrainSite": "BTWR05-M1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 561,
+                    "TotalNbr_Neurons": 102
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 760,
+                    "Percentage": 4
+                  }
+                },
+                {
+                  "ID": 8689,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 562,
+                    "TotalNbr_Neurons": 182
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 761,
+                    "Percentage": 7
+                  }
+                },
+                {
+                  "ID": 8690,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "C",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 563,
+                    "TotalNbr_Neurons": 741
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 762,
+                    "Percentage": 27
+                  }
+                },
+                {
+                  "ID": 8691,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 564,
+                    "TotalNbr_Neurons": 486
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 763,
+                    "Percentage": 18
+                  }
+                },
+                {
+                  "ID": 8692,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 565,
+                    "TotalNbr_Neurons": 15
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 764,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8693,
+                  "BrainSite": "DS91-CMAd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 566,
+                    "TotalNbr_Neurons": 37
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 765,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8694,
+                  "BrainSite": "DS91-CMAv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 567,
+                    "TotalNbr_Neurons": 142
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 766,
+                    "Percentage": 5
+                  }
+                },
+                {
+                  "ID": 8695,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 568,
+                    "TotalNbr_Neurons": 20
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 767,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8696,
+                  "BrainSite": "GMH99-PMvc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 569,
+                    "TotalNbr_Neurons": 389
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 768,
+                    "Percentage": 15
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 547,
+          "BrainSite": "GMH99-PMvr",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.4/18, Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Six injections were made in PMv-r of 6 different animals (Table I)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "2.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk3",
+          "Laminae": [
+            {
+              "ID": 547,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 684,
+              "Citation": "\"The key finding is that following these injections, most labelled cells in the contralateral hemisphere were found in the cortex located just behind the inferior arcuate sulcus, anterior to the level of the genu (sections 14–22 in Fig. 5 and 6, grey dots), which corresponds to the counterpart area PMv-r. \"",
+              "Reference_Text": "Table 2C (supplementary data); p.4/18",
+              "Reference_Figures": "Additional file 2",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8697,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 570,
+                    "TotalNbr_Neurons": 42
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 769,
+                    "Percentage": 4
+                  }
+                },
+                {
+                  "ID": 8698,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 571,
+                    "TotalNbr_Neurons": 36
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 770,
+                    "Percentage": 3
+                  }
+                },
+                {
+                  "ID": 8699,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 572,
+                    "TotalNbr_Neurons": 3
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 771,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8700,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "C",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 573,
+                    "TotalNbr_Neurons": 955
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 772,
+                    "Percentage": 81
+                  }
+                },
+                {
+                  "ID": 8701,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 574,
+                    "TotalNbr_Neurons": 1
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 773,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8702,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 575,
+                    "TotalNbr_Neurons": 1
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 774,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8703,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 576,
+                    "TotalNbr_Neurons": 1
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 775,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8704,
+                  "BrainSite": "GMH99-PMvc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 577,
+                    "TotalNbr_Neurons": 8
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 776,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8705,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 578,
+                    "TotalNbr_Neurons": 28
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 777,
+                    "Percentage": 2
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 548,
+          "BrainSite": "GMH99-PMdr",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "-",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "0.8",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk8",
+          "Laminae": [
+            {
+              "ID": 548,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 116,
+      "Reference_Text": "p. 11-15; Table 1",
+      "Reference_Figures": "Fig. 2",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 116,
+        "Nbr_AllAnimals": "7",
+        "Nbr_AllFemaleAnimals": "",
+        "AgeRange": "4-10",
+        "WeightRange": "4-10",
+        "Comments": "",
+        "Details": [
+          {
+            "ID": 96,
+            "MacaqueSpecies": "M. facsicularis and M. mulatte",
+            "Gender": "",
+            "Nbr": "7"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 549,
+          "BrainSite": "GMH99-PMvc",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.4/18, Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Five injections were made in PMv-c (Table I)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "16",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk1",
+          "Laminae": [
+            {
+              "ID": 549,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 685,
+              "Citation": "\"These injections gave rise to strong labelling in the contralateral frontal areas, with the core of labelling in PMv-c and PMv-r in all cases. Figures 5 and 6 illustrate two representative examples (green dots). As in the cases with injections in PMv-r, callosal labelling following injections in PMv-c is located mainly lateral to the genu of the arcuate sulcus and in mesial cortex. The most extensive labelling was found in the ventral premotor region (including both PMv-r and PMv-c), where it spanned the cortex caudal and anterior to the level of the genu of the arcuate sulcus (sections 18–38 in Fig. 5 and 6). Weak labelling was found consistently in pre-SMA, CMA-r and M1, and in some cases in PMd-r, SMA-proper, CMA-v and CMA-d and PMd-c.\"",
+              "Reference_Text": "Table 2A (additional file 1); p.4/18",
+              "Reference_Figures": "Fig.5",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8706,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 579,
+                    "TotalNbr_Neurons": 180
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 778,
+                    "Percentage": 7
+                  }
+                },
+                {
+                  "ID": 8707,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 580,
+                    "TotalNbr_Neurons": 97
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 779,
+                    "Percentage": 4
+                  }
+                },
+                {
+                  "ID": 8708,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 581,
+                    "TotalNbr_Neurons": 21
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 780,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8709,
+                  "BrainSite": "BTWR05-M1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 582,
+                    "TotalNbr_Neurons": 5
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 781,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8710,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 583,
+                    "TotalNbr_Neurons": 27
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 782,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8711,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 584,
+                    "TotalNbr_Neurons": 1248
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 783,
+                    "Percentage": 49
+                  }
+                },
+                {
+                  "ID": 8712,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 585,
+                    "TotalNbr_Neurons": 27
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 784,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8713,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 586,
+                    "TotalNbr_Neurons": 6
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 785,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8714,
+                  "BrainSite": "DS91-CMAd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 587,
+                    "TotalNbr_Neurons": 9
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 786,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8715,
+                  "BrainSite": "DS91-CMAv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 588,
+                    "TotalNbr_Neurons": 12
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 787,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 8716,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 589,
+                    "TotalNbr_Neurons": 15
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 788,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8717,
+                  "BrainSite": "GMH99-PMvc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 590,
+                    "TotalNbr_Neurons": 484
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 789,
+                    "Percentage": 19
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 550,
+          "BrainSite": "GMH99-PMdc",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.4/18",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Seven injections were made in PMd-c in 7 animals (Table I)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "12",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk2",
+          "Laminae": [
+            {
+              "ID": 550,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 686,
+              "Citation": "\"Figures 5 and 6 illustrate the distribution of labelling on coronal sections (blue dots), and figure 7 shows the data for monkey Mk6 on a 2-D map of the cortex. As after injections in PMd-r, injections in PMd-c yielded extensive labelling in the dorso-medial frontal cortex of the contralateral hemisphere. The main difference is that here, the labelling was relatively more caudal than following injections in PMd-r (compare red and blue dots). Analysis of the distribution of labelled cells in relation with areal borders shows that the strongest labelling was located in PMd-c, PMd-r and pre-SMA. Moderate or weak labelling was also found in the cingulate motor areas (CMA-r, CMA-v and CMA-d), SMA-proper and M1.\"",
+              "Reference_Text": "Table 2B (additional file 1); p.4/18",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8718,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 591,
+                    "TotalNbr_Neurons": 514
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 790,
+                    "Percentage": 11
+                  }
+                },
+                {
+                  "ID": 8719,
+                  "BrainSite": "DS91-CMAr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 592,
+                    "TotalNbr_Neurons": 247
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 791,
+                    "Percentage": 6
+                  }
+                },
+                {
+                  "ID": 8720,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 593,
+                    "TotalNbr_Neurons": 85
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 792,
+                    "Percentage": 2
+                  }
+                },
+                {
+                  "ID": 8721,
+                  "BrainSite": "BTWR05-M1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 594,
+                    "TotalNbr_Neurons": 60
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 793,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8722,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "C",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 595,
+                    "TotalNbr_Neurons": 1804
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 794,
+                    "Percentage": 40
+                  }
+                },
+                {
+                  "ID": 8723,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 596,
+                    "TotalNbr_Neurons": 34
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 795,
+                    "Percentage": 1
+                  }
+                },
+                {
+                  "ID": 8724,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 597,
+                    "TotalNbr_Neurons": 411
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 796,
+                    "Percentage": 9
+                  }
+                },
+                {
+                  "ID": 8725,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 598,
+                    "TotalNbr_Neurons": 169
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 797,
+                    "Percentage": 4
+                  }
+                },
+                {
+                  "ID": 8726,
+                  "BrainSite": "DS91-CMAd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 599,
+                    "TotalNbr_Neurons": 155
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 798,
+                    "Percentage": 3
+                  }
+                },
+                {
+                  "ID": 8727,
+                  "BrainSite": "DS91-CMAv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 600,
+                    "TotalNbr_Neurons": 221
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 799,
+                    "Percentage": 5
+                  }
+                },
+                {
+                  "ID": 8728,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 601,
+                    "TotalNbr_Neurons": 703
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 800,
+                    "Percentage": 16
+                  }
+                },
+                {
+                  "ID": 8729,
+                  "BrainSite": "GMH99-PMvc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 602,
+                    "TotalNbr_Neurons": 71
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 801,
+                    "Percentage": 2
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 551,
+          "BrainSite": "GMH99-PMdr",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.4/18",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Five injections were made into PMd-r (Table I)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "0.4",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk4",
+          "Laminae": [
+            {
+              "ID": 551,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ]
+        },
+        {
+          "ID": 552,
+          "BrainSite": "GMH99-PMvr",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.4/18, Table 1",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Six injections were made in PMv-r of 6 different animals (Table I).\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "0.6-0.8",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk6 and Mk8",
+          "Laminae": [
+            {
+              "ID": 552,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 117,
+      "Reference_Text": "p. 11-15; Table 1",
+      "Reference_Figures": "Fig.2",
+      "TracerSubstance": "FR",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 117,
+        "Nbr_AllAnimals": "1",
+        "Nbr_AllFemaleAnimals": "",
+        "AgeRange": "4-10",
+        "WeightRange": "4-10",
+        "Comments": "No specific description of individual",
+        "Details": [
+          {
+            "ID": 97,
+            "MacaqueSpecies": "M. fascicularis or M. mulatta",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 553,
+          "BrainSite": "GMH99-PMdc",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p4/18",
+          "Reference_Figures": "Fig.2",
+          "Citation": "\"Seven injections were made in PMd-c in 7 animals \"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "J",
+          "Volume": "1",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Mk6",
+          "Laminae": [
+            {
+              "ID": 553,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "n"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 687,
+              "Citation": "\"Figures 5 and 6 illustrate the distribution of labelling on coronal sections (blue dots), and figure 7 shows the data for monkey Mk6 on a 2-D map of the cortex. As after injections in PMd-r, injections in PMd-c yielded extensive labelling in the dorso-medial frontal cortex of the contralateral hemisphere. The main difference is that here, the labelling was relatively more caudal than following injections in PMd-r (compare red and blue dots). Analysis of the distribution of labelled cells in relation with areal borders shows that the strongest labelling was located in PMd-c, PMd-r and pre-SMA. Moderate or weak labelling was also found in the cingulate motor areas (CMA-r, CMA-v and CMA-d), SMA-proper and M1.[...] The results following a small injection in PMd-c are shown in Fig. 7, and they confirm the main observations made on the basis of large injection. The main difference is that the labelling was less extensive in rostral PMd-r following a small injection.\"",
+              "Reference_Text": "p.4/18",
+              "Reference_Figures": "Fig. 7",
+              "Hemisphere": "$",
+              "Terminal_vs_Soma": "$",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 8730,
+                  "BrainSite": "MAT92-Pre-SMA",
+                  "PDC_Site": "$",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "$",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 8731,
+                  "BrainSite": "GMH99-PMdr",
+                  "PDC_Site": "H",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "1",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 8732,
+                  "BrainSite": "BTWR05-M1",
+                  "PDC_Site": "H",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "1",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 8733,
+                  "BrainSite": "GMH99-PMvr",
+                  "PDC_Site": "H",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "1",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 8734,
+                  "BrainSite": "LMWR02-Pfc",
+                  "PDC_Site": "H",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "1",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 8735,
+                  "BrainSite": "MAT92-SMA-proper",
+                  "PDC_Site": "$",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "$",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 8736,
+                  "BrainSite": "DS91-CMAd",
+                  "PDC_Site": "H",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "2",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 8737,
+                  "BrainSite": "DS91-CMAv",
+                  "PDC_Site": "H",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "1",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 8738,
+                  "BrainSite": "GMH99-PMdc",
+                  "PDC_Site": "H",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "3",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 8739,
+                  "BrainSite": "GMH99-PMvc",
+                  "PDC_Site": "H",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "1",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 8740,
+                  "BrainSite": "BTWR05-CgG",
+                  "PDC_Site": "H",
+                  "SiteType": "$_$",
+                  "EC": "nu",
+                  "PDC_EC": "n",
+                  "Density": "1",
+                  "PDC_Density": "n",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

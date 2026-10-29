@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 31,
+  "TextID": "BAS90",
+  "Summary": "Blatt, GJ et al. (BAS90)",
+  "Title": "Visual receptive field organization and corticocortical connections of the lateral intraparietal area (area LIP) in the macaque.",
+  "Abstract": "",
+  "Year": 1990,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Blatt, GJ",
+    "Andersen, RA",
+    "Stoner, GR"
+  ],
+  "JournalArticle": {
+    "ID": 29,
+    "PMID": 2243159,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "299",
+    "Pages": "421-445"
+  },
+  "BrainMap": {
+    "ID": 31,
+    "BrainMap": "BAS90",
+    "Delineation_BrainSites": 4,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 23
+    },
+    "BrainSites": [
+      {
+        "ID": 748,
+        "BrainSite": "BAS90-LIP",
+        "Acronym": "LIP - LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 749,
+        "BrainSite": "BAS90-LIPd",
+        "Acronym": "LIPD - LATERAL INTRAPARIETAL AREA (DORSAL PART)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 750,
+        "BrainSite": "BAS90-LIPv",
+        "Acronym": "LIPV - LATERAL INTRAPARIETAL AREA (VENTRAL PART)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 751,
+        "BrainSite": "BAS90-VIP",
+        "Acronym": "VIP - VENTRAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 1018,
+      "BrainSite_A": "BAS90-LIP",
+      "BrainSite_B": "PS82-POa",
+      "RelationCode": "S",
+      "Reference_Text": "p. 422",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "p. 422: \"Area LIP comprises approximately the caudal half of area POa of Seltzer & Pandya (1980) and Pandya & Seltzer (1982).\""
+    },
+    {
+      "ID": 1019,
+      "BrainSite_A": "BAS90-LIP",
+      "BrainSite_B": "SP80-POa",
+      "RelationCode": "S",
+      "Reference_Text": "p. 422",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "p. 422: \"Area LIP comprises approximately the caudal half of area POa of Seltzer & Pandya (1980) and Pandya & Seltzer (1982).\""
+    }
+  ]
+}

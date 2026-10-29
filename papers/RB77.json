@@ -1,0 +1,209 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 307,
+  "TextID": "RB77",
+  "Summary": "Rezak, M et al. (RB77)",
+  "Title": "A redefinition of pulvinar subdivisions in the macaque monkey: Evidence for three distinct subregions withon classically defined lateral pulvinar",
+  "Abstract": "",
+  "Year": 1977,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "Soc. f. Neurosci. Abstract",
+  "Authors": [
+    "Rezak, M",
+    "Benevento, LA"
+  ],
+  "JournalArticle": {
+    "ID": 291,
+    "PMID": 0,
+    "Journal": "Soc. Neurosci. Abstr.",
+    "Volume": "3",
+    "Pages": "574"
+  },
+  "BrainMap": {
+    "ID": 307,
+    "BrainMap": "RB77",
+    "Delineation_BrainSites": 8,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 215,
+      "Region_Parcellation": "Pulvinar lateral subdivision",
+      "ImportantNewBrainSites": "PLa, PLb, PLg"
+    },
+    "BrainSites": [
+      {
+        "ID": 5713,
+        "BrainSite": "RB77-PI",
+        "Acronym": "PI - NUCLEUS PULVINARIS INFERIOR THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5714,
+        "BrainSite": "RB77-PL",
+        "Acronym": "PL - NUCLEUS PULVINARIS LATERALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5715,
+        "BrainSite": "RB77-PLa",
+        "Acronym": "PLA - NUCLEUS PULVINARIS LATERALIS THALAMI PARS AL",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5716,
+        "BrainSite": "RB77-PLb",
+        "Acronym": "PLB - NUCLEUS PULVINARIS LATERALIS THALAMI PARS BE",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5717,
+        "BrainSite": "RB77-PLg",
+        "Acronym": "PLG - NUCLEUS PULVINARIS LATERALIS THALAMI PARS GA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5718,
+        "BrainSite": "RB77-PM",
+        "Acronym": "PM - NUCLEUS PULVINARIS MEDIALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5719,
+        "BrainSite": "RB77-PO",
+        "Acronym": "PO - NUCLEUS PULVINARIS THALAMI, PARS ORALIS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5720,
+        "BrainSite": "RB77-Pul",
+        "Acronym": "PUL - NUCLEUS PULVINARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 6485,
+      "BrainSite_A": "RB77-PI",
+      "BrainSite_B": "O52-Pul.i",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6486,
+      "BrainSite_A": "RB77-PL",
+      "BrainSite_B": "O52-Pul.l",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6487,
+      "BrainSite_A": "RB77-PM",
+      "BrainSite_B": "O52-Pul.m",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6488,
+      "BrainSite_A": "RB77-PO",
+      "BrainSite_B": "O52-Pul.o",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6489,
+      "BrainSite_A": "RB77-Pul",
+      "BrainSite_B": "O52-Pul",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 6490,
+      "BrainSite_A": "RB77-PI",
+      "BrainSite_B": "RB77-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 6491,
+      "BrainSite_A": "RB77-PL",
+      "BrainSite_B": "RB77-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 6492,
+      "BrainSite_A": "RB77-PM",
+      "BrainSite_B": "RB77-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 6493,
+      "BrainSite_A": "RB77-PL",
+      "BrainSite_B": "RB77-PLa",
+      "RelationCode": "L",
+      "Reference_Text": "?",
+      "Reference_Figures": "?",
+      "PDC_Relation": "H",
+      "Citation": "\"three distinct subregions within the lateral pulvinar"
+    },
+    {
+      "ID": 6494,
+      "BrainSite_A": "RB77-PL",
+      "BrainSite_B": "RB77-PLb",
+      "RelationCode": "L",
+      "Reference_Text": "?",
+      "Reference_Figures": "?",
+      "PDC_Relation": "H",
+      "Citation": "\"three distinct subregions within the lateral pulvinar"
+    },
+    {
+      "ID": 6495,
+      "BrainSite_A": "RB77-PL",
+      "BrainSite_B": "RB77-PLg",
+      "RelationCode": "L",
+      "Reference_Text": "?",
+      "Reference_Figures": "?",
+      "PDC_Relation": "H",
+      "Citation": "\"three distinct subregions within the lateral pulvinar"
+    }
+  ]
+}

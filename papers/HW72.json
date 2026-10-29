@@ -1,0 +1,265 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 159,
+  "TextID": "HW72",
+  "Summary": "Hubel, DH et al. (HW72)",
+  "Title": "Laminar and columnar distribution of geniculo-cortical fibers in the macaque monkey",
+  "Abstract": "",
+  "Year": 1972,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "The connectional data are from lesion studies, that is the reason that they are not entered to the database",
+  "Authors": [
+    "Ferry, AT",
+    "Wiesel, TN"
+  ],
+  "JournalArticle": {
+    "ID": 153,
+    "PMID": 4117368,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "146",
+    "Pages": "421-450"
+  },
+  "BrainMap": {
+    "ID": 159,
+    "BrainMap": "HW72",
+    "Delineation_BrainSites": 11,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 119,
+      "Reference_Figures": "Fig. 1",
+      "Region_Parcellation": "Primary Visual Cortex",
+      "ImportantNewBrainSites": "layer IVa, IVb, IVc"
+    },
+    "Methods": [
+      {
+        "ID": 192,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "Nissl stain",
+        "Reference_Text": "p. 424 (legend to Fig. 1)"
+      },
+      {
+        "ID": 193,
+        "Criterion": "Myeloarchitecture",
+        "MethodicalDetails": "Loyez Stain",
+        "Reference_Text": "p. 424 (legend to Fig. 1)"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 3059,
+        "BrainSite": "HW72-17",
+        "Acronym": "17 - AREA 17",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3060,
+        "BrainSite": "HW72-17_I",
+        "Acronym": "17_I - LAYER 1 OF AREA 17",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3061,
+        "BrainSite": "HW72-StriateC",
+        "Acronym": "STRIATEC - STRIATE CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3062,
+        "BrainSite": "HW72-17_II",
+        "Acronym": "17_II - LAYER 2 OF AREA 17",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3063,
+        "BrainSite": "HW72-17_III",
+        "Acronym": "17_III - LAYER 3 OF AREA 17",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3064,
+        "BrainSite": "HW72-17_IV",
+        "Acronym": "17_IV - LAYER 4 OF AREA 17",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3065,
+        "BrainSite": "HW72-17_IVa",
+        "Acronym": "17_IV_A - LAYER 4A OF AREA 17",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3066,
+        "BrainSite": "HW72-17_IVb",
+        "Acronym": "17_IV_B - LAYER 4B OF AREA 17",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3067,
+        "BrainSite": "HW72-17_IVc",
+        "Acronym": "17_IV_C - LAYER 4C OF AREA 17",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3068,
+        "BrainSite": "HW72-17-V",
+        "Acronym": "17_V - LAYER 5 OF AREA 17",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3069,
+        "BrainSite": "HW72-17-VI",
+        "Acronym": "17_VI - LAYER 6 OF AREA 17",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4156,
+      "BrainSite_A": "HW72-17",
+      "BrainSite_B": "HW72-17_I",
+      "RelationCode": "E",
+      "Reference_Text": "p. 424 (legend to Fig. 1)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "„Nissl- (cresyl-violett) and myelin (Loyez) stained sections through the striate cortex (area 17) of Macaque monkey to show the layering system used in this paper. The Nissl stain shows three cell-sparse regions, layers I, IVb and V, and three cell-dense regions, layers II, III and IVa collectively, layer IVc, and layer VI. The line of Genari is located in layer IVb.”"
+    },
+    {
+      "ID": 4157,
+      "BrainSite_A": "HW72-17",
+      "BrainSite_B": "HW72-17_II",
+      "RelationCode": "E",
+      "Reference_Text": "p. 424 (legend to Fig. 1)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "„Nissl- (cresyl-violett) and myelin (Loyez) stained sections through the striate cortex (area 17) of Macaque monkey to show the layering system used in this paper. The Nissl stain shows three cell-sparse regions, layers I, IVb and V, and three cell-dense regions, layers II, III and IVa collectively, layer IVc, and layer VI. The line of Genari is located in layer IVb.”"
+    },
+    {
+      "ID": 4158,
+      "BrainSite_A": "HW72-17",
+      "BrainSite_B": "HW72-17_III",
+      "RelationCode": "E",
+      "Reference_Text": "p. 424 (legend to Fig. 1)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "„Nissl- (cresyl-violett) and myelin (Loyez) stained sections through the striate cortex (area 17) of Macaque monkey to show the layering system used in this paper. The Nissl stain shows three cell-sparse regions, layers I, IVb and V, and three cell-dense regions, layers II, III and IVa collectively, layer IVc, and layer VI. The line of Genari is located in layer IVb.”"
+    },
+    {
+      "ID": 4159,
+      "BrainSite_A": "HW72-17",
+      "BrainSite_B": "HW72-17_IV",
+      "RelationCode": "E",
+      "Reference_Text": "p. 424 (legend to Fig. 1)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "„Nissl- (cresyl-violett) and myelin (Loyez) stained sections through the striate cortex (area 17) of Macaque monkey to show the layering system used in this paper. The Nissl stain shows three cell-sparse regions, layers I, IVb and V, and three cell-dense regions, layers II, III and IVa collectively, layer IVc, and layer VI. The line of Genari is located in layer IVb.”"
+    },
+    {
+      "ID": 4160,
+      "BrainSite_A": "HW72-17",
+      "BrainSite_B": "HW72-17_IVa",
+      "RelationCode": "E",
+      "Reference_Text": "p. 424 (legend to Fig. 1)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "„Nissl- (cresyl-violett) and myelin (Loyez) stained sections through the striate cortex (area 17) of Macaque monkey to show the layering system used in this paper. The Nissl stain shows three cell-sparse regions, layers I, IVb and V, and three cell-dense regions, layers II, III and IVa collectively, layer IVc, and layer VI. The line of Genari is located in layer IVb.”"
+    },
+    {
+      "ID": 4161,
+      "BrainSite_A": "HW72-17",
+      "BrainSite_B": "HW72-17_IVb",
+      "RelationCode": "E",
+      "Reference_Text": "p. 424 (legend to Fig. 1)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "„Nissl- (cresyl-violett) and myelin (Loyez) stained sections through the striate cortex (area 17) of Macaque monkey to show the layering system used in this paper. The Nissl stain shows three cell-sparse regions, layers I, IVb and V, and three cell-dense regions, layers II, III and IVa collectively, layer IVc, and layer VI. The line of Genari is located in layer IVb.”"
+    },
+    {
+      "ID": 4162,
+      "BrainSite_A": "HW72-17",
+      "BrainSite_B": "HW72-17_IVc",
+      "RelationCode": "E",
+      "Reference_Text": "p. 424 (legend to Fig. 1)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "„Nissl- (cresyl-violett) and myelin (Loyez) stained sections through the striate cortex (area 17) of Macaque monkey to show the layering system used in this paper. The Nissl stain shows three cell-sparse regions, layers I, IVb and V, and three cell-dense regions, layers II, III and IVa collectively, layer IVc, and layer VI. The line of Genari is located in layer IVb.”"
+    },
+    {
+      "ID": 4163,
+      "BrainSite_A": "HW72-17",
+      "BrainSite_B": "HW72-17-V",
+      "RelationCode": "E",
+      "Reference_Text": "p. 424 (legend to Fig. 1)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "„Nissl- (cresyl-violett) and myelin (Loyez) stained sections through the striate cortex (area 17) of Macaque monkey to show the layering system used in this paper. The Nissl stain shows three cell-sparse regions, layers I, IVb and V, and three cell-dense regions, layers II, III and IVa collectively, layer IVc, and layer VI. The line of Genari is located in layer IVb.”"
+    },
+    {
+      "ID": 4164,
+      "BrainSite_A": "HW72-17",
+      "BrainSite_B": "HW72-17-VI",
+      "RelationCode": "E",
+      "Reference_Text": "p. 424 (legend to Fig. 1)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "„Nissl- (cresyl-violett) and myelin (Loyez) stained sections through the striate cortex (area 17) of Macaque monkey to show the layering system used in this paper. The Nissl stain shows three cell-sparse regions, layers I, IVb and V, and three cell-dense regions, layers II, III and IVa collectively, layer IVc, and layer VI. The line of Genari is located in layer IVb.”"
+    },
+    {
+      "ID": 4165,
+      "BrainSite_A": "HW72-17",
+      "BrainSite_B": "HW72-StriateC",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 4166,
+      "BrainSite_A": "HW72-17_IV",
+      "BrainSite_B": "HW72-17_IVa",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4167,
+      "BrainSite_A": "HW72-17_IV",
+      "BrainSite_B": "HW72-17_IVb",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 4168,
+      "BrainSite_A": "HW72-17_IV",
+      "BrainSite_B": "HW72-17_IVc",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ]
+}

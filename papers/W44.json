@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 424,
+  "TextID": "W44",
+  "Summary": "Woolsey, CN (W44)",
+  "Title": "Additional observations on a second somatic receiving area in the cerebral cortex of the monkey",
+  "Abstract": "",
+  "Year": 1944,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Woolsey, CN"
+  ],
+  "JournalArticle": {
+    "ID": 395,
+    "PMID": 0,
+    "Journal": "Fed. Proc.",
+    "Volume": "3",
+    "Pages": "53"
+  },
+  "BrainMap": {
+    "ID": 424,
+    "BrainMap": "W44",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 302,
+      "Region_Parcellation": "Secondary sensory cortex",
+      "RelatedMaps": "See also W43, WF46"
+    },
+    "Methods": [
+      {
+        "ID": 434,
+        "Criterion": "Electrophysiology"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 7872,
+        "BrainSite": "W44-SII",
+        "Acronym": "SII - SECONDARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8567,
+      "BrainSite_A": "W44-SII",
+      "BrainSite_B": "W43-SII",
+      "RelationCode": "I",
+      "Reference_Text": "p. 53",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ]
+}

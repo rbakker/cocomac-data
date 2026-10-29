@@ -1,0 +1,559 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 237,
+  "TextID": "MJ97",
+  "Summary": "Macchi, G et al. (MJ97)",
+  "Title": "Toward an agreement on terminology of nuclear and subnuclear divisions of the motor thalamus.",
+  "Abstract": "The nomenclature most commonly applied to the motor-related nuclei of the human thalamus differs substantially from that applied to the thalamus of other primates, from which most knowledge of input-output connections is derived. Knowledge of these connections in the human is a prerequisite for stereotactic neurosurgical approaches designed to alleviate movement disorders by the placement of lesions in specific nuclei. Transfer to humans of connectional information derived from experimental studies in nonhuman primates requires agreement about the equivalence of nuclei in the different species, and dialogue between experimentalists and neurosurgeons would be facilitated by the use of a common nomenclature. In this review, the authors compare the different nomenclatures and review the cyto- and chemoarchitecture of the nuclei in the anterolateral aspect of the ventral nuclear mass in humans and monkeys, suggest which nuclei are equivalent, and propose a common terminology. On this basis, it is possible to identify the nuclei of the human motor thalamus that transfer information from the substantia nigra, globus pallidus, cerebellum, and proprioceptive components of the medial lemniscus to prefrontal, premotor, motor, and somatosensory areas of the cerebral cortex. It also becomes possible to suggest the principal functional systems involved in stereotactically guided thalamotomies and the functional basis of the symptoms observed following ischemic lesions in different parts of the human thalamus.",
+  "Year": 1997,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "This article contains mapping data only",
+  "Authors": [
+    "Macchi, G",
+    "Jones, EG"
+  ],
+  "JournalArticle": {
+    "ID": 228,
+    "PMID": 9120632,
+    "Journal": "J Neurosurg.",
+    "Volume": "86",
+    "Pages": "670-685"
+  },
+  "BrainMap": {
+    "ID": 237,
+    "BrainMap": "MJ97",
+    "Delineation_BrainSites": 4,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 163,
+      "Reference_Text": "pp.672,673",
+      "Reference_Figures": "Figs.2-10",
+      "Region_Parcellation": "Motor Thalamus",
+      "Citation": "\"The tripartite division of the motor thalamus in nonhuman primates, based on the terminal distributions of nigral, pallidal, and cerebellar afferents, clearly delimits three different cytoarchitectonic targets within the large region corresponding to the old VA, MV, VL, and VIM of Walker’s classification (Figs. 1–10)."
+    },
+    "Methods": [
+      {
+        "ID": 253,
+        "Criterion": "Connectivity",
+        "Reference_Text": "pp.672,673"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 4233,
+        "BrainSite": "MJ97-ant.reg.",
+        "Acronym": "ANT.REG. - ANTERIOR REGION OF THE MOTOR THALAMUS A",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4234,
+        "BrainSite": "MJ97-mid.reg.",
+        "Acronym": "MID.REG. - MIDDLE REGION OF THE MOTOR THALAMUS AS ",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4235,
+        "BrainSite": "MJ97-nonmot.reg.",
+        "Acronym": "NONMOT.REG. - NONMOTOR REGION OF THE MOTOR THALAMU",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4236,
+        "BrainSite": "MJ97-post.reg.",
+        "Acronym": "POST.REG. - POSTERIOR REGION OF THE MOTOR THALAMUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4999,
+      "BrainSite_A": "IK87-VAdc",
+      "BrainSite_B": "J85-VLa",
+      "RelationCode": "I",
+      "BrainSite_A_text": "IK87-Vadc",
+      "BrainSite_B_text": "J85-Vla",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "see Table 1"
+    },
+    {
+      "ID": 5000,
+      "BrainSite_A": "IK87-VAdc",
+      "BrainSite_B": "O52-VLo",
+      "RelationCode": "I",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "The information in Table 1 is entered as clear textual information."
+    },
+    {
+      "ID": 5001,
+      "BrainSite_A": "J85-VA",
+      "BrainSite_B": "O52-VA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "Relation are presented in Table 1 and are entered as clear textual information."
+    },
+    {
+      "ID": 5002,
+      "BrainSite_A": "J85-VAmc",
+      "BrainSite_B": "O52-VAmc",
+      "RelationCode": "I",
+      "BrainSite_A_text": "J85-Vamc",
+      "BrainSite_B_text": "O52-Vamc",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "Relation are presented in Table 1 and are entered as clear textual information."
+    },
+    {
+      "ID": 5003,
+      "BrainSite_A": "J85-VLa",
+      "BrainSite_B": "O52-VLo",
+      "RelationCode": "I",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "see Table 1"
+    },
+    {
+      "ID": 5004,
+      "BrainSite_A": "J85-VMp",
+      "BrainSite_B": "O52-VLm",
+      "RelationCode": "I",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "see Table1"
+    },
+    {
+      "ID": 5005,
+      "BrainSite_A": "J85-VPLa",
+      "BrainSite_B": "O52-VPLc",
+      "RelationCode": "I",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "see Table 1"
+    },
+    {
+      "ID": 5006,
+      "BrainSite_A": "IK87-VL",
+      "BrainSite_B": "O52-VLc",
+      "RelationCode": "L",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "The information in Table 1 is entered as clear textual information."
+    },
+    {
+      "ID": 5007,
+      "BrainSite_A": "IK87-VL",
+      "BrainSite_B": "O52-VLps",
+      "RelationCode": "L",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "The information in Table 1 is entered as clear textual information."
+    },
+    {
+      "ID": 5008,
+      "BrainSite_A": "IK87-VL",
+      "BrainSite_B": "O52-VPLo",
+      "RelationCode": "L",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "The information in Table 1 is entered as clear textual information."
+    },
+    {
+      "ID": 5009,
+      "BrainSite_A": "IK87-VL",
+      "BrainSite_B": "O52-X",
+      "RelationCode": "L",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "The information in Table 1 is entered as clear textual information."
+    },
+    {
+      "ID": 5010,
+      "BrainSite_A": "J85-VLp",
+      "BrainSite_B": "O52-VLc",
+      "RelationCode": "L",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "see Table 1"
+    },
+    {
+      "ID": 5011,
+      "BrainSite_A": "IK87-VAmc",
+      "BrainSite_B": "J85-VAmc",
+      "RelationCode": "I",
+      "BrainSite_A_text": "Ik87-Vamc",
+      "BrainSite_B_text": "J85-Vamc",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "Relation are presented in Table 1 and are entered as clear textual information."
+    },
+    {
+      "ID": 5012,
+      "BrainSite_A": "J85-VLp",
+      "BrainSite_B": "O52-VLps",
+      "RelationCode": "L",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "see Table 1"
+    },
+    {
+      "ID": 5013,
+      "BrainSite_A": "J85-VLp",
+      "BrainSite_B": "O52-VPLo",
+      "RelationCode": "L",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "see Table 1"
+    },
+    {
+      "ID": 5014,
+      "BrainSite_A": "J85-VLp",
+      "BrainSite_B": "O52-X",
+      "RelationCode": "L",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "see Table 1"
+    },
+    {
+      "ID": 5015,
+      "BrainSite_A": "IK87-VAmc",
+      "BrainSite_B": "O52-VAmc",
+      "RelationCode": "I",
+      "BrainSite_A_text": "IK87-Vamc",
+      "BrainSite_B_text": "O52-Vamc",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "The relations are stated in Table 1 which is entered as clear textual information."
+    },
+    {
+      "ID": 5016,
+      "BrainSite_A": "IK87-VApc",
+      "BrainSite_B": "J85-VA",
+      "RelationCode": "I",
+      "BrainSite_A_text": "IK87-Vapc",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "Relation are presented in Table 1 and are entered as clear textual information."
+    },
+    {
+      "ID": 5017,
+      "BrainSite_A": "IK87-VL",
+      "BrainSite_B": "J85-VLp",
+      "RelationCode": "I",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "Relation are presented in Table 1 and are entered as clear textual information."
+    },
+    {
+      "ID": 5018,
+      "BrainSite_A": "IK87-VM",
+      "BrainSite_B": "J85-VMp",
+      "RelationCode": "I",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "Relation are presented in Table 1 and are entered as clear textual information."
+    },
+    {
+      "ID": 5019,
+      "BrainSite_A": "IK87-VM",
+      "BrainSite_B": "O52-VLm",
+      "RelationCode": "I",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "The relations are stated in Table 1 which is entered as clear textual information."
+    },
+    {
+      "ID": 5020,
+      "BrainSite_A": "IK87-VPL",
+      "BrainSite_B": "J85-VPLa",
+      "RelationCode": "I",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "Relation are presented in Table 1 and are entered as clear textual information."
+    },
+    {
+      "ID": 5021,
+      "BrainSite_A": "IK87-VPL",
+      "BrainSite_B": "O52-VPLc",
+      "RelationCode": "I",
+      "Reference_Text": "p. 672",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "The information in Table 1 is entered as clear textual information."
+    },
+    {
+      "ID": 5022,
+      "BrainSite_A": "MJ97-mid.reg.",
+      "BrainSite_B": "IK87-VAdc",
+      "RelationCode": "I",
+      "BrainSite_B_text": "IK87-Vadc",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This is the anterior division of Walker’sVL (corresponding to the Vlo of Olszewski, Vla ofJones, and Vadc of Ilinsky and Kultas-Ilinsky);\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5023,
+      "BrainSite_A": "MJ97-mid.reg.",
+      "BrainSite_B": "J85-VLa",
+      "RelationCode": "I",
+      "BrainSite_B_text": "J85-Vla",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This is the anterior division of Walker’sVL (corresponding to the Vlo of Olszewski, Vla ofJones, and Vadc of Ilinsky and Kultas-Ilinsky);\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5024,
+      "BrainSite_A": "MJ97-mid.reg.",
+      "BrainSite_B": "O52-VLo",
+      "RelationCode": "I",
+      "BrainSite_B_text": "O52-Vlo",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This is the anterior division of Walker’sVL (corresponding to the Vlo of Olszewski, Vla ofJones, and Vadc of Ilinsky and Kultas-Ilinsky);\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5025,
+      "BrainSite_A": "MJ97-nonmot.reg.",
+      "BrainSite_B": "J85-VPL",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"..consisting of the VPL nucleus of Jones (VPLc of Olszewski)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5026,
+      "BrainSite_A": "MJ97-nonmot.reg.",
+      "BrainSite_B": "O52-VPLc",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"..consisting of the VPL nucleus of Jones (VPLc of Olszewski)..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5027,
+      "BrainSite_A": "MJ97-post.reg.",
+      "BrainSite_B": "IK87-VL",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The Posterior Region. More posterior parts of Walker’s VL (corresponding to Olszewski’s area X, VPLo, VLc, and VLps, and named VLp collectively by Jones, and VL by Ilinsky and Kultas-Ilinsky) can be readily distinguished from Vla and receive cerebellar afferents.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5028,
+      "BrainSite_A": "MJ97-post.reg.",
+      "BrainSite_B": "J85-VLp",
+      "RelationCode": "I",
+      "BrainSite_B_text": "J85-Vlp",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The Posterior Region. More posterior parts of Walker’s VL (corresponding to Olszewski’s area X, VPLo, VLc, and VLps, and named VLp collectively by Jones, and VL by Ilinsky and Kultas-Ilinsky) can be readily distinguished from Vla and receive cerebellar afferents.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5029,
+      "BrainSite_A": "MJ97-post.reg.",
+      "BrainSite_B": "O52-VLc",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The Posterior Region. More posterior parts of Walker’s VL (corresponding to Olszewski’s area X, VPLo, VLc, and VLps, and named VLp collectively by Jones, and VL by Ilinsky and Kultas-Ilinsky) can be readily distinguished from Vla and receive cerebellar afferents.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5030,
+      "BrainSite_A": "MJ97-post.reg.",
+      "BrainSite_B": "O52-VLps",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The Posterior Region. More posterior parts of Walker’s VL (corresponding to Olszewski’s area X, VPLo, VLc, and VLps, and named VLp collectively by Jones, and VL by Ilinsky and Kultas-Ilinsky) can be readily distinguished from Vla and receive cerebellar afferents.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5031,
+      "BrainSite_A": "MJ97-post.reg.",
+      "BrainSite_B": "O52-VPLo",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The Posterior Region. More posterior parts of Walker’s VL (corresponding to Olszewski’s area X, VPLo, VLc, and VLps, and named VLp collectively by Jones, and VL by Ilinsky and Kultas-Ilinsky) can be readily distinguished from Vla and receive cerebellar afferents.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5032,
+      "BrainSite_A": "MJ97-post.reg.",
+      "BrainSite_B": "O52-X",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The Posterior Region. More posterior parts of Walker’s VL (corresponding to Olszewski’s area X, VPLo, VLc, and VLps, and named VLp collectively by Jones, and VL by Ilinsky and Kultas-Ilinsky) can be readily distinguished from Vla and receive cerebellar afferents.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5033,
+      "BrainSite_A": "MJ97-ant.reg.",
+      "BrainSite_B": "IK87-VAmc",
+      "RelationCode": "L",
+      "BrainSite_B_text": "IK87-Vamc",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This consists of Walker's MV and VA..\"",
+      "Comments": "The relation between Walker and IK87 are clear referenced in Table 1"
+    },
+    {
+      "ID": 5034,
+      "BrainSite_A": "MJ97-ant.reg.",
+      "BrainSite_B": "IK87-VApc",
+      "RelationCode": "L",
+      "BrainSite_B_text": "IK87-Vapc",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This consists of Walker's MV and VA..\"",
+      "Comments": "The relation between Walker and IK87 are clear referenced in Table 1"
+    },
+    {
+      "ID": 5035,
+      "BrainSite_A": "MJ97-ant.reg.",
+      "BrainSite_B": "IK87-VM",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This consists of Walker's MV and VA..\"",
+      "Comments": "The relation between Walker and IK87 are clear referenced in Table 1"
+    },
+    {
+      "ID": 5036,
+      "BrainSite_A": "MJ97-ant.reg.",
+      "BrainSite_B": "J85-VA",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This consists of Walker's MV and VA..\"",
+      "Comments": "The relation between Walker and Jones are clear referenced in Table 1"
+    },
+    {
+      "ID": 5037,
+      "BrainSite_A": "MJ97-ant.reg.",
+      "BrainSite_B": "J85-VAmc",
+      "RelationCode": "L",
+      "BrainSite_B_text": "J85-Vamc",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This consists of Walker's MV and VA..\"",
+      "Comments": "The relation between Walker and Jones are clear referenced in Table 1"
+    },
+    {
+      "ID": 5038,
+      "BrainSite_A": "MJ97-ant.reg.",
+      "BrainSite_B": "J85-VM",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This consists of Walker's MV and VA..\"",
+      "Comments": "The relation between Walker and Jones are clear referenced in Table 1"
+    },
+    {
+      "ID": 5039,
+      "BrainSite_A": "MJ97-ant.reg.",
+      "BrainSite_B": "O52-VA",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This consists of Walker's MV and VA..\"",
+      "Comments": "The relation between Walker and Olszewski are clear referenced in Table 1"
+    },
+    {
+      "ID": 5040,
+      "BrainSite_A": "MJ97-ant.reg.",
+      "BrainSite_B": "O52-VAmc",
+      "RelationCode": "L",
+      "BrainSite_B_text": "O52-Vamc",
+      "Reference_Text": "pp. 672,673,Table 1",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"This consists of Walker's MV and VA..\"",
+      "Comments": "The relation between Walker and Olszewski are clear referenced in Table 1"
+    }
+  ]
+}

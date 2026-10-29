@@ -1,0 +1,606 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 360,
+  "TextID": "SP80",
+  "Summary": "Seltzer, B et al. (SP80)",
+  "Title": "Converging visual and somatic sensory cortical input to the intraparietal sulcus of the rhesus monkey",
+  "Abstract": "\"A cyto- and myeloarchitectonic study reveals the presence of a distinct cortical zone (\"area Poa\") in the lower bank of the intraparietal sulcus of the rhesus monkey. Using both autoradiographic and silver impregnation techniques, an analysis of cortical connections shows two overlapping projections to this sulcal zone. These come from (1) the middle portion of the preoccipital gyrus (area OA) and (2) the rostral inferior parietal lobule (area PF).\"",
+  "Year": 1980,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Seltzer, B",
+    "Pandya, DN"
+  ],
+  "JournalArticle": {
+    "ID": 337,
+    "PMID": 6769545,
+    "Journal": "Brain Res.",
+    "Volume": "192",
+    "Pages": "339-351"
+  },
+  "BrainMap": {
+    "ID": 360,
+    "BrainMap": "SP80",
+    "Delineation_BrainSites": 9,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 249,
+      "Region_Parcellation": "Parietal cortex, esp. lower bank of the intraparietal cortex",
+      "ImportantNewBrainSites": "POa-i, POa-e",
+      "RelatedMaps": "Refers to BB47"
+    },
+    "Methods": [
+      {
+        "ID": 374,
+        "Criterion": "Cytoarchitecture"
+      },
+      {
+        "ID": 375,
+        "Criterion": "Myeloarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 6749,
+        "BrainSite": "SP80-2",
+        "Acronym": "2 - AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6750,
+        "BrainSite": "SP80-OA",
+        "Acronym": "OA - EXTRASTRIATE AREA OA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6751,
+        "BrainSite": "SP80-OB",
+        "Acronym": "OB - EXTRASTRIATE AREA OB",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6752,
+        "BrainSite": "SP80-OC",
+        "Acronym": "OC - STRIATE CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6753,
+        "BrainSite": "SP80-PF",
+        "Acronym": "PF - ROSTRAL INFERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6754,
+        "BrainSite": "SP80-PG",
+        "Acronym": "PG - CAUDAL INFERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6755,
+        "BrainSite": "SP80-POa",
+        "Acronym": "POA - LOWER BANK OF THE INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6756,
+        "BrainSite": "SP80-POa-e",
+        "Acronym": "POA-E - LOWER BANK OF THE INTRAPARIETAL SULCUS (EX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6757,
+        "BrainSite": "SP80-POa-i",
+        "Acronym": "POA-I - LOWER BANK OF THE INTRAPARIETAL SULCUS (IN",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 7506,
+      "BrainSite_A": "BB47-OA",
+      "BrainSite_B": "B09-19",
+      "RelationCode": "I",
+      "Reference_Text": "p. 340",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7507,
+      "BrainSite_A": "SP80-2",
+      "BrainSite_B": "B09-2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 340",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7508,
+      "BrainSite_A": "SP80-OA",
+      "BrainSite_B": "BB47-OA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 340",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7509,
+      "BrainSite_A": "SP80-PF",
+      "BrainSite_B": "BB47-PF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 348",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7510,
+      "BrainSite_A": "SP80-POa",
+      "BrainSite_B": "SP80-POa-e",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 340-341",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7511,
+      "BrainSite_A": "SP80-POa",
+      "BrainSite_B": "SP80-POa-i",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 340-341",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7512,
+      "BrainSite_A": "SP80-PG",
+      "BrainSite_B": "BB47-PG",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 340-342",
+      "Reference_Figures": "1,2",
+      "PDC_Relation": "H",
+      "Citation": "\"... the lower bank of the intraparietal sulcus is composed of a different, and distinct, architectonic zone. This area, termed POa, is a rostrocaudally oriented strip of cortex.\" (p. 340) \"According to the cytoarchitectonic parcellation of Bonin and Bailey, the lower bank of the intraparietal sulcus in this vicinity is composed of the same 'PG-type' cortex that invests the inferior parietal lobule. A comparison of these adjacent regions reveals, however, a striking difference. Area PG has a columnar-appearing cortex with well-developed third and fourth cell layers. In this region, Va pyramidal cells are large and distinct, clearly set off from the prominent sixth layer. The two regions also differ in terms of myeloarchitecture since area POa is more heavily myelinated than area PG (Fig. 2A, B).\" (p. 342)"
+    },
+    {
+      "ID": 7513,
+      "BrainSite_A": "SP80-POa",
+      "BrainSite_B": "BB47-PG",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 340-342",
+      "Reference_Figures": "1,2",
+      "PDC_Relation": "H",
+      "Citation": "\"... the lower bank of the intraparietal sulcus is composed of a different, and distinct, architectonic zone. This area, termed POa, is a rostrocaudally oriented strip of cortex.\" (p. 340) \"According to the cytoarchitectonic parcellation of Bonin and Bailey, the lower bank of the intraparietal sulcus in this vicinity is composed of the same 'PG-type' cortex that invests the inferior parietal lobule. A comparison of these adjacent regions reveals, however, a striking difference. Area PG has a columnar-appearing cortex with well-developed third and fourth cell layers. In this region, Va pyramidal cells are large and distinct, clearly set off from the prominent sixth layer. The two regions also differ in terms of myeloarchitecture since area POa is more heavily myelinated than area PG (Fig. 2A, B).\" (p. 342)"
+    },
+    {
+      "ID": 7514,
+      "BrainSite_A": "SP80-POa-e",
+      "BrainSite_B": "BB47-PG",
+      "RelationCode": "S",
+      "Reference_Text": "p. 342",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7515,
+      "BrainSite_A": "SP80-POa-i",
+      "BrainSite_B": "BB47-PG",
+      "RelationCode": "S",
+      "Reference_Text": "p. 342",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 7516,
+      "BrainSite_A": "SP80-OB",
+      "BrainSite_B": "BB47-OB",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "It is obvious from the text that the authors use BB47's nomenclature, but this is not mentioned explicitly."
+    },
+    {
+      "ID": 7517,
+      "BrainSite_A": "SP80-OC",
+      "BrainSite_B": "BB47-OC",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "It is obvious from the text that the authors use BB47's nomenclature, but this is not mentioned explicitly."
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 618,
+      "Reference_Text": "p. 340",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "?",
+      "Thickness_Sections": "?",
+      "Animals": {
+        "ID": 618,
+        "Nbr_AllAnimals": "23",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 640,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "23"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 176,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "?",
+          "SpecificActivity": "?",
+          "Ratio": "?"
+        },
+        {
+          "ID": 177,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "?",
+          "SpecificActivity": "?",
+          "Ratio": "?"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2588,
+          "BrainSite": "SP80-OA",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 343",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"Cases 1 and 2 had intracortical injections in the midportion of the preoccipital gyrus (area OA).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3112,
+              "Reference_Text": "p. 343",
+              "Reference_Figures": "Fig. 3",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 35985,
+                  "BrainSite": "SP80-POa-i",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 35986,
+                  "BrainSite": "SP80-POa-e",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2589,
+          "BrainSite": "SP80-OC",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 344",
+          "Reference_Figures": "-",
+          "Citation": "\"Injections in primary visual cortex (area OC, case 11)...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3113,
+              "Reference_Text": "p. 344",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 35987,
+                  "BrainSite": "SP80-POa",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2590,
+          "BrainSite": "SP80-PF",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 345",
+          "Reference_Figures": "Fig. 5",
+          "Citation": "\"...the injection site was situeated within area PF in the rostral inferior parietal lobule...a small amount of isotope extended into area 2 at the rostral tip of the intraparietal sulcus...\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1167,
+              "BrainSite": "SP80-2",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 3114,
+              "Reference_Text": "p. 345",
+              "Reference_Figures": "Fig. 5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 35988,
+                  "BrainSite": "SP80-POa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2591,
+          "BrainSite": "SP80-PG",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 345",
+          "Reference_Figures": "Fig. 5",
+          "Citation": "\"...had injections in the mid- and caudal inferior parietal lobule (area PG)...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3115,
+              "Reference_Text": "p. 345",
+              "Reference_Figures": "Fig. 5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 35989,
+                  "BrainSite": "SP80-POa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2592,
+          "BrainSite": "BB47-PEp",
+          "PDC_Site": "G",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 346",
+          "Reference_Figures": "-",
+          "Citation": "\"One injection in the caudal superior parietal lobule...\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3116,
+              "Reference_Text": "p. 346",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 35990,
+                  "BrainSite": "BB47-PEp",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2593,
+          "BrainSite": "SP80-OA",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 343",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"Cases 3 and 4 also had preoccipital injections, but in a somewhat more ventral location...\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3117,
+              "Reference_Text": "p. 343",
+              "Reference_Figures": "Fig. 4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 35991,
+                  "BrainSite": "SP80-POa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2594,
+          "BrainSite": "SP80-OA",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 344",
+          "Reference_Figures": "-",
+          "Citation": "\"..injections on the ventral and medial surfaces of the peristriate belt (areas OA and OB...)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3118,
+              "Reference_Text": "p. 344",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 35992,
+                  "BrainSite": "SP80-POa",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2595,
+          "BrainSite": "SP80-OB",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 344",
+          "Reference_Figures": "-",
+          "Citation": "\"..injections on the ventral and medial surfaces of the peristriate belt (areas OA and OB...)\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3119,
+              "Reference_Text": "p. 344",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 35993,
+                  "BrainSite": "SP80-POa",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

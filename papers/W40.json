@@ -1,0 +1,197 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 422,
+  "TextID": "W40",
+  "Summary": "Walker, AE (W40)",
+  "Title": "A cytoarchitectural study of the prefrontal areas of macaque monkey",
+  "Abstract": "",
+  "Year": 1940,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Walker, AE"
+  ],
+  "JournalArticle": {
+    "ID": 393,
+    "PMID": 0,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "98",
+    "Pages": "59-86"
+  },
+  "BrainMap": {
+    "ID": 422,
+    "BrainMap": "W40",
+    "Delineation_BrainSites": 13,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 300,
+      "Region_Parcellation": "Prefrontal cortex"
+    },
+    "Methods": [
+      {
+        "ID": 432,
+        "Criterion": "Cytoarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 7858,
+        "BrainSite": "W40-10",
+        "Acronym": "10 - AREA 10",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7859,
+        "BrainSite": "W40-11",
+        "Acronym": "11 - AREA 11",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7860,
+        "BrainSite": "W40-8A",
+        "Acronym": "8A - AREA 8A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7861,
+        "BrainSite": "W40-8B",
+        "Acronym": "8B - AREA 8B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7862,
+        "BrainSite": "W40-9",
+        "Acronym": "9 - AREA 9",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7863,
+        "BrainSite": "W40-12",
+        "Acronym": "12 - AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7864,
+        "BrainSite": "W40-13",
+        "Acronym": "13 - ORBITOFRONTAL AREA 13",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7865,
+        "BrainSite": "W40-14",
+        "Acronym": "14 - ORBITOFRONTAL AREA 14",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7866,
+        "BrainSite": "W40-24",
+        "Acronym": "24 - ANTERIOR CINGULATE AREA 24",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7867,
+        "BrainSite": "W40-25",
+        "Acronym": "25 - AREA 25",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7868,
+        "BrainSite": "W40-45",
+        "Acronym": "45 - CORTICAL AREA 45",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7869,
+        "BrainSite": "W40-46",
+        "Acronym": "46 - CORTICAL AREA 46",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7870,
+        "BrainSite": "W40-6",
+        "Acronym": "6 - AREA 6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8561,
+      "BrainSite_A": "BB47-FDdelta",
+      "BrainSite_B": "W40-46",
+      "RelationCode": "I",
+      "Reference_Text": "p. 70",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 8562,
+      "BrainSite_A": "BB47-FDgamma",
+      "BrainSite_B": "W40-45",
+      "RelationCode": "I",
+      "Reference_Text": "p. 68",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 8563,
+      "BrainSite_A": "W40-45",
+      "BrainSite_B": "B09-8",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 67-68",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8564,
+      "BrainSite_A": "W40-46",
+      "BrainSite_B": "B05-9",
+      "RelationCode": "S",
+      "Reference_Text": "p. 69",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8565,
+      "BrainSite_A": "W40-8A",
+      "BrainSite_B": "B09-8",
+      "RelationCode": "S",
+      "Reference_Text": "p. 65",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 8566,
+      "BrainSite_A": "W40-9",
+      "BrainSite_B": "B05-9",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 69,74",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    }
+  ]
+}

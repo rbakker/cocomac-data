@@ -1,0 +1,791 @@
+{
+ "table": "Abbreviations",
+ "rows": [
+  {
+   "ID": 1,
+   "ID_Context": 1,
+   "Abbreviation": "P",
+   "Description": "Tracer substance is applied by pressure injection (e.g. using a Hamilton syringe)."
+  },
+  {
+   "ID": 2,
+   "ID_Context": 1,
+   "Abbreviation": "I",
+   "Description": "Tracer substance is applied by iontophoretic application."
+  },
+  {
+   "ID": 3,
+   "ID_Context": 1,
+   "Abbreviation": "D",
+   "Description": "Tracer substance is applied by diffusion (e.g. from gel pads)."
+  },
+  {
+   "ID": 4,
+   "ID_Context": 1,
+   "Abbreviation": "?",
+   "Description": "The application method of the tracer substance is unknown."
+  },
+  {
+   "ID": 5,
+   "ID_Context": 2,
+   "Abbreviation": "M",
+   "Description": "Male animal(s)."
+  },
+  {
+   "ID": 6,
+   "ID_Context": 2,
+   "Abbreviation": "F",
+   "Description": "Female animal(s)."
+  },
+  {
+   "ID": 7,
+   "ID_Context": 2,
+   "Abbreviation": "?",
+   "Description": "Animals(s) of unknown gender."
+  },
+  {
+   "ID": 8,
+   "ID_Context": 3,
+   "Abbreviation": "L",
+   "Description": "The tracer injection is placed in the left hemisphere."
+  },
+  {
+   "ID": 9,
+   "ID_Context": 3,
+   "Abbreviation": "R",
+   "Description": "The tracer injection is placed in the right hemisphere."
+  },
+  {
+   "ID": 10,
+   "ID_Context": 3,
+   "Abbreviation": "?",
+   "Description": "It is unknown whether the tracer injection is placed in the left or right hemisphere."
+  },
+  {
+   "ID": 11,
+   "ID_Context": 4,
+   "Abbreviation": "P",
+   "Description": "The injection affects parts of the BrainSite."
+  },
+  {
+   "ID": 12,
+   "ID_Context": 4,
+   "Abbreviation": "X",
+   "Description": "The injection affects the BrainSite, but the spatial extent is unknown."
+  },
+  {
+   "ID": 13,
+   "ID_Context": 4,
+   "Abbreviation": "C",
+   "Description": "The injection affects the BrainSite completely (i.e. all parts of it)."
+  },
+  {
+   "ID": 14,
+   "ID_Context": 5,
+   "Abbreviation": "P",
+   "Description": "The injection affects parts of the BrainSite."
+  },
+  {
+   "ID": 15,
+   "ID_Context": 5,
+   "Abbreviation": "X",
+   "Description": "The injection affects the BrainSite, but the spatial extent is unclear."
+  },
+  {
+   "ID": 16,
+   "ID_Context": 5,
+   "Abbreviation": "C",
+   "Description": "The injection affects the BrainSite completely (i.e. all parts of it)."
+  },
+  {
+   "ID": 18,
+   "ID_Context": 7,
+   "Abbreviation": "I",
+   "Description": "The hemispheric location of the labelled brain sites is ipsilateral to the injection site."
+  },
+  {
+   "ID": 19,
+   "ID_Context": 7,
+   "Abbreviation": "C",
+   "Description": "The hemispheric location of the labelled brain sites is contralateral to the injection site."
+  },
+  {
+   "ID": 20,
+   "ID_Context": 7,
+   "Abbreviation": "?",
+   "Description": "The hemispheric location of the labelled brain sites relative to the injection site is unknown."
+  },
+  {
+   "ID": 21,
+   "ID_Context": 8,
+   "Abbreviation": "T",
+   "Description": "Label is located at the axonal terminals of neurons (= anterograde transport of tracer)."
+  },
+  {
+   "ID": 22,
+   "ID_Context": 8,
+   "Abbreviation": "S",
+   "Description": "Label is located at the somata of neurons (= retrograde transport of tracer)."
+  },
+  {
+   "ID": 23,
+   "ID_Context": 9,
+   "Abbreviation": "N",
+   "Description": "No label is found at the brain site."
+  },
+  {
+   "ID": 24,
+   "ID_Context": 9,
+   "Abbreviation": "P",
+   "Description": "Label is found in parts of the brain site."
+  },
+  {
+   "ID": 25,
+   "ID_Context": 9,
+   "Abbreviation": "X",
+   "Description": "Label is found within the brain site, but the spatial extent is unclear."
+  },
+  {
+   "ID": 26,
+   "ID_Context": 9,
+   "Abbreviation": "C",
+   "Description": "Label is found in all parts of the brain site (i.e. label affects the brain site completely)."
+  },
+  {
+   "ID": 27,
+   "ID_Context": 10,
+   "Abbreviation": "0",
+   "Description": "No label is found at the brain site."
+  },
+  {
+   "ID": 28,
+   "ID_Context": 10,
+   "Abbreviation": "1",
+   "Description": "Label is of sparse/low density/strength (relative to label strength in other brain sites labelled by the same injection)."
+  },
+  {
+   "ID": 29,
+   "ID_Context": 10,
+   "Abbreviation": "2",
+   "Description": "Label is of moderate density/strength (relative to label strength in other brain sites labelled by the same injection)."
+  },
+  {
+   "ID": 30,
+   "ID_Context": 10,
+   "Abbreviation": "3",
+   "Description": "Label is of strong/heavy/high density/strength (relative to label strength in other brain sites labelled by the same injection)."
+  },
+  {
+   "ID": 31,
+   "ID_Context": 10,
+   "Abbreviation": "X",
+   "Description": "Label is present, but of unknown density/strength."
+  },
+  {
+   "ID": 33,
+   "ID_Context": 12,
+   "Abbreviation": "I",
+   "Description": "BrainSite A is identical (i.e. co-extensive/synonymous) with BrainSite B."
+  },
+  {
+   "ID": 34,
+   "ID_Context": 12,
+   "Abbreviation": "S",
+   "Description": "BrainSite A is a sub-structure of BrainSite B (i.e. B includes A)."
+  },
+  {
+   "ID": 35,
+   "ID_Context": 12,
+   "Abbreviation": "L",
+   "Description": "BrainSite A is a suprastructure of BrainSite B (i.e. A includes B)."
+  },
+  {
+   "ID": 36,
+   "ID_Context": 12,
+   "Abbreviation": "O",
+   "Description": "BrainSite A overlaps with BrainSite B (i.e. both brain sites contain some brain volume not contained by the other one)."
+  },
+  {
+   "ID": 37,
+   "ID_Context": 12,
+   "Abbreviation": "E",
+   "Description": "BrainSite A contains a lamina B (The two-dimensional surface view of A is \"expanded\" to a three-dimensional view including the layer B)."
+  },
+  {
+   "ID": 38,
+   "ID_Context": 12,
+   "Abbreviation": "C",
+   "Description": "BrainSite A is a lamina within BrainSite B (A is \"collapsed\" to become part of a two-dimensional surface view of B)."
+  },
+  {
+   "ID": 42,
+   "ID_Context": 6,
+   "Abbreviation": "?",
+   "Description": "It is unknown whether the injection affected this lamina"
+  },
+  {
+   "ID": 46,
+   "ID_Context": 6,
+   "Abbreviation": "1",
+   "Description": "Lamina is sparsely/weakly affected"
+  },
+  {
+   "ID": 47,
+   "ID_Context": 6,
+   "Abbreviation": "2",
+   "Description": "Lamina is moderately affected"
+  },
+  {
+   "ID": 48,
+   "ID_Context": 6,
+   "Abbreviation": "3",
+   "Description": "Lamina is densely/heavily/strongly affected"
+  },
+  {
+   "ID": 49,
+   "ID_Context": 6,
+   "Abbreviation": "X",
+   "Description": "Lamina is affected, but the relative density is unknown"
+  },
+  {
+   "ID": 50,
+   "ID_Context": 6,
+   "Abbreviation": "0",
+   "Description": "Lamina is not affected by the injection"
+  },
+  {
+   "ID": 54,
+   "ID_Context": 11,
+   "Abbreviation": "0",
+   "Description": "Lamina contains no label."
+  },
+  {
+   "ID": 55,
+   "ID_Context": 11,
+   "Abbreviation": "1",
+   "Description": "Lamina is weakly/sparsely labelled."
+  },
+  {
+   "ID": 56,
+   "ID_Context": 11,
+   "Abbreviation": "2",
+   "Description": "Lamina is moderately labelled."
+  },
+  {
+   "ID": 57,
+   "ID_Context": 11,
+   "Abbreviation": "3",
+   "Description": "Lamina is densely/heavily labelled."
+  },
+  {
+   "ID": 58,
+   "ID_Context": 11,
+   "Abbreviation": "X",
+   "Description": "Lamina is labelled, but there is no information on the relative density."
+  },
+  {
+   "ID": 59,
+   "ID_Context": 11,
+   "Abbreviation": "?",
+   "Description": "It is unknown whether this lamina contains label or not."
+  },
+  {
+   "ID": 60,
+   "ID_Context": 19,
+   "Abbreviation": "A",
+   "Description": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures explicity support the text by showing present (or missing) label in areas defined by names and/or borders."
+  },
+  {
+   "ID": 61,
+   "ID_Context": 19,
+   "Abbreviation": "B",
+   "Description": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures contradict the text by showing present (or missing)label in the respective area defined by names and/or borders."
+  },
+  {
+   "ID": 62,
+   "ID_Context": 19,
+   "Abbreviation": "C",
+   "Description": "The area is named explicitly (i.e. referred to by its name)in the text/tables and identified with certainty. Additional figures contain information that neither supports nor contradicts the text, e.g. by showing label in brain regions without areal names or borders."
+  },
+  {
+   "ID": 63,
+   "ID_Context": 19,
+   "Abbreviation": "D",
+   "Description": "The area is referred to by the author in the text/tables, but its identification is not clear. However, additional figures achieve a clear identification by showing the area with clear name and/or clear borders."
+  },
+  {
+   "ID": 64,
+   "ID_Context": 19,
+   "Abbreviation": "E",
+   "Description": "The is referred to by the author in the text/tables, but its identification is not clear. Additional figures do not help to achieve a clear identification as they lack clear areal names and borders."
+  },
+  {
+   "ID": 65,
+   "ID_Context": 19,
+   "Abbreviation": "F",
+   "Description": "The is named explicitly by the author in the  text/tables by its name and identified unambiguously. Figures are not shown."
+  },
+  {
+   "ID": 66,
+   "ID_Context": 19,
+   "Abbreviation": "G",
+   "Description": "The area is referred to by the author in the text/tables, but identified without certainty. Figures are not shown."
+  },
+  {
+   "ID": 67,
+   "ID_Context": 19,
+   "Abbreviation": "H",
+   "Description": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area with clear areal names and clear areal borders."
+  },
+  {
+   "ID": 68,
+   "ID_Context": 19,
+   "Abbreviation": "I",
+   "Description": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area with clear areal names, but unclear/missing areal borders."
+  },
+  {
+   "ID": 69,
+   "ID_Context": 19,
+   "Abbreviation": "J",
+   "Description": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area with clear areal borders, but unclear/missing areal names."
+  },
+  {
+   "ID": 70,
+   "ID_Context": 19,
+   "Abbreviation": "K",
+   "Description": "The area is not referred to by the text/tables. The figures provide an overview of the regional cortex where the area is situated and depict the area without clear areal names and or borders. Assignment is indirect by position and extent."
+  },
+  {
+   "ID": 71,
+   "ID_Context": 19,
+   "Abbreviation": "L",
+   "Description": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal names and clear areal borders."
+  },
+  {
+   "ID": 72,
+   "ID_Context": 19,
+   "Abbreviation": "M",
+   "Description": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal names, but unclear/missing areal borders."
+  },
+  {
+   "ID": 73,
+   "ID_Context": 19,
+   "Abbreviation": "N",
+   "Description": "The area is not referred to by the text/tables. The figures show brain sections of the regional cortex where the area is situated and depict the area with clear areal borders, but unclear/missing areal names."
+  },
+  {
+   "ID": 74,
+   "ID_Context": 19,
+   "Abbreviation": "O",
+   "Description": "The area is not referred to by the text/tables. The figures show sections of the regional cortex where the area is situated and depict the area without clear areal names and or borders. Assignment is indirect by position and extent."
+  },
+  {
+   "ID": 75,
+   "ID_Context": 19,
+   "Abbreviation": "P",
+   "Description": "The author/s do not refer to a delineated brain site by its name or acronym, but \r\n(i) use broad topographic labels to describe data OR \r\n(ii) display data on figures which lack areal names and borders, and for which none of the map(s) defined or adopted in the article is valid."
+  },
+  {
+   "ID": 76,
+   "ID_Context": 19,
+   "Abbreviation": "Q",
+   "Description": "The information about the area is not from an original research report, but from a review article."
+  },
+  {
+   "ID": 77,
+   "ID_Context": 20,
+   "Abbreviation": "A",
+   "Description": "The density of labelling is stated by the text/tables in one of the following terms: dense/heavy, moderate/medium, sparse/light. \r\nInformation provided by figures supports the text."
+  },
+  {
+   "ID": 78,
+   "ID_Context": 20,
+   "Abbreviation": "B",
+   "Description": "The density of labelling is stated by the text/tables in one of the following terms: dense/heavy, moderate/medium, sparse/light. \r\nInformation provided by figures is contradictory to that of the text."
+  },
+  {
+   "ID": 79,
+   "ID_Context": 20,
+   "Abbreviation": "C",
+   "Description": "The density of labelling is stated by the text/tables in one of the following terms: dense/heavy, moderate/medium, sparse/light. \r\nInformation provided by figures neither supports nor contradicts the text."
+  },
+  {
+   "ID": 80,
+   "ID_Context": 20,
+   "Abbreviation": "D",
+   "Description": "The density of labelling is described by the text/tables in an imprecise or ambiguous way. \r\nInformation provided by the figures complements the text."
+  },
+  {
+   "ID": 81,
+   "ID_Context": 20,
+   "Abbreviation": "E",
+   "Description": "The density of labelling is described by the text/tables in an imprecise or ambiguous way. \r\nInformation provided by the figures does not help to achieve certainty."
+  },
+  {
+   "ID": 82,
+   "ID_Context": 20,
+   "Abbreviation": "F",
+   "Description": "The density of labelling is stated by the text/tables unambiguously in one of the following terms: dense/heavy, moderate/medium, sparse/light. \r\nFigures contain no information about labelling density."
+  },
+  {
+   "ID": 83,
+   "ID_Context": 20,
+   "Abbreviation": "G",
+   "Description": "The density of labelling is described by the text/tables in a way that requires interpretation. \r\nFigures contain no information about labelling density."
+  },
+  {
+   "ID": 84,
+   "ID_Context": 20,
+   "Abbreviation": "H",
+   "Description": "The density of labelling is not described by the text/tables. \r\nThe figures contain unambiguous information."
+  },
+  {
+   "ID": 85,
+   "ID_Context": 20,
+   "Abbreviation": "I",
+   "Description": "The density of labelling is not described by the text/tables. \r\nFigures contain information that is ambiguous or needs to be interpreted."
+  },
+  {
+   "ID": 86,
+   "ID_Context": 20,
+   "Abbreviation": "J",
+   "Description": "The density of labelling is not described with reference to a particular projection, but by a general rule.\r\nExample: \"All projections from area MII to prefrontal areas showed dense labelling\"."
+  },
+  {
+   "ID": 87,
+   "ID_Context": 21,
+   "Abbreviation": "A",
+   "Description": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures support the text by showing clearly indicated label in areas with clear borders."
+  },
+  {
+   "ID": 88,
+   "ID_Context": 21,
+   "Abbreviation": "B",
+   "Description": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures, showing clearly indicated label in areas with clear borders, contradict the text."
+  },
+  {
+   "ID": 89,
+   "ID_Context": 21,
+   "Abbreviation": "C",
+   "Description": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures contain information that neither supports nor contradicts the text."
+  },
+  {
+   "ID": 90,
+   "ID_Context": 21,
+   "Abbreviation": "D",
+   "Description": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nThis is complemented by additional figures showing clearly indicated label in areas with clear borders."
+  },
+  {
+   "ID": 91,
+   "ID_Context": 21,
+   "Abbreviation": "E",
+   "Description": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nAdditional figures show label in areas without clear borders and thus do not resolve uncertainty completely."
+  },
+  {
+   "ID": 92,
+   "ID_Context": 21,
+   "Abbreviation": "F",
+   "Description": "The extent of label within an area is stated unambiguously by the text/tables. \r\nAdditional figures are not shown."
+  },
+  {
+   "ID": 93,
+   "ID_Context": 21,
+   "Abbreviation": "G",
+   "Description": "Information about the extent of label within an area is given by the text/tables only partially or ambiguously. \r\nAdditional figures are not shown."
+  },
+  {
+   "ID": 94,
+   "ID_Context": 21,
+   "Abbreviation": "H",
+   "Description": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label and areas with clear borders. They provide an overview of the regional cortex where the area is situated."
+  },
+  {
+   "ID": 95,
+   "ID_Context": 21,
+   "Abbreviation": "I",
+   "Description": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show areas that have clear borders, but do not describe the label precisely. They provide an overview of the regional cortex where the area is situated."
+  },
+  {
+   "ID": 97,
+   "ID_Context": 21,
+   "Abbreviation": "J",
+   "Description": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label, but no clear areal borders. They provide an overview of the regional cortex where the area is situated."
+  },
+  {
+   "ID": 98,
+   "ID_Context": 21,
+   "Abbreviation": "K",
+   "Description": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures neither support show a precise description ofbthe label nor areas with clear borders. They provide an overview of the regional cortex where the area is situated."
+  },
+  {
+   "ID": 99,
+   "ID_Context": 21,
+   "Abbreviation": "L",
+   "Description": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label and areas with clear borders. They show brain sections of the regional cortex where the area is situated."
+  },
+  {
+   "ID": 100,
+   "ID_Context": 21,
+   "Abbreviation": "M",
+   "Description": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show areas that have clear borders, but do not describe the label precisely. They show brain sections of the regional cortex where the area is situated."
+  },
+  {
+   "ID": 101,
+   "ID_Context": 21,
+   "Abbreviation": "N",
+   "Description": "The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label, but no clear areal borders. They show brain sections of the regional cortex where the area is situated."
+  },
+  {
+   "ID": 102,
+   "ID_Context": 22,
+   "Abbreviation": "A",
+   "Description": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nAdditional figures support the text by showing label in delineated laminae or by assigning symbols to particular laminar patterns."
+  },
+  {
+   "ID": 103,
+   "ID_Context": 22,
+   "Abbreviation": "B",
+   "Description": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nAdditional figures clearly contradict the text by showing label in delineated laminae or by assigning specific symbols to particular laminar patterns."
+  },
+  {
+   "ID": 104,
+   "ID_Context": 22,
+   "Abbreviation": "C",
+   "Description": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nAdditional figures contain ambiguous information that neither clearly supports nor clearly contradicts the text."
+  },
+  {
+   "ID": 105,
+   "ID_Context": 22,
+   "Abbreviation": "D",
+   "Description": "Information about the laminar pattern is given by the text/tables in a way that requires interpretation. \r\nThis is complemented by additional figures that show label in delineated laminae or by assigning specific symbols to particular laminar patterns."
+  },
+  {
+   "ID": 106,
+   "ID_Context": 22,
+   "Abbreviation": "E",
+   "Description": "Information about the laminar pattern of the projection is given by the text/tables in a way that requires interpretation. \r\nAdditional figures do not clearly complement the text."
+  },
+  {
+   "ID": 107,
+   "ID_Context": 22,
+   "Abbreviation": "F",
+   "Description": "The laminar pattern of the projection is stated by the text in an unambiguous way. \r\nFigures contain no information about laminar patterns."
+  },
+  {
+   "ID": 108,
+   "ID_Context": 22,
+   "Abbreviation": "G",
+   "Description": "The laminar pattern of the projection is stated in the text/tables in a way that requires interpretation. \r\nFigures contain no information about laminar patterns."
+  },
+  {
+   "ID": 109,
+   "ID_Context": 22,
+   "Abbreviation": "H",
+   "Description": "The laminar pattern of the projection is stated by the figures in an unambiguous way by showing label in delineated laminae or by assigning specific symbols to particular laminar patterns. \r\nText/tables contain no information about laminar patterns."
+  },
+  {
+   "ID": 110,
+   "ID_Context": 22,
+   "Abbreviation": "I",
+   "Description": "The laminar pattern of the projection is stated by the figures in a way that requires interpretation. \r\nText/tables contain no information about laminar pattern."
+  },
+  {
+   "ID": 111,
+   "ID_Context": 22,
+   "Abbreviation": "J",
+   "Description": "The only source of information about the laminar pattern of the projection is a general rule described in the text."
+  },
+  {
+   "ID": 118,
+   "ID_Context": 23,
+   "Abbreviation": "A",
+   "Description": "The relation of a brain site in the source map to another brain site in the target map is stated by the text/tables in an unambiguous way. \r\nAdditional figures support the text by either showing the two areas projected onto the same brain or by showing them on two juxtaposed figures of the same brain."
+  },
+  {
+   "ID": 119,
+   "ID_Context": 23,
+   "Abbreviation": "B",
+   "Description": "The relation of a brain site in the source map to another brain site in the target map is stated by the text/tables in an unambiguous way. \r\nAdditional figures contradict the text by either showing the two areas projected onto the same brain or by showing them on two juxtaposed figures of the same brain."
+  },
+  {
+   "ID": 120,
+   "ID_Context": 23,
+   "Abbreviation": "C",
+   "Description": "The relation of a brain site in the source map to another brain site in the target map is stated by the text/tables in an unambiguous way. \r\nAdditional figures contain ambiguous information that neither supports nor contradicts the text by showing the two maps on two different and not directly comparable brains."
+  },
+  {
+   "ID": 121,
+   "ID_Context": 23,
+   "Abbreviation": "D",
+   "Description": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation. \r\nThis is complemented by additional figures which either show the two areas projected onto the same brain or show them on two juxtaposed figures of the same brain. The figures thus resolve uncertainty."
+  },
+  {
+   "ID": 122,
+   "ID_Context": 23,
+   "Abbreviation": "E",
+   "Description": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation. \r\nAdditional figures do neither show the two areas projected onto the same brain nor do they show them on two juxtaposed figures of the same brain. Thus, they do not resolve the uncertainty completely."
+  },
+  {
+   "ID": 123,
+   "ID_Context": 23,
+   "Abbreviation": "F",
+   "Description": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation. \r\nAdditional figures do neither show the two areas projected onto the same brain nor do they show them on two juxtaposed figures of the same brain. Thus, the figures do not resolve uncertainty completely. \r\nHowever, other articles which are being referred to for this relation eliminate the ambiguity by either clear textual statements or clear figures."
+  },
+  {
+   "ID": 124,
+   "ID_Context": 23,
+   "Abbreviation": "G",
+   "Description": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation. \r\nAdditional figures do neither show the two areas projected onto the same brain nor do they show them on two juxtaposed figures of the same brain. Thus, the figures do not resolve uncertainty completely. \r\nOther articles which are being referred to for this relation do not eliminate the ambiguity either."
+  },
+  {
+   "ID": 125,
+   "ID_Context": 23,
+   "Abbreviation": "H",
+   "Description": "The relation of a brain site in the source map to another brain site in the target map is stated by the text/tables in an unambiguous way. \r\nFigures contain no information."
+  },
+  {
+   "ID": 126,
+   "ID_Context": 23,
+   "Abbreviation": "I",
+   "Description": "The relation of a brain site in the source map to another brain site in the target map is stated by the text/tables in a way that requires interpretation or is explicitly mentioned by the author to be uncertain. Figures contain no information. \r\nThis case includes statements where a given area is simultaneously related to several brain maps or where two areas of different areas are simply juxtaposed without directly mentioning their relation."
+  },
+  {
+   "ID": 127,
+   "ID_Context": 23,
+   "Abbreviation": "J",
+   "Description": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation or is explicitly mentioned by the author to be uncertain, whilst figures contain no information. \r\nHowever, other articles which are being referred to for this relation eliminate the ambiguity by either clear textual statements or clear figures."
+  },
+  {
+   "ID": 128,
+   "ID_Context": 23,
+   "Abbreviation": "K",
+   "Description": "Information about the relation of a brain site in the source map to another brain site in the target map is given by text/tables in a way that requires interpretation or is explicitly mentioned by the author to be uncertain, whilst figures contain no information. \r\nOther articles which are being referred to for this relation do not eliminate the ambiguity either."
+  },
+  {
+   "ID": 129,
+   "ID_Context": 23,
+   "Abbreviation": "L",
+   "Description": "The relation of a brain site in the source map to another in the target map is stated by the figures in an unambiguous way, i.e. they either show the two areas projected onto the same brain or show them on two juxtaposed figures of the same brain. \r\nText/tables contain no information."
+  },
+  {
+   "ID": 130,
+   "ID_Context": 23,
+   "Abbreviation": "M",
+   "Description": "The relation of a brain site in  the source map to another brain site in the target map is stated by the figures in a way that requires interpretation, i.e. they show the two maps on two different and not directly comparable brains. Text/tables contain no information"
+  },
+  {
+   "ID": 132,
+   "ID_Context": 23,
+   "Abbreviation": "N",
+   "Description": "The relation of a brain site in  the source map to another brain site in the target map is stated by the figures in a way that requires interpretation, i.e. they show the two maps on two different and not directly comparable brains. \r\nText/tables contain no information. However, other articles which are being refered to resolve the uncertainty by either textual or figural information."
+  },
+  {
+   "ID": 133,
+   "ID_Context": 23,
+   "Abbreviation": "O",
+   "Description": "The relation of a brain site in the source map to another brain site in the target map is stated by the figures in a way that requires interpretation, i.e. they show the two maps on two different and not directly comparable brains. \r\nText/tables contain no information. Other articles which are being referred to do not manage to resolve the uncertainty either."
+  },
+  {
+   "ID": 134,
+   "ID_Context": 23,
+   "Abbreviation": "P",
+   "Description": "As there is no direct information available, the relation of a brain site in the source map to another brain site in the target map can only be assumed because of its name or by comparing the maps for gross anatomical landmarks."
+  },
+  {
+   "ID": 136,
+   "ID_Context": 25,
+   "Abbreviation": "1",
+   "Description": "Path contains only mappings with RC=I"
+  },
+  {
+   "ID": 137,
+   "ID_Context": 23,
+   "Abbreviation": "Q",
+   "Description": "This code is reserved for relations that contain BrainSites of the General Map (GM). This concerns both (i) relations between BrainSites from original maps (OM) and GM and (ii) relations between BrainSites in GM only."
+  },
+  {
+   "ID": 138,
+   "ID_Context": 26,
+   "Abbreviation": "L",
+   "Description": "This BrainSite is specified to reside in the left hemisphere."
+  },
+  {
+   "ID": 139,
+   "ID_Context": 26,
+   "Abbreviation": "R",
+   "Description": "This BrainSite is specified to reside in the right hemisphere."
+  },
+  {
+   "ID": 140,
+   "ID_Context": 26,
+   "Abbreviation": "?",
+   "Description": "The hemispheric location of this BrainSite is not specified."
+  },
+  {
+   "ID": 141,
+   "ID_Context": 27,
+   "Abbreviation": "I",
+   "Description": "This is an ipsilateral projection."
+  },
+  {
+   "ID": 142,
+   "ID_Context": 27,
+   "Abbreviation": "C",
+   "Description": "This is a contralateral projection."
+  },
+  {
+   "ID": 143,
+   "ID_Context": 27,
+   "Abbreviation": "?",
+   "Description": "The course of this projection is not specified. It could be an ipsilateral or a contralateral projection. "
+  },
+  {
+   "ID": 144,
+   "ID_Context": 19,
+   "Abbreviation": "R",
+   "Description": "This generic term refers to a generally accepted brain site without a specific reference for its delineation."
+  },
+  {
+   "ID": 145,
+   "ID_Context": 21,
+   "Abbreviation": "O",
+   "Description": "The extent of the label within an area is not stated by the text/tables. The figures neither show a precise description of the label nor areas with clear borders. They show brain sections of the regional cortex where the area is situated."
+  },
+  {
+   "ID": 146,
+   "ID_Context": 23,
+   "Abbreviation": "R",
+   "Description": "The relation is not based on a literature statement but was generated algorithmically through acronym matching (AM)"
+  },
+  {
+   "ID": 148,
+   "ID_Context": 25,
+   "Abbreviation": "2",
+   "Description": "Path contains only mappings with RC=S (and any number of RC=I)"
+  },
+  {
+   "ID": 149,
+   "ID_Context": 25,
+   "Abbreviation": "3",
+   "Description": "Path contains only mapping with RC=L (and any number of RC=I)"
+  },
+  {
+   "ID": 150,
+   "ID_Context": 25,
+   "Abbreviation": "4",
+   "Description": "Path contains only mappings RC=L (and any number of RC=I) followed by one mapping of RC=S (and any number of RC=I) and some equivalent states\r\n"
+  },
+  {
+   "ID": 151,
+   "ID_Context": 25,
+   "Abbreviation": "5",
+   "Description": "Path contains only mappings with RC=O (any number of RC=I)"
+  },
+  {
+   "ID": 152,
+   "ID_Context": 25,
+   "Abbreviation": "11",
+   "Description": "Path contains only mappings with RC=I and one mapping with RC=E/C (change to 2D/3D perspective)"
+  }
+ ]
+}

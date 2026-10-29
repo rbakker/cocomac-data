@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 326,
+  "TextID": "RV77",
+  "Summary": "Rosene, DL et al. (RV77)",
+  "Title": "Hippocampal efferents reach widespread areas of cerebral cortex and amygdala in the Rhesus monkey",
+  "Abstract": "The subiculum of the primate hippocampal formation stands at the end of a polarized sequence of intrinsic hiippocampal efferents and is the source of efferents to the medial forntal cortex, the caudal cingulate gyrus, and the parahipppocampal area and amygdala in the temporal lobe. In addition, the subiculum sends subcortical efferents to the septum and diencephalon.",
+  "Year": 1977,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "Mapping reference for MPP99a",
+  "Authors": [
+    "Rosene, DL",
+    "Van Hoesen, GW"
+  ],
+  "JournalArticle": {
+    "ID": 309,
+    "PMID": 410102,
+    "Journal": "Science",
+    "Volume": "198",
+    "Pages": "315-317"
+  },
+  "BrainMap": {
+    "ID": 326,
+    "BrainMap": "RV77",
+    "Delineation_BrainSites": 3,
+    "UnspecificAdoption_BrainSites": 0,
+    "Comments": "Delineation referred to in MPP99a",
+    "Delineation": {
+      "ID": 228
+    },
+    "BrainSites": [
+      {
+        "ID": 6009,
+        "BrainSite": "RV77-Amyg",
+        "Acronym": "AMYG - AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6010,
+        "BrainSite": "RV77-ENT",
+        "Acronym": "ENT - ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 6011,
+        "BrainSite": "RV77-PreS",
+        "Acronym": "PRES - PRESUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 7025,
+      "BrainSite_A": "MMP81-ENT",
+      "BrainSite_B": "RV77-ENT",
+      "RelationCode": "I",
+      "BrainSite_A_text": "MMP81-ent",
+      "BrainSite_B_text": "RV77-ent",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 7026,
+      "BrainSite_A": "RV87-Amyg",
+      "BrainSite_B": "RV77-Amyg",
+      "RelationCode": "I",
+      "BrainSite_A_text": "RV87-amyg",
+      "BrainSite_B_text": "RV77-amyg",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 7027,
+      "BrainSite_A": "RV87-PreS",
+      "BrainSite_B": "RV77-PreS",
+      "RelationCode": "I",
+      "BrainSite_A_text": "RV87-preS",
+      "BrainSite_B_text": "RV77-preS",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    }
+  ]
+}

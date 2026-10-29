@@ -1,0 +1,428 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 315,
+  "TextID": "RD96",
+  "Summary": "Rockland, KS et al. (RD96)",
+  "Title": "Collateralized Divergent Feedback Connections That Target Multiple Cortical Areas",
+  "Abstract": "Nonreciprocal feedback connections from ventromedial areas TE and TF have previously been reported to visual areas V1 and V2 (Kennedy and Bullier, 1985; Rockland and Van Hoesen, 1994). The present report confirms these earlier observations by utilizing anterograde label in conjunction with serial section analysis. Furthermore, it directly demonstrates the divergent configuration and range of these terminal fields. Thirteen axons were analyzed from ventromedial TE (4) or area TF (9) to occipitotemporal areas, and two from area TF to the upper bank of the intraparietal sulcus (IPS). All these axons have narrow, elongated fields that range from 4.0-21.0 mm. Terminations are distributed linearly along the axon or, in some cases, concentrated in irregularly spaced clusters. Most of these axons have terminations concentrated in layer 1. The two axons in the IPS have a bistratified terminal distribution (in layers 1-3 and 6) in their anterior field, but a distinctly different laminar pattern (with terminations concentrated in layer 1) in their distal 2.0 mm. These fields probably correspond to different areas, most likely MIP and PO. Axons projecting from higher order to early visual areas may contribute to extraperceptual, complex processes within area V1, such as activation in response to visual imagery, and are a possible substrate for synchronous linkage of spatially discrete assemblies of neurons. In summary, these results demonstrate 1) that some neurons in ventromedial TE and TF are in direct communication with early visual areas, including V1 and V2, and 2) that some feedback axons target several areas, sometimes with different laminar termination patterns. These results emphasize that cortical areas are interrelated by multiple direct and indirect pathways, not all of which are strictly hierarchical.",
+  "Year": 1996,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Rockland, KS",
+    "Drash, GW"
+  ],
+  "JournalArticle": {
+    "ID": 299,
+    "PMID": 8889943,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "373",
+    "Pages": "529-548"
+  },
+  "BrainMap": {
+    "ID": 315,
+    "BrainMap": "RD96",
+    "Delineation_BrainSites": 5,
+    "UnspecificAdoption_BrainSites": 4,
+    "Delineation": {
+      "ID": 220,
+      "Reference_Text": "pp. 530-531",
+      "Reference_Figures": "Fig. 1",
+      "Region_Parcellation": "visual cortex",
+      "RelatedMaps": "BB47,SA95, BFNV86,GSG88, BDU91, DBDU93, HM95",
+      "Comments": "Because of interanimal variability and vagaries of cytoarchitectonics when used as a sole criterion, identifications of precise areas of projections within the occipitotemporal region carries some uncertainty, especially for cortex within and medial to the inferior occipital sulcus."
+    },
+    "UnspecificAdoption": {
+      "ID": 148,
+      "Reference_Text": "p. 531"
+    },
+    "Methods": [
+      {
+        "ID": 333,
+        "Criterion": "Myeloarchitecture",
+        "Reference_Text": "p. 531"
+      },
+      {
+        "ID": 334,
+        "Criterion": "Autoradiography",
+        "Reference_Text": "p. 531"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 5795,
+        "BrainSite": "RD96-5",
+        "Acronym": "5 - AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5796,
+        "BrainSite": "RD96-PO",
+        "Acronym": "PO - PARIETO-OCCIPITAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5797,
+        "BrainSite": "RD96-TE",
+        "Acronym": "TE - INFEROTEMPORAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5798,
+        "BrainSite": "RD96-TEO",
+        "Acronym": "TEO - POSTERIOR INFERIOR TEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5799,
+        "BrainSite": "RD96-TF",
+        "Acronym": "TF - TEMPORAL AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5800,
+        "BrainSite": "RD96-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 5801,
+        "BrainSite": "RD96-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 5802,
+        "BrainSite": "RD96-V3",
+        "Acronym": "V3 - VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 5803,
+        "BrainSite": "RD96-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 6554,
+      "BrainSite_A": "RD96-5",
+      "BrainSite_B": "CGOG88-MIP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 531",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 528,
+      "Reference_Text": "p. 530",
+      "Reference_Figures": "-",
+      "TracerSubstance": "PHA-L",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "18-21 d",
+      "Thickness_Sections": "?",
+      "Animals": {
+        "ID": 528,
+        "Nbr_AllAnimals": "5",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 543,
+            "MacaqueSpecies": "?",
+            "Gender": "?",
+            "Nbr": "5"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 2167,
+          "BrainSite": "RD96-TEO",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 530",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"From these criteria, the injection in case 3 is considered to be within area TEO...\" p. 530",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "We excluded case 6, because neither the specific injection site nor the labelled sites are described.",
+          "Laminae": [
+            {
+              "ID": 2167,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "G"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2677,
+              "Citation": "\"Terminations in areas V1 and V2 were also verified in cases 3 and 4 (with injections in area TEO and ventromedial TE, respectively) but have not been analyzed by by serial reconstruction.\" p. 531",
+              "Reference_Text": "p. 531",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 31819,
+                  "BrainSite": "RD96-V1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 31820,
+                  "BrainSite": "RD96-V2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2168,
+          "BrainSite": "RD96-TE",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 530",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"... and the injections in cases 4 and 5 to be within ventromedial parts of area TE.\" p. 530",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "We excluded case 6, because neither the specific injection site nor the labelled sites are described.",
+          "Laminae": [
+            {
+              "ID": 2168,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "G"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2678,
+              "Citation": "\"Terminations in areas V1 and V2 were also verified in cases 3 and 4 (with injections in area TEO and ventromedial TE, respectively) but have not been analyzed by by serial reconstruction.\" p. 53",
+              "Reference_Text": "p. 531",
+              "Reference_Figures": "-",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 31821,
+                  "BrainSite": "RD96-V2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 31822,
+                  "BrainSite": "RD96-V1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2169,
+          "BrainSite": "RD96-TE",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 530",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"... and the injections in cases 4 and 5 to be within ventromedial parts of area TE.\" p. 530",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "We excluded case 6, because neither the specific injection site nor the labelled sites are described.",
+          "Laminae": [
+            {
+              "ID": 2169,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "G"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2679,
+              "Citation": "\"Detailed analysis was carried out on four axons from case 5 (with an injection in ventromedial TE) that projected to early visual areas (V1, V2, V3, and/or V4), and on ten axons from case 7 (with an injection in area TF) that projected to several occipitotemporal areas.\" p. 531",
+              "Reference_Text": "p. 531",
+              "Reference_Figures": "Figs. 2, 3, 4, 5, 6, 7, 8,",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 31823,
+                  "BrainSite": "RD96-V2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 31824,
+                  "BrainSite": "RD96-V4",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 31825,
+                  "BrainSite": "RD96-V1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 31826,
+                  "BrainSite": "RD96-V3",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2170,
+          "BrainSite": "RD96-TF",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 530",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"The location in case 7 is within classical TF (Boin and Bailey, 1947) or possibly medial TF (Andersen et al., 1990).\" p. 530",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "K",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "We excluded case 6, because neither the specific injection site nor the labelled sites are described.",
+          "Laminae": [
+            {
+              "ID": 2170,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "G"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2680,
+              "Citation": "\"Detailed analysis was carried out on four axons from case 5 (with an injection in ventromedial TE) that projected to early visual areas (V1, V2, V3, and/or V4), and on ten axons from case 7 (with an injection in area TF) that projected to several occipitotemporal areas.\" p. 531",
+              "Reference_Text": "p. 531",
+              "Reference_Figures": "Figs. 9, 10, 11, 12, 13, 14",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 31827,
+                  "BrainSite": "RD96-PO",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 31828,
+                  "BrainSite": "RD96-TEO",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 31829,
+                  "BrainSite": "RD96-5",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

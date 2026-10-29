@@ -1,0 +1,3876 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 249,
+  "TextID": "MMM87",
+  "Summary": "Moran, MA et al. (MMM87)",
+  "Title": "Neural inputs into the temporopolar cortex of the rhesus monkey",
+  "Abstract": "\"Temporopolar cortex (TP) can be subdivided into agranular, dysgranular, and granular components. The telencephalic input into the temporopolar cortex arises from the orbitofrontal and medial frontal regions, modality-specific visual and auditory association areas, paralimbic regions, the piriform olfactory cortex, the hippocampus, the amygdala, the claustrum, and the basal forebrain. Afferents from limbic and paralimbic regions are directed mostly to the agranular and dysgranular sectors of the temporal pole, whereas afferents from isocortical association areas are distributed predominantly within the granular sector. The temporopolar cortex provides a site for the potential convergence of sensory and limbic inputs. Auditory inputs predominate in the dorsolateral part of the temporopolar cortex whereas visual inputs become prominent only in the ventral portions of this region. Olfactory inputs are directed mostly to the medial parts of the temporal pole. These medial parts also receive more extensive projections from the amygdaloid nuclei.\"",
+  "Year": 1987,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Moran, MA",
+    "Mufson, EJ",
+    "Mesulam, MM"
+  ],
+  "JournalArticle": {
+    "ID": 240,
+    "PMID": 3819040,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "256",
+    "Pages": "88-103"
+  },
+  "BrainMap": {
+    "ID": 249,
+    "BrainMap": "MMM87",
+    "Delineation_BrainSites": 13,
+    "UnspecificAdoption_BrainSites": 10,
+    "Delineation": {
+      "ID": 169,
+      "Region_Parcellation": "Temporopolar cortex",
+      "RelatedMaps": "Elaborates the scheme of MM82a for the temporopola",
+      "Comments": "Although the amygdaloid complex with it's nuclei is not delineated textually, we interpreted figure 6 as delineation by the authors of MMM87, because the single nuclei are shown with borders and their name."
+    },
+    "UnspecificAdoption": {
+      "ID": 118
+    },
+    "Methods": [
+      {
+        "ID": 265,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "cresyl violet stain",
+        "Reference_Text": "p. 89"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 4371,
+        "BrainSite": "MMM87-AA",
+        "Acronym": "AA - ANTERIOR AMYGDALOID AREA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4372,
+        "BrainSite": "MMM87-amg",
+        "Acronym": "AMG - AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4373,
+        "BrainSite": "MMM87-TPa-p",
+        "Acronym": "TPA-P - AGRANULAR PART OF TEMPOROPOLAR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4374,
+        "BrainSite": "MMM87-TPdg",
+        "Acronym": "TPDG - DYSGRANULAR PART OF TEMPOROPOLAR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4375,
+        "BrainSite": "MMM87-TPg",
+        "Acronym": "TPG - GRANULAR AREA OF TEMPORAL POLAR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4376,
+        "BrainSite": "MMM87-B",
+        "Acronym": "B - BASAL AMYGDALOID NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4377,
+        "BrainSite": "MMM87-BA",
+        "Acronym": "BA - BASAL ACCESSORY NUCLEUS, AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4378,
+        "BrainSite": "MMM87-Bl",
+        "Acronym": "BL - LATERAL DIVISION OF THE BASAL AMYGDALOID NUCL",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4379,
+        "BrainSite": "MMM87-Bm",
+        "Acronym": "BM - MEDIAL DIVISION OF THE BASAL AMYGDALOID NUCLE",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4380,
+        "BrainSite": "MMM87-CE",
+        "Acronym": "CE - CENTRAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4381,
+        "BrainSite": "MMM87-Co",
+        "Acronym": "CO - CORTICAL NUCLEUS (AMYGDALA)",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4382,
+        "BrainSite": "MMM87-M",
+        "Acronym": "M - MEDIAL NUCLEUS, AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4383,
+        "BrainSite": "MMM87-TP",
+        "Acronym": "TP - TEMPOROPOLAR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4384,
+        "BrainSite": "MMM87-CL",
+        "Acronym": "CL - CLAUSTRUM",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4385,
+        "BrainSite": "MMM87-CTA",
+        "Acronym": "CTA - CORTICOAMYGDALAR TRANSITION AREA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4386,
+        "BrainSite": "MMM87-ENT",
+        "Acronym": "ENT - ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4387,
+        "BrainSite": "MMM87-hy",
+        "Acronym": "HY - HYPOTHALAMUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4388,
+        "BrainSite": "MMM87-L",
+        "Acronym": "L - LATERAL NUCLEUS, AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4389,
+        "BrainSite": "MMM87-PaS",
+        "Acronym": "PAS - PARASUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4390,
+        "BrainSite": "MMM87-Pi",
+        "Acronym": "PI - PARAINSULAR FIELD/CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4391,
+        "BrainSite": "MMM87-POC",
+        "Acronym": "POC - PIRIFORM PART OF OLFACTORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4392,
+        "BrainSite": "MMM87-Pr",
+        "Acronym": "PR - PRORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4393,
+        "BrainSite": "MMM87-TEm",
+        "Acronym": "TEM - CORTICAL AREA TEM",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5228,
+      "BrainSite_A": "AIC87-PaS",
+      "BrainSite_B": "MMM87-PaS",
+      "RelationCode": "I",
+      "Reference_Text": "p. 92",
+      "Reference_Figures": "3,5",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "There is no hint in the text, from which parcellation scheme area PaS (parasubiculum) has been adopted, but the location is qpproximately identical with the same area PaS of AIC87."
+    },
+    {
+      "ID": 5229,
+      "BrainSite_A": "MMM87-AA",
+      "BrainSite_B": "L45-Ant.Amyg.A.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5230,
+      "BrainSite_A": "MMM87-B",
+      "BrainSite_B": "L45-Nuc.Amyg.Bas.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5231,
+      "BrainSite_A": "MMM87-amg",
+      "BrainSite_B": "MMM87-Co",
+      "RelationCode": "L",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 5232,
+      "BrainSite_A": "MMM87-amg",
+      "BrainSite_B": "MMM87-L",
+      "RelationCode": "L",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 5233,
+      "BrainSite_A": "MMM87-amg",
+      "BrainSite_B": "MMM87-M",
+      "RelationCode": "L",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 5234,
+      "BrainSite_A": "MMM87-BA",
+      "BrainSite_B": "L45-Nuc.Amyg.Bas.Acc.P.Lat.",
+      "RelationCode": "L",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5235,
+      "BrainSite_A": "MMM87-BA",
+      "BrainSite_B": "L45-Nuc.Amyg.Bas.Acc.P.Med.",
+      "RelationCode": "L",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5236,
+      "BrainSite_A": "MMM87-AA",
+      "BrainSite_B": "MMM87-amg",
+      "RelationCode": "S",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 5237,
+      "BrainSite_A": "MMM87-CE",
+      "BrainSite_B": "L45-Nuc.Amyg.Cent.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5238,
+      "BrainSite_A": "MMM87-Co",
+      "BrainSite_B": "L45-Nuc.Amyg.Cort.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5239,
+      "BrainSite_A": "MMM87-CTA",
+      "BrainSite_B": "L45-Cort.Amyg.Tr.A.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5240,
+      "BrainSite_A": "MMM87-L",
+      "BrainSite_B": "L45-Nuc.Amyg.Lat.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5241,
+      "BrainSite_A": "MMM87-M",
+      "BrainSite_B": "L45-Nuc.Amyg.Med.",
+      "RelationCode": "I",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5242,
+      "BrainSite_A": "MMM87-amg",
+      "BrainSite_B": "MMM87-B",
+      "RelationCode": "L",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 5243,
+      "BrainSite_A": "MMM87-amg",
+      "BrainSite_B": "MMM87-BA",
+      "RelationCode": "L",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 5244,
+      "BrainSite_A": "MMM87-amg",
+      "BrainSite_B": "MMM87-CE",
+      "RelationCode": "L",
+      "Reference_Text": "p. 90,list of abbreviations",
+      "Reference_Figures": "6",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 5245,
+      "BrainSite_A": "MMM87-TPa-p",
+      "BrainSite_B": "BB47-TG",
+      "RelationCode": "S",
+      "Reference_Text": "p. 89",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 5246,
+      "BrainSite_A": "MMM87-TPa-p",
+      "BrainSite_B": "MM82a-TP",
+      "RelationCode": "S",
+      "Reference_Text": "p. 89",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 5247,
+      "BrainSite_A": "MMM87-TPdg",
+      "BrainSite_B": "BB47-TG",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 89-90",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 5248,
+      "BrainSite_A": "MMM87-TPdg",
+      "BrainSite_B": "MM82a-TP",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 89-90",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 5249,
+      "BrainSite_A": "MMM87-TPg",
+      "BrainSite_B": "BB47-TG",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 89-90",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 5250,
+      "BrainSite_A": "MMM87-TPg",
+      "BrainSite_B": "MM82a-TP",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 89-90",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 5251,
+      "BrainSite_A": "MMM87-Bl",
+      "BrainSite_B": "L45-Nuc.Amyg.Bas.P.Lat.",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "6",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5252,
+      "BrainSite_A": "MMM87-Bm",
+      "BrainSite_B": "L45-Nuc.Amyg.Bas.P.Med.",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "6",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "In the description of the list of abbreviations it is clearly said that the amygdaloid complex of MMM87 corresponds to the anygdaloid complex with it's nuclei of L45."
+    },
+    {
+      "ID": 5253,
+      "BrainSite_A": "MMM87-CL",
+      "BrainSite_B": "MM82a-CL",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "6",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is not clear from which parcellation scheme the \"claustrum\" has been adopted, but it is possible that it's location and extension in MMM87 is the same as in MM82a, because E.J. Mufson and M.-M. Mesulam are authors of both papers."
+    },
+    {
+      "ID": 5254,
+      "BrainSite_A": "MMM87-Pi",
+      "BrainSite_B": "MM82a-Pi",
+      "RelationCode": "I",
+      "BrainSite_A_text": "MMM87-PI",
+      "BrainSite_B_text": "MM82a-PI",
+      "Reference_Text": "p. 90",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"On the floor of the sylvian fossa, and at a point caudal to the limen insula, TPdg is continuous with the parainsular cortex (PI), which can be considered a caudal extension of TPdg (Mesulam and Mufson, '82a).\" (p. 90)",
+      "Comments": "It seems that area PI (Parainsular cortex) of MMM87 is identical with area PI of MM82a, because (i) they have the same abbreviation,  (ii) E.J. Mufson and M.M. Mesulam are authors of both papers, (iii) MM82a has been cited for other areas of the limbic and paralimbic \"cortices\", and (iv) both areas have approximately the same location."
+    },
+    {
+      "ID": 5255,
+      "BrainSite_A": "MMM87-POC",
+      "BrainSite_B": "MM82a-POC",
+      "RelationCode": "I",
+      "BrainSite_A_text": "MMM87-poc",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "It seems that area POC of MMM87 is identical with area POC of MM82a, because (i) they have the same abbreviation, (ii) E.J. Mufson and M.M. Mesulam are authors of both papers, (iii) MM82a has been cited for other areas of the limbic and paralimbic \"cortices\", and (iv) both areas have approximately the same location.",
+      "Comments": "This assumption is made because  (i)  two authors of this paper were authors of MM82a, (ii) the location of these areas is the same, and (iii) the abbreviation is identical."
+    },
+    {
+      "ID": 5256,
+      "BrainSite_A": "MMM87-Pr",
+      "BrainSite_B": "VP75-Pr",
+      "RelationCode": "I",
+      "Reference_Text": "p. 92",
+      "Reference_Figures": "4-5",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is not stated, from which parcellation scheme area Pr (prorhinal cortex) is adopted, but it has to be identical with the same area of VP75, because (i) the have the same name, approximately the same location, (iii) VP75 has been cited for the description of the entorhinal cortex with VP75' s typical parcellatin into subparts a, b, and i (intermediate), and (iv) VP75 is the classic parcellation scheme where the cortex labeled \"prorhinal\" cortex is not included into the the cortex, which is labeled the \"entorhinal\" cortex."
+    },
+    {
+      "ID": 5257,
+      "BrainSite_A": "MMM87-TEm",
+      "BrainSite_B": "SP78-TEm",
+      "RelationCode": "I",
+      "Reference_Text": "p. 92",
+      "Reference_Figures": "5",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "It is not clearly said, from which parcellation scheme area TEm is adopted, but it quite possible that it is identical with area TEm of SP78, because (i) they have the same abbreviation, (ii) approximately the same location, (iii) the map of SP78 is a classic one for the description of the inferior temporal cortex, (iv) and SP78 has been already cited in this paper for the description of the superior temporal cortex."
+    },
+    {
+      "ID": 5258,
+      "BrainSite_A": "MMM87-TP",
+      "BrainSite_B": "BB47-TG",
+      "RelationCode": "I",
+      "Reference_Text": "p. 89",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The temporopolar cortex (TP) covers the rostral tip of the temporal lobe and extends to the limen insula medially and the rostral tip of the superior temporal sulcus laterally. This cortex has been designated as areas 38 by Brodmann ('09), TG by von Bonin and Bailey ('47), Ts1, Ts2, Pro by Pandya and Sanides ('73), and TP by Mesulam and Mufson ('82a).\" (p. 89)"
+    },
+    {
+      "ID": 5259,
+      "BrainSite_A": "MMM87-TP",
+      "BrainSite_B": "MM82a-TP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 89",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The temporopolar cortex (TP) covers the rostral tip of the temporal lobe and extends to the limen insula medially and the rostral tip of the superior temporal sulcus laterally. This cortex has been designated as areas 38 by Brodmann ('09), TG by von Bonin and Bailey ('47), Ts1, Ts2, Pro by Pandya and Sanides ('73), and TP by Mesulam and Mufson ('82a).\" (p. 89)"
+    },
+    {
+      "ID": 5260,
+      "BrainSite_A": "MMM87-TP",
+      "BrainSite_B": "PS73-Pro",
+      "RelationCode": "L",
+      "Reference_Text": "p. 89",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The temporopolar cortex (TP) covers the rostral tip of the temporal lobe and extends to the limen insula medially and the rostral tip of the superior temporal sulcus laterally. This cortex has been designated as areas 38 by Brodmann ('09), TG by von Bonin and Bailey ('47), Ts1, Ts2, Pro by Pandya and Sanides ('73), and TP by Mesulam and Mufson ('82a).\" (p. 89)"
+    },
+    {
+      "ID": 5261,
+      "BrainSite_A": "MMM87-TP",
+      "BrainSite_B": "PS73-Ts1",
+      "RelationCode": "L",
+      "Reference_Text": "p. 89",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The temporopolar cortex (TP) covers the rostral tip of the temporal lobe and extends to the limen insula medially and the rostral tip of the superior temporal sulcus laterally. This cortex has been designated as areas 38 by Brodmann ('09), TG by von Bonin and Bailey ('47), Ts1, Ts2, Pro by Pandya and Sanides ('73), and TP by Mesulam and Mufson ('82a).\" (p. 89)"
+    },
+    {
+      "ID": 5262,
+      "BrainSite_A": "MMM87-TP",
+      "BrainSite_B": "PS73-Ts2",
+      "RelationCode": "L",
+      "Reference_Text": "p. 89",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The temporopolar cortex (TP) covers the rostral tip of the temporal lobe and extends to the limen insula medially and the rostral tip of the superior temporal sulcus laterally. This cortex has been designated as areas 38 by Brodmann ('09), TG by von Bonin and Bailey ('47), Ts1, Ts2, Pro by Pandya and Sanides ('73), and TP by Mesulam and Mufson ('82a).\" (p. 89)"
+    },
+    {
+      "ID": 5263,
+      "BrainSite_A": "MMM87-ENT",
+      "BrainSite_B": "VP75-28a",
+      "RelationCode": "L",
+      "Reference_Text": "p. 92",
+      "Reference_Figures": "3-5",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "It is not exactly stated, from which parcellation scheme area ENT (entorhinal cortex) of MMM87 has been adopted. On the one hand they cited VP75 for the description of the entorhinal cortex, but on the other hand they labled  in figures 3-5  the area around the rhinal sulcus \"ENT\", which stands for \"entorhinal\" cortex in the list of abbreviations. In spite of this inconsequence of their terminology it seems that area ENT of MMM87 is identical with the entorhinal cortex of VP75, which is divided into the subparts 28a, 28b, and 28i. Furthermore, the use of the term \"prorhinal\" cortex is a further hint that area ENT of MMM87 consists of areas 28a, b, and i, because VP75 is a classic paper, where the cortex along the medial wall of the rhinal sulcus is seen as a single area and not part of the \"entorhinal\" area , what other authors believe."
+    },
+    {
+      "ID": 5264,
+      "BrainSite_A": "MMM87-ENT",
+      "BrainSite_B": "VP75-28b",
+      "RelationCode": "L",
+      "Reference_Text": "p. 92",
+      "Reference_Figures": "3-5",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "It is not exactly stated, from which parcellation scheme area ENT (entorhinal cortex) of MMM87 has been adopted. On the one hand they cited VP75 for the description of the entorhinal cortex, but on the other hand they labled  in figures 3-5  the area around the rhinal sulcus \"ENT\", which stands for \"entorhinal\" cortex in the list of abbreviations. In spite of this inconsequence of their terminology it seems that area ENT of MMM87 is identical with the entorhinal cortex of VP75, which is divided into the subparts 28a, 28b, and 28i. Furthermore, the use of the term \"prorhinal\" cortex is a further hint that area ENT of MMM87 consists of areas 28a, b, and i, because VP75 is a classic paper, where the cortex along the medial wall of the rhinal sulcus is seen as a single area and not part of the \"entorhinal\" area , what other authors believe."
+    },
+    {
+      "ID": 5265,
+      "BrainSite_A": "MMM87-ENT",
+      "BrainSite_B": "VP75-28i",
+      "RelationCode": "L",
+      "Reference_Text": "p. 92",
+      "Reference_Figures": "3-5",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "It is not exactly stated, from which parcellation scheme area ENT (entorhinal cortex) of MMM87 has been adopted. On the one hand they cited VP75 for the description of the entorhinal cortex, but on the other hand they labled  in figures 3-5  the area around the rhinal sulcus \"ENT\", which stands for \"entorhinal\" cortex in the list of abbreviations. In spite of this inconsequence of their terminology it seems that area ENT of MMM87 is identical with the entorhinal cortex of VP75, which is divided into the subparts 28a, 28b, and 28i. Furthermore, the use of the term \"prorhinal\" cortex is a further hint that area ENT of MMM87 consists of areas 28a, b, and i, because VP75 is a classic paper, where the cortex along the medial wall of the rhinal sulcus is seen as a single area and not part of the \"entorhinal\" area , what other authors believe."
+    },
+    {
+      "ID": 5266,
+      "BrainSite_A": "MMM87-TP",
+      "BrainSite_B": "MMM87-TPa-p",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 89-90",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "The temporopolar cortex (TP) can be divided into an agranular-periallocortical sector (Tpa-p), a dysgranular sector (TPdg), and a granular sector (TPg)."
+    },
+    {
+      "ID": 5267,
+      "BrainSite_A": "MMM87-TP",
+      "BrainSite_B": "MMM87-TPdg",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 89-90",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "The temporopolar cortex (TP) can be divided into an agranular-periallocortical sector (Tpa-p), a dysgranular sector (TPdg), and a granular sector (TPg)."
+    },
+    {
+      "ID": 5268,
+      "BrainSite_A": "MMM87-TP",
+      "BrainSite_B": "MMM87-TPg",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 89-90",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "-",
+      "Comments": "The temporopolar cortex (TP) can be divided into an agranular-periallocortical sector (Tpa-p), a dysgranular sector (TPdg), and a granular sector (TPg)."
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 452,
+      "Reference_Text": "p. 89",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "7-15 d",
+      "Thickness_Sections": "10",
+      "Animals": {
+        "ID": 452,
+        "Nbr_AllAnimals": "11",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 488,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "11"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 123,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "50-75",
+          "SpecificActivity": "110",
+          "Ratio": "33"
+        },
+        {
+          "ID": 124,
+          "TracerSubstance": "[3H]-lysine",
+          "Activity": "50-75",
+          "SpecificActivity": "60-80",
+          "Ratio": "33"
+        },
+        {
+          "ID": 125,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "50-75",
+          "SpecificActivity": "100",
+          "Ratio": "33"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 1820,
+          "BrainSite": "MMM87-TPa-p",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 98",
+          "Reference_Figures": "Fig. 7",
+          "Citation": "\"In case 1, the injection was in Tpa-p, with a minimal extension into anterior dorsal TPdg.\" (p. 98)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "L",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 815,
+              "BrainSite": "MMM87-TPdg",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "C"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2278,
+              "Reference_Text": "p. 98",
+              "Reference_Figures": "Fig. 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27290,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27291,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27292,
+                  "BrainSite": "BB47-TA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1821,
+          "BrainSite": "MM82a-OFg",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 101",
+          "Reference_Figures": "Fig. 9",
+          "Citation": "\"In case 10, the TAA injection site extended from the granular sector of the orbitofrontal area 13 (Ofg) to the caudal dysgranular sector (Ofdg) in areas 12 and 13 (Fig. 9).\" (. 101)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 816,
+              "BrainSite": "MM82a-OFdg",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2279,
+              "Reference_Text": "p. 101",
+              "Reference_Figures": "Fig. 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27293,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27294,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27295,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1822,
+          "BrainSite": "W40-10",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 101",
+          "Reference_Figures": "Fig. 9",
+          "Citation": "\"In case 11, a small injection of TAA was located in granular frontal area 10 of Walker.\" (p. 101)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2280,
+              "Reference_Text": "p. 101",
+              "Reference_Figures": "Fig. 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27296,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27297,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27298,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27299,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1823,
+          "BrainSite": "MMM87-TPdg",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 98",
+          "Reference_Figures": "Fig. 7",
+          "Citation": "\"In case 2, the TAA injection was restricted to anterior dorsal TPdg.\" (p. 98)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2281,
+              "Reference_Text": "p. 98",
+              "Reference_Figures": "Fig. 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27300,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27301,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27302,
+                  "BrainSite": "BB47-TA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27303,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "2",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1824,
+          "BrainSite": "MMM87-CTA",
+          "PDC_Site": "A",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 98",
+          "Reference_Figures": "Fig. 7",
+          "Citation": "\"In case 3, TAA was injected into CTA with spread to POC (Fig. 7).\" (p. 98)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 817,
+              "BrainSite": "MMM87-POC",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "L"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2282,
+              "Reference_Text": "p. 98",
+              "Reference_Figures": "Fig. 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27304,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27305,
+                  "BrainSite": "BB47-TA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27306,
+                  "BrainSite": "BB47-TE",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27307,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27308,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1825,
+          "BrainSite": "VP75-28b",
+          "PDC_Site": "C",
+          "SiteType": "Area_AlloCtx_3D",
+          "Reference_Text": "p. 98Fig. 8",
+          "Reference_Figures": "-",
+          "Citation": "\"In case 4, the injection site was centered within the lateral entorhinal area 28b, at the level of the anterior uncus (Fig. 8).\" (p. 98)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2283,
+              "Reference_Text": "p. 98",
+              "Reference_Figures": "Fig. 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27309,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27310,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27311,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27312,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1826,
+          "BrainSite": "VP75-28a",
+          "PDC_Site": "C",
+          "SiteType": "Area_AlloCtx_3D",
+          "Reference_Text": "p. 98",
+          "Reference_Figures": "Fig. 8",
+          "Citation": "\"In case 5, TAA was injected into an anterior sector of medial entorhinal area 28a with minor spread to the surrounding area 28i.\" (p. 98)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 818,
+              "BrainSite": "VP75-28i",
+              "PDC_Site": "C",
+              "SiteType": "Area_AlloCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2284,
+              "Reference_Text": "p. 98",
+              "Reference_Figures": "Fig. 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27313,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27314,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27315,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27316,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1827,
+          "BrainSite": "MMM87-Pi",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 98",
+          "Reference_Figures": "Fig. 8",
+          "Citation": "\"In case 6, an injection of TAA was restricted to PI (Fig. 8).\" (p. 98)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2285,
+              "Reference_Text": "p. 98",
+              "Reference_Figures": "Fig. 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27317,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27318,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27319,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27320,
+                  "BrainSite": "BB47-TA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1828,
+          "BrainSite": "BB47-TA",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "-",
+          "Reference_Figures": "-",
+          "Citation": "\"In case 7, TAA was injected into an anterior sector of area TA (Fig. 8).\" (p. 98)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2286,
+              "Reference_Text": "p. 98",
+              "Reference_Figures": "Fig. 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27321,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27322,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27323,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27324,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1829,
+          "BrainSite": "BB47-TE",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 98",
+          "Reference_Figures": "Fig. 9",
+          "Citation": "\"In case 8, TAA was injected into the junction area between Tem and area TH (Fig. 9).\" (p. 98)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 819,
+              "BrainSite": "BB47-TH",
+              "PDC_Site": "D",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2287,
+              "Reference_Text": "p. 98",
+              "Reference_Figures": "Fig. 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27325,
+                  "BrainSite": "MMM87-TEm",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27326,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27327,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27328,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27329,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1830,
+          "BrainSite": "BB47-TF",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 98",
+          "Reference_Figures": "Fig. 9",
+          "Citation": "\"An injection of TAA in case 9 was concentrated in the junction between TH and TF (Fig. 9).\" (p. 98)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.1-0.3",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 820,
+              "BrainSite": "BB47-TH",
+              "PDC_Site": "E",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2288,
+              "Reference_Text": "p. 98",
+              "Reference_Figures": "Fig. 9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 27330,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27331,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27332,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27333,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 453,
+      "Reference_Text": "p. 89",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "48 h",
+      "Thickness_Sections": "40",
+      "Comments": "There were four monkeys, which were used for HRP histochemistry experiments. Three of them received HRP conjugated to wheat germ agglutinin (WGA), and the remaining one received free HRP, but only three of the four cases are described without any statement, if free or conjugated HRP has been used.",
+      "Animals": {
+        "ID": 453,
+        "Nbr_AllAnimals": "4",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 489,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "4"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1831,
+          "BrainSite": "MMM87-TPg",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 90",
+          "Reference_Figures": "Figs. 2A, 3",
+          "Citation": "\"This injection site was in the anterolateral portion of dorsal  TP (Fig. 2A). It was centered mainly in the granular sectors of TP (TPg) (Fig. 3, section 6, 7). Rostrally, the injection site spread to the anterior dysgranular portion of TP (TPdg) (Fig. 3, section 5). The HRP reaction product did not ex\r\ntend to Tpa-p or POC. The needle tract did not penetrate the white matter.\" (p. 90)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "N",
+          "Volume": "0.02-0.05",
+          "Concentration": "10-20",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 821,
+              "BrainSite": "MMM87-TPdg",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "N"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2289,
+              "Citation": "\"Cortical labeling was remarkably selective. Almost all labeled neurons were found in the anterior half of the temporal lobe, in orbitofrontal cortex, and in the medial frontal region (Figs. 3-5).\" (p. 91)\r\n\"The total numbers of labeled cortical (including POC and hippocampus) and amygdaloid neurons were quite comparable in cases A-C. These numbers were 3,443 in case A, 3,822 in case B, and 3,373 in case C. However, the distribution of theses neurons showed differences. For example, in case A, which had the dorsal HRP injection site, 33% of all retrogradely labeled neurons were situated in auditory association cortex of the superior temporal gyrus. This percentage was 6% and 13% for cases B and C, respectively. Visual association input from inferotemporal cortex, was substantial (9%) only in case C with the ventral TP injection site, whereas this proportion was no more than 1% in the other two cases. Amygdaloid and olfactory input also showed consistent differences. Thus, 18% and 13% of all labeled cortical and amygdaloid neurons in cases C and B were located in the amygdala whereas this percentage fell to 5% in case A. Although labeled POC neurons never constituted more than 1% of the total retrograde labeling, they were more numerous in cases B and C.\r\nIn each of the three HRP cases, virtually all of the positive labeled perikarya were found in layers 3, 5, and 6. The proportion of labeled neurons located in the supra- and infragranular layers varied from region to region in a pattern that was consistent in all the cases. Thus, neurons that projected to TP from isocortical association areas (e.g., areas TA, TE, prefrontal cortex) were more heavily concentrated within supragranular layers whereas the projections from nonisocortical paralimbic areas (e.g., OFdg, entorhinal) tended to arise predominantly from deeper layers of cortex.\" (p. 98)",
+              "Reference_Text": "pp. 91-92, 97-98",
+              "Reference_Figures": "Figs. 3, 6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 27334,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27335,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27336,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27337,
+                  "BrainSite": "W40-24",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27338,
+                  "BrainSite": "O52-Pul.o",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27339,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27340,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27341,
+                  "BrainSite": "VP75-35a",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27342,
+                  "BrainSite": "MMM87-TEm",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27343,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27344,
+                  "BrainSite": "O52-Pa",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27345,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27346,
+                  "BrainSite": "MMM87-BA",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27347,
+                  "BrainSite": "PS73-paI",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27348,
+                  "BrainSite": "O52-Re",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27349,
+                  "BrainSite": "MM82a-Idg",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27350,
+                  "BrainSite": "MM82a-Ig",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27351,
+                  "BrainSite": "MMM87-Pi",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27352,
+                  "BrainSite": "O52-Pac",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27353,
+                  "BrainSite": "PS73-Pro",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27354,
+                  "BrainSite": "MM82a-OFdg",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27355,
+                  "BrainSite": "MMM87-hy",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27356,
+                  "BrainSite": "VP75-28b",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27357,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27358,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27359,
+                  "BrainSite": "MMM87-CL",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27360,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27361,
+                  "BrainSite": "O52-VA",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27362,
+                  "BrainSite": "MMM87-Pr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27363,
+                  "BrainSite": "PS73-paAr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27364,
+                  "BrainSite": "PS73-Ts2",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27365,
+                  "BrainSite": "BB47-TA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27366,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27367,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27368,
+                  "BrainSite": "VP75-28a",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27369,
+                  "BrainSite": "MM82a-OFg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27370,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27371,
+                  "BrainSite": "PS73-Ts3",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27372,
+                  "BrainSite": "VP75-28i",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27373,
+                  "BrainSite": "MMM87-M",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27374,
+                  "BrainSite": "MMM87-AA",
+                  "PDC_Site": "M",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27375,
+                  "BrainSite": "MMM87-L",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27376,
+                  "BrainSite": "MMM87-ENT",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27377,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27378,
+                  "BrainSite": "BB47-FL",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27379,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27380,
+                  "BrainSite": "MM82a-OFa-p",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27381,
+                  "BrainSite": "BB47-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27382,
+                  "BrainSite": "O52-Cdc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27383,
+                  "BrainSite": "O52-Teg.a",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "The original abbreviation of L45 for \"Anterior tegmental nucleus\" is \"Teg.a\" and not \"Tga\", which has been used in the corresponding figures by MMM87."
+                },
+                {
+                  "ID": 27384,
+                  "BrainSite": "O52-Pf",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27385,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27386,
+                  "BrainSite": "O52-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27387,
+                  "BrainSite": "BB47-TE",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27388,
+                  "BrainSite": "MM82a-Ia-p",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27389,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27390,
+                  "BrainSite": "MMM87-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27391,
+                  "BrainSite": "O52-Li",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27392,
+                  "BrainSite": "VP75-35b",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27393,
+                  "BrainSite": "O52-MDdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27394,
+                  "BrainSite": "BB47-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27395,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27396,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27397,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1832,
+          "BrainSite": "MMM87-TPdg",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 90-91",
+          "Reference_Figures": "Figs. 2B, 4",
+          "Citation": "\"This injection site was primarily focused in the anteromedial portion of dorsal TPdg (Figs. 2B, 4, sections 7, 8). The halo of HRP reaction product extended caudally to the deeper layers of Tpa-p (Fig. 4, section 9). There was no spread of injectate to TPdg or POC.\" (pp. 90-91)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.02-0.05",
+          "Concentration": "10-20",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 822,
+              "BrainSite": "MMM87-TPa-p",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "N"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2290,
+              "Citation": "\"Cortical labeling was remarkably selective. Almost all labeled neurons were found in the anterior half of the temporal lobe, in orbitofrontal cortex, and in the medial frontal region (Figs. 3-5).\" (p. 91)\r\n\"The total numbers of labeled cortical (including POC and hippocampus) and amygdaloid neurons were quite comparable in cases A-C. These numbers were 3,443 in case A, 3,822 in case B, and 3,373 in case C. However, the distribution of theses neurons showed differences. For example, in case A, which had the dorsal HRP injection site, 33% of all retrogradely labeled neurons were situated in auditory association cortex of the superior temporal gyrus. This percentage was 6% and 13% for cases B and C, respectively. Visual association input from inferotemporal cortex, was substantial (9%) only in case C with the ventral TP injection site, whereas this proportion was no more than 1% in the other two cases. Amygdaloid and olfactory input also showed consistent differences. Thus, 18% and 13% of all labeled cortical and amygdaloid neurons in cases C and B were located in the amygdala whereas this percentage fell to 5% in case A. Although labeled POC neurons never constituted more than 1% of the total retrograde labeling, they were more numerous in cases B and C.\r\nIn each of the three HRP cases, virtually all of the positive labeled perikarya were found in layers 3, 5, and 6. The proportion of labeled neurons located in the supra- and infragranular layers varied from region to region in a pattern that was consistent in all the cases. Thus, neurons that projected to TP from isocortical association areas (e.g., areas TA, TE, prefrontal cortex) were more heavily concentrated within supragranular layers whereas the projections from nonisocortical paralimbic areas (e.g., OFdg, entorhinal) tended to arise predominantly from deeper layers of cortex.\" (p. 98)",
+              "Reference_Text": "pp. 91-92, 97-98",
+              "Reference_Figures": "Fig. 4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 27398,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27399,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27400,
+                  "BrainSite": "MMM87-Bl",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27401,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27402,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27403,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27404,
+                  "BrainSite": "MMM87-CL",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27405,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27406,
+                  "BrainSite": "W40-24",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27407,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27408,
+                  "BrainSite": "MMM87-CE",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27409,
+                  "BrainSite": "MMM87-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27410,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27411,
+                  "BrainSite": "MM82a-Idg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27412,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27413,
+                  "BrainSite": "O52-Pa",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27414,
+                  "BrainSite": "BB47-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27415,
+                  "BrainSite": "MMM87-TEm",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27416,
+                  "BrainSite": "O52-VLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27417,
+                  "BrainSite": "MM82a-OFa-p",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27418,
+                  "BrainSite": "MMM87-M",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27419,
+                  "BrainSite": "O52-SG",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27420,
+                  "BrainSite": "PS73-Ts2",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27421,
+                  "BrainSite": "MMM87-B",
+                  "PDC_Site": "M",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27422,
+                  "BrainSite": "MMM87-Pr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27423,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27424,
+                  "BrainSite": "MMM87-AA",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27425,
+                  "BrainSite": "BB47-TA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27426,
+                  "BrainSite": "MMM87-CTA",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27427,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27428,
+                  "BrainSite": "BB47-FL",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27429,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27430,
+                  "BrainSite": "O52-Pf",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27431,
+                  "BrainSite": "MM82a-OFdg",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27432,
+                  "BrainSite": "MMM87-Pi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27433,
+                  "BrainSite": "O52-MDdc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27434,
+                  "BrainSite": "MMM87-Bm",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27435,
+                  "BrainSite": "O52-Pul.i",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27436,
+                  "BrainSite": "PS73-Pro",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27437,
+                  "BrainSite": "MMM87-hy",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27438,
+                  "BrainSite": "O52-Li",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27439,
+                  "BrainSite": "MMM87-ENT",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27440,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27441,
+                  "BrainSite": "PS73-paI",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27442,
+                  "BrainSite": "O52-Teg.a",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "The original abbreviation of L45 for \"Anterior tegmental nucleus\" is \"Teg.a\" and not \"Tga\", which has been used in the corresponding figures by MMM87."
+                },
+                {
+                  "ID": 27443,
+                  "BrainSite": "O52-VPLc",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27444,
+                  "BrainSite": "MMM87-Co",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27445,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27446,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27447,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27448,
+                  "BrainSite": "O52-Re",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27449,
+                  "BrainSite": "MMM87-BA",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27450,
+                  "BrainSite": "O52-AM",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27451,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27452,
+                  "BrainSite": "PS73-Ts3",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27453,
+                  "BrainSite": "VP75-28i",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27454,
+                  "BrainSite": "MMM87-L",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27455,
+                  "BrainSite": "BB47-TE",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27456,
+                  "BrainSite": "BB47-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27457,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27458,
+                  "BrainSite": "O52-VA",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27459,
+                  "BrainSite": "O52-Cdc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27460,
+                  "BrainSite": "MM82a-Ia-p",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27461,
+                  "BrainSite": "MM82a-OFg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27462,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27463,
+                  "BrainSite": "PS73-paAr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27464,
+                  "BrainSite": "VP75-28b",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1833,
+          "BrainSite": "MMM87-TPdg",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 91",
+          "Reference_Figures": "Fig. 5",
+          "Citation": "\"The injection site was centered in the most anterior portion of ventral TPdg (Fig. 5, section 7). A halo of HRP reaction product extended to Tpa-p, probably to ventral TPg and to the underlying white matter (Fig. 5, sections 8, 9). As in cases A and B, there was no spread of injectate to POC.\" (p. 91)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "o.02-0.05",
+          "Concentration": "10-20",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 823,
+              "BrainSite": "MMM87-TPa-p",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "P",
+              "PDC_EC": "N"
+            },
+            {
+              "ID": 824,
+              "BrainSite": "MMM87-TPg",
+              "PDC_Site": "E",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2291,
+              "Citation": "\"Cortical labeling was remarkably selective. Almost all labeled neurons were found in the anterior half of the temporal lobe, in orbitofrontal cortex, and in the medial frontal region (Figs. 3-5).\" (p. 91)\r\n\"The total numbers of labeled cortical (including POC and hippocampus) and amygdaloid neurons were quite comparable in cases A-C. These numbers were 3,443 in case A, 3,822 in case B, and 3,373 in case C. However, the distribution of theses neurons showed differences. For example, in case A, which had the dorsal HRP injection site, 33% of all retrogradely labeled neurons were situated in auditory association cortex of the superior temporal gyrus. This percentage was 6% and 13% for cases B and C, respectively. Visual association input from inferotemporal cortex, was substantial (9%) only in case C with the ventral TP injection site, whereas this proportion was no more than 1% in the other two cases. Amygdaloid and olfactory input also showed consistent differences. Thus, 18% and 13% of all labeled cortical and amygdaloid neurons in cases C and B were located in the amygdala whereas this percentage fell to 5% in case A. Although labeled POC neurons never constituted more than 1% of the total retrograde labeling, they were more numerous in cases B and C.\r\nIn each of the three HRP cases, virtually all of the positive labeled perikarya were found in layers 3, 5, and 6. The proportion of labeled neurons located in the supra- and infragranular layers varied from region to region in a pattern that was consistent in all the cases. Thus, neurons that projected to TP from isocortical association areas (e.g., areas TA, TE, prefrontal cortex) were more heavily concentrated within supragranular layers whereas the projections from nonisocortical paralimbic areas (e.g., OFdg, entorhinal) tended to arise predominantly from deeper layers of cortex.\" (p. 98)",
+              "Reference_Text": "pp. 91-92, 97-98",
+              "Reference_Figures": "Fig. 5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 27465,
+                  "BrainSite": "MMM87-TPa-p",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27466,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27467,
+                  "BrainSite": "MMM87-L",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27468,
+                  "BrainSite": "MMM87-TPg",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27469,
+                  "BrainSite": "W40-24",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27470,
+                  "BrainSite": "PS73-Ts3",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27471,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27472,
+                  "BrainSite": "VP75-28b",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27473,
+                  "BrainSite": "MM82a-Idg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27474,
+                  "BrainSite": "MMM87-ENT",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27475,
+                  "BrainSite": "MMM87-CE",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27476,
+                  "BrainSite": "MMM87-CL",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27477,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27478,
+                  "BrainSite": "MMM87-TPdg",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27479,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27480,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27481,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27482,
+                  "BrainSite": "O52-VPLo",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27483,
+                  "BrainSite": "O52-Pa",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27484,
+                  "BrainSite": "O52-Cdc",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27485,
+                  "BrainSite": "MMM87-PaS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27486,
+                  "BrainSite": "MMM87-CTA",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27487,
+                  "BrainSite": "MMM87-POC",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27488,
+                  "BrainSite": "BB47-TH",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27489,
+                  "BrainSite": "PS73-Ts2",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27490,
+                  "BrainSite": "O52-Pul.m",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27491,
+                  "BrainSite": "W40-11",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27492,
+                  "BrainSite": "BB47-FL",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27493,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27494,
+                  "BrainSite": "O52-Li",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27495,
+                  "BrainSite": "BB47-TA",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "c",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27496,
+                  "BrainSite": "MM82a-OFdg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27497,
+                  "BrainSite": "MMM87-M",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27498,
+                  "BrainSite": "MM82a-OFa-p",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27499,
+                  "BrainSite": "BB47-TF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27500,
+                  "BrainSite": "O52-VLo",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27501,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27502,
+                  "BrainSite": "O52-Pf",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27503,
+                  "BrainSite": "O52-MDdc",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27504,
+                  "BrainSite": "MMM87-Bm",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27505,
+                  "BrainSite": "O52-LP",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27506,
+                  "BrainSite": "MMM87-Pr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "N",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27507,
+                  "BrainSite": "MM82a-OFg",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27508,
+                  "BrainSite": "W40-10",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "3",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27509,
+                  "BrainSite": "BB47-TE",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27510,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27511,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27512,
+                  "BrainSite": "MMM87-BA",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27513,
+                  "BrainSite": "O52-Teg.a",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "The original abbreviation of L45 for \"Anterior tegmental nucleus\" is \"Teg.a\" and not \"Tga\", which has been used in the corresponding figures by MMM87."
+                },
+                {
+                  "ID": 27514,
+                  "BrainSite": "MMM87-Co",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27515,
+                  "BrainSite": "O52-VA",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27516,
+                  "BrainSite": "VP75-28i",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27517,
+                  "BrainSite": "O52-Pul.l",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27518,
+                  "BrainSite": "PS73-Pro",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27519,
+                  "BrainSite": "MM82a-Ia-p",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27520,
+                  "BrainSite": "W40-25",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27521,
+                  "BrainSite": "MMM87-hy",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27522,
+                  "BrainSite": "MMM87-AA",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27523,
+                  "BrainSite": "PS73-paI",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27524,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27525,
+                  "BrainSite": "O52-SG",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27526,
+                  "BrainSite": "MMM87-TEm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27527,
+                  "BrainSite": "PS73-paAr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27528,
+                  "BrainSite": "MMM87-Pi",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27529,
+                  "BrainSite": "SP78-TPO",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27530,
+                  "BrainSite": "O52-AM",
+                  "PDC_Site": "C",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 27531,
+                  "BrainSite": "O52-Re",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

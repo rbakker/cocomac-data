@@ -1,0 +1,1841 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 393,
+  "TextID": "TTNI97",
+  "Summary": "Tokuno, H et al. (TTNI97)",
+  "Title": "Reevaluation of ipsilateral corticocortical inputs to the orofacial region of the primary motor cortex in the macaque monkey",
+  "Abstract": "An anatomical approach to possible areas in the cerebral cortex involved in somatic motor behavior is to analyze the cortical areas containing neurons that connect directly to the primary motor cortex (MI). To define the cortical areas related to orofacial movements, we examined the distribution of cortical neurons that send their axons to the orofacial region of the MI in the macaque monkey. Injections of retrograde tracers into the electrophysiologically identified orofacial region of the MI revealed that labeled neurons were distributed in the following cortical areas: the orbital cortex (area 12), insular cortex, frontoparietal operculum (including the deep part of the cortical masticatory area and the secondary somatosensory cortex), ventral division of the premotor cortex (especially in its lateral part), orofacial region of the supplementary motor area, rostral division of the cingulate motor area (CMA), and CMA on the ventral bank. A number of labeled neurons were also seen in the MI around the injection sites and in the parietal cortex (including the primary somatosensory cortex and area 7b). No labeled neurons were found in the dorsal division of the premotor cortex. Fluorescent retrograde double labeling further revealed virtually no overlap of distribution between cortical neurons projecting to the orofacial and forelimb regions of the MI. Based on the present results, we discuss the functional diversity of the cortical areas related to orofacial motor behavior and the somatotopical organization in the premotor areas of the frontal cortex.",
+  "Year": 1997,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Tokuno, H",
+    "Takada, M",
+    "Nambu, A",
+    "Inase, M"
+  ],
+  "JournalArticle": {
+    "ID": 370,
+    "PMID": 9390758,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "389",
+    "Pages": "34-48"
+  },
+  "BrainMap": {
+    "ID": 393,
+    "BrainMap": "TTNI97",
+    "Delineation_BrainSites": 7,
+    "UnspecificAdoption_BrainSites": 20,
+    "Delineation": {
+      "ID": 273
+    },
+    "UnspecificAdoption": {
+      "ID": 190
+    },
+    "Methods": [
+      {
+        "ID": 404,
+        "Criterion": "cytoarchitecture",
+        "MethodicalDetails": "neutral red and cresyl violet stain",
+        "Reference_Text": "p. 36"
+      },
+      {
+        "ID": 405,
+        "Criterion": "Electrophysiology",
+        "MethodicalDetails": "intracortical microstimulation (ICMS)",
+        "Reference_Text": "p.35"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 7519,
+        "BrainSite": "TTNI97-MI",
+        "Acronym": "MI - PRIMARY MOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7520,
+        "BrainSite": "TTNI97-MI-forelimb",
+        "Acronym": "MI-FORELIMB - FORELIMB REGION OF THE PRIMARY MOTOR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7521,
+        "BrainSite": "TTNI97-MI-of",
+        "Acronym": "MI-OF - OROFACIAL REPRESENTATION IN MI",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7522,
+        "BrainSite": "TTNI97-SMA-fl",
+        "Acronym": "SMA-FL - FORELIMB REPRESENTATION IN SMA AS DEFINED",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7523,
+        "BrainSite": "TTNI97-SMA-hl",
+        "Acronym": "SMA-HL - HIND LIMB REPRESENTATION IN SMA AS DEFINE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7524,
+        "BrainSite": "TTNI97-SMA-of",
+        "Acronym": "SMA-OF - OROFACIAL REPRESENTATION IN SMA AS DEFINE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7525,
+        "BrainSite": "TTNI97-SMA-t",
+        "Acronym": "SMA-T - TRUNK REPRESENTATION IN SMA AS DEFINED BY ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7526,
+        "BrainSite": "TTNI97-1",
+        "Acronym": "1 - AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7527,
+        "BrainSite": "TTNI97-12",
+        "Acronym": "12 - AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7528,
+        "BrainSite": "TTNI97-CMAd",
+        "Acronym": "CMAD - CAUDAL CINGULATE MOTOR AREA, DORSAL BANK",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7529,
+        "BrainSite": "TTNI97-CMAr",
+        "Acronym": "CMAR - ROSTRAL CINGULATE MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7530,
+        "BrainSite": "TTNI97-CMAv",
+        "Acronym": "CMAV - CAUDAL CINGULATE MOTOR AREA, VENTRAL BANK",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7531,
+        "BrainSite": "TTNI97-PM",
+        "Acronym": "PM - PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7532,
+        "BrainSite": "TTNI97-PMd",
+        "Acronym": "PMD - PREMOTOR CORTEX, DORSAL ASPECT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7533,
+        "BrainSite": "TTNI97-PMv",
+        "Acronym": "PMV - PREMOTOR CORTEX, VENTRAL ASPECT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7534,
+        "BrainSite": "TTNI97-POa",
+        "Acronym": "POA - LOWER BANK OF THE INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7535,
+        "BrainSite": "TTNI97-SI",
+        "Acronym": "SI - PRIMARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7536,
+        "BrainSite": "TTNI97-SII",
+        "Acronym": "SII - SECONDARY SENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7537,
+        "BrainSite": "TTNI97-SMA",
+        "Acronym": "SMA - SUPPLEMENTARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7538,
+        "BrainSite": "TTNI97-13",
+        "Acronym": "13 - ORBITOFRONTAL AREA 13",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7539,
+        "BrainSite": "TTNI97-2",
+        "Acronym": "2 - AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7540,
+        "BrainSite": "TTNI97-3a",
+        "Acronym": "3A - POSTCENTRAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7541,
+        "BrainSite": "TTNI97-3b",
+        "Acronym": "3B - POSTCENTRAL AREA 3B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7542,
+        "BrainSite": "TTNI97-5",
+        "Acronym": "5 - AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7543,
+        "BrainSite": "TTNI97-7",
+        "Acronym": "7 - AREA 7",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7544,
+        "BrainSite": "TTNI97-7b",
+        "Acronym": "7B - AREA 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7545,
+        "BrainSite": "TTNI97-CMAaAd",
+        "Acronym": "CMAAAD - CORTICAL MASTICATORY AREA, DEEP PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8258,
+      "BrainSite_A": "GM-M1",
+      "BrainSite_B": "TTNI97-MI",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "Q",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 8259,
+      "BrainSite_A": "GM-S2",
+      "BrainSite_B": "TTNI97-SII",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "Q",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 8260,
+      "BrainSite_A": "TTNI97-1",
+      "BrainSite_B": "TTNI97-SI",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 8261,
+      "BrainSite_A": "TTNI97-2",
+      "BrainSite_B": "TTNI97-SI",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 8262,
+      "BrainSite_A": "TTNI97-3a",
+      "BrainSite_B": "TTNI97-SI",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 8263,
+      "BrainSite_A": "TTNI97-3b",
+      "BrainSite_B": "TTNI97-SI",
+      "RelationCode": "S",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "-"
+    },
+    {
+      "ID": 8264,
+      "BrainSite_A": "TTNI97-5",
+      "BrainSite_B": "PS82-PEa",
+      "RelationCode": "I",
+      "BrainSite_B_text": "PS82-Pea",
+      "Reference_Text": "p. 45",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"..,which corresponds to area 5 or area Pea (Pandya and Seltzer 1982).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8265,
+      "BrainSite_A": "TTNI97-7b",
+      "BrainSite_B": "PS82-PF",
+      "RelationCode": "I",
+      "Reference_Text": "p. 45",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"..,which corresponding to area 7b or area PF of Pandya and Seltzer (1982).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8266,
+      "BrainSite_A": "TTNI97-CMAd",
+      "BrainSite_B": "DS91-CMAd",
+      "RelationCode": "I",
+      "Reference_Text": "p. 34",
+      "Reference_Figures": "5,8",
+      "PDC_Relation": "I",
+      "Citation": "\"The CMA is divided into three areas: the rostral CMA (CMAr), CMA on the dorsal bank (CMAd), and CMA on the ventral bank (CMAv; Dum and Strick, 1991b).\" (p. 34)"
+    },
+    {
+      "ID": 8267,
+      "BrainSite_A": "TTNI97-CMAr",
+      "BrainSite_B": "DS91-CMAr",
+      "RelationCode": "I",
+      "Reference_Text": "p. 34",
+      "Reference_Figures": "5,8",
+      "PDC_Relation": "I",
+      "Citation": "\"The CMA is divided into three areas: the rostral CMA (CMAr), CMA on the dorsal bank (CMAd), and CMA on the ventral bank (CMAv; Dum and Strick, 1991b).\" (p. 34)"
+    },
+    {
+      "ID": 8268,
+      "BrainSite_A": "TTNI97-CMAv",
+      "BrainSite_B": "DS91-CMAv",
+      "RelationCode": "I",
+      "Reference_Text": "p. 34",
+      "Reference_Figures": "5,8",
+      "PDC_Relation": "I",
+      "Citation": "\"The CMA is divided into three areas: the rostral CMA (CMAr), CMA on the dorsal bank (CMAd), and CMA on the ventral bank (CMAv; Dum and Strick, 1991b).\" (p. 34)"
+    },
+    {
+      "ID": 8269,
+      "BrainSite_A": "TTNI97-POa",
+      "BrainSite_B": "PS82-POa",
+      "RelationCode": "I",
+      "BrainSite_A_text": "TTNI97-Poa",
+      "BrainSite_B_text": "PS82-Poa",
+      "Reference_Text": "p. 45",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"..,which corresponds to area Poa (Pandya and Seltzer, 1982).\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8270,
+      "BrainSite_A": "TTNI97-MI",
+      "BrainSite_B": "TTNI97-MI-forelimb",
+      "RelationCode": "L",
+      "Reference_Text": "p. 35",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "\"Following recovery from anesthesia, each monkey underwent ICMS to determine the boundary between the orofacial and the forelimb representation in the MI.\""
+    },
+    {
+      "ID": 8271,
+      "BrainSite_A": "TTNI97-MI",
+      "BrainSite_B": "TTNI97-MI-of",
+      "RelationCode": "L",
+      "Reference_Text": "p. 35",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "\"Following recovery from anesthesia, each monkey underwent ICMS to determine the boundary between the orofacial and the forelimb representation in the MI.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8272,
+      "BrainSite_A": "TTNI97-PM",
+      "BrainSite_B": "TTNI97-PMd",
+      "RelationCode": "L",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"It is generally accepted that the PM, which is situatedin the lateral aspect of Brodmann's area 6, is classified into two subdivisons. These are termed the PMd and PMv.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8273,
+      "BrainSite_A": "TTNI97-PM",
+      "BrainSite_B": "TTNI97-PMv",
+      "RelationCode": "L",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"It is generally accepted that the PM, which is situatedin the lateral aspect of Brodmann's area 6, is classified into two subdivisons. These are termed the PMd and PMv.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8274,
+      "BrainSite_A": "TTNI97-PM",
+      "BrainSite_B": "B05-6",
+      "RelationCode": "S",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"It is generally accepted that the PM, which is situatedin the lateral aspect of Brodmann's area 6, is classified into two subdivisons. These are termed the PMd and PMv.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8275,
+      "BrainSite_A": "TTNI97-PMd",
+      "BrainSite_B": "BP87-6DC",
+      "RelationCode": "L",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The PMd corresponds to cytoarchitectonically defined area 6D of Barbas and Pandya (1987) and the caudal part of histochemically defined area F2 of Matelli et al..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8276,
+      "BrainSite_A": "TTNI97-PMd",
+      "BrainSite_B": "BP87-6DR",
+      "RelationCode": "L",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The PMd corresponds to cytoarchitectonically defined area 6D of Barbas and Pandya (1987) and the caudal part of histochemically defined area F2 of Matelli et al..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8277,
+      "BrainSite_A": "TTNI97-PMd",
+      "BrainSite_B": "MLR85-F2",
+      "RelationCode": "S",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The PMd corresponds to cytoarchitectonically defined area 6D of Barbas and Pandya (1987) and the caudal part of histochemically defined area F2 of Matelli et al..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8278,
+      "BrainSite_A": "TTNI97-PMv",
+      "BrainSite_B": "BP87-4c",
+      "RelationCode": "L",
+      "BrainSite_B_text": "BP87-4C",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"On the other hand, the PMv corresponds to areas 4C and 6V of Barbas and Pandya and areas F4 and F5 of Matelli et al.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8279,
+      "BrainSite_A": "TTNI97-PMv",
+      "BrainSite_B": "BP87-6Va",
+      "RelationCode": "L",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"On the other hand, the PMv corresponds to areas 4C and 6V of Barbas and Pandya and areas F4 and F5 of Matelli et al.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8280,
+      "BrainSite_A": "TTNI97-PMv",
+      "BrainSite_B": "BP87-6Vb",
+      "RelationCode": "L",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"On the other hand, the PMv corresponds to areas 4C and 6V of Barbas and Pandya and areas F4 and F5 of Matelli et al.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8281,
+      "BrainSite_A": "TTNI97-PMv",
+      "BrainSite_B": "MLR85-F4",
+      "RelationCode": "L",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"On the other hand, the PMv corresponds to areas 4C and 6V of Barbas and Pandya and areas F4 and F5 of Matelli et al.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8282,
+      "BrainSite_A": "TTNI97-PMv",
+      "BrainSite_B": "MLR85-F5",
+      "RelationCode": "L",
+      "Reference_Text": "p. 40",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"On the other hand, the PMv corresponds to areas 4C and 6V of Barbas and Pandya and areas F4 and F5 of Matelli et al.\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 8283,
+      "BrainSite_A": "TTNI97-SMA",
+      "BrainSite_B": "B05-6",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 40-41",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"..in the medial wall of the hemisphere, which corresponds to the SMA (medial aspect of Brodmann's area 6).\"",
+      "Comments": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 682,
+      "Reference_Text": "pp. 35-36",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "3 w",
+      "Thickness_Sections": "60",
+      "Comments": "Only the results of cases 596F, 4869, and 536172 are presented in the article.",
+      "Animals": {
+        "ID": 682,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "3",
+        "AgeRange": "?",
+        "WeightRange": "4.2-6.0 kg",
+        "Details": [
+          {
+            "ID": 708,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "F",
+            "Nbr": "3"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 2939,
+          "BrainSite": "TTNI97-MI-of",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.35",
+          "Reference_Figures": "Fig.1c",
+          "Citation": "\"\"In cases 4869 and 536172 (Table 1), combined injection of the two fluorescent dyes, FB and Diamidino Yellow (DY, Illing), was made separatly into the orofacial and forelimb regions of the MI.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "2",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3447,
+              "Citation": "\"After tracer injection into the orofacial region of the MI,\r\na large number of retrogradely labeled neurons were found\r\nin the orbital cortex, which corresponds to area 12 (Fig. 3,\r\nsections 30 and 66).\"",
+              "Reference_Text": "pp.36-45",
+              "Reference_Figures": "Fig.7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Many results are not presented case related, but in a general manner.\"",
+              "LabelledSites": [
+                {
+                  "ID": 39595,
+                  "BrainSite": "TTNI97-CMAd",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39596,
+                  "BrainSite": "TTNI97-MI",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5460,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39597,
+                  "BrainSite": "TTNI97-PMv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5461,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39598,
+                  "BrainSite": "TTNI97-1",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5462,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39599,
+                  "BrainSite": "TTNI97-2",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5463,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39600,
+                  "BrainSite": "TTNI97-PMd",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39601,
+                  "BrainSite": "TTNI97-CMAv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5464,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39602,
+                  "BrainSite": "TTNI97-3a",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5465,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39603,
+                  "BrainSite": "TTNI97-SMA",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5466,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39604,
+                  "BrainSite": "TTNI97-CMAr",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5467,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2940,
+          "BrainSite": "TTNI97-MI-forelimb",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 36; table 1",
+          "Reference_Figures": "Figs. 1d, 8",
+          "Citation": "\"In case 546B (Table 1), Fast blue (...) was injected into the orofacial region of the MI. ...In cases 4869 and 536172 (Table 1), combined injection of the two fluoerscent dyes, FB and Diamidino yellow (DY, ...), was made separately into the orofacial and forlimb regions of the MI.\" (pp. 35-36)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "2",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3448,
+              "Citation": "Around the cingulate sulcus, small patches of labeled neurons were found after tracer injection into the orofacial region of the MI (Figs. 4-7, 8). The patches were located in an area corresponding probably to the CMAr (area 24c) and the CMAv (area 23c). The pattern of distribution of patches differed from case to case (see Figs. 5, 8), especially in the caudal part. In some cases, labeled neurons were distributed in the CMAv (area 23c). Our retrograde double-labeling experiments revealed that, in the CMAr, the neurons labeled from the orofacial region of the MI were located rostral to an area containing the neurons labeled from the forelimb region of the MI (Fig. 8). More caudally, however, neurons labeled from the orofacial region of the MI were located caudal to an area containing the neurons labeled from the forelimb region of the MI. There was no overlap of distribution between the two neuronal populations in the CMA. No neurons that projected to the orofacial region of the MI were seen in area 6c, which corresponds the CMAd.\" (p. 45)",
+              "Reference_Text": "p. 45",
+              "Reference_Figures": "Fig. 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Many results are not presented case related, but in a general manner.\"",
+              "LabelledSites": [
+                {
+                  "ID": 39605,
+                  "BrainSite": "TTNI97-PMv",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5468,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39606,
+                  "BrainSite": "TTNI97-12",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39607,
+                  "BrainSite": "TTNI97-SII",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5469,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39608,
+                  "BrainSite": "TTNI97-CMAv",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5470,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39609,
+                  "BrainSite": "TTNI97-MI",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5471,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39610,
+                  "BrainSite": "TTNI97-CMAr",
+                  "PDC_Site": "E",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5472,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39611,
+                  "BrainSite": "TTNI97-PMd",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5473,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39612,
+                  "BrainSite": "TTNI97-CMAd",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5474,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39613,
+                  "BrainSite": "TTNI97-SI",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5475,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39614,
+                  "BrainSite": "TTNI97-SMA",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5476,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39615,
+                  "BrainSite": "TTNI97-POa",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5477,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39616,
+                  "BrainSite": "TTNI97-5",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5478,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 683,
+      "Reference_Text": "pp. 35-36",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "3-4 d",
+      "Thickness_Sections": "60",
+      "Comments": "Only the results of cases 596F, 4869, and 536172 are presented in the article.",
+      "Animals": {
+        "ID": 683,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "3",
+        "AgeRange": "?",
+        "WeightRange": "4.2-6.0 kg",
+        "Details": [
+          {
+            "ID": 709,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "F",
+            "Nbr": "3"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 2941,
+          "BrainSite": "TTNI97-MI-of",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.35",
+          "Reference_Figures": "Fig.1b",
+          "Citation": "\"The electrode was then removed, and two or three sites were selected for injection of WGA-HRP into the orofacial region of the MI..\"",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,2-0,3",
+          "Concentration": "4%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3449,
+              "Citation": "\"After tracer injection into the orofacial region of the MI,\r\na large number of retrogradely labeled neurons were found\r\nin the orbital cortex, which corresponds to area 12 (Fig. 3,\r\nsections 30 and 66).\"",
+              "Reference_Text": "pp. 36-45",
+              "Reference_Figures": "Figs. 3-6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Many results are not presented case related, but in a general manner.\"",
+              "LabelledSites": [
+                {
+                  "ID": 39617,
+                  "BrainSite": "TTNI97-12",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5479,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39618,
+                  "BrainSite": "TTNI97-CMAr",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5480,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39619,
+                  "BrainSite": "TTNI97-CMAd",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39620,
+                  "BrainSite": "TTNI97-PMd",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39621,
+                  "BrainSite": "TTNI97-SII",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5481,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39622,
+                  "BrainSite": "TTNI97-CMAaAd",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5482,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39623,
+                  "BrainSite": "TTNI97-13",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5483,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39624,
+                  "BrainSite": "TTNI97-7b",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5484,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39625,
+                  "BrainSite": "TTNI97-SMA-of",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5485,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39626,
+                  "BrainSite": "TTNI97-1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5486,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39627,
+                  "BrainSite": "TTNI97-3a",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5487,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39628,
+                  "BrainSite": "TTNI97-2",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5488,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39629,
+                  "BrainSite": "TTNI97-PMv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5489,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39630,
+                  "BrainSite": "TTNI97-CMAv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5490,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39631,
+                  "BrainSite": "TTNI97-MI",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5491,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 684,
+      "Reference_Text": "pp. 35-36; table 1",
+      "Reference_Figures": "-",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "21d",
+      "Thickness_Sections": "60",
+      "Comments": "Only the results of cases 596F, 4869, and 536172 are presented in the article.",
+      "Animals": {
+        "ID": 684,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "2",
+        "AgeRange": "?",
+        "WeightRange": "4.2-6.0 kg",
+        "Details": [
+          {
+            "ID": 710,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "F",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 2942,
+          "BrainSite": "TTNI97-MI-forelimb",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 36; table 1",
+          "Reference_Figures": "Fig. 1c",
+          "Citation": "\"In case 546B (Table 1), Fast blue (...) was injected into the orofacial region of the MI. ...In cases 4869 and 536172 (Table 1), combined injection of the two fluoerscent dyes, FB and Diamidino yellow (DY, ...), was made separately into the orofacial and forlimb regions of the MI.\" (pp. 35-36)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "2",
+          "Concentration": "3%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3450,
+              "Citation": "Around the cingulate sulcus, small patches of labeled neurons were found after tracer injection into the orofacial region of the MI (Figs. 4-7, 8). The patches were located in an area corresponding probably to the CMAr (area 24c) and the CMAv (area 23c). The pattern of distribution of patches differed from case to case (see Figs. 5, 8), especially in the caudal part. In some cases, labeled neurons were distributed in the CMAv (area 23c). Our retrograde double-labeling experiments revealed that, in the CMAr, the neurons labeled from the orofacial region of the MI were located rostral to an area containing the neurons labeled from the forelimb region of the MI (Fig. 8). More caudally, however, neurons labeled from the orofacial region of the MI were located caudal to an area containing the neurons labeled from the forelimb region of the MI. There was no overlap of distribution between the two neuronal populations in the CMA. No neurons that projected to the orofacial region of the MI were seen in area 6c, which corresponds the CMAd.\" (p. 45)",
+              "Reference_Text": "p. 45",
+              "Reference_Figures": "Fig. 7",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Many results are not presented case related, but in a general manner.\"",
+              "LabelledSites": [
+                {
+                  "ID": 39632,
+                  "BrainSite": "TTNI97-PMd",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5492,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39633,
+                  "BrainSite": "TTNI97-MI",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5493,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39634,
+                  "BrainSite": "TTNI97-SI",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5494,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39635,
+                  "BrainSite": "TTNI97-POa",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5495,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39636,
+                  "BrainSite": "TTNI97-12",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39637,
+                  "BrainSite": "TTNI97-SII",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5496,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39638,
+                  "BrainSite": "TTNI97-CMAv",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5497,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39639,
+                  "BrainSite": "TTNI97-CMAd",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5498,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39640,
+                  "BrainSite": "TTNI97-5",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5499,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39641,
+                  "BrainSite": "TTNI97-PMv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5500,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39642,
+                  "BrainSite": "TTNI97-CMAr",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5501,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39643,
+                  "BrainSite": "TTNI97-SMA",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5502,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2943,
+          "BrainSite": "TTNI97-MI-of",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.36",
+          "Reference_Figures": "Fig.1d",
+          "Citation": "\"In cases 4869 and 536172 (Table 1), combined injection of the two fluorescent dyes, FB and Diamidino Yellow (DY, Illing), was made separatly into the orofacial and forelimb regions of the MI.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "2",
+          "Concentration": "3%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3451,
+              "Citation": "\"After tracer injection into the orofacial region of the MI,\r\na large number of retrogradely labeled neurons were found\r\nin the orbital cortex, which corresponds to area 12 (Fig. 3,\r\nsections 30 and 66).\"",
+              "Reference_Text": "pp.36-45",
+              "Reference_Figures": "Fig.8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Many results are not presented case related, but in a general manner.\"",
+              "LabelledSites": [
+                {
+                  "ID": 39644,
+                  "BrainSite": "TTNI97-3a",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5503,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39645,
+                  "BrainSite": "TTNI97-7b",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5504,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39646,
+                  "BrainSite": "TTNI97-1",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5505,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39647,
+                  "BrainSite": "TTNI97-MI",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5506,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39648,
+                  "BrainSite": "TTNI97-2",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5507,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39649,
+                  "BrainSite": "TTNI97-PMd",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39650,
+                  "BrainSite": "TTNI97-PMv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5508,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39651,
+                  "BrainSite": "TTNI97-CMAd",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 39652,
+                  "BrainSite": "TTNI97-CMAv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5509,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39653,
+                  "BrainSite": "TTNI97-CMAr",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5510,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 39654,
+                  "BrainSite": "TTNI97-SMA",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5511,
+                      "Laminae": "??212?",
+                      "PDC_Laminae": "J",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 412,
+  "TextID": "VP75",
+  "Summary": "Van Hoesen, GW et al. (VP75)",
+  "Title": "Some connections of the entorhinal (area 28) and perirhinal (area 35) cortices of the rhesus monkey. I. Temporal lobe afferents",
+  "Abstract": "",
+  "Year": 1975,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "Connectivity data from this study are not listed in CoCoMac since they were obtained by lesion methods, not tracing methods!",
+  "Authors": [
+    "Van Hoesen, GW",
+    "Pandya, DN"
+  ],
+  "JournalArticle": {
+    "ID": 384,
+    "PMID": 1156859,
+    "Journal": "Brain Res.",
+    "Volume": "95",
+    "Pages": "1-24"
+  },
+  "BrainMap": {
+    "ID": 412,
+    "BrainMap": "VP75",
+    "Delineation_BrainSites": 14,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 291,
+      "Region_Parcellation": "Entorhinal cortex"
+    },
+    "Methods": [
+      {
+        "ID": 421,
+        "Criterion": "Cytoarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 7666,
+        "BrainSite": "VP75-27",
+        "Acronym": "27 - AREA 27 (PRESUBICULUM)",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7667,
+        "BrainSite": "VP75-28",
+        "Acronym": "28 - AREA 28",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7668,
+        "BrainSite": "VP75-ppc",
+        "Acronym": "PPC - PREPIRIFORM CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7669,
+        "BrainSite": "VP75-Pr",
+        "Acronym": "PR - PRORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7670,
+        "BrainSite": "VP75-Pr1",
+        "Acronym": "PR1 - PRORHINAL CORTEX (ROSTROMEDIAL)",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7671,
+        "BrainSite": "VP75-Pr2",
+        "Acronym": "PR2 - PRORHINAL CORTEX (LATERAL)",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7672,
+        "BrainSite": "VP75-28a",
+        "Acronym": "28A - AREA 28A",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7673,
+        "BrainSite": "VP75-28b",
+        "Acronym": "28B - AREA 28B",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7674,
+        "BrainSite": "VP75-28i",
+        "Acronym": "28I - INTERMEDIATE ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7675,
+        "BrainSite": "VP75-35",
+        "Acronym": "35 - AREA 35",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7676,
+        "BrainSite": "VP75-35a",
+        "Acronym": "35A - AREA 35A",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7677,
+        "BrainSite": "VP75-35b",
+        "Acronym": "35B - AREA 35B",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7678,
+        "BrainSite": "VP75-49",
+        "Acronym": "49 - AREA 49 (PARASUBICULUM)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7679,
+        "BrainSite": "VP75-pam",
+        "Acronym": "PAM - PERIAMYGDALOID CORTEX",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8417,
+      "BrainSite_A": "VP75-Pr",
+      "BrainSite_B": "VP75-Pr1",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 6-7",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8418,
+      "BrainSite_A": "VP75-Pr",
+      "BrainSite_B": "VP75-Pr2",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 6-7",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8419,
+      "BrainSite_A": "VP75-28a",
+      "BrainSite_B": "B09-28",
+      "RelationCode": "S",
+      "Reference_Text": "p. 4",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8420,
+      "BrainSite_A": "VP75-28b",
+      "BrainSite_B": "B09-28",
+      "RelationCode": "S",
+      "Reference_Text": "p. 4",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 8421,
+      "BrainSite_A": "VP75-28i",
+      "BrainSite_B": "B09-28",
+      "RelationCode": "S",
+      "Reference_Text": "p. 4",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ]
+}

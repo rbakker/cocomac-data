@@ -1,0 +1,981 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 261,
+  "TextID": "NKWKKMal01",
+  "Summary": "Nakamura, H et al. (NKWKKMal01)",
+  "Title": "From three-dimensional space vision to prehensile hand movements: the lateral intraparietal area links the area V3A and the anterior intraparietal area in macaques.",
+  "Abstract": "The posterior parietal cortex is included in the dorsal cortical visual pathway underlying the three-dimensional (3-D) visual recognition of space and objects. The neurons in the lateral intraparietal area (LIP) respond visually to the three-dimensional objects, whereas those in the anterior intraparietal area (AIP) respond to hand movements to grasp them. LIP receives visual inputs from V3A, whereas AIP projects to the premotor areas; however, it is not known whether the neurons in LIP project to AIP. We herein investigated the connectional substrates that underlie the transformation of three-dimensional vision to prehensile hand movements in the Japanese monkey (Macaca fuscata). After identifying the three-dimensional visually responsive region in the posterior part of LIP by the unit recordings, we injected a bidirectional tracer, wheat germ agglutinin conjugated to horseradish peroxidase, into one of the recording sites. We found that LIP receives neuronal projections from V3A and sends axons to AIP. To confirm our findings, we injected several orthograde tracers into V3A and retrograde tracers into AIP in the same hemispheres. We found that the V3A neurons projecting to LIP terminate in the vicinity of the LIP neurons projecting to AIP. The results suggest that the cortical connections of V3A-LIP-AIP in the lateral bank of the intraparietal sulcus play an important role in the visuomotor transformation for prehensile hand movements.",
+  "Year": 2001,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Nakamura, H",
+    "Kuroda, T",
+    "Wakita, M",
+    "Kusunoki, M",
+    "Kato, A",
+    "Mikami, A",
+    "Sakata, H",
+    "Itoh, K"
+  ],
+  "JournalArticle": {
+    "ID": 252,
+    "PMID": 11588190,
+    "Journal": "J. Neurosci.",
+    "Volume": "21",
+    "Pages": "8174-8187"
+  },
+  "BrainMap": {
+    "ID": 261,
+    "BrainMap": "NKWKKMal01",
+    "Delineation_BrainSites": 5,
+    "UnspecificAdoption_BrainSites": 6,
+    "Delineation": {
+      "ID": 179,
+      "Reference_Text": "pp. 8175-8178",
+      "Reference_Figures": "Figs. 2-4",
+      "Region_Parcellation": "Intraparietal sulcus",
+      "Citation": "\"The neurons, that responded to 3-D visual stimuli were recorded..\""
+    },
+    "UnspecificAdoption": {
+      "ID": 125,
+      "Reference_Text": "pp. 8175-8178",
+      "Citation": "\"..to evaluate areas LIPd, LIPv, VIP, 7a, and V3/V3A, because previous studies had used myelin staining to help define the borders of the areas\""
+    },
+    "Methods": [
+      {
+        "ID": 275,
+        "Criterion": "Myeloarchitecture",
+        "MethodicalDetails": "myelin staining",
+        "Reference_Text": "p.8175"
+      },
+      {
+        "ID": 276,
+        "Criterion": "Immunohistochemistry",
+        "MethodicalDetails": "Cat-301",
+        "Reference_Text": "p.8178"
+      },
+      {
+        "ID": 277,
+        "Criterion": "Electrophysiology",
+        "MethodicalDetails": "recording of neurons responding to 3-D visual stimuli",
+        "Reference_Text": "p.8175"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 4535,
+        "BrainSite": "NKWKKMal01-5ip",
+        "Acronym": "5IP - PART OF AREA PEA AS DEFINED IN NKWKKMAL01",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4536,
+        "BrainSite": "NKWKKMal01-AIP",
+        "Acronym": "AIP - ANTERIOR INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4537,
+        "BrainSite": "NKWKKMal01-LIP",
+        "Acronym": "LIP - LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4538,
+        "BrainSite": "NKWKKMal01-V3",
+        "Acronym": "V3 - VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4539,
+        "BrainSite": "NKWKKMal01-V3A",
+        "Acronym": "V3A - VISUAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4540,
+        "BrainSite": "NKWKKMal01-7a",
+        "Acronym": "7A - AREA 7A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4541,
+        "BrainSite": "NKWKKMal01-7b",
+        "Acronym": "7B - AREA 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4542,
+        "BrainSite": "NKWKKMal01-MIP",
+        "Acronym": "MIP - MEDIAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4543,
+        "BrainSite": "NKWKKMal01-PIP",
+        "Acronym": "PIP - POSTERIOR INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4544,
+        "BrainSite": "NKWKKMal01-PO",
+        "Acronym": "PO - PARIETO-OCCIPITAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 4545,
+        "BrainSite": "NKWKKMal01-VIP",
+        "Acronym": "VIP - VENTRAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 5398,
+      "BrainSite_A": "NKWKKMal01-7a",
+      "BrainSite_B": "AAES90-7a",
+      "RelationCode": "I",
+      "Reference_Text": "p. 8176 / p. 8175 / p. 8187",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\".., because previous studies had used myelin staining to help define the borders of the areas..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5399,
+      "BrainSite_A": "NKWKKMal01-7b",
+      "BrainSite_B": "AAES90-7b",
+      "RelationCode": "I",
+      "Reference_Text": "p. 8176 / p. 8175 / p. 8187",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\".., because previous studies had used myelin staining to help define the borders of the areas..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5400,
+      "BrainSite_A": "NKWKKMal01-LIP",
+      "BrainSite_B": "BAS90-LIP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 8176 / p. 8175 / p. 8187",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\".., because previous studies had used myelin staining to help define the borders of the areas..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5401,
+      "BrainSite_A": "NKWKKMal01-VIP",
+      "BrainSite_B": "CDG93-VIP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 8176 / p. 8175 / p. 8187",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\".., because previous studies had used myelin staining to help define the borders of the areas..\"",
+      "Comments": "-"
+    },
+    {
+      "ID": 5402,
+      "BrainSite_A": "NKWKKMal01-MIP",
+      "BrainSite_B": "FV91-MIP",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "No reference is given to this brain site"
+    },
+    {
+      "ID": 5403,
+      "BrainSite_A": "NKWKKMal01-PIP",
+      "BrainSite_B": "FV91-PIP",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "No reference is given to this brain site"
+    },
+    {
+      "ID": 5404,
+      "BrainSite_A": "NKWKKMal01-PO",
+      "BrainSite_B": "FV91-PO",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "No reference is given to this brain site"
+    },
+    {
+      "ID": 5405,
+      "BrainSite_A": "NKWKKMal01-V3",
+      "BrainSite_B": "FV91-V3",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "No reference is given to this brain site"
+    },
+    {
+      "ID": 5406,
+      "BrainSite_A": "NKWKKMal01-V3A",
+      "BrainSite_B": "FV91-V3A",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "No reference is given to this brain site"
+    },
+    {
+      "ID": 5407,
+      "BrainSite_A": "NKWKKMal01-5ip",
+      "BrainSite_B": "PS82-PEa",
+      "RelationCode": "S",
+      "Reference_Text": "p. 8176",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"We used 5ip for the area situated in the middle of the medial bank of the intaparietal sulcus, i.e. part of the area PEa (Pandya & Seltzer, 1982).\"",
+      "Comments": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 469,
+      "Reference_Text": "p.8179",
+      "Reference_Figures": "-",
+      "TracerSubstance": "BDA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 469,
+        "Nbr_AllAnimals": "10",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "5,6-9,5",
+        "Details": [
+          {
+            "ID": 505,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "10"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1903,
+          "BrainSite": "NKWKKMal01-V3A",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.8179",
+          "Reference_Figures": "-",
+          "Citation": "\".., we injected bidirectional tracers into V3A,..\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "2",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2362,
+              "Citation": "\"In this case, orthogradely labeled terminals were mainly found in..LIP. Retrogradely labeled neurons were found..\"",
+              "Reference_Text": "p.8179",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 28042,
+                  "BrainSite": "NKWKKMal01-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28043,
+                  "BrainSite": "NKWKKMal01-MIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28044,
+                  "BrainSite": "NKWKKMal01-VIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 2363,
+              "Citation": "\"In this case, orthogradely labeled terminals were mainly found in..LIP. Retrogradely labeled neurons were found..\"",
+              "Reference_Text": "p.8179",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28045,
+                  "BrainSite": "NKWKKMal01-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 470,
+      "Reference_Text": "p.8179",
+      "Reference_Figures": "-",
+      "TracerSubstance": "FB",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 470,
+        "Nbr_AllAnimals": "10",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "5,6-9,5",
+        "Details": [
+          {
+            "ID": 506,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "10"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1904,
+          "BrainSite": "NKWKKMal01-AIP",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.8179",
+          "Reference_Figures": "-",
+          "Citation": "\".., we injected\".., we injected bidirectional tracers into V3A and retrograde tracers into AIP.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "1-3",
+          "Concentration": "2",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 844,
+              "BrainSite": "NKWKKMal01-7b",
+              "PDC_Site": "F",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2364,
+              "Citation": "\"Retrogradely labeled neurons were found in AIP, LIP, 5ip, and MIP.\"",
+              "Reference_Text": "p.8180",
+              "Reference_Figures": "Fig.6",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28046,
+                  "BrainSite": "NKWKKMal01-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28047,
+                  "BrainSite": "NKWKKMal01-AIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28048,
+                  "BrainSite": "NKWKKMal01-5ip",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 471,
+      "Reference_Text": "p.8179",
+      "Reference_Figures": "-",
+      "TracerSubstance": "NY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 471,
+        "Nbr_AllAnimals": "10",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "5,6-9,5",
+        "Details": [
+          {
+            "ID": 507,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "10"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1905,
+          "BrainSite": "NKWKKMal01-AIP",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.8179",
+          "Reference_Figures": "-",
+          "Citation": "\".., we injected\".., we injected bidirectional tracers into V3A and retrograde tracers into AIP.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "1-3",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2365,
+              "Citation": "\"Retrogradely labeled neurons were found in AIP, LIP, 5ip, VIP, and MIP.",
+              "Reference_Text": "p.8181",
+              "Reference_Figures": "Fig7B",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28049,
+                  "BrainSite": "NKWKKMal01-AIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28050,
+                  "BrainSite": "NKWKKMal01-5ip",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28051,
+                  "BrainSite": "NKWKKMal01-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28052,
+                  "BrainSite": "NKWKKMal01-MIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 472,
+      "Reference_Text": "p.8179",
+      "Reference_Figures": "-",
+      "TracerSubstance": "RD",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 472,
+        "Nbr_AllAnimals": "10",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "5,6-9,5",
+        "Details": [
+          {
+            "ID": 508,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "10"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1906,
+          "BrainSite": "NKWKKMal01-V3A",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.8179",
+          "Reference_Figures": "-",
+          "Citation": "\".., we injected\".., we injected bidirectional tracers into V3A and retrograde tracers into AIP.\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "1",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2366,
+              "Citation": "\"Rd-labeled fibers were found..in LIP, and Rd-labeled neurons were found..\"",
+              "Reference_Text": "p.8181",
+              "Reference_Figures": "Fig.8A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 28053,
+                  "BrainSite": "NKWKKMal01-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 2367,
+              "Citation": "\"Rd-labeled fibers were found..in LIP, and Rd-labeled neurons were found..\"",
+              "Reference_Text": "p.8181",
+              "Reference_Figures": "Fig.8A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28054,
+                  "BrainSite": "NKWKKMal01-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 473,
+      "Reference_Text": "p.8175",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 473,
+        "Nbr_AllAnimals": "10",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "5,6-9,5",
+        "Details": [
+          {
+            "ID": 509,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "10"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1907,
+          "BrainSite": "NKWKKMal01-LIP",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.8179",
+          "Reference_Figures": "-",
+          "Citation": "\".., we injected WGA-HRP into one of the most typical recording sites in the posterior part of LIP..\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "G",
+          "Volume": "0,05",
+          "Concentration": "5",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2368,
+              "Citation": "\"Orthogradely labeled terminals and retrogradely labeled neurons were found abundantly in LIP, VIP, and V3A..\"",
+              "Reference_Text": "p.8179",
+              "Reference_Figures": "Fig.4",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28055,
+                  "BrainSite": "NKWKKMal01-PO",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28056,
+                  "BrainSite": "NKWKKMal01-VIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28057,
+                  "BrainSite": "NKWKKMal01-PIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28058,
+                  "BrainSite": "NKWKKMal01-V3A",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28059,
+                  "BrainSite": "NKWKKMal01-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28060,
+                  "BrainSite": "NKWKKMal01-MIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28061,
+                  "BrainSite": "NKWKKMal01-AIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 2369,
+              "Citation": "\"Orthogradely labeled terminals and retrogradely labeled neurons were found abundantly in LIP, VIP, and V3A..\"",
+              "Reference_Text": "p.8179",
+              "Reference_Figures": "Fig.4",
+              "AddedDescription": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 28062,
+                  "BrainSite": "NKWKKMal01-V3A",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28063,
+                  "BrainSite": "NKWKKMal01-MIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28064,
+                  "BrainSite": "NKWKKMal01-PIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28065,
+                  "BrainSite": "NKWKKMal01-VIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28066,
+                  "BrainSite": "NKWKKMal01-AIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28067,
+                  "BrainSite": "NKWKKMal01-PO",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28068,
+                  "BrainSite": "NKWKKMal01-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1908,
+          "BrainSite": "NKWKKMal01-V3A",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.8179",
+          "Reference_Figures": "-",
+          "Citation": "\".., we injected bidirectional tracers into V3A..\"",
+          "Hemisphere": "L",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0,05",
+          "Concentration": "5",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2370,
+              "Citation": "\"Terminal-like labeling and labeled neurons were distributed in LIP, VIP, and MIP.\"",
+              "Reference_Text": "p.8181",
+              "Reference_Figures": "Fig.7A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 28069,
+                  "BrainSite": "NKWKKMal01-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28070,
+                  "BrainSite": "NKWKKMal01-VIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28071,
+                  "BrainSite": "NKWKKMal01-MIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 2371,
+              "Citation": "\"Terminal-like labeling and labeled neurons were distributed in LIP, VIP, and MIP.\"",
+              "Reference_Text": "p.8181",
+              "Reference_Figures": "Fig. 7A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 28072,
+                  "BrainSite": "NKWKKMal01-MIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28073,
+                  "BrainSite": "NKWKKMal01-VIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 28074,
+                  "BrainSite": "NKWKKMal01-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

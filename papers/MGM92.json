@@ -1,0 +1,266 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 232,
+  "TextID": "MGM92",
+  "Summary": "Morecraft, RJ et al. (MGM92)",
+  "Title": "Cytoarchitecture and neural afferents of orbitofrontal cortex in the brain of the monkey",
+  "Abstract": "The orbitofrontal cortex of the monkey can be subdivided into a caudal agranular sector, a transitional dysgranular sector, and an anterior granular sector. The neural input into these sectors was investigated with the help of large horseradish peroxidase injections that covered the different sectors of orbitofrontal cortex. The distribution of retrograde labeling showed that the majority of the cortical projections to orbitofrontal cortex arises from a restricted set of telencephalic sources, which include prefrontal cortex, lateral, and inferomedial temporal cortex, the temporal pole, cingulate gyrus, insula, entorhinal cortex, hippocampus, amygdala, and claustrum. The posterior portion of the orbitofrontal cortex receives additional input from the piriform cortex and the anterolateral portion from gustatory, somatosensory, and premotor areas. Thalamic projections to the orbitofrontal cortex arise from midline and intralaminar nuclei, from the anteromedial nucleus, the medial dorsal nucleus, and the pulvinar nucleus. Orbitofrontal cortex also receives projections from the hypothalamus, nucleus basalis, ventral tegmental area, the raphe nuclei, the nucleus locus coeruleus, and scattered neurons of the pontomesencephalic tegmentum. The non-isocortical (agranular- dysgranular) sectors of orbitofrontal cortex receive more intense projections from the non-isocortical sectors of paralimbic areas, the hippocampus, amygdala, and midline thalamic nuclei, whereas the isocortical (granular) sector receives more intense projections from the dorsolateral prefrontal area, the granular insula, granular temporopolar cortex, posterolateral temporal cortex, and from the medial dorsal and pulvinar thalamic nuclei. Retrograde labeling within cingulate, entorhinal, and hippocampal cortices was most pronounced when the injection site extended medially into the dysgranular paraolfactory cortex of the gyrus rectus, an area that can be conceptualized as an orbitofrontal extension of the cingulate complex. These observations demonstrate that the orbitofrontal cortex has cytoarchitectonically organized projections and that it provides a convergence zone for afferents from heteromodal association and limbic areas. The diverse connections of orbitofrontal cortex are in keeping with the participation of this region in visceral, gustatory, and olfactory functions and with its importance in memory, motivation, and epileptogenesis.",
+  "Year": 1992,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Morecraft, RJ",
+    "Geula, C",
+    "Mesulam, MM"
+  ],
+  "JournalArticle": {
+    "ID": 223,
+    "PMID": 1460107,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "323",
+    "Pages": "341-358"
+  },
+  "BrainMap": {
+    "ID": 232,
+    "BrainMap": "MGM92",
+    "Delineation_BrainSites": 10,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 161,
+      "Reference_Text": "pp. 347, 349",
+      "Reference_Figures": "Figs. 1-2",
+      "Region_Parcellation": "Orbitofrontal cortex",
+      "RelatedMaps": "W40, BB47"
+    },
+    "BrainSites": [
+      {
+        "ID": 4120,
+        "BrainSite": "MGM92-Iap",
+        "Acronym": "IAP - POSTERIOR AGRANULAR INSULAR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4121,
+        "BrainSite": "MGM92-Idg",
+        "Acronym": "IDG - DYSGRANULAR INSULAR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4122,
+        "BrainSite": "MGM92-Ig",
+        "Acronym": "IG - GRANULAR INSULAR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4123,
+        "BrainSite": "MGM92-OFap",
+        "Acronym": "OFAP - ORBITOFRONTAL CORTEX, AGRANULAR PERIALLOCOR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4124,
+        "BrainSite": "MGM92-OFdg",
+        "Acronym": "OFDG - ORBITOFRONTAL CORTEX, DYSGRANULAR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4125,
+        "BrainSite": "MGM92-OFg",
+        "Acronym": "OFG - ORBITOFRONTAL CORTEX, GRANULAR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4126,
+        "BrainSite": "MGM92-POap",
+        "Acronym": "POAP - PARAOLFACTORY CORTEX, AGRANULAR-PERIALLOCOR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4127,
+        "BrainSite": "MGM92-POC",
+        "Acronym": "POC - PIRIFORM PART OF OLFACTORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4128,
+        "BrainSite": "MGM92-POdg",
+        "Acronym": "PODG - PARAOLFACTORY CORTEX, DYSGRANULAR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 4129,
+        "BrainSite": "MGM92-POg",
+        "Acronym": "POG - PARAOLFACTORY CORTEX, GRANULAR",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4963,
+      "BrainSite_A": "MGM92-OFap",
+      "BrainSite_B": "MM82a-OFa-p",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 342-343",
+      "Reference_Figures": "1",
+      "PDC_Relation": "I",
+      "Citation": "\"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)"
+    },
+    {
+      "ID": 4964,
+      "BrainSite_A": "MGM92-OFdg",
+      "BrainSite_B": "MM82a-OFdg",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 342-343",
+      "Reference_Figures": "1",
+      "PDC_Relation": "I",
+      "Citation": "\"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)"
+    },
+    {
+      "ID": 4965,
+      "BrainSite_A": "MGM92-OFg",
+      "BrainSite_B": "MM82a-OFg",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 342-343",
+      "Reference_Figures": "1",
+      "PDC_Relation": "I",
+      "Citation": "\"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)"
+    },
+    {
+      "ID": 4966,
+      "BrainSite_A": "MGM92-OFg",
+      "BrainSite_B": "W40-11",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    },
+    {
+      "ID": 4967,
+      "BrainSite_A": "MGM92-OFap",
+      "BrainSite_B": "W40-12",
+      "RelationCode": "O",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    },
+    {
+      "ID": 4968,
+      "BrainSite_A": "MGM92-POg",
+      "BrainSite_B": "W40-10",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    },
+    {
+      "ID": 4969,
+      "BrainSite_A": "MGM92-OFap",
+      "BrainSite_B": "W40-13",
+      "RelationCode": "O",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    },
+    {
+      "ID": 4970,
+      "BrainSite_A": "MGM92-OFdg",
+      "BrainSite_B": "W40-12",
+      "RelationCode": "O",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    },
+    {
+      "ID": 4971,
+      "BrainSite_A": "MGM92-OFdg",
+      "BrainSite_B": "W40-13",
+      "RelationCode": "O",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    },
+    {
+      "ID": 4972,
+      "BrainSite_A": "MGM92-OFg",
+      "BrainSite_B": "W40-10",
+      "RelationCode": "O",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    },
+    {
+      "ID": 4973,
+      "BrainSite_A": "MGM92-OFg",
+      "BrainSite_B": "W40-12",
+      "RelationCode": "O",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    },
+    {
+      "ID": 4974,
+      "BrainSite_A": "MGM92-OFg",
+      "BrainSite_B": "W40-13",
+      "RelationCode": "O",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    },
+    {
+      "ID": 4975,
+      "BrainSite_A": "MGM92-POap",
+      "BrainSite_B": "W40-14",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    },
+    {
+      "ID": 4976,
+      "BrainSite_A": "MGM92-POdg",
+      "BrainSite_B": "W40-14",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 342,343 (legend of figure 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "\"Walker ('40) subdivided the orbitofrontal cortex of the monkey into five sectors which he designated areas 10, 11, 12, 13, and 14, and Bonin and Bailey ('47) subdivided the same region into areas FD, FF, and FL.\" (p. 342) \"Each paralimbic zone contains agranular-periallocortical (ap), dysgranular (dg), and granular (g) sectors. Walker's terminology for the corresponduing areas is shown by the numbers in parenthesis.\" (p. 343, legend of figure 1) \"More recently, Mesulam and Mufson ('82) provided a preliminary cytoarchitectonic description of lateral orbitofrontal cortex and identified agranular, dysgranular, and granular zones, designated previously as OFap, OFdg, and OFg.\" (pp. 342-343)",
+      "Comments": "Notice that no borders were shown for both parcellation schemes of the orbitofrontal cortex (see figure 1). Therefore, figure 1 could not resolve uncertainty about the relationship between orbitofrontal areas of both parcellation schemes."
+    }
+  ]
+}

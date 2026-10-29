@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 357,
+  "TextID": "SMM82",
+  "Summary": "Schein, SJ et al. (SMM82)",
+  "Title": "Is there a high concentration of color-selective cells in area V4 of monkey visual cortex?",
+  "Abstract": "",
+  "Year": 1982,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Schein, SJ",
+    "Marocco, RT",
+    "de Monasterio, FM"
+  ],
+  "JournalArticle": {
+    "ID": 334,
+    "PMID": 7062096,
+    "Journal": "J. Neurophysiol.",
+    "Volume": "47",
+    "Pages": "193-213"
+  },
+  "BrainMap": {
+    "ID": 357,
+    "BrainMap": "SMM82",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 247,
+      "Region_Parcellation": "Area V4 of visual cortex"
+    },
+    "Methods": [
+      {
+        "ID": 369,
+        "Criterion": "Electrophysiology"
+      },
+      {
+        "ID": 370,
+        "Criterion": "Myeloarchitecture"
+      },
+      {
+        "ID": 371,
+        "Criterion": "Cytoarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 6726,
+        "BrainSite": "SMM82-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 7470,
+      "BrainSite_A": "SMM82-V4",
+      "BrainSite_B": "VZ78-V4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 193",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"Area V4 is located within the cytoarchitectural zone OA of von Bonin & Bailey..., and part of its bounbdaries have been related to connections of the corpus callosum [VZ78; Z78a,c]...\" (p. 193)"
+    },
+    {
+      "ID": 7471,
+      "BrainSite_A": "SMM82-V4",
+      "BrainSite_B": "Z78a-V4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 193",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"Area V4 is located within the cytoarchitectural zone OA of von Bonin & Bailey..., and part of its bounbdaries have been related to connections of the corpus callosum [VZ78; Z78a,c]...\" (p. 193)"
+    },
+    {
+      "ID": 7472,
+      "BrainSite_A": "SMM82-V4",
+      "BrainSite_B": "Z78c-V4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 193",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"Area V4 is located within the cytoarchitectural zone OA of von Bonin & Bailey..., and part of its bounbdaries have been related to connections of the corpus callosum [VZ78; Z78a,c]...\" (p. 193)"
+    },
+    {
+      "ID": 7473,
+      "BrainSite_A": "SMM82-V4",
+      "BrainSite_B": "BB47-OA",
+      "RelationCode": "S",
+      "Reference_Text": "p. 193",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Area V4 is located within the cytoarchitectural zone OA of von Bonin & Bailey...\" (p. 193)"
+    }
+  ]
+}

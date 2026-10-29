@@ -1,0 +1,528 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 397,
+  "TextID": "UD86b",
+  "Summary": "Ungerleider, LG et al. (UD86b)",
+  "Title": "Cortical connections of visual area MT in the macaque.",
+  "Abstract": "",
+  "Year": 1986,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Ungerleider, LG",
+    "Desimone, R"
+  ],
+  "JournalArticle": {
+    "ID": 373,
+    "PMID": 3722458,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "248",
+    "Pages": "190-222"
+  },
+  "BrainMap": {
+    "ID": 397,
+    "BrainMap": "UD86b",
+    "Delineation_BrainSites": 15,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 277,
+      "Region_Parcellation": "Visual areas (occipital + STS)",
+      "RelatedMaps": "UD86a, DU86"
+    },
+    "Methods": [
+      {
+        "ID": 409,
+        "Criterion": "Myeloarchitecture"
+      },
+      {
+        "ID": 410,
+        "Criterion": "Connectivity"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 7558,
+        "BrainSite": "UD86b-DMZ",
+        "Acronym": "DMZ - DENSELY MYELINATED ZONE OF THE UPPER BANK OF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7559,
+        "BrainSite": "UD86b-FST",
+        "Acronym": "FST - FLOOR OF SUPERIOR TEMPORAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7560,
+        "BrainSite": "UD86b-V3v",
+        "Acronym": "V3V - VENTRAL VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7561,
+        "BrainSite": "UD86b-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7562,
+        "BrainSite": "UD86b-V4t",
+        "Acronym": "V4T - V4 TRANSITIONAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7563,
+        "BrainSite": "UD86b-VIP",
+        "Acronym": "VIP - VENTRAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7564,
+        "BrainSite": "UD86b-VIP*",
+        "Acronym": "VIP* - HEAVILY MYELINATED PORTION OF AREA VIP",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7565,
+        "BrainSite": "UD86b-MST",
+        "Acronym": "MST - MEDIAL SUPERIOR TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7566,
+        "BrainSite": "UD86b-MT",
+        "Acronym": "MT - MIDDLE TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7567,
+        "BrainSite": "UD86b-MTp",
+        "Acronym": "MTP - PERIPHERAL PART OF AREA MT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7568,
+        "BrainSite": "UD86b-PO",
+        "Acronym": "PO - PARIETO-OCCIPITAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7569,
+        "BrainSite": "UD86b-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7570,
+        "BrainSite": "UD86b-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7571,
+        "BrainSite": "UD86b-V3A",
+        "Acronym": "V3A - VISUAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7572,
+        "BrainSite": "UD86b-V3d",
+        "Acronym": "V3D - DORSAL VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8299,
+      "BrainSite_A": "DU86-DMZ",
+      "BrainSite_B": "UD86b-DMZ",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8300,
+      "BrainSite_A": "DU86-FST",
+      "BrainSite_B": "UD86b-FST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8301,
+      "BrainSite_A": "UD86a-MT",
+      "BrainSite_B": "UD86b-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8302,
+      "BrainSite_A": "UD86a-MTp",
+      "BrainSite_B": "UD86b-MTp",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8303,
+      "BrainSite_A": "UD86a-V2",
+      "BrainSite_B": "UD86b-V2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8304,
+      "BrainSite_A": "UD86a-V4",
+      "BrainSite_B": "UD86b-V4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8305,
+      "BrainSite_A": "UD86a-V4t",
+      "BrainSite_B": "UD86b-V4t",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8306,
+      "BrainSite_A": "DU86-MST",
+      "BrainSite_B": "UD86b-MST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8307,
+      "BrainSite_A": "DU86-MT",
+      "BrainSite_B": "UD86b-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8308,
+      "BrainSite_A": "DU86-MTp",
+      "BrainSite_B": "UD86b-MTp",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8309,
+      "BrainSite_A": "DU86-V4",
+      "BrainSite_B": "UD86b-V4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8310,
+      "BrainSite_A": "DU86-V4t",
+      "BrainSite_B": "UD86b-V4t",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8311,
+      "BrainSite_A": "UD86a-DMZ",
+      "BrainSite_B": "UD86b-DMZ",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8312,
+      "BrainSite_A": "UD86a-FST",
+      "BrainSite_B": "UD86b-FST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8313,
+      "BrainSite_A": "UD86a-MST",
+      "BrainSite_B": "UD86b-MST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 191",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of the physiological, anatomical, and histological procedures have been described...in our two companion papers (Desimone and Ungerleider, 1986; Ungerleider and Desimone, 1986 [UD86a])...\" (p. 191)"
+    },
+    {
+      "ID": 8314,
+      "BrainSite_A": "DU86-FST",
+      "BrainSite_B": "UD86a-FST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 165",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...most of the physiological, anatomical, and histological procedures have been described in detail...in the two companion papers (Ungerleider and Desimone, 1986a, b)...\" (p. 191)"
+    },
+    {
+      "ID": 8315,
+      "BrainSite_A": "DU86-MT",
+      "BrainSite_B": "UD86a-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 165",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...most of the physiological, anatomical, and histological procedures have been described in detail...in the two companion papers (Ungerleider and Desimone, 1986a, b)...\" (p. 191)"
+    },
+    {
+      "ID": 8316,
+      "BrainSite_A": "DU86-MTp",
+      "BrainSite_B": "UD86a-MTp",
+      "RelationCode": "I",
+      "Reference_Text": "p. 165",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...most of the physiological, anatomical, and histological procedures have been described in detail...in the two companion papers (Ungerleider and Desimone, 1986a, b)...\" (p. 191)"
+    },
+    {
+      "ID": 8317,
+      "BrainSite_A": "DU86-V4",
+      "BrainSite_B": "UD86a-V4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 165",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...most of the physiological, anatomical, and histological procedures have been described in detail...in the two companion papers (Ungerleider and Desimone, 1986a, b)...\" (p. 191)"
+    },
+    {
+      "ID": 8318,
+      "BrainSite_A": "DU86-V4t",
+      "BrainSite_B": "UD86a-V4t",
+      "RelationCode": "I",
+      "Reference_Text": "p. 165",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...most of the physiological, anatomical, and histological procedures have been described in detail...in the two companion papers (Ungerleider and Desimone, 1986a, b)...\" (p. 191)"
+    },
+    {
+      "ID": 8319,
+      "BrainSite_A": "UD86b-FST",
+      "BrainSite_B": "MV83-MST",
+      "RelationCode": "S",
+      "Reference_Text": "p. 199",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"Although Maunsell and Van Essen (1983) appear to have included FST within MST, there are several reasons for distinguishing between the two areas.\" (p. 199)"
+    },
+    {
+      "ID": 8320,
+      "BrainSite_A": "UD86b-MST",
+      "BrainSite_B": "MV83-MST",
+      "RelationCode": "S",
+      "Reference_Text": "p. 199",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"Although Maunsell and Van Essen (1983) appear to have included FST within MST, there are several reasons for distinguishing between the two areas.\" (p. 199)"
+    },
+    {
+      "ID": 8321,
+      "BrainSite_A": "UD86b-MST",
+      "BrainSite_B": "BB47-PG",
+      "RelationCode": "S",
+      "Reference_Text": "p. 219",
+      "Reference_Figures": "- / 15",
+      "PDC_Relation": "A",
+      "Citation": "\"As shown in Fig. 15, MT projects to two areas, VIP and MST, that are located within area PG (Bonin and Bailey, 1947)...\""
+    },
+    {
+      "ID": 8322,
+      "BrainSite_A": "UD86b-VIP",
+      "BrainSite_B": "BB47-PG",
+      "RelationCode": "S",
+      "Reference_Text": "p. 219",
+      "Reference_Figures": "- / 15",
+      "PDC_Relation": "A",
+      "Citation": "\"As shown in Fig. 15, MT projects to two areas, VIP and MST, that are located within area PG (Bonin and Bailey, 1947)...\""
+    },
+    {
+      "ID": 8323,
+      "BrainSite_A": "UD86b-VIP*",
+      "BrainSite_B": "AAC85-LIP",
+      "RelationCode": "S",
+      "Reference_Text": "p. 218",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"It is not clear whether VIP* overlaps with area LIP of Andersen et al. (1985)...\""
+    },
+    {
+      "ID": 8324,
+      "BrainSite_A": "UD86b-VIP*",
+      "BrainSite_B": "SP80-POa-i",
+      "RelationCode": "S",
+      "Reference_Text": "p. 218",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The lateral, heavily myelinated portion of VIP (VIP*) appears to fall within the internal division of area POa (POa-i) of Seltzer and Pandya (1980). POa-i runs the full length of the sulcus, however, and is therefore considerably larger than VIP*.\" (p. 218)"
+    },
+    {
+      "ID": 8325,
+      "BrainSite_A": "UD86b-PO",
+      "BrainSite_B": "CGG82-PO",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 198,217",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The organization of the dorsomedial prestriate cortex imediately anterior to dorsal V2 and V3d is somewhat unclear at present...at its medial end lies PO (Covey et al., 1982)...The upper visual field representation of PO lies on the medial aspect of the hemisphere, adjacent to the lower visual field representations of V2 and V3d, while the lower field representation of PO lies more laterally, mainly in the parieto-occipital sulcus adjacent to V3A and area 5 (Covey et al., 1982).\" (p. 198)"
+    },
+    {
+      "ID": 8326,
+      "BrainSite_A": "UD86b-PO",
+      "BrainSite_B": "CGOG83-PO",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 192,217",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The only additional projection found in this case...was a projection to PO, an area that receives projections from the peripheral representations of other visual areas (Colby et al., 1983).\" (p. 192)"
+    },
+    {
+      "ID": 8327,
+      "BrainSite_A": "UD86b-V2",
+      "BrainSite_B": "GGS81-V2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 196",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"V2 was identifiable in myelin-stained sections...The correspondence between V2 and a distinctive myeloarchitectural zone was first established in the macaque by Gattas et al. (1981) on the basis of electrophysiological mapping. In hematoxylin-stained sections, Gattas et al. described V2 as having a uniform pattern of myelination in the lower cortical layers. In sections stained with silver by the Gallyas (1979) method, we have seen additional myeloarchitectural detail in V2...\" (p. 196)"
+    },
+    {
+      "ID": 8328,
+      "BrainSite_A": "UD86b-V3v",
+      "BrainSite_B": "NMV80-VP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 196 / pp. 196,214,217",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Newsome et al. (1980) and more recently Van Essen et al. (1986) have suggested the term VP for the portion of V3 on the ventral surface of the hemisphere because of similarities with area VP in the owl monkey. We prefer the terms V3d and V3v for the dorsal and ventral portions of V3, respectively, because a homology between V3v and VP has not yet been shown.\" (p. 196)"
+    },
+    {
+      "ID": 8329,
+      "BrainSite_A": "UD86b-V3v",
+      "BrainSite_B": "VNMB86-VP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 196 / pp. 196,214,217",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Newsome et al. (1980) and more recently Van Essen et al. (1986) have suggested the term VP for the portion of V3 on the ventral surface of the hemisphere because of similarities with area VP in the owl monkey. We prefer the terms V3d and V3v for the dorsal and ventral portions of V3, respectively, because a homology between V3v and VP has not yet been shown.\" (p. 196)"
+    },
+    {
+      "ID": 8330,
+      "BrainSite_A": "UD86b-VIP",
+      "BrainSite_B": "MV83-VIP",
+      "RelationCode": "I",
+      "Reference_Text": "p. 199",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"As Maunsell and Van Essen (1983) have previously termed this MT projection zone VIP, we have followed their terminology.\""
+    },
+    {
+      "ID": 8331,
+      "BrainSite_A": "UD86b-VIP",
+      "BrainSite_B": "UD86b-VIP*",
+      "RelationCode": "L",
+      "Reference_Text": "p. 199",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Most of VIP is characterized by heavy myelination...It remains a possibility...that the two myeloarchitectural regions actually correspond to two separate areas. Therefore, to distinguish the heavily myelinated portion of VIP from the remainder, we will refer to the former as VIP*.\" (p. 199)"
+    },
+    {
+      "ID": 8332,
+      "BrainSite_A": "UD86b-VIP",
+      "BrainSite_B": "SP80-POa",
+      "RelationCode": "O",
+      "Reference_Text": "p. 199",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"VIP may also overlap with area POa of Seltzer and Pandya (1980) which was defined on the basis of architecture...\""
+    },
+    {
+      "ID": 8333,
+      "BrainSite_A": "DU86-V4t",
+      "BrainSite_B": "Z73-V4",
+      "RelationCode": "S",
+      "Reference_Text": "p. 198",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Zeki (1973, 1977, 1978b) originally described the 'V4 complex' as the cortex on the prelunate convexity that lies between V3, V3A, and MT...In our companion study (Desimone and Ungerleider, 1986) we distinguished within Zeki's original V4 complex a separate area, V4t, which is a narrow area bordering MT.\" (p. 198)"
+    },
+    {
+      "ID": 8334,
+      "BrainSite_A": "DU86-V4t",
+      "BrainSite_B": "Z77-V4",
+      "RelationCode": "S",
+      "Reference_Text": "p. 198",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Zeki (1973, 1977, 1978b) originally described the 'V4 complex' as the cortex on the prelunate convexity that lies between V3, V3A, and MT...In our companion study (Desimone and Ungerleider, 1986) we distinguished within Zeki's original V4 complex a separate area, V4t, which is a narrow area bordering MT.\" (p. 198)"
+    },
+    {
+      "ID": 8335,
+      "BrainSite_A": "DU86-V4t",
+      "BrainSite_B": "Z78c-V4",
+      "RelationCode": "S",
+      "Reference_Text": "p. 198",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Zeki (1973, 1977, 1978b) originally described the 'V4 complex' as the cortex on the prelunate convexity that lies between V3, V3A, and MT...In our companion study (Desimone and Ungerleider, 1986) we distinguished within Zeki's original V4 complex a separate area, V4t, which is a narrow area bordering MT.\" (p. 198)",
+      "Comments": "To avoid misunderstandings: the reference \"Zeki 1978b\" in the text equals Z78c in this database."
+    }
+  ]
+}

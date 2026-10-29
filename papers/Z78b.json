@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 456,
+  "TextID": "Z78b",
+  "Summary": "Zeki, S (Z78b)",
+  "Title": "The third visual complex of rhesus monkey prestriate cortex",
+  "Abstract": "",
+  "Year": 1978,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Zeki, S"
+  ],
+  "JournalArticle": {
+    "ID": 425,
+    "PMID": 418175,
+    "Journal": "J. Physiol. (Lond)",
+    "Volume": "277",
+    "Pages": "245-272"
+  },
+  "BrainMap": {
+    "ID": 456,
+    "BrainMap": "Z78b",
+    "Delineation_BrainSites": 5,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 325
+    },
+    "BrainSites": [
+      {
+        "ID": 8380,
+        "BrainSite": "Z78b-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8381,
+        "BrainSite": "Z78b-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8382,
+        "BrainSite": "Z78b-V3",
+        "Acronym": "V3 - VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8383,
+        "BrainSite": "Z78b-V3A",
+        "Acronym": "V3A - VISUAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 8384,
+        "BrainSite": "Z78b-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8959,
+      "BrainSite_A": "VZ78-V1",
+      "BrainSite_B": "Z78b-V1",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "VZ78 and Z78a-c are companion articles."
+    },
+    {
+      "ID": 8960,
+      "BrainSite_A": "VZ78-V2",
+      "BrainSite_B": "Z78b-V2",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "VZ78 and Z78a-c are companion articles."
+    },
+    {
+      "ID": 8961,
+      "BrainSite_A": "VZ78-V4",
+      "BrainSite_B": "Z78b-V4",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "VZ78 and Z78a-c are companion articles."
+    },
+    {
+      "ID": 8962,
+      "BrainSite_A": "VZ78-V3",
+      "BrainSite_B": "Z78b-V3",
+      "RelationCode": "I",
+      "Reference_Text": "p. 247",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"As described in detail elsewhere (Van Essen & Zeki, 1978), areas V3 and V3a lie in the lunate sulcus laterally...\" (p. 247)",
+      "Comments": "VZ78 and Z78a-c are companion articles."
+    },
+    {
+      "ID": 8963,
+      "BrainSite_A": "VZ78-V3A",
+      "BrainSite_B": "Z78b-V3A",
+      "RelationCode": "I",
+      "Reference_Text": "p. 247",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"As described in detail elsewhere (Van Essen & Zeki, 1978), areas V3 and V3a lie in the lunate sulcus laterally...\" (p. 247)",
+      "Comments": "VZ78 and Z78a-c are companion articles."
+    }
+  ]
+}

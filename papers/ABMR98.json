@@ -1,0 +1,259 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 6,
+  "TextID": "ABMR98",
+  "Summary": "Anderson, JC et al. (ABMR98)",
+  "Title": "The connection from cortical area V1 to V5: A light and electron microscopic study",
+  "Abstract": "Area V5 (middle temporal) in the superior temporal sulcus of macaque receives a direct projection from the primary visual cortex (V1). By injecting anterograde tracers (biotinylated dextran and Phaseolus vulgaris lectin) into V1, we have examined the synaptic boutons that they form in V5 in the electron microscope. Nearly 80% of the target cells in V5 were spiny (excitatory). The boutons formed asymmetric (Gray's type 1) synapses with spines (54%), dendrites (33%), and somata (13%). All somatic targets and some (26%) of the target dendritic shafts showed features characteristic of smooth (inhibitory) cells. Each bouton formed, on average, 1.7 synapses. The larger boutons formed multiple synapses with the same neuron and completely enveloped the entire spine head. On most dendritic shafts and all somata the postsynaptic density en face was disk-shaped but in about half the cases the reconstructed postsynaptic densities of synapses on spines appeared as complete or partial annuli. Even in the zones of densest innervation only 3% of the asymmetric synapses were formed by the labeled boutons. Although the V1 projection forms only a small minority of synapses in V5, its affect could be considerably amplified by local circuits in V5, in a way analogous to the amplification of the small thalamic input to area V1.",
+  "Year": 1998,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Anderson, JC",
+    "Binzegger, T",
+    "Martin, KAC",
+    "Rockland, KS"
+  ],
+  "JournalArticle": {
+    "ID": 6,
+    "PMID": 9852590,
+    "Journal": "J. Neurosci.",
+    "Volume": "18",
+    "Pages": "10525-40"
+  },
+  "BrainMap": {
+    "ID": 6,
+    "BrainMap": "ABMR98",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 2,
+    "UnspecificAdoption": {
+      "ID": 4,
+      "Reference_Text": "p. 10525",
+      "Citation": "\"There are both direct and indirect projections from V1 to area V5 (Zeki, 1969; Ungerleider and Mishkin, 1979; Maunsell and Van Essen, 1983; Fries et al., 1985).\" p. 10525"
+    },
+    "BrainSites": [
+      {
+        "ID": 126,
+        "BrainSite": "ABMR98-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 127,
+        "BrainSite": "ABMR98-V5",
+        "Acronym": "V5 - VISUAL AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "Methods": [
+    {
+      "ID": 9,
+      "Reference_Text": "pp. 10525-10526",
+      "Reference_Figures": "-",
+      "TracerSubstance": "BDA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "18 d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 9,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 9,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 42,
+          "BrainSite": "ABMR98-V1",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 10525",
+          "Reference_Figures": "Fig. 1",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Laminae": [
+            {
+              "ID": 42,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "F"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 48,
+              "Citation": "\"In area V5, labeled axons arborized in layers 3, 4, and 6.\" p. 10526",
+              "Reference_Text": "p. 10526",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 362,
+                  "BrainSite": "ABMR98-V5",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 41,
+                      "Laminae": "00XX0X",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 43,
+          "BrainSite": "ABMR98-V1",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 10525-10526",
+          "Reference_Figures": "Fig. 1",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Laminae": [
+            {
+              "ID": 43,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "F"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 49,
+              "Citation": "\"In area V5, labeled axons arborized in layers 3, 4, and 6.\" p. 10526",
+              "Reference_Text": "p. 10526",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 363,
+                  "BrainSite": "ABMR98-V5",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 42,
+                      "Laminae": "00XX0X",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 10,
+      "Reference_Text": "pp. 10525-10526",
+      "Reference_Figures": "-",
+      "TracerSubstance": "PHA-L",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "18 d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 10
+      },
+      "Injections": [
+        {
+          "ID": 44,
+          "BrainSite": "ABMR98-V1",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 10525-10526",
+          "Reference_Figures": "Fig. 1",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "J",
+          "Volume": "0.5",
+          "Concentration": "2,5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": -1,
+          "Laminae": [
+            {
+              "ID": 44,
+              "Laminae": "XXXXXX",
+              "PDC_Laminae": "F"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 50,
+              "Citation": "\"In area V5, labeled axons arborized in layers 3, 4, and 6.\" p. 10526",
+              "Reference_Text": "p. 10526",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 364,
+                  "BrainSite": "ABMR98-V5",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 43,
+                      "Laminae": "00XX0X",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

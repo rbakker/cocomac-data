@@ -1,0 +1,415 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 296,
+  "TextID": "PS73",
+  "Summary": "Pandya, DN et al. (PS73)",
+  "Title": "Architectonic parcellation of the temporal operculum in rhesus monkey and its projection pattern",
+  "Abstract": "",
+  "Year": 1973,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Pandya, DN",
+    "Sanides, F"
+  ],
+  "JournalArticle": {
+    "ID": 281,
+    "PMID": 4197942,
+    "Journal": "Z. Anat. Entwickl.-Gesch.",
+    "Volume": "139",
+    "Pages": "127-161"
+  },
+  "BrainMap": {
+    "ID": 296,
+    "BrainMap": "PS73",
+    "Delineation_BrainSites": 15,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 206,
+      "Region_Parcellation": "Temporal operculum and superior temporal gyrus"
+    },
+    "Methods": [
+      {
+        "ID": 315,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "cresyl violet",
+        "Reference_Text": "p. 129"
+      },
+      {
+        "ID": 316,
+        "Criterion": "Myeloarchitecture",
+        "MethodicalDetails": "Heidenhain-Woelcke method for myelin",
+        "Reference_Text": "p. 129"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 5453,
+        "BrainSite": "PS73-Kalt",
+        "Acronym": "KALT - AUDITORY KONICORTEX LATERAL",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5454,
+        "BrainSite": "PS73-Kam",
+        "Acronym": "KAM - MEDIAL AUDITORY KONIOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5455,
+        "BrainSite": "PS73-reIt",
+        "Acronym": "REIT - RETROINSULAR TEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5456,
+        "BrainSite": "PS73-Tpt",
+        "Acronym": "TPT - TEMPOROPARIETAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5457,
+        "BrainSite": "PS73-Ts1",
+        "Acronym": "TS1 - AREA TEMPORALIS SUPERIOR 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5458,
+        "BrainSite": "PS73-Ts2",
+        "Acronym": "TS2 - AREA TEMPORALIS SUPERIOR 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5459,
+        "BrainSite": "PS73-Ts3",
+        "Acronym": "TS3 - AREA TEMPORALIS SUPERIOR 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5460,
+        "BrainSite": "PS73-paAc",
+        "Acronym": "PAAC - CAUDAL AUDITORY PARAKONIOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5461,
+        "BrainSite": "PS73-paAlt",
+        "Acronym": "PAALT - LATERAL AUDITORY PARAKONIOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5462,
+        "BrainSite": "PS73-paAr",
+        "Acronym": "PAAR - ROSTRAL AUDITORY PARAKONIOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5463,
+        "BrainSite": "PS73-paI",
+        "Acronym": "PAI - PARINSULAR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5464,
+        "BrainSite": "PS73-Pro",
+        "Acronym": "PRO - PROISOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5465,
+        "BrainSite": "PS73-proA",
+        "Acronym": "PROA - AUDITORY PROKONIOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5466,
+        "BrainSite": "PS73-proS",
+        "Acronym": "PROS - SOMATIC PROKONIOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5467,
+        "BrainSite": "PS73-reIpt",
+        "Acronym": "REIPT - RETROINSULAR PARIETAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 6327,
+      "BrainSite_A": "PS73-Kalt",
+      "BrainSite_B": "S72-Kalt",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6328,
+      "BrainSite_A": "PS73-Kam",
+      "BrainSite_B": "S72-Kam",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6329,
+      "BrainSite_A": "PS73-reIt",
+      "BrainSite_B": "S72-reIt",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6330,
+      "BrainSite_A": "PS73-Tpt",
+      "BrainSite_B": "S72-Tpt",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6331,
+      "BrainSite_A": "PS73-Ts1",
+      "BrainSite_B": "S72-Ts1",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6332,
+      "BrainSite_A": "PS73-Ts2",
+      "BrainSite_B": "S72-Ts2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6333,
+      "BrainSite_A": "PS73-Ts3",
+      "BrainSite_B": "S72-Ts3",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6334,
+      "BrainSite_A": "PS73-paAc",
+      "BrainSite_B": "S72-paAc",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6335,
+      "BrainSite_A": "PS73-paAlt",
+      "BrainSite_B": "S72-paAlt",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6336,
+      "BrainSite_A": "PS73-paAr",
+      "BrainSite_B": "S72-paAr",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6337,
+      "BrainSite_A": "PS73-paI",
+      "BrainSite_B": "S72-paI",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6338,
+      "BrainSite_A": "PS73-Pro",
+      "BrainSite_B": "S72-Pro",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6339,
+      "BrainSite_A": "PS73-proA",
+      "BrainSite_B": "S72-proA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6340,
+      "BrainSite_A": "PS73-proS",
+      "BrainSite_B": "S72-proS",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6341,
+      "BrainSite_A": "PS73-reIpt",
+      "BrainSite_B": "S72-reIpt",
+      "RelationCode": "I",
+      "Reference_Text": "p. 127",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-",
+      "Comments": "Both papers present exactly the same Brainmaps. We asume this, from the description of the methods and animals, that were used to evolve both parcellation scheme and were exactly the same."
+    },
+    {
+      "ID": 6342,
+      "BrainSite_A": "PS73-proS",
+      "BrainSite_B": "W58-SII",
+      "RelationCode": "I",
+      "Reference_Text": "p. 145",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 6343,
+      "BrainSite_A": "PS73-reIpt",
+      "BrainSite_B": "WW43-AII",
+      "RelationCode": "O",
+      "Reference_Text": "p. 145",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 6344,
+      "BrainSite_A": "MB73-A1",
+      "BrainSite_B": "PS73-Kalt",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 132-133",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 6345,
+      "BrainSite_A": "MB73-A1",
+      "BrainSite_B": "PS73-Kam",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 132-133",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 6346,
+      "BrainSite_A": "PS73-proS",
+      "BrainSite_B": "WW43-AII",
+      "RelationCode": "O",
+      "Reference_Text": "p. 144-145",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 6347,
+      "BrainSite_A": "PS73-Kalt",
+      "BrainSite_B": "WF46-AI",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 127-128,132-133",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 6348,
+      "BrainSite_A": "PS73-Kam",
+      "BrainSite_B": "WF46-AI",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 127-128,132-133",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 6349,
+      "BrainSite_A": "PS73-proA",
+      "BrainSite_B": "WW43-AII",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 127-128,144",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 6350,
+      "BrainSite_A": "PS73-Tpt",
+      "BrainSite_B": "B09-7",
+      "RelationCode": "S",
+      "Reference_Text": "p. 136",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ]
+}

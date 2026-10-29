@@ -1,0 +1,806 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 38,
+  "TextID": "BDU91",
+  "Summary": "Boussaoud, D et al. (BDU91)",
+  "Title": "Visual topography of area TEO in the macaque",
+  "Abstract": "Previous studies have mapped the visuotopic organization of visual areas from V1 through V4 in the occipital cortex and of area TE in the temporal cortex, but the cortex in between, at the occipito-temporal junction, has remained relatively unexplored. To determine the visuotopic organization of this region, receptive fields were mapped at 1,200 visually responsive sites on 370 penetrations in the ventral occipital and temporal cortex of five macaques. We identified a new visual area, roughly corresponding to cytoarchitectonic area TEO, located between the ventral portion of V4 and area TE. Receptive fields in TEO are intermediate in size between those in V4 and TE and have a coarse visuotopic organization. Collectively, receptive fields in TEO appear to cover nearly the entire contralateral visual field. The foveal and parafoveal representation of TEO is located laterally on the convexity of the inferior temporal gyrus, and the peripheral field is represented medially on the ventral surface of the hemisphere, within and medial to the occipitotemporal sulcus. Beyond the medial border of TEO, within cyteoarchitectonic area TF, is another visually responsive region, which we have termed VTF; this region may also have some crude visual topography. Bands of constant eccentricity in TEO appear to be continuous with those in V2, V3v, and V4. The upper field representation in TEO is located adjacent to that in ventral V4, with a representation of the horizontal meridian forming the boundary between the two areas. The lower field representation in TEO is located just anterior to the upper field but is smaller. In contrast to the orderly representation of eccentricity in TEO, we found little consistent representation of polar angle, other than the separation of upper and lower fields. The results of injecting anatomical tracers in two animals suggest that TEO is an important link in the pathway that relays visual information from V1 to the inferior temporal cortex. TEO is thus likely to play an important role in pattern perception.",
+  "Year": 1991,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Boussaoud, D",
+    "Desimone, R",
+    "Ungerleider, LG"
+  ],
+  "JournalArticle": {
+    "ID": 35,
+    "PMID": 1712794,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "306",
+    "Pages": "554-575"
+  },
+  "BrainMap": {
+    "ID": 38,
+    "BrainMap": "BDU91",
+    "Delineation_BrainSites": 15,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 28,
+      "Region_Parcellation": "Visual areas of occipital and temporal cortex"
+    },
+    "Methods": [
+      {
+        "ID": 34,
+        "Criterion": "Cytoarchitecture"
+      },
+      {
+        "ID": 35,
+        "Criterion": "Myeloarchitecture"
+      },
+      {
+        "ID": 36,
+        "Criterion": "Electrophysiology"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 855,
+        "BrainSite": "BDU91-FEF",
+        "Acronym": "FEF - FRONTAL EYE FIELD",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 856,
+        "BrainSite": "BDU91-FST",
+        "Acronym": "FST - FLOOR OF SUPERIOR TEMPORAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 857,
+        "BrainSite": "BDU91-V3d",
+        "Acronym": "V3D - DORSAL VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 858,
+        "BrainSite": "BDU91-V3v",
+        "Acronym": "V3V - VENTRAL VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 859,
+        "BrainSite": "BDU91-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 860,
+        "BrainSite": "BDU91-VIP",
+        "Acronym": "VIP - VENTRAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 861,
+        "BrainSite": "BDU91-VTF",
+        "Acronym": "VTF - VISUALLY RESPONSIVE PART OF TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 862,
+        "BrainSite": "BDU91-MT",
+        "Acronym": "MT - MIDDLE TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 863,
+        "BrainSite": "BDU91-PO",
+        "Acronym": "PO - PARIETO-OCCIPITAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 864,
+        "BrainSite": "BDU91-TE",
+        "Acronym": "TE - INFEROTEMPORAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 865,
+        "BrainSite": "BDU91-TEO",
+        "Acronym": "TEO - POSTERIOR INFERIOR TEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 866,
+        "BrainSite": "BDU91-TF",
+        "Acronym": "TF - TEMPORAL AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 867,
+        "BrainSite": "BDU91-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 868,
+        "BrainSite": "BDU91-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 869,
+        "BrainSite": "BDU91-V3A",
+        "Acronym": "V3A - VISUAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 1196,
+      "BrainSite_A": "BDU91-FEF",
+      "BrainSite_B": "FV91-FEF",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 1197,
+      "BrainSite_A": "BDU91-PO",
+      "BrainSite_B": "FV91-PO",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 1198,
+      "BrainSite_A": "BDU91-V1",
+      "BrainSite_B": "FV91-V1",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 1199,
+      "BrainSite_A": "BDU91-V3A",
+      "BrainSite_B": "FV91-V3A",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-"
+    },
+    {
+      "ID": 1200,
+      "BrainSite_A": "BDU91-FST",
+      "BrainSite_B": "FV91-FST",
+      "RelationCode": "I",
+      "Reference_Text": "p. 558",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 1201,
+      "BrainSite_A": "BDU91-MT",
+      "BrainSite_B": "FV91-MT",
+      "RelationCode": "I",
+      "Reference_Text": "p. 558",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 1202,
+      "BrainSite_A": "BDU91-V2",
+      "BrainSite_B": "FV91-V2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 558",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 1203,
+      "BrainSite_A": "BDU91-V4",
+      "BrainSite_B": "FV91-V4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 558",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 1204,
+      "BrainSite_A": "BDU91-TE",
+      "BrainSite_B": "BB47-TE",
+      "RelationCode": "I",
+      "Reference_Text": "p. 554",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 1205,
+      "BrainSite_A": "BDU91-TEO",
+      "BrainSite_B": "BB47-TEO",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 554-556",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...this intermediate cortex lies between the ascending portion of the inferior occipital sulcus and the posterior middle temporal sulcus. In their study of cytoarchitecure of macaque cortex, Bonin and Bailey (1947) labeled this region with a question mark on their section drawings but showed a photomicrograph through the region that they labeled 'TEO'. Iwai and Mishkin (1968, 1969) later reconstructed on a lateral view of the macaque brain the zone labeled with question marks on the Bonin and Bailey section drawings.They discovered that the questionable zone corresponded well with a region that they had found plays an important role in pattern discrimination, based on lesion data, and termed the region TEO.\" (pp. 545-555) \"We term this area TEO because Iwai and Mishkin (1969) had previously defined a visual area named TEO in this location, based on both the cytoarchitectonic description of Bonin and Bailey (1947) and lesion data.\" (p. 556)"
+    },
+    {
+      "ID": 1206,
+      "BrainSite_A": "IM69-TEO",
+      "BrainSite_B": "BB47-TEO",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 554-556",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...this intermediate cortex lies between the ascending portion of the inferior occipital sulcus and the posterior middle temporal sulcus. In their study of cytoarchitecure of macaque cortex, Bonin and Bailey (1947) labeled this region with a question mark on their section drawings but showed a photomicrograph through the region that they labeled 'TEO'. Iwai and Mishkin (1968, 1969) later reconstructed on a lateral view of the macaque brain the zone labeled with question marks on the Bonin and Bailey section drawings.They discovered that the questionable zone corresponded well with a region that they had found plays an important role in pattern discrimination, based on lesion data, and termed the region TEO.\" (pp. 545-555) \"We term this area TEO because Iwai and Mishkin (1969) had previously defined a visual area named TEO in this location, based on both the cytoarchitectonic description of Bonin and Bailey (1947) and lesion data.\" (p. 556)"
+    },
+    {
+      "ID": 1207,
+      "BrainSite_A": "BDU91-TF",
+      "BrainSite_B": "BB47-TF",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 556,558",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Cytoarchitectonic area TF is easily distinguishable from surrounding regions not only on the basis of cytoarchitecture (Bonin and Bailey, 1947), but also by its much paler myelin stain...\" (p. 558)"
+    },
+    {
+      "ID": 1208,
+      "BrainSite_A": "BDU91-V3d",
+      "BrainSite_B": "FV91-V3",
+      "RelationCode": "I",
+      "Reference_Text": "p. 570",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 1209,
+      "BrainSite_A": "BDU91-V3v",
+      "BrainSite_B": "FV91-VP",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 558,570",
+      "Reference_Figures": "-",
+      "PDC_Relation": "J",
+      "Citation": "-"
+    },
+    {
+      "ID": 1210,
+      "BrainSite_A": "BDU91-TEO",
+      "BrainSite_B": "FV91-PITd",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 556,571",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "-"
+    },
+    {
+      "ID": 1211,
+      "BrainSite_A": "BDU91-TEO",
+      "BrainSite_B": "FV91-PITv",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 556,571",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "-"
+    },
+    {
+      "ID": 1212,
+      "BrainSite_A": "BDU91-TF",
+      "BrainSite_B": "BDU91-VTF",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 556,558",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Cytoarchitectonic area TF is easily distinguishable from surrounding regions not only on the basis of cytoarchitecture (Bonin and Bailey, 1947), but also by its much paler myelin stain...Within TF, we could not see subdivisions on the basis of myeloarchitecture. However, our physiological data showed a visually responsive zone (VTF), located in posterior TF, and a visually unresponsive zone in anterior TF.\" (p. 558)"
+    },
+    {
+      "ID": 1213,
+      "BrainSite_A": "BDU91-VTF",
+      "BrainSite_B": "BB47-TF",
+      "RelationCode": "S",
+      "Reference_Text": "pp. 556,558",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"Cytoarchitectonic area TF is easily distinguishable from surrounding regions not only on the basis of cytoarchitecture (Bonin and Bailey, 1947), but also by its much paler myelin stain...Within TF, we could not see subdivisions on the basis of myeloarchitecture. However, our physiological data showed a visually responsive zone (VTF), located in posterior TF, and a visually unresponsive zone in anterior TF.\" (p. 558)"
+    },
+    {
+      "ID": 1214,
+      "BrainSite_A": "BB47-OA",
+      "BrainSite_B": "BB47-TEO",
+      "RelationCode": "O",
+      "Reference_Text": "pp. 554-555",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "-"
+    },
+    {
+      "ID": 1215,
+      "BrainSite_A": "BB47-TE",
+      "BrainSite_B": "BB47-TEO",
+      "RelationCode": "O",
+      "Reference_Text": "pp. 554-555",
+      "Reference_Figures": "-",
+      "PDC_Relation": "K",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 48,
+      "Reference_Text": "p. 555-556",
+      "Reference_Figures": "-",
+      "TracerSubstance": "NY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 48,
+        "Nbr_AllAnimals": "1",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 38,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 227,
+          "BrainSite": "BDU91-V4",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 555-556",
+          "Reference_Figures": "Fig. 14",
+          "Citation": "\"In case 1, the retrograde tracer nuclear yellow (NY) was injected into area V4 on the prelunate gyrus...six injections of 0.25 microliters each of NY (10%) were made into the ventral twothirds of the gyrus.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "0.25",
+          "Concentration": "10%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 272,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 14",
+              "AddedDescription": "Labelling covers more than two third of FST.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4433,
+                  "BrainSite": "BDU91-FST",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "C",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "H",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            },
+            {
+              "ID": 273,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 14",
+              "AddedDescription": "Continuous labelling that covers more than two thirds of V3A",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4434,
+                  "BrainSite": "BDU91-V3A",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 274,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 14",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4435,
+                  "BrainSite": "BDU91-V1",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 275,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 14",
+              "AddedDescription": "One focus that covers about one third of VIP, another focus directly borders VIP from the outside.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4436,
+                  "BrainSite": "BDU91-VIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 276,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 14",
+              "AddedDescription": "A single focus of labelling.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4437,
+                  "BrainSite": "BDU91-FEF",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 277,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 14",
+              "AddedDescription": "Patches and stripes are spread out over the dorsal part of V2, whereas ventral V2 is unlabelled. The",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4438,
+                  "BrainSite": "BDU91-V2",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 278,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 14",
+              "AddedDescription": "The areal borders of PO are not shown in Fig. 14, but a comparison with Fig. 1 in Desimone & Ungerle",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4439,
+                  "BrainSite": "BDU91-PO",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 279,
+              "Reference_Text": "-",
+              "Reference_Figures": "-",
+              "AddedDescription": "Small focus of labelling that crosses the border to V3v.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4440,
+                  "BrainSite": "BDU91-V2",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 280,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 14",
+              "AddedDescription": "Small focus of labelling that crosses the border to V2.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4441,
+                  "BrainSite": "BDU91-V3v",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 281,
+              "Citation": "\"...a heavy concentration of labeled cells within the boundaries of physiologically defined TEO...the cells were most extensive in the lower field representation of TEO...although there were also patches of cells in the upper field representation...\"",
+              "Reference_Text": "p. 565",
+              "Reference_Figures": "Fig. 14",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4442,
+                  "BrainSite": "BDU91-TEO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "C",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 282,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 14",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 4443,
+                  "BrainSite": "BDU91-MT",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4444,
+                  "BrainSite": "BDU91-V3d",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4445,
+                  "BrainSite": "BDU91-TE",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4446,
+                  "BrainSite": "BDU91-TF",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 49,
+      "Reference_Text": "p. 555-556",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "6 d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 49,
+        "Nbr_AllAnimals": "1",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 39,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 23,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "?",
+          "SpecificActivity": "100-140",
+          "Ratio": "50"
+        },
+        {
+          "ID": 24,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "?",
+          "SpecificActivity": "100-140",
+          "Ratio": "50"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 228,
+          "BrainSite": "BDU91-TEO",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 556",
+          "Reference_Figures": "Fig. 8",
+          "Citation": "\"In case 2, we injected tritiated amino acids (AA) into the physiologically identified upper field representation in TEO.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.15",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 283,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 8",
+              "AddedDescription": "Two continuous bands of labelling in V4.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 4447,
+                  "BrainSite": "BDU91-V4",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 284,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 8",
+              "AddedDescription": "A single focus of labelling.",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 4448,
+                  "BrainSite": "BDU91-TE",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 285,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 4449,
+                  "BrainSite": "BDU91-V1",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 4450,
+                  "BrainSite": "BDU91-V2",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

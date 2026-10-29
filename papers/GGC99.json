@@ -1,0 +1,245 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 126,
+  "TextID": "GGC99",
+  "Summary": "Gray, D et al. (GGC99)",
+  "Title": "Neurochemical Organization of Inferior Pulvinar Complex in Squirrel Monkeys and Macaques Reealed by Acetylcholinesterase Histochemistry, Calbindin and Cat-301 Immunostaining, and Wisteria floribunda Agglutinin Binding",
+  "Abstract": "To investigate whether the inferior pulvinar complex has a common organization in different primates, the chemoarchitecture of the visual thalamus was re-examined in squirrel monkeys (Saimiri sciureus) and macaques (Macaca mulatta). The inferior pulvinar (PI) complex consisted of multiple subdivisions and encompassed the classic PI, and adjacent ventral parts of the lateral and medial pulvinar (PL and PM, respectively). In keeping with nomenclature suggested previously for macaques, the PI subdivisions were termed the posterior, medial, central, lateral, and lateral-shell (PI(P), PI(M), PI(C), PI(L), and PI(L-S)). In both species, PI(P) was intense for calbindin, light for acetylcholinesterase (AChE), and very light for Wisteria floribunda agglutinin (WFA) histochemistry. The PI(M) was calbindin poor, AChE rich, and moderate for WFA. The PI(C) was calbindin intense, lighter for AChE, and exhibited little WFA binding. PI(L) and PI(L-S) contained populations of large calbindin or WFA cells that were more numerous in PI(L-S). Although staining with the monoclonal antibody Cat-301 differed between macaques and squirrel monkeys, the same subdivisions were displayed. Moderately dense, patchy Cat-301 stain was found in PI(M) of macaques, whereas in squirrel monkeys PI(M) was light. Connections of the rostral dorsolateral (DLr) and middle temporal (MT) areas of visual cortex in squirrel monkeys were compared with PI subdivisions revealed by the newer histochemical methods in the same cases. The major connections of DLr were with PI(C) and of MT were with PI(M).",
+  "Year": 1999,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "The article contains connectivity data only from experiments with squirrel monkeys.",
+  "Authors": [
+    "Gray, D",
+    "Gutierrez, C",
+    "Cusick, CG"
+  ],
+  "JournalArticle": {
+    "ID": 122,
+    "PMID": 10379830,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "409",
+    "Pages": "452-468"
+  },
+  "BrainMap": {
+    "ID": 126,
+    "BrainMap": "GGC99",
+    "Delineation_BrainSites": 7,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 95,
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "Fig. 2",
+      "Region_Parcellation": "inferior Pulvinar",
+      "RelatedMaps": "CYC95, CSDW93"
+    },
+    "Methods": [
+      {
+        "ID": 153,
+        "Criterion": "Agglutinin Binding",
+        "MethodicalDetails": "Wisteria floribunda",
+        "Reference_Text": "p. 456"
+      },
+      {
+        "ID": 154,
+        "Criterion": "Immunohistochemistry",
+        "MethodicalDetails": "Calbindin",
+        "Reference_Text": "p. 453"
+      },
+      {
+        "ID": 155,
+        "Criterion": "Histochemistry",
+        "MethodicalDetails": "AChE",
+        "Reference_Text": "p. 453"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 2396,
+        "BrainSite": "GGC99-PI",
+        "Acronym": "PI - NUCLEUS PULVINARIS INFERIOR THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2397,
+        "BrainSite": "GGC99-PIc",
+        "Acronym": "PIC - NUCLEUS PULVINARIS INFERIOR THALAMI, CENTRAL",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2398,
+        "BrainSite": "GGC99-PIl",
+        "Acronym": "PIL - NUCLEUS PULVINARIS INFERIOR THALAMI, LATERAL",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2399,
+        "BrainSite": "GGC99-PIl-s",
+        "Acronym": "PIL-S - NUCLEUS PULVINARIS INFERIOR THALAMI, SHELL",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2400,
+        "BrainSite": "GGC99-PIm",
+        "Acronym": "PIM - NUCLEUS PULVINARIS INFERIOR THALAMI, PARS ME",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2401,
+        "BrainSite": "GGC99-PIp",
+        "Acronym": "PIP - NUCLEUS PULVINARIS INFERIOR THALAMI, POSTERI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2402,
+        "BrainSite": "GGC99-Pul",
+        "Acronym": "PUL - NUCLEUS PULVINARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 3171,
+      "BrainSite_A": "GGC99-PI",
+      "BrainSite_B": "GYC95-PI",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The architectonic of the inferior pulvinar in macaques was described previously ... (Gutierrez et al., 1995).\""
+    },
+    {
+      "ID": 3172,
+      "BrainSite_A": "GGC99-PIc",
+      "BrainSite_B": "GYC95-PIc",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The architectonic of the inferior pulvinar in macaques was described previously ... (Gutierrez et al., 1995).\""
+    },
+    {
+      "ID": 3173,
+      "BrainSite_A": "GGC99-PIl",
+      "BrainSite_B": "GYC95-PIl",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The architectonic of the inferior pulvinar in macaques was described previously ... (Gutierrez et al., 1995).\""
+    },
+    {
+      "ID": 3174,
+      "BrainSite_A": "GGC99-PIl-s",
+      "BrainSite_B": "GYC95-PIl-s",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The architectonic of the inferior pulvinar in macaques was described previously ... (Gutierrez et al., 1995).\""
+    },
+    {
+      "ID": 3175,
+      "BrainSite_A": "GGC99-PIm",
+      "BrainSite_B": "GYC95-PIm",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The architectonic of the inferior pulvinar in macaques was described previously ... (Gutierrez et al., 1995).\""
+    },
+    {
+      "ID": 3176,
+      "BrainSite_A": "GGC99-PIp",
+      "BrainSite_B": "GYC95-PIp",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "\"The architectonic of the inferior pulvinar in macaques was described previously ... (Gutierrez et al., 1995).\""
+    },
+    {
+      "ID": 3177,
+      "BrainSite_A": "GGC99-Pul",
+      "BrainSite_B": "GYC95-Pul",
+      "RelationCode": "I",
+      "Reference_Text": "p. 456",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "ID": 3178,
+      "BrainSite_A": "GGC99-PI",
+      "BrainSite_B": "GGC99-PIc",
+      "RelationCode": "L",
+      "Reference_Text": "p. 452 (abstract)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...the PI subdivisions were termed the posterior, medial, central, lateral, and lateral-shell (PIp, PIm, PIc, PIl, PIl-s)...\""
+    },
+    {
+      "ID": 3179,
+      "BrainSite_A": "GGC99-PI",
+      "BrainSite_B": "GGC99-PIl",
+      "RelationCode": "L",
+      "Reference_Text": "p. 452 (abstract)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...the PI subdivisions were termed the posterior, medial, central, lateral, and lateral-shell (PIp, PIm, PIc, PIl, PIl-s)...\""
+    },
+    {
+      "ID": 3180,
+      "BrainSite_A": "GGC99-PI",
+      "BrainSite_B": "GGC99-PIl-s",
+      "RelationCode": "L",
+      "Reference_Text": "p. 452 (abstract)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...the PI subdivisions were termed the posterior, medial, central, lateral, and lateral-shell (PIp, PIm, PIc, PIl, PIl-s)...\""
+    },
+    {
+      "ID": 3181,
+      "BrainSite_A": "GGC99-PI",
+      "BrainSite_B": "GGC99-PIm",
+      "RelationCode": "L",
+      "Reference_Text": "p. 452 (abstract)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...the PI subdivisions were termed the posterior, medial, central, lateral, and lateral-shell (PIp, PIm, PIc, PIl, PIl-s)...\""
+    },
+    {
+      "ID": 3182,
+      "BrainSite_A": "GGC99-PI",
+      "BrainSite_B": "GGC99-PIp",
+      "RelationCode": "L",
+      "Reference_Text": "p. 452 (abstract)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...the PI subdivisions were termed the posterior, medial, central, lateral, and lateral-shell (PIp, PIm, PIc, PIl, PIl-s)...\""
+    },
+    {
+      "ID": 3183,
+      "BrainSite_A": "GGC99-PI",
+      "BrainSite_B": "GGC99-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "p. 452 (abstract)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"The inferior pulvinar (PI) complex...\""
+    }
+  ]
+}

@@ -1,0 +1,1276 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 335,
+  "TextID": "SA07",
+  "Summary": "Saunders, RC et al. (SA07)",
+  "Title": "\"Origin and Topography of Fibers Contributing to the Fornix in Macaque Monkeys\"",
+  "Abstract": "\"\"The distribution of neurons contributing to the fornix\nwas mapped by placing the retrograde tracer horseradish peroxidase(HRP) in polyacrylamide gels in different medial to lateral locations within the fornix of three rhesus monkeys (Macaca mulatta). The HRP was placed from 3 to 5 mm caudal to the descending columns of the fornix. Additional information came from a series of rhesus and cynomolgus monkeys (Macaca fasciculata) with anterograde tracer injections in the medial temporal lobe. The  hippocampal formation, including the subiculum and presubiculum, together with the entorhinal cortex (EC)\nand perirhinal cortex (area 35) contribute numerous axons to the fornix in a topographical manner. In contrast, the lateral perirhinal cortex (area 36) and parahippocampal cortical areas TF and TH only contained a handful of cells labeled via the fornix. The medial fornix originates\nfrom cells in the caudal half of the subiculum, the lamina principalis interna of the caudal half of the presubiculum, and from the perirhinal cortex (area 35). The intermediate portion of the fornix (i.e., that part\nmidway between the midline and most lateral parts of the fornix) originates from cells in the rostral half of the subiculum and prosubiculum,the anterior presubiculum (only from the lamina principalis externa),the caudal presubiculum (primarily from lamina principalis interna),\nthe rostral half of CA3, the EC (primarily 28I and 28M), and the perirhinal cortex (area 35). The lateral parts of the fornix arise from the rostral EC (28L only) and the most rostral portion of CA3. Subcortically,the medial septum, nucleus of the diagonal band, supramammillary\nnucleus, lateral hypothalamus, dorsal raphe nucleus, and\nthe thalamic nucleus reuniens all send projections hrough the fornix,\nwhich presumably terminate in the hippocampus and adjacent parahippocampal\nregion. These results not only help to define those regions\nthat project via the fornix, but also reveal those subcortical projections\nto the hippocampal formation most likely to rely entirely on nonfornical\npathways.",
+  "Year": 2007,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Saunders, RC",
+    "Aggleton, JP"
+  ],
+  "JournalArticle": {
+    "ID": 314,
+    "PMID": 17372974,
+    "Journal": "Hippocampus",
+    "Volume": "17",
+    "Number": "",
+    "Pages": "396-411"
+  },
+  "BrainMap": {
+    "ID": 335,
+    "BrainMap": "SA07",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 2,
+    "UnspecificAdoption": {
+      "ID": 157
+    },
+    "BrainSites": [
+      {
+        "ID": 6180,
+        "BrainSite": "SA07-fornix",
+        "Acronym": "FORNIX - FORNIX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6181,
+        "BrainSite": "SA07-amy",
+        "Acronym": "AMY - AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "Methods": [
+    {
+      "ID": 564,
+      "Reference_Text": "p.397-398",
+      "Reference_Figures": "1",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "D",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 564,
+        "Nbr_AllAnimals": "3",
+        "Nbr_AllFemaleAnimals": "0",
+        "AgeRange": "",
+        "WeightRange": "9.0-10.5",
+        "Comments": "",
+        "Details": [
+          {
+            "ID": 585,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "M",
+            "Nbr": "3"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 2321,
+          "BrainSite": "SA07-fornix",
+          "PDC_Site": "A",
+          "SiteType": "Area_AlloCtx_3D",
+          "Reference_Text": "p.398",
+          "Reference_Figures": "Fig.1,2",
+          "Citation": "\"The medial–lateral placements of the HRP gel within the fornix were large as intended (Figs. 1 and 2). In two monkeys, those with the most medial (#358) and the most lateral placements (#368), the HRP was restricted within the fornix.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "-",
+          "Concentration": "-",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case #358, the injection was made in the most medial region of the fornix.",
+          "Results": [
+            {
+              "ID": 2861,
+              "Citation": "\"As expected, there were substantial numbers of HRP-labeled cells throughout most of the medial septum [...] Thus, the most medial HRP placement resulted in medial septum label in the most medial location, close to the midline, [...] A small number of labeled cells were, however, present in the nucleus basalis of Meynert (Ch4) after the most medial placement (#358) of the HRP gel.[...] All placements of the HRP gel produced labeled cells within the posterior hypothalamus with little differences in location or quantity of cells. [...] Few labeled cells were found in the thalamus in all three cases. In the most medial HRP placement, there were a few cells in the nucleus reuniens of the midline nuclei.\"",
+              "Reference_Text": "p.399-400",
+              "Reference_Figures": "3;4;5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 33357,
+                  "BrainSite": "MMLW83-Ch1",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucleus_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33358,
+                  "BrainSite": "MMLW83-Ch2",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucleus_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33359,
+                  "BrainSite": "ST96-36",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33360,
+                  "BrainSite": "ST96-TH",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33361,
+                  "BrainSite": "ST96-TF",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33362,
+                  "BrainSite": "MMLW83-Ch3",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucleus_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33363,
+                  "BrainSite": "MMLW83-Ch4",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucleus_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33364,
+                  "BrainSite": "L34-CA3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 2300,
+                    "TotalNbr_Neurons": 67
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 2484,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 33365,
+                  "BrainSite": "L34-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33366,
+                  "BrainSite": "L34-Sub.",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 2301,
+                    "TotalNbr_Neurons": 1131
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 2485,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 33367,
+                  "BrainSite": "L34-A.pres.",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 2302,
+                    "TotalNbr_Neurons": 616
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 2486,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 33368,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "2",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "Laminae": [
+                    {
+                      "ID": 4622,
+                      "Laminae": "0XX000",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 33369,
+                  "BrainSite": "SR88-28s",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            },
+            {
+              "ID": 2862,
+              "Citation": "\"The three cases with HRP-gel placements made it possible to look for label originating in the contralateral hemisphere. Labeled cells were observed in all three cases in the contralateral hippocampal formation in the same regions as those containing labeled cells in the ipsilateral hemisphere, i.e., the subiculum, prosubiculum, CA1, and CA3. The numbers of contralateral cells were, however, much lower than those found on the ipsilateral side.\"",
+              "Reference_Text": "p.407",
+              "Reference_Figures": "",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 33370,
+                  "BrainSite": "L34-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33371,
+                  "BrainSite": "L34-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33372,
+                  "BrainSite": "L34-Sub.",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33373,
+                  "BrainSite": "L34-A.pres.",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33374,
+                  "BrainSite": "SR88-28",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2322,
+          "BrainSite": "SA07-fornix",
+          "PDC_Site": "A",
+          "SiteType": "Area_AlloCtx_2D",
+          "Reference_Text": "p.397-398",
+          "Reference_Figures": "1;2",
+          "Citation": "\"The HRP in the intermediate placement (#378) appeared to have leaked onto the dorsal surface of the thalamus and into some of the cut fibers of the corpus callosum.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "",
+          "Concentration": "",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case #378, the injection was made in the intermediate region of the fornix",
+          "Results": [
+            {
+              "ID": 2863,
+              "Citation": "\"As expected, there were substantial numbers of HRP-labeled cells throughout most of the medial septum [...] Thus, the most medial HRP placement resulted in medial septum label in the most medial location, close to the midline, [...] A small number of labeled cells were, however, present in the nucleus basalis of Meynert (Ch4) after the most medial placement (#358) of the HRP gel.[...] All placements of the HRP gel produced labeled cells within the posterior hypothalamus with little differences in location or quantity of cells. [...] Few labeled cells were found in the thalamus in all three cases.\"",
+              "Reference_Text": "p.399-404",
+              "Reference_Figures": "4;5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 33375,
+                  "BrainSite": "MMLW83-Ch1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33376,
+                  "BrainSite": "MMLW83-Ch2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33377,
+                  "BrainSite": "SR88-28m",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33378,
+                  "BrainSite": "ST96-35",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33379,
+                  "BrainSite": "MMLW83-Ch3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33380,
+                  "BrainSite": "L34-CA3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 2303,
+                    "TotalNbr_Neurons": 1913
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 2487,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 33381,
+                  "BrainSite": "L34-CA1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 2304,
+                    "TotalNbr_Neurons": 70
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 2488,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 33382,
+                  "BrainSite": "L34-Sub.",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 2305,
+                    "TotalNbr_Neurons": 111
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 2489,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 33383,
+                  "BrainSite": "L34-A.pres.",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 2306,
+                    "TotalNbr_Neurons": 1047
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 2490,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 33384,
+                  "BrainSite": "SR88-28L",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33385,
+                  "BrainSite": "SR88-28i",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33386,
+                  "BrainSite": "SR88-28s",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "X",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            },
+            {
+              "ID": 2864,
+              "Citation": "\"The three cases with HRP-gel placements made it possible to look for label originating in the contralateral hemisphere. Labeled cells were observed in all three cases in the contralateral hippocampal formation in the same regions as those containing labeled cells in the ipsilateral hemisphere, i.e., the subiculum, prosubiculum, CA1, and CA3. The numbers of contralateral cells were, however, much lower than those found on the ipsilateral side.\"",
+              "Reference_Text": "p.407",
+              "Reference_Figures": "",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 33387,
+                  "BrainSite": "L34-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33388,
+                  "BrainSite": "L34-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33389,
+                  "BrainSite": "L34-Sub.",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33390,
+                  "BrainSite": "L34-A.pres.",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33391,
+                  "BrainSite": "SR88-28",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2323,
+          "BrainSite": "SA07-fornix",
+          "PDC_Site": "A",
+          "SiteType": "Area_AlloCtx_2D",
+          "Reference_Text": "p.397-398",
+          "Reference_Figures": "1;2",
+          "Citation": "\"The medial–lateral placements of the HRP gel within the fornix were large as intended (Figs. 1 and 2). In two monkeys, those with the most medial (#358) and the most lateral placements (#368), the HRP was restricted within the fornix.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "",
+          "Concentration": "",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case #368, the injection was made in the most lateral region of the fornix",
+          "Results": [
+            {
+              "ID": 2865,
+              "Citation": "\"As expected, there were substantial numbers of HRP-labeled cells throughout most of the medial septum [...] Thus, the most medial HRP placement resulted in medial septum label in the most medial location, close to the midline, [...] A small number of labeled cells were, however, present in the nucleus basalis of Meynert (Ch4) after the most medial placement (#358) of the HRP gel.[...] All placements of the HRP gel produced labeled cells within the posterior hypothalamus with little differences in location or quantity of cells. [...] Few labeled cells were found in the thalamus in all three cases.\"",
+              "Reference_Text": "p.399;404-405",
+              "Reference_Figures": "3;4;5",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 33392,
+                  "BrainSite": "MMLW83-Ch1",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "2",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33393,
+                  "BrainSite": "MMLW83-Ch2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33394,
+                  "BrainSite": "MMLW83-Ch3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33395,
+                  "BrainSite": "L34-CA3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "D",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 2307,
+                    "TotalNbr_Neurons": 481
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 2491,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 33396,
+                  "BrainSite": "L34-Sub.",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 2308,
+                    "TotalNbr_Neurons": 42
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 2492,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 33397,
+                  "BrainSite": "L34-A.pres.",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "1",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 1,
+                  "Comments": "",
+                  "QD_Site_Nbr": {
+                    "ID": 2309,
+                    "TotalNbr_Neurons": 4
+                  },
+                  "QD_Site_Percent": {
+                    "ID": 2493,
+                    "Percentage": 0
+                  }
+                },
+                {
+                  "ID": 33398,
+                  "BrainSite": "SR88-28m",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "F",
+                  "Density": "1",
+                  "PDC_Density": "F",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            },
+            {
+              "ID": 2866,
+              "Citation": "\"The three cases with HRP-gel placements made it possible to look for label originating in the contralateral hemisphere. Labeled cells were observed in all three cases in the contralateral hippocampal formation in the same regions as those containing labeled cells in the ipsilateral hemisphere, i.e., the subiculum, prosubiculum, CA1, and CA3. The numbers of contralateral cells were, however, much lower than those found on the ipsilateral side.\"",
+              "Reference_Text": "p.407",
+              "Reference_Figures": "",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 33399,
+                  "BrainSite": "L34-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33400,
+                  "BrainSite": "L34-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33401,
+                  "BrainSite": "L34-Sub.",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33402,
+                  "BrainSite": "L34-A.pres.",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 33403,
+                  "BrainSite": "SR88-28",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "G",
+                  "Density": "1",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 565,
+      "Reference_Text": "p.398;405-407",
+      "Reference_Figures": "7;8",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "50",
+      "Comments": "",
+      "Animals": {
+        "ID": 565,
+        "Nbr_AllAnimals": "11",
+        "Nbr_AllFemaleAnimals": "",
+        "AgeRange": "",
+        "WeightRange": "1.7-7",
+        "Comments": ""
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 156,
+          "TracerSubstance": "tritiated amino acid mixture",
+          "Activity": "50-100",
+          "SpecificActivity": "",
+          "Ratio": ""
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2324,
+          "BrainSite": "ST96-35",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.407",
+          "Reference_Figures": "7",
+          "Citation": "\"Injections involving the caudal perirhinal cortex (including area 35) either resulted in no obvious aggregation of fornix label (ACyF23 and ACy9) or very light label (PRh1) that was present in the intermediate and medial half of the tract.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "",
+          "Concentration": "",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 2867,
+              "Citation": "\"Injections involving the caudal perirhinal cortex (including area 35) either resulted in no obvious aggregation of fornix label (ACyF23 and ACy9) or very light label (PRh1) that was present in the intermediate and medial half of the tract.\"",
+              "Reference_Text": "p.407",
+              "Reference_Figures": "9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Label in intermediate and medial part of fornix",
+              "LabelledSites": [
+                {
+                  "ID": 33404,
+                  "BrainSite": "SA07-fornix",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "E",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2325,
+          "BrainSite": "SR88-28m",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p.407",
+          "Reference_Figures": "7,8",
+          "Citation": "\"Slightly more medial fornix label was seen in case ERh1, in which a much more discrete injection was placed in caudal area 28M.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "",
+          "Concentration": "",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 2868,
+              "Citation": "\"Slightly more medial fornix label was seen in case ERh1, in which a much more discrete injection was placed in caudal area 28M.\"",
+              "Reference_Text": "p.407",
+              "Reference_Figures": "8",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Label is in medial part of fornix",
+              "LabelledSites": [
+                {
+                  "ID": 33405,
+                  "BrainSite": "SA07-fornix",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2326,
+          "BrainSite": "ST96-28",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.406",
+          "Reference_Figures": "7;8",
+          "Citation": "\"The fornix label after a large injection involving most of area 28 (ERh3) was slightly more medial than that in ACy4, filling the intermediate portion of the tract with labeled fibers (Fig. 8).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "",
+          "Concentration": "",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 2869,
+              "Citation": "\"The fornix label after a large injection involving most of area 28 (ERh3) was slightly more medial than that in ACy4, filling the intermediate portion of the tract with labeled fibers (Fig. 8).\"",
+              "Reference_Text": "p.406",
+              "Reference_Figures": "8",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Label is in intermediate portion of fornix",
+              "LabelledSites": [
+                {
+                  "ID": 33406,
+                  "BrainSite": "SA07-fornix",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2327,
+          "BrainSite": "SA07-amy",
+          "PDC_Site": "A",
+          "SiteType": "Nucleus_SubCtx_3D",
+          "Reference_Text": "p.406",
+          "Reference_Figures": "7;9",
+          "Citation": "\"The most anterior entorhinal involvement was in case ACy4 in which the injection was centered in the amygdala but extended into the adjacent EC (28L and 28I).\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "",
+          "Concentration": "",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "Comments": "",
+          "AffectedSites": [
+            {
+              "ID": 1010,
+              "BrainSite": "SR88-28L",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "E"
+            },
+            {
+              "ID": 1011,
+              "BrainSite": "SR88-28i",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "X",
+              "PDC_EC": "E"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2870,
+              "Citation": "\"The most anterior entorhinal involvement was in case ACy4 in which the injection was centered in the amygdala but extended into the adjacent EC (28L and 28I).\"",
+              "Reference_Text": "p.406",
+              "Reference_Figures": "9",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Label was in lateral half of fornix",
+              "LabelledSites": [
+                {
+                  "ID": 33407,
+                  "BrainSite": "SA07-fornix",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2328,
+          "BrainSite": "L34-Sub.",
+          "PDC_Site": "A",
+          "SiteType": "Area_AlloCtx_3D",
+          "Reference_Text": "p.405",
+          "Reference_Figures": "7;9",
+          "Citation": "\"Injections centered in the rostral subiculum resulted in fibers in the intermediate region of the fornix (ACy12, ACy14, and ACyF24), i.e., the region between the midline and lateral margin of the tract.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "",
+          "Concentration": "",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 2871,
+              "Citation": "\"Injections centered in the rostral subiculum resulted in fibers in the intermediate region of the fornix (ACy12, ACy14, and ACyF24), i.e., the region between the midline and lateral margin of the tract.\"",
+              "Reference_Text": "p.405",
+              "Reference_Figures": "9",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 33408,
+                  "BrainSite": "SA07-fornix",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2329,
+          "BrainSite": "L34-CA3",
+          "PDC_Site": "A",
+          "SiteType": "Area_AlloCtx_3D",
+          "Reference_Text": "p.405",
+          "Reference_Figures": "7;8",
+          "Citation": "\"For those injections involving the hippocampus, the most lateral fornix fibers were present in case ACy13, in which the injection involved of the genu of the hippocampus (CA3) as well as the uncal subiculum.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "",
+          "Concentration": "",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "",
+          "AffectedSites": [
+            {
+              "ID": 1012,
+              "BrainSite": "L34-Sub.",
+              "PDC_Site": "A",
+              "SiteType": "Area_AlloCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2872,
+              "Citation": "\"For those injections involving the hippocampus, the most lateral fornix fibers were present in case ACy13, in which the injection involved of the genu of the hippocampus (CA3) as well as the uncal subiculum.\"",
+              "Reference_Text": "p.405",
+              "Reference_Figures": "8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 33409,
+                  "BrainSite": "SA07-fornix",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2330,
+          "BrainSite": "L34-Sub.",
+          "PDC_Site": "A",
+          "SiteType": "Area_AlloCtx_3D",
+          "Reference_Text": "p.405",
+          "Reference_Figures": "7;8",
+          "Citation": "\"Injections centered in the rostral subiculum resulted in fibers in the intermediate region of the fornix (ACy12, ACy14, and ACyF24), i.e., the region between the midline and lateral margin of the tract.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "",
+          "Concentration": "",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 2873,
+              "Citation": "\"Injections centered in the rostral subiculum resulted in fibers in the intermediate region of the fornix (ACy12, ACy14, and ACyF24), i.e., the region between the midline and lateral margin of the tract.\"",
+              "Reference_Text": "p.405",
+              "Reference_Figures": "8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Label was in intermediate portion of fornix",
+              "LabelledSites": [
+                {
+                  "ID": 33410,
+                  "BrainSite": "SA07-fornix",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 566,
+      "Reference_Text": "p.398",
+      "Reference_Figures": "7;8",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 1,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "",
+      "Comments": "",
+      "Animals": {
+        "ID": 566
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 157,
+          "TracerSubstance": "tritiated amino acid mixture",
+          "Activity": "50-100",
+          "SpecificActivity": "",
+          "Ratio": ""
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2331,
+          "BrainSite": "L34-A.pres.",
+          "PDC_Site": "A",
+          "SiteType": "Area_AlloCtx_3D",
+          "Reference_Text": "p.398;406",
+          "Reference_Figures": "8",
+          "Citation": "\"In one of these cases (PSub), both hemispheres received a single injection of amino acids.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "",
+          "Concentration": "",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "",
+          "Results": [
+            {
+              "ID": 2874,
+              "Citation": "\"An injection centered in the caudal portion of the presubiculum (case PSub) led to a discrete patch of label in the medial portion of the tract (Fig. 8).\"",
+              "Reference_Text": "p.406",
+              "Reference_Figures": "8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 33411,
+                  "BrainSite": "SA07-fornix",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

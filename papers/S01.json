@@ -1,0 +1,482 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 330,
+  "TextID": "S01",
+  "Summary": "Shipp, S (S01)",
+  "Title": "Corticopulvinar connections of areas V5, V4, and V3 in the macaque monkey: a dual model of retinal and cortical topographies",
+  "Abstract": "The connection zones of cortical areas V3, V4, and V5 (MT) with the thalamic pulvinar nucleus in the macaque monkey were identified. A combination of single- and dual-tracer techniques was used to study their topography and to establish whether these zones occupy separate or overlapping pulvinar territories. In each case, the retinotopic distribution of tracer in the pulvinar was charted by reference to its parallel distribution within the maps of cortical areas V1 and V2. Each of the areas V3, V4, and V5 were found to connect with both the 1 degrees and the 2 degrees maps located within the inferior and lateral pulvinar nuclei and to respect the previously identified topographies of these maps. However, V5 connects to a narrow zone lining the rostrolateral margin of the lateral and inferior pulvinar and V4 to a broader zone within the body of these two nuclei, which is adjacent to but separate from the V5 zone; the V3 zone overlaps both. Focal injections into cortex produce columns of pulvinar label whose trajectory defines a line of isorepresentation. The lines of isorepresentation in the 1 degrees and 2 degrees maps are approximately linear and parallel and adopt a rostrolateral to caudomedial axis; in the 1 degrees map, this axis is roughly perpendicular to the facet of the inferior pulvinar that lies adjacent to the lateral geniculate nucleus. The connections of V5 and V4 can be modelled as successive zones along the axis of isorepresentation, with registered visual topographies. The scheme is extended by existing reports that inferotemporal cortex connects to the caudomedial pole of this axis-reflecting an occipitotemporal cortical gradient, in that V1 and other prestriate areas, e.g., V3, connect to the opposite pole. Thus a simple model of the mapped volume in the pulvinar arises, in which a unidimensional cortical topography is represented orthogonally to retinal topography. Adjoining this volume medially, within the inferior and medial pulvinar, is a second, heavier zone of V5 connectivity, which is poorly topographic. Both the medial and the rostrolateral zones of V5 connectivity may overlap with previously identified regions of tectal input to the pulvinar.",
+  "Year": 2001,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Shipp, S"
+  ],
+  "JournalArticle": {
+    "ID": 312,
+    "PMID": 11596067,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "439",
+    "Pages": "469-490"
+  },
+  "BrainMap": {
+    "ID": 330,
+    "BrainMap": "S01",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 9,
+    "UnspecificAdoption": {
+      "ID": 155
+    },
+    "BrainSites": [
+      {
+        "ID": 6081,
+        "BrainSite": "S01-DP",
+        "Acronym": "DP - DORSAL PRELUNATE GYRUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6082,
+        "BrainSite": "S01-MST",
+        "Acronym": "MST - MEDIAL SUPERIOR TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6083,
+        "BrainSite": "S01-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6084,
+        "BrainSite": "S01-V1/V2",
+        "Acronym": "V1/V2 - VISUAL AREA 1 AND VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6085,
+        "BrainSite": "S01-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6086,
+        "BrainSite": "S01-V3",
+        "Acronym": "V3 - VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6087,
+        "BrainSite": "S01-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6088,
+        "BrainSite": "S01-V4t",
+        "Acronym": "V4T - V4 TRANSITIONAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6089,
+        "BrainSite": "S01-V5",
+        "Acronym": "V5 - VISUAL AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 7085,
+      "BrainSite_A": "B81-1°-map",
+      "BrainSite_B": "B81-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "p. 470 (legend of Fig. 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 7086,
+      "BrainSite_A": "B81-2°-map",
+      "BrainSite_B": "B81-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "p. 470 (legend of Fig. 1)",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 561,
+      "Reference_Text": "pp. 470-471",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "36-60 h",
+      "Thickness_Sections": "50, 60, 30",
+      "Comments": "Sections of the occipital operculum are 50 µm; rest of brain including the thalamus horizontally at 60 µm (for HRP and cytochrome oxidase) and 30 µm (for autoradiography).",
+      "Animals": {
+        "ID": 561,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 582,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 2292,
+          "BrainSite": "S01-V5",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 477",
+          "Reference_Figures": "Fig. 7",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05-0.1",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2293,
+          "BrainSite": "S01-V1/V2",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 475",
+          "Reference_Figures": "Fig. 4",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05-0.1",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2294,
+          "BrainSite": "S01-V5",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 477",
+          "Reference_Figures": "Fig. 7",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05-0.1",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2295,
+          "BrainSite": "S01-V3",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 473",
+          "Reference_Figures": "Fig. 3",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05-0.1",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2296,
+          "BrainSite": "S01-V5",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 477",
+          "Reference_Figures": "Fig. 7",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05-0.1",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2297,
+          "BrainSite": "S01-V3",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fig. 3",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05-0.1",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1003,
+              "BrainSite": "S01-MST",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ]
+        },
+        {
+          "ID": 2298,
+          "BrainSite": "S01-V5",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 477",
+          "Reference_Figures": "Fig. 7",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05-0.1",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2299,
+          "BrainSite": "S01-V4",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Figs. 2, 4",
+          "Citation": "\"Four brains were dual-injection cases, being additionally injected with tritiated amino acids (TAA) in the same hemisphere; three of these (cases SP40, SP42, and SP43) had WGA-HRP placed in V4 and TAA placed in V5. The fourth (case SP44) received TAA in V4 and HRP-Wga in area V3.\" p. 471",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1004,
+              "BrainSite": "S01-DP",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ]
+        },
+        {
+          "ID": 2300,
+          "BrainSite": "S01-V4",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fifs. 2, 4",
+          "Citation": "\"Four brains were dual-injection cases, being additionally injected with tritiated amino acids (TAA) in the same hemisphere; three of these (cases SP40, SP42, and SP43) had WGA-HRP placed in V4 and TAA placed in V5. The fourth (case SP44) received TAA in V4 and HRP-Wga in area V3.\" p. 471",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2301,
+          "BrainSite": "S01-V4",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Figs. 2, 4",
+          "Citation": "\"Four brains were dual-injection cases, being additionally injected with tritiated amino acids (TAA) in the same hemisphere; three of these (cases SP40, SP42, and SP43) had WGA-HRP placed in V4 and TAA placed in V5. The fourth (case SP44) received TAA in V4 and HRP-Wga in area V3.\" p. 471",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.06",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2302,
+          "BrainSite": "S01-V3",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Figs. 3, 4",
+          "Citation": "\"Four brains were dual-injection cases, being additionally injected with tritiated amino acids (TAA) in the same hemisphere; three of these (cases SP40, SP42, and SP43) had WGA-HRP placed in V4 and TAA placed in V5. The fourth (case SP44) received TAA in V4 and HRP-Wga in area V3.\" p. 471",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.12",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2303,
+          "BrainSite": "S01-V3",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 473",
+          "Reference_Figures": "Fig. 3",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05-0.1",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        }
+      ]
+    },
+    {
+      "ID": 562,
+      "Reference_Text": "pp. 470-471",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "36-60 h",
+      "Thickness_Sections": "50, 60, 30",
+      "Comments": "Sections of the occipital operculum are 50 µm; rest of brain including the thalamus horizontally at 60 µm (for HRP and cytochrome oxidase) and 30 µm (for autoradiography).",
+      "Animals": {
+        "ID": 562,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 583,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 154,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "186",
+          "SpecificActivity": "300",
+          "Ratio": "-"
+        },
+        {
+          "ID": 155,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "33",
+          "SpecificActivity": "300",
+          "Ratio": "-"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2304,
+          "BrainSite": "S01-V5",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Figs. 2, 4",
+          "Citation": "\"Four brains were dual-injection cases, being additionally injected with tritiated amino acids (TAA) in the same hemisphere; three of these (cases SP40, SP42, and SP43) had WGA-HRP placed in V4 and TAA placed in V5. The fourth (case SP44) received TAA in V4 and HRP-Wga in area V3.\" p. 471",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.8",
+          "Concentration": "?",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1005,
+              "BrainSite": "S01-MST",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1006,
+              "BrainSite": "S01-V4t",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ]
+        },
+        {
+          "ID": 2305,
+          "BrainSite": "S01-V5",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Figs. 2, 4",
+          "Citation": "\"Four brains were dual-injection cases, being additionally injected with tritiated amino acids (TAA) in the same hemisphere; three of these (cases SP40, SP42, and SP43) had WGA-HRP placed in V4 and TAA placed in V5. The fourth (case SP44) received TAA in V4 and HRP-Wga in area V3.\" p. 471",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.8",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2306,
+          "BrainSite": "S01-V5",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fifs. 2, 4",
+          "Citation": "\"Four brains were dual-injection cases, being additionally injected with tritiated amino acids (TAA) in the same hemisphere; three of these (cases SP40, SP42, and SP43) had WGA-HRP placed in V4 and TAA placed in V5. The fourth (case SP44) received TAA in V4 and HRP-Wga in area V3.\" p. 471",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.8",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        },
+        {
+          "ID": 2307,
+          "BrainSite": "S01-V4",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fifs. 3, 4",
+          "Citation": "\"Four brains were dual-injection cases, being additionally injected with tritiated amino acids (TAA) in the same hemisphere; three of these (cases SP40, SP42, and SP43) had WGA-HRP placed in V4 and TAA placed in V5. The fourth (case SP44) received TAA in V4 and HRP-Wga in area V3.\" p. 471",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.8",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 132,
+  "TextID": "GMH99",
+  "Summary": "Gabernet, L et al. (GMH99)",
+  "Title": "Parcellation of the lateral premotor cortex of the macaque monkey based on staining with the neurofilament antibody SMI-32",
+  "Abstract": "In macaque monkey, frontal and parasagittal brain sections were stained with SMI-32, an antibody directed against a nonphosphorylated neurofilament protein that labels pyramidal cells. The goal of this investigation was to find reliable criteria with which to draw the border between the motor (M1) and premotor (PM) cortex and delineate subdivisions within the lateral PM. Two-dimensional reconstruction of the staining patterns was also performed by flattening the series of frontal sections. The distribution of SMI-32 immunoreactivity in layers III and V of the cortex revealed the existence of three subregions in the ventral rostral PM and a clear mediolateral boundary within the dorsal PM defined by clusters of SMI-32-positive pyramidal cells in layer V. The border between M1 and PM was easily distinguished at the level of the dorsal PM by a strong loss of immunoreactive pyramidal cells in layers III and V. At the level of the ventral PM there was no clear disruption of layer V pattern, and the border was set using the pattern of layer III immunoreactivity.",
+  "Year": 1999,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Gabernet, L",
+    "Meskenaïte, V",
+    "Hepp-Reymond, MC"
+  ],
+  "JournalArticle": {
+    "ID": 127,
+    "PMID": 10473757,
+    "Journal": "Exp. Brain Res.",
+    "Volume": "128",
+    "Number": "",
+    "Pages": "188-193"
+  },
+  "BrainMap": {
+    "ID": 132,
+    "BrainMap": "GMH99",
+    "Delineation_BrainSites": 5,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 100,
+      "Reference_Text": "p189-193",
+      "Reference_Figures": "Fig. 1A-G, Fig2 A-D, Fig.3 ",
+      "Region_Parcellation": "Premotor cortex",
+      "Citation": "",
+      "ImportantNewBrainSites": "",
+      "RelatedMaps": "MLR85, MLR91",
+      "Comments": ""
+    },
+    "Methods": [
+      {
+        "ID": 163,
+        "Criterion": "Immunohistochemical",
+        "MethodicalDetails": "SMI-32",
+        "Reference_Text": "p. 188-189"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 2696,
+        "BrainSite": "GMH99-PMdr",
+        "Acronym": "PMDR - PREMOTOR CORTEX DORSAL ASPECT (ROSTRAL ZONE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2697,
+        "BrainSite": "GMH99-PMdc",
+        "Acronym": "PMDC - PREMOTOR CORTEX DORSAL ASPECT (CAUDAL ZONE)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2698,
+        "BrainSite": "GMH99-PMvr",
+        "Acronym": "PMVR - PREMOTOR CORTEX VENTRAL ASPECT (ROSTRAL ZON",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2699,
+        "BrainSite": "GMH99-PMvc",
+        "Acronym": "PMVC - PREMOTOR CORTEX VENTRAL ASPECT (CAUDAL ZONE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2700,
+        "BrainSite": "GMH99-M1",
+        "Acronym": "M1 - PRIMARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 3885,
+      "BrainSite_A": "GMH99-PMvc",
+      "BrainSite_B": "MLR85-F4",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "",
+      "PDC_Relation": "I",
+      "Citation": "Patterns of cytochrome oxidase staining and cytoarchitectonics enabled Matelli et al. (1985, 1991) to subdivide the PM of the macaque monkey into six subareas.In the lateral PM they distinguished F4 (PM ventral caudal, PMvc), F5(PM ventral rostral, PMvr), F2 (PM dorsal caudal,PMdc) and F7 (PM dorsal rostral, PMdr).",
+      "Comments": ""
+    },
+    {
+      "ID": 3886,
+      "BrainSite_A": "GMH99-PMvr",
+      "BrainSite_B": "MLR85-F5",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "",
+      "PDC_Relation": "I",
+      "Citation": "Patterns of cytochrome oxidase staining and cytoarchitectonics enabled Matelli et al. (1985, 1991) to subdivide the PM of the macaque monkey into six subareas.In the lateral PM they distinguished F4 (PM ventral caudal, PMvc), F5(PM ventral rostral, PMvr), F2 (PM dorsal caudal,PMdc) and F7 (PM dorsal rostral, PMdr).",
+      "Comments": ""
+    },
+    {
+      "ID": 3887,
+      "BrainSite_A": "GMH99-PMdc",
+      "BrainSite_B": "MLR91-F2",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "",
+      "PDC_Relation": "I",
+      "Citation": "Patterns of cytochrome oxidase staining and cytoarchitectonics enabled Matelli et al. (1985, 1991) to subdivide the PM of the macaque monkey into six subareas.In the lateral PM they distinguished F4 (PM ventral caudal, PMvc), F5(PM ventral rostral, PMvr), F2 (PM dorsal caudal,PMdc) and F7 (PM dorsal rostral, PMdr).",
+      "Comments": ""
+    },
+    {
+      "ID": 3888,
+      "BrainSite_A": "GMH99-PMdr",
+      "BrainSite_B": "MLR91-F7",
+      "RelationCode": "I",
+      "Reference_Text": "p. 188",
+      "Reference_Figures": "",
+      "PDC_Relation": "I",
+      "Citation": "Patterns of cytochrome oxidase staining and cytoarchitectonics enabled Matelli et al. (1985, 1991) to subdivide the PM of the macaque monkey into six subareas.In the lateral PM they distinguished F4 (PM ventral caudal, PMvc), F5(PM ventral rostral, PMvr), F2 (PM dorsal caudal,PMdc) and F7 (PM dorsal rostral, PMdr).",
+      "Comments": ""
+    }
+  ]
+}

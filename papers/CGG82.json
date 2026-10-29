@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 75,
+  "TextID": "CGG82",
+  "Summary": "Covey, E et al. (CGG82)",
+  "Title": "A new visual area in the parieto-occipital sulcus of the macaque.",
+  "Abstract": "",
+  "Year": 1982,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Covey, E",
+    "Gattass, R",
+    "Gross, CG"
+  ],
+  "JournalArticle": {
+    "ID": 72,
+    "PMID": 0,
+    "Journal": "Soc. Neurosci. Abstr.",
+    "Volume": "8",
+    "Pages": "681"
+  },
+  "BrainMap": {
+    "ID": 75,
+    "BrainMap": "CGG82",
+    "Delineation_BrainSites": 1,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 56,
+      "Region_Parcellation": "Visual area PO",
+      "RelatedMaps": "CGG82, CGOG83"
+    },
+    "Methods": [
+      {
+        "ID": 73,
+        "Criterion": "Myeloarchitecture"
+      },
+      {
+        "ID": 74,
+        "Criterion": "Electrophysiology"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 1629,
+        "BrainSite": "CGG82-PO",
+        "Acronym": "PO - PARIETO-OCCIPITAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  }
+}

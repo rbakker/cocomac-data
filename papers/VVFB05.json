@@ -1,0 +1,299 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 419,
+  "TextID": "VVFB05",
+  "Summary": "Vogt, BA et al. (VVFB05)",
+  "Title": "Architecture and neurocytology of monkey cingulate gyrus",
+  "Abstract": "\"Human functional imaging and neurocytology have produced important revisions to the organization of the cingulate gyrus and demonstrate four structure/function regions: anterior, midcingulate (MCC), posterior (PCC), and retrosplenial. This study evaluates the brain of a rhesus and 11 cynomolgus monkeys with Nissl staining and immunohistochemistry for neuron-specific nuclear binding protein, intermediate neurofilament proteins, and parvalbumin. The MCC region was identified along with its two subdivisions (a24 and p24). The transition between areas 24 and 23 does not involve a simple increase in the number of neurons in layer IV but includes an increase in neuron density in layer Va of p24, a dysgranular layer IV in area 23d, granular area 23, with a neuron-dense layer Va and area 31. Each area on the dorsal bank of the cingulate gyrus has an extension around the fundus of the cingulate sulcus (f 24c, f 24c, f 24d, f 23c), whereas most cortex on the dorsal bank is composed of frontal motor areas. The PCC is composed of a dysgranular area 23d, area 23c in the caudal cingulate sulcus, a dorsal cingulate gyral area 23a/b, and a ventral area 23a/b. Finally, a dysgranular transition zone includes both area 23d and retrosplenial area 30. The distribution of areas was plotted onto flat maps to show the extent of each and their relationships to the vertical plane at the anterior commissure, corpus callosum, and cingulate sulcus. This major revision of the architectural organization of monkey cingulate cortex provides a new context for connection studies and for devising models of neuron diseases.\"",
+  "Year": 2005,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Vogt, BA",
+    "Vogt, L",
+    "Farber, NB",
+    "Bush, G"
+  ],
+  "JournalArticle": {
+    "ID": 391,
+    "PMID": 15791645,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "485",
+    "Number": "",
+    "Pages": "218-239"
+  },
+  "BrainMap": {
+    "ID": 419,
+    "BrainMap": "VVFB05",
+    "Delineation_BrainSites": 23,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 297,
+      "Reference_Text": "p.221-238",
+      "Reference_Figures": "Figs.1-13",
+      "Region_Parcellation": "Cingulate gyrus",
+      "Citation": "",
+      "ImportantNewBrainSites": "",
+      "RelatedMaps": "",
+      "Comments": ""
+    },
+    "Methods": [
+      {
+        "ID": 423,
+        "Criterion": "Immunohistochemical",
+        "MethodicalDetails": "Parvalbumin antibody",
+        "Reference_Text": "p.218-220"
+      },
+      {
+        "ID": 424,
+        "Criterion": "Immunohistochemical",
+        "MethodicalDetails": "SMI-32 antibody",
+        "Reference_Text": "p.218-220"
+      },
+      {
+        "ID": 425,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "Nissl stain with cresyl violet",
+        "Reference_Text": "p.218-220"
+      },
+      {
+        "ID": 426,
+        "Criterion": "Immunohistochemical",
+        "MethodicalDetails": "NeuN",
+        "Reference_Text": "p.218-220"
+      },
+      {
+        "ID": 427,
+        "Criterion": "Immunohistochemical",
+        "MethodicalDetails": "NFP",
+        "Reference_Text": "p.218-220"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 7792,
+        "BrainSite": "VVFB05-32",
+        "Acronym": "32 - AREA 32",
+        "SiteClass": "$_$",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7793,
+        "BrainSite": "VVFB05-24a",
+        "Acronym": "24A - AREA 24A",
+        "SiteClass": "$_$",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7794,
+        "BrainSite": "VVFB05-d23a",
+        "Acronym": "D23A - DORSAL POSTERIOR CINGULATE CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7795,
+        "BrainSite": "VVFB05-d23b",
+        "Acronym": "D23B - DORSAL POSTERIOR CINGULATE CORTEX",
+        "SiteClass": "$_$",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7796,
+        "BrainSite": "VVFB05-23c",
+        "Acronym": "23C - AREA 23C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7797,
+        "BrainSite": "VVFB05-24d",
+        "Acronym": "24D - AREA 24D (ROSTRAL PART OF THE CINGULATE SULC",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7798,
+        "BrainSite": "VVFB05-p24c´",
+        "Acronym": "P24C´ - POSTERIOR AREA 24C´",
+        "SiteClass": "$_$",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7799,
+        "BrainSite": "VVFB05-a24c´",
+        "Acronym": "A24C´ - ANTERIOR AREA 24C´",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7800,
+        "BrainSite": "VVFB05-v6aβ",
+        "Acronym": "V6AΒ - VENTRAL PART AREA 6AΒ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7801,
+        "BrainSite": "VVFB05-v6aα",
+        "Acronym": "V6AΑ - VENTRAL PART AREA 6AΑ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7802,
+        "BrainSite": "VVFB05-4mv",
+        "Acronym": "4MV - MEDIOVENTRAL DIVISION OF AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7803,
+        "BrainSite": "VVFB05-10m",
+        "Acronym": "10M - MEDIAL AREA 10",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7804,
+        "BrainSite": "VVFB05-24b",
+        "Acronym": "24B - AREA 24B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7805,
+        "BrainSite": "VVFB05-24a´",
+        "Acronym": "24A´ - CINGULATE AREA 24A´",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7806,
+        "BrainSite": "VVFB05-24b´",
+        "Acronym": "24B´ - CINGULATE AREA 24B´",
+        "SiteClass": "$_$",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7807,
+        "BrainSite": "VVFB05-fp24c´",
+        "Acronym": "FP24C´ - FUNDAL DIVISION OF AREA P24C´",
+        "SiteClass": "$_$",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7808,
+        "BrainSite": "VVFB05-25",
+        "Acronym": "25 - AREA 25",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7809,
+        "BrainSite": "VVFB05-9v",
+        "Acronym": "9V - VENTRAL AREA 9",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7810,
+        "BrainSite": "VVFB05-a24a´",
+        "Acronym": "A24A´ - ANTERIOR AREA 24A´",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7811,
+        "BrainSite": "VVFB05-a24b´",
+        "Acronym": "A24B´ - ANTERIOR AREA 24B´",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7812,
+        "BrainSite": "VVFB05-p24a´",
+        "Acronym": "P24A´ - POSTERIOR AREA 24A´",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7813,
+        "BrainSite": "VVFB05-p24b´",
+        "Acronym": "P24B´ - POSTERIOR AREA 24B´",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 7814,
+        "BrainSite": "VVFB05-23d",
+        "Acronym": "23D - CINGULATE AREA 23D",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 8539,
+      "BrainSite_A": "CP94-10m",
+      "BrainSite_B": "VVFB05-10m",
+      "RelationCode": "I",
+      "Reference_Text": "p.235",
+      "Reference_Figures": "",
+      "PDC_Relation": "H",
+      "Citation": "\"These latter investigators also demonstrated a medial extension of area 10 termed area 10m ventral to area 32, and this finding was confirmed in the present study with all three markers.\"; \"Rizzolatti et al. ([1996]) extended area 24d rostrally to include much of our area p24c´\"; \"Notice that Matelli et al. ([1991]) included a rostral extension of our fp24c´ in their area 24d.\"; \"It appears that cortex on the dorsal bank of the cgs is composed of ventral divisions of areas 6aβ and 6aα (or area 6c according to Dum and Strick and He et al.)",
+      "Comments": ""
+    },
+    {
+      "ID": 8540,
+      "BrainSite_A": "CP94-24a",
+      "BrainSite_B": "VVFB05-24a",
+      "RelationCode": "I",
+      "Reference_Text": "p.235",
+      "Reference_Figures": "",
+      "PDC_Relation": "C",
+      "Citation": "\"These latter investigators also demonstrated a medial extension of area 10 termed area 10m ventral to area 32, and this finding was confirmed in the present study with all three markers.\"; \"Rizzolatti et al. ([1996]) extended area 24d rostrally to include much of our area p24c´\"; \"Notice that Matelli et al. ([1991]) included a rostral extension of our fp24c´ in their area 24d.\"; \"It appears that cortex on the dorsal bank of the cgs is composed of ventral divisions of areas 6aβ and 6aα (or area 6c according to Dum and Strick and He et al.)",
+      "Comments": ""
+    },
+    {
+      "ID": 8541,
+      "BrainSite_A": "MLR91-24d",
+      "BrainSite_B": "VVFB05-fp24c´",
+      "RelationCode": "O",
+      "Reference_Text": "p.235",
+      "Reference_Figures": "",
+      "PDC_Relation": "C",
+      "Citation": "\"These latter investigators also demonstrated a medial extension of area 10 termed area 10m ventral to area 32, and this finding was confirmed in the present study with all three markers.\"; \"Rizzolatti et al. ([1996]) extended area 24d rostrally to include much of our area p24c´\"; \"Notice that Matelli et al. ([1991]) included a rostral extension of our fp24c´ in their area 24d.\"; \"It appears that cortex on the dorsal bank of the cgs is composed of ventral divisions of areas 6aβ and 6aα (or area 6c according to Dum and Strick and He et al.)",
+      "Comments": ""
+    },
+    {
+      "ID": 8542,
+      "BrainSite_A": "VVFB05-v6aα",
+      "BrainSite_B": "DS91-6c",
+      "RelationCode": "S",
+      "Reference_Text": "p.235",
+      "Reference_Figures": "",
+      "PDC_Relation": "C",
+      "Citation": "\"These latter investigators also demonstrated a medial extension of area 10 termed area 10m ventral to area 32, and this finding was confirmed in the present study with all three markers.\"; \"Rizzolatti et al. ([1996]) extended area 24d rostrally to include much of our area p24c´\"; \"Notice that Matelli et al. ([1991]) included a rostral extension of our fp24c´ in their area 24d.\"; \"It appears that cortex on the dorsal bank of the cgs is composed of ventral divisions of areas 6aβ and 6aα (or area 6c according to Dum and Strick and He et al.)",
+      "Comments": ""
+    },
+    {
+      "ID": 8543,
+      "BrainSite_A": "VVFB05-v6aβ",
+      "BrainSite_B": "DS91-6c",
+      "RelationCode": "S",
+      "Reference_Text": "p.235",
+      "Reference_Figures": "",
+      "PDC_Relation": "C",
+      "Citation": "\"These latter investigators also demonstrated a medial extension of area 10 termed area 10m ventral to area 32, and this finding was confirmed in the present study with all three markers.\"; \"Rizzolatti et al. ([1996]) extended area 24d rostrally to include much of our area p24c´\"; \"Notice that Matelli et al. ([1991]) included a rostral extension of our fp24c´ in their area 24d.\"; \"It appears that cortex on the dorsal bank of the cgs is composed of ventral divisions of areas 6aβ and 6aα (or area 6c according to Dum and Strick and He et al.)",
+      "Comments": ""
+    }
+  ]
+}

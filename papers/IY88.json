@@ -1,0 +1,1857 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 172,
+  "TextID": "IY88",
+  "Summary": "Iwai, E et al. (IY88)",
+  "Title": "A direct projection from hippocampal field CA1 to ventral area TE of inferotemporal cortex in the monkey.",
+  "Abstract": "Retrogradely labeled cells were found in field CA1 of the hippocampal formation in monkeys following injections of horseradish peroxidase in ventral area TE of inferotemporal cortex. No hippocampal label was found following injections in dorsal area TE and area TEO. The findings provide the first demonstration of a direct projection from hippocampal field CA1 to area TE.",
+  "Year": 1988,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Iwai, E",
+    "Yukie, M"
+  ],
+  "JournalArticle": {
+    "ID": 166,
+    "PMID": 2834025,
+    "Journal": "Brain Res.",
+    "Volume": "444",
+    "Pages": "397-401"
+  },
+  "BrainMap": {
+    "ID": 172,
+    "BrainMap": "IY88",
+    "Delineation_BrainSites": 27,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 125,
+      "Reference_Text": "pp. 397, 399",
+      "Reference_Figures": "Fig. 1A, 1C (a)",
+      "Region_Parcellation": "Inferotemporal cortex, hippocampal formation",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT  cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively.\r\nSince the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established  as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A).\r\nThe hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    "BrainSites": [
+      {
+        "ID": 3318,
+        "BrainSite": "IY88-28",
+        "Acronym": "28 - AREA 28",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3319,
+        "BrainSite": "IY88-35",
+        "Acronym": "35 - AREA 35",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3320,
+        "BrainSite": "IY88-CA4",
+        "Acronym": "CA4 - CA4 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3321,
+        "BrainSite": "IY88-DG",
+        "Acronym": "DG - DENTATE GYRUS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3322,
+        "BrainSite": "IY88-PaS",
+        "Acronym": "PAS - PARASUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3323,
+        "BrainSite": "IY88-PoS",
+        "Acronym": "POS - PROSUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3324,
+        "BrainSite": "IY88-PrS",
+        "Acronym": "PRS - PRESUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3325,
+        "BrainSite": "IY88-S",
+        "Acronym": "S - SUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3326,
+        "BrainSite": "IY88-TA",
+        "Acronym": "TA - TEMPORAL AREA TA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3327,
+        "BrainSite": "IY88-TE",
+        "Acronym": "TE - INFEROTEMPORAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3328,
+        "BrainSite": "IY88-TEd",
+        "Acronym": "TED - DORSAL PART OF AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3329,
+        "BrainSite": "IY88-TEO",
+        "Acronym": "TEO - POSTERIOR INFERIOR TEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3330,
+        "BrainSite": "IY88-CA1",
+        "Acronym": "CA1 - CA1 SUBFIELD OF AMMON`S HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3331,
+        "BrainSite": "IY88-TEOd",
+        "Acronym": "TEOD - DORSAL PART OF AREA TEO",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3332,
+        "BrainSite": "IY88-TEOv",
+        "Acronym": "TEOV - VENTRAL PART OF AREA TEO",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3333,
+        "BrainSite": "IY88-TEv",
+        "Acronym": "TEV - VENTRAL PART OF AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3334,
+        "BrainSite": "IY88-TF",
+        "Acronym": "TF - TEMPORAL AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3335,
+        "BrainSite": "IY88-TG",
+        "Acronym": "TG - TEMPOROPOLAR AREA TG",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3336,
+        "BrainSite": "IY88-TH",
+        "Acronym": "TH - TEMPORAL AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3337,
+        "BrainSite": "IY88-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3338,
+        "BrainSite": "IY88-CA1-SA",
+        "Acronym": "CA1-SA - CA1 SUBFIELD, (STRATUM) ALVEUS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3339,
+        "BrainSite": "IY88-CA1-SM",
+        "Acronym": "CA1-SM - CA1 SUBFIELD, STRATUM MOLECULARE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3340,
+        "BrainSite": "IY88-CA1-SO",
+        "Acronym": "CA1-SO - CA1 SUBFIELD, STRATUM ORIENS",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3341,
+        "BrainSite": "IY88-CA1-SP",
+        "Acronym": "CA1-SP - CA1 SUBFIELD, STRATUM PYRAMIDALE",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3342,
+        "BrainSite": "IY88-CA1-SR",
+        "Acronym": "CA1-SR - CA1 SUBFIELD, STRATUM RADIATUM",
+        "SiteClass": "Lamina_Ctx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3343,
+        "BrainSite": "IY88-CA2",
+        "Acronym": "CA2 - CA2 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3344,
+        "BrainSite": "IY88-CA3",
+        "Acronym": "CA3 - CA3 SUBFIELD OF AMMONS HORN",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4339,
+      "BrainSite_A": "IY88-CA1",
+      "BrainSite_B": "IY88-CA1-SA",
+      "RelationCode": "E",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 4340,
+      "BrainSite_A": "IY88-CA1",
+      "BrainSite_B": "IY88-CA1-SM",
+      "RelationCode": "E",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 4341,
+      "BrainSite_A": "IY88-CA1",
+      "BrainSite_B": "IY88-CA1-SO",
+      "RelationCode": "E",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 4342,
+      "BrainSite_A": "IY88-CA1",
+      "BrainSite_B": "IY88-CA1-SP",
+      "RelationCode": "E",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 4343,
+      "BrainSite_A": "IY88-CA1",
+      "BrainSite_B": "IY88-CA1-SR",
+      "RelationCode": "E",
+      "Reference_Text": "-",
+      "Reference_Figures": "1",
+      "PDC_Relation": "A",
+      "Citation": "-"
+    },
+    {
+      "ID": 4344,
+      "BrainSite_A": "IY88-28",
+      "BrainSite_B": "VP75-28",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "P",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)",
+      "Comments": "It is not stated, from which parcellation scheme area 28 has been adopted, but it seems quite possible that it corresponds to area 28 of VP75, because (i) they have approximately the same location and (ii)  VP75 has been cited for the description of other allocortical areas (see above citation)."
+    },
+    {
+      "ID": 4345,
+      "BrainSite_A": "IY88-35",
+      "BrainSite_B": "B09-35",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4346,
+      "BrainSite_A": "IY88-TA",
+      "BrainSite_B": "BB47-TA",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4347,
+      "BrainSite_A": "IY88-TA",
+      "BrainSite_B": "IY87-TA",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4348,
+      "BrainSite_A": "IY88-TE",
+      "BrainSite_B": "BB47-TE",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4349,
+      "BrainSite_A": "IY88-TE",
+      "BrainSite_B": "IY87-TE",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4350,
+      "BrainSite_A": "IY88-TEO",
+      "BrainSite_B": "BB47-TEO",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4351,
+      "BrainSite_A": "IY88-TEO",
+      "BrainSite_B": "IY87-TEO",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4352,
+      "BrainSite_A": "IY88-TF",
+      "BrainSite_B": "BB47-TF",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4353,
+      "BrainSite_A": "IY88-TG",
+      "BrainSite_B": "BB47-TG",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4354,
+      "BrainSite_A": "IY88-TH",
+      "BrainSite_B": "BB47-TH",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4355,
+      "BrainSite_A": "IY88-V4",
+      "BrainSite_B": "IY87-V4",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "I",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4356,
+      "BrainSite_A": "IY88-35",
+      "BrainSite_B": "VP75-35",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "P",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)",
+      "Comments": "It is not stated, from which parcellation scheme area 35 has been adopted, but it seems quite possible that it corresponds to area 35 of VP75, because (i) they have approximately the same location and (ii)  VP75 has been cited for the description of other allocortical areas (see above citation)."
+    },
+    {
+      "ID": 4357,
+      "BrainSite_A": "IY88-TE",
+      "BrainSite_B": "IY88-TEd",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "A",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4358,
+      "BrainSite_A": "IY88-TE",
+      "BrainSite_B": "IY88-TEv",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "A",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4359,
+      "BrainSite_A": "IY88-TEO",
+      "BrainSite_B": "IY88-TEOd",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "A",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4360,
+      "BrainSite_A": "IY88-TEO",
+      "BrainSite_B": "IY88-TEOv",
+      "RelationCode": "L",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "A",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4361,
+      "BrainSite_A": "IY88-CA1",
+      "BrainSite_B": "L34-CA1",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4362,
+      "BrainSite_A": "IY88-CA2",
+      "BrainSite_B": "L34-CA2",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4363,
+      "BrainSite_A": "IY88-CA3",
+      "BrainSite_B": "L34-CA3",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4364,
+      "BrainSite_A": "IY88-CA4",
+      "BrainSite_B": "L34-CA4",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4365,
+      "BrainSite_A": "IY88-DG",
+      "BrainSite_B": "L34-FD",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4366,
+      "BrainSite_A": "IY88-PoS",
+      "BrainSite_B": "L34-Pros.",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    },
+    {
+      "ID": 4367,
+      "BrainSite_A": "IY88-S",
+      "BrainSite_B": "L34-Sub.",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 397,399",
+      "Reference_Figures": "1 / -",
+      "PDC_Relation": "H",
+      "Citation": "\"The delineations of cortical areas TE and TEO in IT cortex and their bordering areas TA, TF, TG, TH, V4 and 35 (perirhinal ) were based on the cytoarchitectonic parcellations of von Bonin and Bailey [22] and Brodmann [2] as well as functional findings in our laboratory [9-12] (Fig. 1A). IT cortex consists, rostrally, of area TE and, caudally, area TEO [22]. Also, IT cortex consists, dorsally, of middle temporal gyrus and, ventrally, inferior temporal gyrus, which correspond to Brodmann' s areas 21 and 20 (ref. 2), respectively. Since the distributions and densities of amygdalar connections with the middle and inferior temporal gyri differ [11, 12], areas TE and TEO were divided into dorsal and ventral subdivisions [12], viz. fields TEd and TEv in area TE, and fields TEOd and TEOv in area TEO. The boirder between dorsal and ventral fields was established as the anterior middle temporal sulcus and its caual extension toward the gaze point in area V1 (Fig. 1A). The hippocampal formation was divided into 7 fields according to the descriptions of Lorente de Nó [13] and Van Hoesen and Pandya [21]; the dentate gyrus, CA1, CA2, CA3 and CA4 fields of the hippocampus proper, the prosubiculum and subiculum (Fig. 1C). Field CA2 was defined as that region, in which large CA3 pyramidal cells overlap small CA1 pyramidal cells [17]. The multilayered presubiculum and parasubiculum were classified as parts of parahippocampal cortex [20, 21].\" (pp. 397, 399)"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 307,
+      "Reference_Text": "p. 397",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 307,
+        "Nbr_AllAnimals": "11",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 334,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "2"
+          },
+          {
+            "ID": 335,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "7"
+          },
+          {
+            "ID": 336,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1262,
+          "BrainSite": "IY88-TEv",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 399",
+          "Reference_Figures": "Fig. 1A-B",
+          "Citation": "\"The sites of HRP injections in all 11 cases are shown in Fig. 1B. A photomicrograph of the injection site in field TEv (case2) is presented in Fig. 2A. In all the cases, the needle tracks for the injections remained within the gray matter. Each injection site was wel llocalized within one of the 4 designated IT fields, although those of case 4 (field TEv) and case 9 (field TEd) extended slightly to adjacent fields.\" (p. 399)",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.09-0.15",
+          "Concentration": "50%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 640,
+              "BrainSite": "IY88-TEO",
+              "PDC_Site": "E",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1685,
+              "Reference_Text": "pp. 399-400",
+              "Reference_Figures": "-",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19550,
+                  "BrainSite": "IY88-PrS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19551,
+                  "BrainSite": "IY88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19552,
+                  "BrainSite": "IY88-PoS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19553,
+                  "BrainSite": "IY88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19554,
+                  "BrainSite": "IY88-CA2",
+                  "PDC_Site": "f",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19555,
+                  "BrainSite": "IY88-PaS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19556,
+                  "BrainSite": "IY88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19557,
+                  "BrainSite": "IY88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19558,
+                  "BrainSite": "IY88-S",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1686,
+              "Reference_Text": "pp. 399-400",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19559,
+                  "BrainSite": "IY88-PrS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19560,
+                  "BrainSite": "IY88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19561,
+                  "BrainSite": "IY88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19562,
+                  "BrainSite": "IY88-S",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19563,
+                  "BrainSite": "IY88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19564,
+                  "BrainSite": "IY88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19565,
+                  "BrainSite": "IY88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19566,
+                  "BrainSite": "IY88-PaS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19567,
+                  "BrainSite": "IY88-PoS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 308,
+      "Reference_Text": "p. 397",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Animals": {
+        "ID": 308,
+        "Nbr_AllAnimals": "11",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 337,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "2"
+          },
+          {
+            "ID": 338,
+            "MacaqueSpecies": "Macaca fuscata",
+            "Gender": "?",
+            "Nbr": "7"
+          },
+          {
+            "ID": 339,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1263,
+          "BrainSite": "IY88-TEOd",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 399",
+          "Reference_Figures": "Fig. 11A-B",
+          "Citation": "\"The sites of HRP injections in all 11 cases are shown in Fig. 1B. A photomicrograph of the injection site in field TEv (case2) is presented in Fig. 2A. In all the cases, the needle tracks for the injections remained within the gray matter. Each injection site was wel llocalized within one of the 4 designated IT fields, although those of case 4 (field TEv) and case 9 (field TEd) extended slightly to adjacent fields.\" (p. 399",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1687,
+              "Citation": "\"In cases with injections in field TEd, TEOd and TEOv, no labeled cells were found in any field of the hippocampal formation.\" (p. 400)",
+              "Reference_Text": "p. 400",
+              "Reference_Figures": "-",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19568,
+                  "BrainSite": "IY88-S",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19569,
+                  "BrainSite": "IY88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19570,
+                  "BrainSite": "IY88-PaS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19571,
+                  "BrainSite": "IY88-PrS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19572,
+                  "BrainSite": "IY88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19573,
+                  "BrainSite": "IY88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19574,
+                  "BrainSite": "IY88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19575,
+                  "BrainSite": "IY88-PoS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19576,
+                  "BrainSite": "IY88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1688,
+              "Citation": "\"In cases with injections in field TEd, TEOd and TEOv, no labeled cells were found in any field of the hippocampal formation.\" (p. 400)",
+              "Reference_Text": "p. 400",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19577,
+                  "BrainSite": "IY88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19578,
+                  "BrainSite": "IY88-PaS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19579,
+                  "BrainSite": "IY88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19580,
+                  "BrainSite": "IY88-PrS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19581,
+                  "BrainSite": "IY88-PoS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19582,
+                  "BrainSite": "IY88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19583,
+                  "BrainSite": "IY88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19584,
+                  "BrainSite": "IY88-S",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19585,
+                  "BrainSite": "IY88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1264,
+          "BrainSite": "IY88-TEv",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 398, 399",
+          "Reference_Figures": "Fig. 1A-B",
+          "Citation": "\"The sites of HRP injections in all 11 cases are shown in Fig. 1B. A photomicrograph of the injection site in field TEv (case2) is presented in Fig. 2A. In all the cases, the needle tracks for the injections remained within the gray matter. Each injection site was wel llocalized within one of the 4 designated IT fields, although those of case 4 (field TEv) and case 9 (field TEd) extended slightly to adjacent fields.\r\nIn all cases with field TEv injections, whether of WGA-HRP (cases 1-3) or free HRP (case 4), ...\" (p. 399)",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "L",
+          "Volume": "0.05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1689,
+              "Reference_Text": "pp. 399-400",
+              "Reference_Figures": "-",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19586,
+                  "BrainSite": "IY88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19587,
+                  "BrainSite": "IY88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19588,
+                  "BrainSite": "IY88-28",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19589,
+                  "BrainSite": "IY88-S",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19590,
+                  "BrainSite": "IY88-PaS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19591,
+                  "BrainSite": "IY88-PrS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19592,
+                  "BrainSite": "IY88-PoS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19593,
+                  "BrainSite": "IY88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19594,
+                  "BrainSite": "IY88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19595,
+                  "BrainSite": "IY88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1690,
+              "Reference_Text": "pp. 399-400",
+              "Reference_Figures": "Fig. 1C",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19596,
+                  "BrainSite": "IY88-CA4",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19597,
+                  "BrainSite": "IY88-CA1-SR",
+                  "PDC_Site": "D",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19598,
+                  "BrainSite": "IY88-CA1-SM",
+                  "PDC_Site": "D",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19599,
+                  "BrainSite": "IY88-PoS",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19600,
+                  "BrainSite": "IY88-S",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19601,
+                  "BrainSite": "IY88-DG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19602,
+                  "BrainSite": "IY88-CA1-SO",
+                  "PDC_Site": "D",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19603,
+                  "BrainSite": "IY88-CA1-SA",
+                  "PDC_Site": "D",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19604,
+                  "BrainSite": "IY88-PrS",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19605,
+                  "BrainSite": "IY88-PaS",
+                  "PDC_Site": "L",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "l",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19606,
+                  "BrainSite": "IY88-CA1-SP",
+                  "PDC_Site": "A",
+                  "SiteType": "Lamina_Ctx_3D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "3",
+                  "PDC_Density": "G",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19607,
+                  "BrainSite": "IY88-28",
+                  "PDC_Site": "M",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19608,
+                  "BrainSite": "IY88-CA3",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19609,
+                  "BrainSite": "IY88-CA2",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1265,
+          "BrainSite": "IY88-TEOv",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 399",
+          "Reference_Figures": "Fig. 1A-B",
+          "Citation": "\"The sites of HRP injections in all 11 cases are shown in Fig. 1B. A photomicrograph of the injection site in field TEv (case2) is presented in Fig. 2A. In all the cases, the needle tracks for the injections remained within the gray matter. Each injection site was wel llocalized within one of the 4 designated IT fields, although those of case 4 (field TEv) and case 9 (field TEd) extended slightly to adjacent fields.\" (p. 399",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1691,
+              "Citation": "\"In cases with injections in field TEd, TEOd and TEOv, no labeled cells were found in any field of the hippocampal formation.\" (p. 400)",
+              "Reference_Text": "p. 400",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19610,
+                  "BrainSite": "IY88-PrS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19611,
+                  "BrainSite": "IY88-PaS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19612,
+                  "BrainSite": "IY88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19613,
+                  "BrainSite": "IY88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19614,
+                  "BrainSite": "IY88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19615,
+                  "BrainSite": "IY88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19616,
+                  "BrainSite": "IY88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19617,
+                  "BrainSite": "IY88-PoS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19618,
+                  "BrainSite": "IY88-S",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1692,
+              "Citation": "\"In cases with injections in field TEd, TEOd and TEOv, no labeled cells were found in any field of the hippocampal formation.\" (p. 400)",
+              "Reference_Text": "p. 400",
+              "Reference_Figures": "-",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19619,
+                  "BrainSite": "IY88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19620,
+                  "BrainSite": "IY88-PrS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19621,
+                  "BrainSite": "IY88-PoS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19622,
+                  "BrainSite": "IY88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19623,
+                  "BrainSite": "IY88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19624,
+                  "BrainSite": "IY88-PaS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19625,
+                  "BrainSite": "IY88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19626,
+                  "BrainSite": "IY88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19627,
+                  "BrainSite": "IY88-S",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1266,
+          "BrainSite": "IY88-TEd",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 399",
+          "Reference_Figures": "Fig. 1A-B",
+          "Citation": "\"The sites of HRP injections in all 11 cases are shown in Fig. 1B. A photomicrograph of the injection site in field TEv (case2) is presented in Fig. 2A. In all the cases, the needle tracks for the injections remained within the gray matter. Each injection site was wel llocalized within one of the 4 designated IT fields, although those of case 4 (field TEv) and case 9 (field TEd) extended slightly to adjacent fields.\" (p. 399",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "0.05",
+          "Concentration": "5%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1693,
+              "Citation": "\"In cases with injections in field TEd, TEOd and TEOv, no labeled cells were found in any field of the hippocampal formation.\" (p. 400)",
+              "Reference_Text": "p. 400",
+              "Reference_Figures": "-",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19628,
+                  "BrainSite": "IY88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19629,
+                  "BrainSite": "IY88-PrS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19630,
+                  "BrainSite": "IY88-S",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19631,
+                  "BrainSite": "IY88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19632,
+                  "BrainSite": "IY88-PaS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19633,
+                  "BrainSite": "IY88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19634,
+                  "BrainSite": "IY88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19635,
+                  "BrainSite": "IY88-PoS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19636,
+                  "BrainSite": "IY88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1694,
+              "Citation": "\"In cases with injections in field TEd, TEOd and TEOv, no labeled cells were found in any field of the hippocampal formation.\" (p. 400)",
+              "Reference_Text": "p. 400",
+              "Reference_Figures": "-",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 19637,
+                  "BrainSite": "IY88-S",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19638,
+                  "BrainSite": "IY88-DG",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19639,
+                  "BrainSite": "IY88-PoS",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19640,
+                  "BrainSite": "IY88-CA2",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19641,
+                  "BrainSite": "IY88-PaS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19642,
+                  "BrainSite": "IY88-PrS",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19643,
+                  "BrainSite": "IY88-CA1",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19644,
+                  "BrainSite": "IY88-CA4",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 19645,
+                  "BrainSite": "IY88-CA3",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_AlloCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

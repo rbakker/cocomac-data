@@ -1,0 +1,2641 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 428,
+  "TextID": "WBU94",
+  "Summary": "Webster, MJ et al. (WBU94)",
+  "Title": "Connections of inferior temporal areas TEO and TE with parietal and frontal cortex in macaque monkeys",
+  "Abstract": "Inferior temporal cortex is perhaps the highest visual processing area and much anatomical work has focused on its connections with other visual areas in temporal and occipital cortex. Here we report connections of inferior temporal cortex with regions in the frontal and parietal lobes. Inferior temporal areas TEO and TE were injected with WGA-HRP and 3H-AA, respectively, or vice versa, in 1-week-old infant and 3-4-year-old adult monkeys (Macaca mulatta). The results indicated that whereas TEO has more extensive connections with parietal areas, TE has more extensive connections with prefrontal areas. Thus, in the intraparietal sulcus, area TEO is connected with areas LIPd, LIPv, and V3A, and with the as yet undefined region between LIPv and V3A, whereas the connections of TE are predominantly with LIPd, and to a lesser extent with LIPv. In the prefrontal cortex, area TE is connected with areas 8 and 45 in the inferior limb of the anterior bank of the arcuate sulcus, with area 12 on the inferior prefrontal convexity, and with areas 11 and 13 on the orbital surface. By contrast, the connections of area TEO are limited to areas 8, 45, and 12. Furthermore, within prefrontal cortex, the projections from areas TEO and TE terminate in different layers in areas 8 and 45, such that those from TEO terminate in all layers, whereas those from TEO terminate in layers I and V/VI only. In contrast to the connections of areas TEO and TE with various medial temporal-lobe and subcortical structures, which are immature in infant monkeys (Webster et al., 1991, 1993b), the connections with parietal and prefrontal areas appear adult-like as early as 1 week of age.",
+  "Year": 1994,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Webster, MJ",
+    "Bachevalier, J",
+    "Ungerleider, LG"
+  ],
+  "JournalArticle": {
+    "ID": 398,
+    "PMID": 7530521,
+    "Journal": "Cereb. Cortex",
+    "Volume": "5",
+    "Pages": "470-483"
+  },
+  "BrainMap": {
+    "ID": 428,
+    "BrainMap": "WBU94",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 3,
+    "Comments": "The areas V3A, PO (parieto-occipital) and DP (dorsal prelunate) were interferred from previous anatomical and physiological studies. V3a (Van Essen and Zeki, 1978; Colby et al., 1988; Gattass et al., 1988). PO and DP (Colby et al., 1988; Andersen et al., 1990).",
+    "UnspecificAdoption": {
+      "ID": 194,
+      "Reference_Text": "p. 472",
+      "Citation": "\"Cortex within the annectent gyrus at the confluence of the intraparietal, lunate, and parieto-occopital sulci was designated as area V3A, on the basis of previous reports (Van Essen and Zeki, 1978; Colby et al., 1988; Gattas et al., 1988). Similarly, the locations of the parieto-occipital (PO) area and the dorsal prelunate (DP) area were interferred from previous anatomical and physiological studies (Colby et al., 1988; Andersen et al., 1990).\" p. 472"
+    },
+    "BrainSites": [
+      {
+        "ID": 7921,
+        "BrainSite": "WBU94-DP",
+        "Acronym": "DP - DORSAL PRELUNATE GYRUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7922,
+        "BrainSite": "WBU94-TE",
+        "Acronym": "TE - INFEROTEMPORAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 7923,
+        "BrainSite": "WBU94-V3A",
+        "Acronym": "V3A - VISUAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "Methods": [
+    {
+      "ID": 712,
+      "Reference_Text": "pp. 470-472",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": -1,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Comments": "Only in case \"A2\" TAA is used bilateral. One injection is in TEO and the other in TE.",
+      "Animals": {
+        "ID": 712,
+        "Nbr_AllAnimals": "6",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "3-4 y",
+        "WeightRange": "3-6 kg",
+        "Comments": "There are also injections in 1-week-old infant monkeys, but we only collate data from adult momkeys.",
+        "Details": [
+          {
+            "ID": 735,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "6"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 208,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "200",
+          "SpecificActivity": "100-140",
+          "Ratio": "-"
+        },
+        {
+          "ID": 209,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "200",
+          "SpecificActivity": "100-140",
+          "Ratio": "-"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 3036,
+          "BrainSite": "SP78-TE2",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Figs. 5, 9",
+          "Citation": "\"In TE, the injections were placed anteriorly, between the superior temporal and anterior middle temporal sulci. In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case the injection site spread beyond the borders of TEO or TE to adjacent cortical areas (Insausti et al., 1987; Boussaoud et al., 1991). ... and the TE injection sites were within area TE2 of Seltzer and Pandya (1978).\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3534,
+              "Citation": "\"Case A-2, a representative case, had two patches of labeled cells n LIPd, one in the very anterior portion of the area and another more posteriorly: this second patch extended to LIPv (Fig. 4). As shown in Figure 5, the pattern of labeling was very similar in the other four adult cases, with a patch of label consistently present in the anterior portion of LIPd.\" p. 474\r\n\"Case A-3, a representative case, had anterogradely labeled terminals predominantly in area 12 on the inferior convexity of the prefrontal cortex and in area 45 on the anterior bank of the inferior limb of the arcuate sulcus (Fig. 8). ... All of the other cases also showed label in areas 45 and 12, except case A-6, where the label was limited to a small patch in area 45 (Fig. 9).\" p. 475",
+              "Reference_Text": "pp. 474-475",
+              "Reference_Figures": "Figs. 5, 9; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 40551,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40552,
+                  "BrainSite": "PG91a-10",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40553,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40554,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40555,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5685,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40556,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5686,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40557,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40558,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40559,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5687,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40560,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40561,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40562,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5688,
+                      "Laminae": "X??0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40563,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3037,
+          "BrainSite": "BDU91-TEO",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"In TEO, they were placed caudal to the posterior middle temporal sulcus, below the superior temporal sulcus, and rostral to the inferior occipital sulcus; this location corresponds to the central visual field representation of TEO (Boussaoud et al., 1991). ... In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case did the injection site spread beyound the borders of TEO or TE to adjacent cortical areas (Insauati et al., 1987; Boussaoud et al., 1991).\" p. 471",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3536,
+              "Citation": "\"Case A-3, a representative adult case, had retrogradely labeled cells predominantly in areas LIPd and LIPv (Fig. 1). Several additional patches of label were found more posteriorly, in the as yet undefined region between areas LIPd and V3A and within V3A itself. The pattern of of labeling was similar in the other TEO cases, although some variability did exsist both in the extent of the label and in its location.\" p. 473\r\n\"Case A-2, a representative case, had retrogradely labeled cells predominantly in areas 12 and 45 (Fig. 6).  ... In all other cases , the pattern of labeling was very similar, with label located almost exclusively in areas 12 and 45 (Fig. 7). p. 474",
+              "Reference_Text": "pp. 473-474",
+              "Reference_Figures": "Figs. 2, 7; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 40577,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40578,
+                  "BrainSite": "PG91a-10",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40579,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5689,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40580,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40581,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40582,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40583,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40584,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5690,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40585,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3038,
+          "BrainSite": "SP78-TE2",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Figs. 5,9",
+          "Citation": "\"In TE, the injections were placed anteriorly, between the superior temporal and anterior middle temporal sulci. In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case the injection site spread beyond the borders of TEO or TE to adjacent cortical areas (Insausti et al., 1987; Boussaoud et al., 1991). ... and the TE injection sites were within area TE2 of Seltzer and Pandya (1978).\"",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3535,
+              "Citation": "\"Case A-2, a representative case, had two patches of labeled cells n LIPd, one in the very anterior portion of the area and another more posteriorly: this second patch extended to LIPv (Fig. 4). As shown in Figure 5, the pattern of labeling was very similar in the other four adult cases, with a patch of label consistently present in the anterior portion of LIPd.\" p. 474\r\n\"Case A-3, a representative case, had anterogradely labeled terminals predominantly in area 12 on the inferior convexity of the prefrontal cortex and in area 45 on the anterior bank of the inferior limb of the arcuate sulcus (Fig. 8). ... All of the other cases also showed label in areas 45 and 12, except case A-6, where the label was limited to a small patch in area 45 (Fig. 9).\" p. 475",
+              "Reference_Text": "pp. 474-475",
+              "Reference_Figures": "Figs. 5, 9; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 40564,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5691,
+                      "Laminae": "X??0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40565,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40566,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40567,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5692,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40568,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40569,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5693,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40570,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40571,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40572,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40573,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40574,
+                  "BrainSite": "PG91a-10",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40575,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40576,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3039,
+          "BrainSite": "SP78-TE2",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fig. 5",
+          "Citation": "\"In TE, the injections were placed anteriorly, between the superior temporal and anterior middle temporal sulci. In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case the injection site spread beyond the borders of TEO or TE to adjacent cortical areas (Insausti et al., 1987; Boussaoud et al., 1991). ... and the TE injection sites were within area TE2 of Seltzer and Pandya (1978).\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3537,
+              "Citation": "\"Case A-2, a representative case, had two patches of labeled cells n LIPd, one in the very anterior portion of the area and another more posteriorly: this second patch extended to LIPv (Fig. 4). As shown in Figure 5, the pattern of labeling was very similar in the other four adult cases, with a patch of label consistently present in the anterior portion of LIPd.\" p. 474\r\n\"Case A-3, a representative case, had anterogradely labeled terminals predominantly in area 12 on the inferior convexity of the prefrontal cortex and in area 45 on the anterior bank of the inferior limb of the arcuate sulcus (Fig. 8). ... All of the other cases also showed label in areas 45 and 12, except case A-6, where the label was limited to a small patch in area 45 (Fig. 9).\" p. 475",
+              "Reference_Text": "pp. 474-475",
+              "Reference_Figures": "Figs. 4, 9; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 40586,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40587,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40588,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40589,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5694,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40590,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40591,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5695,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40592,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5696,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40593,
+                  "BrainSite": "PG91a-10",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40594,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40595,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40596,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5697,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40597,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5698,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40598,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5699,
+                      "Laminae": "X??0XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3040,
+          "BrainSite": "BDU91-TEO",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"In TEO, they were placed caudal to the posterior middle temporal sulcus, below the superior temporal sulcus, and rostral to the inferior occipital sulcus; this location corresponds to the central visual field representation of TEO (Boussaoud et al., 1991). ... In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case did the injection site spread beyound the borders of TEO or TE to adjacent cortical areas (Insauati et al., 1987; Boussaoud et al., 1991).\" p. 471",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3538,
+              "Citation": "\"Case A-3, a representative adult case, had retrogradely labeled cells predominantly in areas LIPd and LIPv (Fig. 1). Several additional patches of label were found more posteriorly, in the as yet undefined region between areas LIPd and V3A and within V3A itself. The pattern of of labeling was similar in the other TEO cases, although some variability did exsist both in the extent of the label and in its location.\" p. 473   \r\n\"...Whereas cases A-2 and A-4 showed far less extensive labeling, which was limited to LIPd (Fig. 2).\" p. 473\" \r\n\"Case A-2, a representative case, had retrogradely labeled cells predominantly in areas 12 and 45 (Fig. 6).  ... In all other cases , the pattern of labeling was very similar, with label located almost exclusively in areas 12 and 45 (Fig. 7). p. 474",
+              "Reference_Text": "pp. 473-474",
+              "Reference_Figures": "Fig.2; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 40599,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40600,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5700,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40601,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40602,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5701,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40603,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40604,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5702,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3041,
+          "BrainSite": "BDU91-TEO",
+          "PDC_Site": "G",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "-",
+          "Citation": "\"In TEO, they were placed caudal to the posterior middle temporal sulcus, below the superior temporal sulcus, and rostral to the inferior occipital sulcus; this location corresponds to the central visual field representation of TEO (Boussaoud et al., 1991). ... In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case did the injection site spread beyound the borders of TEO or TE to adjacent cortical areas (Insauati et al., 1987; Boussaoud et al., 1991).\" p. 471",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3539,
+              "Citation": "\"Case A-3, a representative adult case, had retrogradely labeled cells predominantly in areas LIPd and LIPv (Fig. 1). Several additional patches of label were found more posteriorly, in the as yet undefined region between areas LIPd and V3A and within V3A itself. The pattern of of labeling was similar in the other TEO cases, although some variability did exsist both in the extent of the label and in its location.\" p. 473\r\n\"Case A-2, a representative case, had retrogradely labeled cells predominantly in areas 12 and 45 (Fig. 6).  ... In all other cases , the pattern of labeling was very similar, with label located almost exclusively in areas 12 and 45 (Fig. 7). p. 474",
+              "Reference_Text": "pp. 473-474",
+              "Reference_Figures": "Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "Table 2 shows the laminar distribution of label in cortical areas. We persumed, that if there is no laminar distribution for one special area , there is even no label at all n this special area.",
+              "LabelledSites": [
+                {
+                  "ID": 40605,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40606,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40607,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40608,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40609,
+                  "BrainSite": "W40-45",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3042,
+          "BrainSite": "SP78-TE2",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fig. 9",
+          "Citation": "\"In TE, the injections were placed anteriorly, between the superior temporal and anterior middle temporal sulci. In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case the injection site spread beyond the borders of TEO or TE to adjacent cortical areas (Insausti et al., 1987; Boussaoud et al., 1991). ... and the TE injection sites were within area TE2 of Seltzer and Pandya (1978).\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3540,
+              "Citation": "\"In adult monkeys, two of the three cases with WGA-HRP injections and three of the four cases with [3]H-AA injections in area TE had label in the parietal cortex.\" p. 474\r\n\"Case A-3, a representative case, had anterogradely labeled terminals predominantly in area 12 on the inferior convexity of the prefrontal cortex and in area 45 on the anterior bank of the inferior limb of the arcuate sulcus (Fig. 8). ... All of the other cases also showed label in areas 45 and 12, except case A-6, where the label was limited to a small patch in area 45 (Fig. 9).\" p. 475",
+              "Reference_Text": "pp. 474-475",
+              "Reference_Figures": "Fig. 9; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "This case is the one with no label in the parietal cortex.",
+              "LabelledSites": [
+                {
+                  "ID": 40610,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40611,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40612,
+                  "BrainSite": "PG91a-10",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40613,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40614,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40615,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40616,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40617,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40618,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40619,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40620,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40621,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5703,
+                      "Laminae": "X??0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 713,
+      "Reference_Text": "pp. 470-472",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": -1,
+      "InjectionMethod": "P",
+      "SurvivalTime": "2 d",
+      "Thickness_Sections": "50",
+      "Comments": "Only in case \"A2\"  WGA-HRP is used bilateral. One injection is in TEO and the other in TE.",
+      "Animals": {
+        "ID": 713,
+        "Nbr_AllAnimals": "6",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "3-4 y",
+        "WeightRange": "3-6 kg",
+        "Comments": "There are also injections in 1-week-old infant monkeys, but we only collate data from adult momkeys.",
+        "Details": [
+          {
+            "ID": 736,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "6"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 3043,
+          "BrainSite": "BDU91-TEO",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"In TEO, they were placed caudal to the posterior middle temporal sulcus, below the superior temporal sulcus, and rostral to the inferior occipital sulcus; this location corresponds to the central visual field representation of TEO (Boussaoud et al., 1991). ... In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case did the injection site spread beyound the borders of TEO or TE to adjacent cortical areas (Insauati et al., 1987; Boussaoud et al., 1991).\" p. 471",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3541,
+              "Citation": "\"Case A-3, a representative adult case, had retrogradely labeled cells predominantly in areas LIPd and LIPv (Fig. 1). Several additional patches of label were found more posteriorly, in the as yet undefined region between areas LIPd and V3A and within V3A itself. The pattern of of labeling was similar in the other TEO cases, although some variability did exsist both in the extent of the label and in its location.\" p. 473\r\n\"Case A-2, a representative case, had retrogradely labeled cells predominantly in areas 12 and 45 (Fig. 6).  ... In all other cases , the pattern of labeling was very similar, with label located almost exclusively in areas 12 and 45 (Fig. 7). p. 474",
+              "Reference_Text": "pp. 473-474",
+              "Reference_Figures": "Figs. 2, 7; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 40622,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40623,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5704,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40624,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40625,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5705,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40626,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40627,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40628,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40629,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5706,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40630,
+                  "BrainSite": "PG91a-10",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40631,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40632,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40633,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40634,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5707,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3044,
+          "BrainSite": "BDU91-TEO",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fig. 6",
+          "Citation": "\"In TEO, they were placed caudal to the posterior middle temporal sulcus, below the superior temporal sulcus, and rostral to the inferior occipital sulcus; this location corresponds to the central visual field representation of TEO (Boussaoud et al., 1991). ... In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case did the injection site spread beyound the borders of TEO or TE to adjacent cortical areas (Insauati et al., 1987; Boussaoud et al., 1991).\" p. 471",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3543,
+              "Citation": "\"Case A-3, a representative adult case, had retrogradely labeled cells predominantly in areas LIPd and LIPv (Fig. 1). Several additional patches of label were found more posteriorly, in the as yet undefined region between areas LIPd and V3A and within V3A itself. The pattern of of labeling was similar in the other TEO cases, although some variability did exsist both in the extent of the label and in its location.\" p. 473\r\n\"Case A-2, a representative case, had retrogradely labeled cells predominantly in areas 12 and 45 (Fig. 6).  ... In all other cases , the pattern of labeling was very similar, with label located almost exclusively in areas 12 and 45 (Fig. 7). p. 474",
+              "Reference_Text": "pp. 473-474",
+              "Reference_Figures": "Figs. 2, 4; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 40649,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40650,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40651,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5708,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40652,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40653,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5709,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40654,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40655,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40656,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5710,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40657,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40658,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40659,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40660,
+                  "BrainSite": "PG91a-10",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40661,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3045,
+          "BrainSite": "SP78-TE2",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Figs. 4, 9",
+          "Citation": "\"In TE, the injections were placed anteriorly, between the superior temporal and anterior middle temporal sulci. In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case the injection site spread beyond the borders of TEO or TE to adjacent cortical areas (Insausti et al., 1987; Boussaoud et al., 1991). ... and the TE injection sites were within area TE2 of Seltzer and Pandya (1978).\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3542,
+              "Citation": "\"Case A-2, a representative case, had two patches of labeled cells n LIPd, one in the very anterior portion of the area and another more posteriorly: this second patch extended to LIPv (Fig. 4). As shown in Figure 5, the pattern of labeling was very similar in the other four adult cases, with a patch of label consistently present in the anterior portion of LIPd.\" p. 474\r\n\"Case A-3, a representative case, had anterogradely labeled terminals predominantly in area 12 on the inferior convexity of the prefrontal cortex and in area 45 on the anterior bank of the inferior limb of the arcuate sulcus (Fig. 8). ... All of the other cases also showed label in areas 45 and 12, except case A-6, where the label was limited to a small patch in area 45 (Fig. 9).\" p. 475",
+              "Reference_Text": "pp. 474-475",
+              "Reference_Figures": "Figs. 4, 9; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 40635,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5711,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40636,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40637,
+                  "BrainSite": "WBU94-DP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40638,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40639,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5712,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40640,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40641,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5713,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40642,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40643,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40644,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5714,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40645,
+                  "BrainSite": "PG91a-10",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40646,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5715,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40647,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40648,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3046,
+          "BrainSite": "BDU91-TEO",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"In TEO, they were placed caudal to the posterior middle temporal sulcus, below the superior temporal sulcus, and rostral to the inferior occipital sulcus; this location corresponds to the central visual field representation of TEO (Boussaoud et al., 1991). ... In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case did the injection site spread beyound the borders of TEO or TE to adjacent cortical areas (Insauati et al., 1987; Boussaoud et al., 1991).\" p. 471",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3544,
+              "Citation": "\"In one case only, case A-3, retrogradely labeled cells were observed in the contralateral hemisphere; these were found in both LIPd and LIPv.\" p. 473",
+              "Reference_Text": "p. 473",
+              "Reference_Figures": "-",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 40662,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5716,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40663,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "F",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5717,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ID": 3545,
+              "Citation": "\"Case A-3, a representative adult case, had retrogradely labeled cells predominantly in areas LIPd and LIPv (Fig. 1). Several additional patches of label were found more posteriorly, in the as yet undefined region between areas LIPd and V3A and within V3A itself. The pattern of of labeling was similar in the other TEO cases, although some variability did exsist both in the extent of the label and in its location.\" p. 473\r\n\"Case A-2, a representative case, had retrogradely labeled cells predominantly in areas 12 and 45 (Fig. 6).  ... In all other cases , the pattern of labeling was very similar, with label located almost exclusively in areas 12 and 45 (Fig. 7).",
+              "Reference_Text": "p. 473",
+              "Reference_Figures": "Fig. 1, Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Case A-3 is representative for parietal- and case A-2 for prefrontal connections.",
+              "LabelledSites": [
+                {
+                  "ID": 40664,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5718,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40665,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40666,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40667,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5719,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40668,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5720,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40669,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40670,
+                  "BrainSite": "PG91a-10",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40671,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40672,
+                  "BrainSite": "WBU94-DP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40673,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5721,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "C",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40674,
+                  "BrainSite": "W40-6",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40675,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40676,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40677,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5722,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3047,
+          "BrainSite": "SP78-TE2",
+          "PDC_Site": "F",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "-",
+          "Citation": "\"In TE, the injections were placed anteriorly, between the superior temporal and anterior middle temporal sulci. In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case the injection site spread beyond the borders of TEO or TE to adjacent cortical areas (Insausti et al., 1987; Boussaoud et al., 1991). ... and the TE injection sites were within area TE2 of Seltzer and Pandya (1978).\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "F",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3546,
+              "Citation": "\"In adult monkeys, two of the three cases with WGA-HRP injections and three of the four cases with [3]H-AA injections in area TE had label in the parietal cortex.\" p. 474\r\n\"In adult monkeys, five of the seven cases with injections in TE had label in the prefrontal cortex. The two cases without prefrontal label received WGA-HRP injections.\" p. 475",
+              "Reference_Text": "pp. 474-475",
+              "Reference_Figures": "Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "Case A-4 seems to be the case without label in parietal cortex and also one of the cases without label in prefrontal cortex. There are no figures and even table 2 shows no laminar distribution for this case.",
+              "LabelledSites": [
+                {
+                  "ID": 40678,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40679,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40680,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40681,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40682,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40683,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40684,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40685,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40686,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3048,
+          "BrainSite": "SP78-TE2",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fig. 5",
+          "Citation": "\"In TE, the injections were placed anteriorly, between the superior temporal and anterior middle temporal sulci. In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case the injection site spread beyond the borders of TEO or TE to adjacent cortical areas (Insausti et al., 1987; Boussaoud et al., 1991). ... and the TE injection sites were within area TE2 of Seltzer and Pandya (1978).\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3547,
+              "Citation": "\"Case A-2, a representative case, had two patches of labeled cells n LIPd, one in the very anterior portion of the area and another more posteriorly: this second patch extended to LIPv (Fig. 4). As shown in Figure 5, the pattern of labeling was very similar in the other four adult cases, with a patch of label consistently present in the anterior portion of LIPd.\" p. 474\r\n\"Case A-3, a representative case, had anterogradely labeled terminals predominantly in area 12 on the inferior convexity of the prefrontal cortex and in area 45 on the anterior bank of the inferior limb of the arcuate sulcus (Fig. 8). ... All of the other cases also showed label in areas 45 and 12, except case A-6, where the label was limited to a small patch in area 45 (Fig. 9).\" p. 475\r\n\"In adult monkeys, five of the seven cases with injections in TE had label in prefrontal cortex. The two cases without prefrontal label received WGA-HRP injections.\" p. 475",
+              "Reference_Text": "pp. 474-475",
+              "Reference_Figures": "Fig. 5; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "This case seems to be one of the cases without label in the prefrontal cortex.",
+              "LabelledSites": [
+                {
+                  "ID": 40687,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40688,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40689,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40690,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5723,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40691,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40692,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40693,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40694,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "G",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40695,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5724,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 3049,
+          "BrainSite": "BDU91-TEO",
+          "PDC_Site": "D",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 471",
+          "Reference_Figures": "Fig. 2",
+          "Citation": "\"In TEO, they were placed caudal to the posterior middle temporal sulcus, below the superior temporal sulcus, and rostral to the inferior occipital sulcus; this location corresponds to the central visual field representation of TEO (Boussaoud et al., 1991). ... In all cases, the injections in TEO and TE were located within the lateral portions of those areas. ... In no case did the injection site spread beyound the borders of TEO or TE to adjacent cortical areas (Insauati et al., 1987; Boussaoud et al., 1991).\" p. 471",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "0.2",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 3548,
+              "Citation": "\"Case A-3, a representative adult case, had retrogradely labeled cells predominantly in areas LIPd and LIPv (Fig. 1). Several additional patches of label were found more posteriorly, in the as yet undefined region between areas LIPd and V3A and within V3A itself. The pattern of of labeling was similar in the other TEO cases, although some variability did exsist both in the extent of the label and in its location.\" p. 473\r\n\"Case A-2, a representative case, had retrogradely labeled cells predominantly in areas 12 and 45 (Fig. 6).  ... In all other cases , the pattern of labeling was very similar, with label located almost exclusively in areas 12 and 45 (Fig. 7). p. 474",
+              "Reference_Text": "pp. 43-474",
+              "Reference_Figures": "Figs. 2, 7; Table 2",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 40696,
+                  "BrainSite": "BAS90-VIP",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40697,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5725,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40698,
+                  "BrainSite": "W40-12",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5726,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40699,
+                  "BrainSite": "PG91a-11",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40700,
+                  "BrainSite": "BAS90-LIPv",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5727,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40701,
+                  "BrainSite": "W40-14",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40702,
+                  "BrainSite": "PG91a-10",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40703,
+                  "BrainSite": "W40-13",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40704,
+                  "BrainSite": "BAS90-LIPd",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5728,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40705,
+                  "BrainSite": "PG91a-45",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5729,
+                      "Laminae": "?XX0XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 40706,
+                  "BrainSite": "W40-9",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 40707,
+                  "BrainSite": "WBU94-V3A",
+                  "PDC_Site": "D",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 5730,
+                      "Laminae": "?330XX",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

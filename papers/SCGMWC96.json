@@ -1,0 +1,1782 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 344,
+  "TextID": "SCGMWC96",
+  "Summary": "Seltzer, B et al. (SCGMWC96)",
+  "Title": "Overlapping and nonoverlapping cortical projections to cortex of the superior temporal sulcus in the rhesus monkey: double anterograde tracer studies",
+  "Abstract": "To examine how fibers from functionally distinct cortical zones interrelate within their target areas of the superior temporal sulcus (STS) in the rhesus monkey, separate anterograde tracers were injected in two different regions of the same hemisphere known to project to the STS. Paired injections were placed in dorsal prearcuate cortex and the caudal inferior parietal lobule (IPL), interconnected regions that are part of a hypothesized distributed network concerned with visuospatial analysis or directed attention; in a presumed auditory region of the superior temporal gyrus (STG) and in extrastriate visual cortex, the caudal IPL and lower rim of the intraparietal sulcus; and in dorsal prearcuate cortex and the STG. Overlapping and nonoverlapping projections were then examined in STS visual and polysensory areas.\r\nPrefrontal and parietal fibers directly overlapped extensively in area MST and all subdivisions of presumed polysensory cortex (areas TPOc, TPOi, and TPOr), although nonoverlapping connections were also found. Although STG and IPL fibers targeted all TPO subdivisions, connections were to noverlapping, but often adjacent, columns. Paired prefrontal and STG injections revealed largely nonoverlapping vertical columns of connections but substantial overlap within layers VI and I or areas TPOc and TPOi. The findings suggest that area TPO contains differently\r\nconnected modules that may maintain at least initial segregation of visual versus auditory inputs. Other modules within area TPO receive directly converging input from the posterior parietal and the prefrontal cortices and may participate in a distributed cortical network concerned with visuospatial functions.",
+  "Year": 1996,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Seltzer, B",
+    "Cola, M",
+    "Gutierrez, C",
+    "Massee, M",
+    "Weldon, C",
+    "Cusick, CG"
+  ],
+  "JournalArticle": {
+    "ID": 322,
+    "PMID": 8808729,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "370",
+    "Pages": "173-190"
+  },
+  "BrainMap": {
+    "ID": 344,
+    "BrainMap": "SCGMWC96",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 3,
+    "UnspecificAdoption": {
+      "ID": 161,
+      "Reference_Text": "p. 178, p.180",
+      "Citation": "\"Areas MT, MST, FST, and V4t are extrastriate visual areas in the caudal STS, described elsewhere (see Desimone and Ungerleider, 1986; Felleman and Van Essen, 1991)\"   \r\n\"As predicted, the frontal injection produced terminal label in the posterior parietal cortex (area 7a and LIP)...\"",
+      "Comments": "MST,  FST and V4t are not unspecific adopted, because they were mentioned bevor as revised by Cusick et al.1995."
+    },
+    "BrainSites": [
+      {
+        "ID": 6312,
+        "BrainSite": "SCGMWC96-7a",
+        "Acronym": "7A - AREA 7A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6313,
+        "BrainSite": "SCGMWC96-LIP",
+        "Acronym": "LIP - LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 6314,
+        "BrainSite": "SCGMWC96-MT",
+        "Acronym": "MT - MIDDLE TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "Methods": [
+    {
+      "ID": 579,
+      "Reference_Text": "pp. 175-178",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "48-72 h",
+      "Thickness_Sections": "25-50",
+      "Animals": {
+        "ID": 579,
+        "Nbr_AllAnimals": "5",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 601,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "5"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 162,
+          "TracerSubstance": "[35S]-methionine",
+          "Activity": "200",
+          "SpecificActivity": "-",
+          "Ratio": "-"
+        },
+        {
+          "ID": 163,
+          "TracerSubstance": "[3H]-leucine",
+          "Activity": "50-75",
+          "SpecificActivity": "-",
+          "Ratio": "-"
+        },
+        {
+          "ID": 164,
+          "TracerSubstance": "[3H]-proline",
+          "Activity": "50-75",
+          "SpecificActivity": "-",
+          "Ratio": "-"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2431,
+          "BrainSite": "SCGMWC96-LIP",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 183",
+          "Reference_Figures": "Fig. 6",
+          "Citation": "\"The parietal injection extended into the lower bank of the IPS (area LiP) and caudalmost upper bank of the STS (area MST); the temporal injection spread slightly into the upper rim of the STS (area TAa).\" p. 183",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "2.1-4.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "AffectedSites": [
+            {
+              "ID": 1062,
+              "BrainSite": "CSCG95-MST",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2959,
+              "Citation": "\" The parietal injection in this experiment and in case TMH (see below) did not produce label in areas MT or V4t. ... Both injections produced label in area TPOc near the border with area TPOi, and in areas TPOi and TPOr (Fig. 7).\" p. 183",
+              "Reference_Text": "p. 183",
+              "Reference_Figures": "Figs. 7-10",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 34198,
+                  "BrainSite": "CSCG95-IPa",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34199,
+                  "BrainSite": "CSCG95-FST",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34200,
+                  "BrainSite": "SCGMWC96-MT",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34201,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34202,
+                  "BrainSite": "CSCG95-TPOr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34203,
+                  "BrainSite": "CSCG95-MST",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "x",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34204,
+                  "BrainSite": "CSCG95-TPOi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34205,
+                  "BrainSite": "CSCG95-TPOc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2432,
+          "BrainSite": "SCGMWC96-7a",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 183",
+          "Reference_Figures": "Fig. 11",
+          "Citation": "\"Case TMH had an injection of tritiated amino acids involving approximately the caudal half of the IPL (area 7a) and of WGA-HRP involving the mid-STG (Fig. 11).\" p. 183",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "2.1-4.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "There was minimal involvement of cortex in the caudalmost upper bank (area MST) and mid-upper rim (area TAa) of the STS by the amino acid and HRP injections,  respectively. p. 183",
+          "AffectedSites": [
+            {
+              "ID": 1063,
+              "BrainSite": "CSCG95-MST",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2960,
+              "Citation": "\"Within the STS, both projection systems were directed to areas TPOi and TPOr (Fig. 12).\" p. 183",
+              "Reference_Text": "p. 183",
+              "Reference_Figures": "Fig. 12",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 34206,
+                  "BrainSite": "CSCG95-FST",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34207,
+                  "BrainSite": "CSCG95-TPOc",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34208,
+                  "BrainSite": "CSCG95-IPa",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34209,
+                  "BrainSite": "CSCG95-MST",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34210,
+                  "BrainSite": "PS73-Tpt",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34211,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34212,
+                  "BrainSite": "CSCG95-TPOi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34213,
+                  "BrainSite": "SCGMWC96-MT",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34214,
+                  "BrainSite": "CSCG95-TPOr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2433,
+          "BrainSite": "W40-46",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 180",
+          "Reference_Figures": "Fig. 5",
+          "Citation": "\"In case TMJ (Fig. 5), tritiated amino acids were injected into the frontal lobe above the caudal half of the principal sulcus and below the upper segment of the arcuate sulcus (dorsal area 46).\" p. 180",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "2.1-4.5",
+          "Concentration": "?",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Coronal sections illustrating the injection sites are presented in a previous study (Cusick et al., 1995). p. 180",
+          "Results": [
+            {
+              "ID": 2961,
+              "Citation": "\"On the lateral surface of the parietal lobe, radiolabeled fibers were identified in the caudal parietal operculum and lower bank of the IPS, including the caudal IPL. ... Within the STS, frontal and parietal fibers targeted areas TPOc, TPOi, TPOr, MST, and IPa (Fig. 5).\" pp. 180-182",
+              "Reference_Text": "pp. 180-182",
+              "Reference_Figures": "Fig. 5",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 34215,
+                  "BrainSite": "SCGMWC96-MT",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34216,
+                  "BrainSite": "CSCG95-TPOc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34217,
+                  "BrainSite": "PS82-Opt",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "This is the injection site for the topographic description \"caudal IPL\"."
+                },
+                {
+                  "ID": 34218,
+                  "BrainSite": "CSCG95-FST",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34219,
+                  "BrainSite": "CSCG95-IPa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4886,
+                      "Laminae": "X0000X",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34220,
+                  "BrainSite": "PS82-PG",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "This is the injection site for the topographic description \"caudal IPL\"."
+                },
+                {
+                  "ID": 34221,
+                  "BrainSite": "SP78-TEa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "This is the injection site for the topographic describtion \"lower bank of STS\"."
+                },
+                {
+                  "ID": 34222,
+                  "BrainSite": "CSCG95-TPOi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34223,
+                  "BrainSite": "CSCG95-MST",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4887,
+                      "Laminae": "X0000X",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34224,
+                  "BrainSite": "SP78-OAa",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "This is the injection site for the topographic describtion \"lower bank of STS\"."
+                },
+                {
+                  "ID": 34225,
+                  "BrainSite": "PS82-PGop",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "This is the injection site for the topographic describtion \"caudal parietal operculum\"."
+                },
+                {
+                  "ID": 34226,
+                  "BrainSite": "SP78-TEm",
+                  "PDC_Site": "P",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0,
+                  "Comments": "This is the injection site for the topographic describtion \"lower bank of STS\"."
+                },
+                {
+                  "ID": 34227,
+                  "BrainSite": "CSCG95-TPOr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34228,
+                  "BrainSite": "CSCG95-V4t",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2434,
+          "BrainSite": "W40-46",
+          "PDC_Site": "P",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 183-184",
+          "Reference_Figures": "Fig. 13",
+          "Citation": "\"Another monkey (case TMP) had an injection of [35S]-methionine in the prefrontal cortex (caudodorsal area 46 and area 8a) combined with an injection of WGA-HRP into the caudal STG (areas Ts3, paAlt, and, to a lesser extent, Tpt; Pandya and Sanides, 1973) (Fig. 13).\" pp. 183-184",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "1.0-1.6",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Coronal sections of these injection sites are shown in Cusick et al.(1995). p. 184",
+          "AffectedSites": [
+            {
+              "ID": 1064,
+              "BrainSite": "W40-8A",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2962,
+              "Citation": "\"Indeed, the frontal injection produced only a few labeled terminals in the most caudal segment of the STG (area Tpt) posterior to the site of the HRP injection; and STG injection produced minimal label in the extreme rostral upper bank of the principal sulcus. As expected, extrastriate visual areas V4, V4t, MT, MST, and FST received projections from the prefrontal injection alone, and area TAa only from the STG (Fig. 13). By contrast, both injections produced labeled terminals within areas TPOr, TPOi, and TPOc of the STS (Figs. 13-16).\"  p. 184",
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Fig. 13",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 34229,
+                  "BrainSite": "CSCG95-MST",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34230,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34231,
+                  "BrainSite": "CSCG95-V4t",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34232,
+                  "BrainSite": "CSCG95-TPOc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34233,
+                  "BrainSite": "SCGMWC96-MT",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34234,
+                  "BrainSite": "PS73-Tpt",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34235,
+                  "BrainSite": "CSCG95-IPa",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34236,
+                  "BrainSite": "CSCG95-TPOr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34237,
+                  "BrainSite": "CSCG95-V4",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34238,
+                  "BrainSite": "CSCG95-TPOi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34239,
+                  "BrainSite": "CSCG95-FST",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2435,
+          "BrainSite": "W40-46",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 180",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "\"In case TMQ (Fig. 1), the frontal lobe injection of [35S]-methionineinvolved most of the cortex between the upper bank of the principal sulcus andthe lower bank of the upper spur and concavity of the arcuate sulcus (dorsal area 46 and areas 8a and 8b).\" p. 180",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "C",
+          "Volume": "1.0-1.6",
+          "Concentration": "?",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": 0,
+          "Comments": "Coronal sections illustrating the injection sites are presented in a previous study (Cusick et al., 1995). p. 180",
+          "AffectedSites": [
+            {
+              "ID": 1065,
+              "BrainSite": "W40-8A",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1066,
+              "BrainSite": "W40-8B",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2963,
+              "Citation": "\"As predicted, the frontal lobe injection produced terminal label in the posterior parietal cortex (area 7a and LIP), wheras the parietal injection resulted in terminal label in the depth and upper bank of, and cortex immediately dorsal to, the principal sulcus (dorsal area 46 and area 8b) and the rostral bank of the arcuate sulcus (area 8a). Within the STS, the following architectonic areas received projections from the prefrontal (Fig. 1, horizontal lines) and posterior parietal (Fig. 1, vertical lines) cortex: TPOc, TPOi, TPOr, V4t, MT, MST, FST, and IPa.\"",
+              "Reference_Text": "p. 180",
+              "Reference_Figures": "Fig. 1",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 34240,
+                  "BrainSite": "SCGMWC96-MT",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34241,
+                  "BrainSite": "CSCG95-TPOr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4888,
+                      "Laminae": "00XX00",
+                      "PDC_Laminae": "E",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34242,
+                  "BrainSite": "SCGMWC96-LIP",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4889,
+                      "Laminae": "000X00",
+                      "PDC_Laminae": "E",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34243,
+                  "BrainSite": "CSCG95-IPa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4890,
+                      "Laminae": "X0000X",
+                      "PDC_Laminae": "E",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34244,
+                  "BrainSite": "SCGMWC96-7a",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4891,
+                      "Laminae": "000X00",
+                      "PDC_Laminae": "E",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34245,
+                  "BrainSite": "CSCG95-FST",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34246,
+                  "BrainSite": "CSCG95-V4t",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34247,
+                  "BrainSite": "CSCG95-TPOc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34248,
+                  "BrainSite": "CSCG95-MST",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34249,
+                  "BrainSite": "CSCG95-TPOi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34250,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 580,
+      "Reference_Text": "pp. 175-78",
+      "Reference_Figures": "-",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "?",
+      "SurvivalTime": "48-72 h",
+      "Thickness_Sections": "25-50",
+      "Animals": {
+        "ID": 580,
+        "Nbr_AllAnimals": "5",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 602,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "5"
+          }
+        ]
+      },
+      "RadioactiveTracers": [
+        {
+          "ID": 165,
+          "TracerSubstance": "WGA-HRP",
+          "Activity": "-",
+          "SpecificActivity": "-",
+          "Ratio": "-"
+        }
+      ],
+      "Injections": [
+        {
+          "ID": 2436,
+          "BrainSite": "SP78-TAa",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 183",
+          "Reference_Figures": "Fig. 6",
+          "Citation": "\"Case TMG had paired injections of tritiated amino acids in the caudal IPL and of WGA-HRP in the middle and caudal STG (Fig. 6). The parietal injection extended into the lower bank of the IPS (area LIP) and caudalmost upper bank of the STS (area MST); the temporal injection spread slightly into the upper rim of the STS (area TAa).\" p. 183",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "1.5-3.0",
+          "Concentration": "1%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 2964,
+              "Citation": "\"Both injections produced label in area TPOc near the border with area TPOi, and in areas TPOi and TPOr (Fig. 7).\" p. 183",
+              "Reference_Text": "p. 183",
+              "Reference_Figures": "Figs. 7-10",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 34251,
+                  "BrainSite": "CSCG95-TPOc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34252,
+                  "BrainSite": "CSCG95-FST",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34253,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34254,
+                  "BrainSite": "CSCG95-IPa",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34255,
+                  "BrainSite": "CSCG95-TPOi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34256,
+                  "BrainSite": "CSCG95-TPOr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2437,
+          "BrainSite": "SP78-Ts3",
+          "PDC_Site": "P",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "P. 183",
+          "Reference_Figures": "Fig. 11",
+          "Citation": "\"Case TMH had an injection of tritiated amino acids involving approximately the caudal half of the IPL (area 7a) and of WGA-HRP involving the mid STG (Fig. 11).\" p. 183",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "1.5-3.0",
+          "Concentration": "1%",
+          "AffectedNeighbours": 3,
+          "MethodicalProblems": 0,
+          "Comments": "There is only lack information about the injection site in the text and in the figure (Fig. 11). Therefore we compared Fig. 11 with Fig. 1 from Seltzer and Pandya, 1978.",
+          "AffectedSites": [
+            {
+              "ID": 1067,
+              "BrainSite": "SP78-paAlt",
+              "PDC_Site": "P",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1068,
+              "BrainSite": "SP78-TAa",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1069,
+              "BrainSite": "SP78-Ts2",
+              "PDC_Site": "P",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2965,
+              "Citation": "\" Within the STS, both projection systems were directed to areas TPOi and TPOr (Fig. 12).\" p. 183",
+              "Reference_Text": "p. 183",
+              "Reference_Figures": "Fig. 12",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 34257,
+                  "BrainSite": "SCGMWC96-MT",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34258,
+                  "BrainSite": "CSCG95-MST",
+                  "PDC_Site": "J",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34259,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34260,
+                  "BrainSite": "CSCG95-IPa",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34261,
+                  "BrainSite": "CSCG95-TPOi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34262,
+                  "BrainSite": "CSCG95-FST",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34263,
+                  "BrainSite": "CSCG95-V4t",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34264,
+                  "BrainSite": "CSCG95-TPOr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34265,
+                  "BrainSite": "CSCG95-TPOc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34266,
+                  "BrainSite": "PS73-Tpt",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2438,
+          "BrainSite": "SCGMWC96-7a",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 180",
+          "Reference_Figures": "Fig. 5",
+          "Citation": "\"The WGA-HRP injection in TMJ involved the caudal one-third of the IPL (area 7a), with somewhat more spread into the caudal upper bank of the STS (area MST) than in case TMQ.\" p. 180",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "1.5-3.0",
+          "Concentration": "1%",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Coronal sections illustrating the injection sites are presented in a previous study (Cusick et al., 1995). p. 180",
+          "AffectedSites": [
+            {
+              "ID": 1070,
+              "BrainSite": "CSCG95-MST",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2966,
+              "Citation": "\"HRP- labeledfibers were found in the prefrontal cortex extending from the caudal principal sulcus to the upper segment of the arcuate sulcus (dorsal area 46 and areas 8a and 8b). ... Within the STS, frontal and parietal fibers targeted areas TPOc, TPOi, TPOr, MST, and IPa (Fig. 5).\" p. 182",
+              "Reference_Text": "p. 182",
+              "Reference_Figures": "Fig. 5",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 34267,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34268,
+                  "BrainSite": "CSCG95-IPa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4892,
+                      "Laminae": "000X00",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34269,
+                  "BrainSite": "CSCG95-FST",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34270,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34271,
+                  "BrainSite": "CSCG95-V4t",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34272,
+                  "BrainSite": "SCGMWC96-MT",
+                  "PDC_Site": "H",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34273,
+                  "BrainSite": "CSCG95-TPOc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34274,
+                  "BrainSite": "CSCG95-TPOi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4893,
+                      "Laminae": "000X00",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    },
+                    {
+                      "ID": 4894,
+                      "Laminae": "00XX00",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34275,
+                  "BrainSite": "CSCG95-MST",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4895,
+                      "Laminae": "X0000X",
+                      "PDC_Laminae": "F",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34276,
+                  "BrainSite": "CSCG95-TPOr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34277,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "C",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2439,
+          "BrainSite": "PS73-Ts3",
+          "PDC_Site": "C",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "pp. 183-184",
+          "Reference_Figures": "Fig. 13",
+          "Citation": "\"Another monkey (case TMP)  had an injection of [35S]-methionine in the prefrontal cortex (caudodorsal area 46 and area 8a) combined with an injection of WGA-HRP into the caudal STG (areas Ts3, paAlt, and to a lesser extent, Tpt; Pandya and Sanides, 1973) (Fig. 13).\" pp. 183-184",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "1.5-3.0",
+          "Concentration": "1%",
+          "AffectedNeighbours": 2,
+          "MethodicalProblems": -1,
+          "Comments": "Coronal sections of these injection sites are shown in Cusick et al.(1995). p.184",
+          "AffectedSites": [
+            {
+              "ID": 1071,
+              "BrainSite": "PS73-paAlt",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            },
+            {
+              "ID": 1072,
+              "BrainSite": "PS73-Tpt",
+              "PDC_Site": "C",
+              "SiteType": "Area_IsoCtx_2D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 2967,
+              "Citation": "\"Indeed, the frontal injection produced only a few labeled terminals in the most caudal segment of the STG (area Tpt) posterior to the site of the HRP injection; and STG injection produced minimal label in the extreme rostral upper bank of the principal sulcus. As expected, extrastriate visual areas V4, V4t, MT, MST, and FST received projections from the prefrontal injection alone, and area TAa only from the STG (Fig. 13). By contrast, both injections produced labeled terminals within areas TPOr, TPOi, and TPOc of the STS (Figs. 13-16).\"  p. 184",
+              "Reference_Text": "p. 184",
+              "Reference_Figures": "Figs. 13-16",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 34278,
+                  "BrainSite": "CSCG95-V4t",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34279,
+                  "BrainSite": "CSCG95-TPOr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34280,
+                  "BrainSite": "CSCG95-TPOc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34281,
+                  "BrainSite": "CSCG95-FST",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34282,
+                  "BrainSite": "CSCG95-TPOi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34283,
+                  "BrainSite": "CSCG95-IPa",
+                  "PDC_Site": "I",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34284,
+                  "BrainSite": "SCGMWC96-MT",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34285,
+                  "BrainSite": "CSCG95-V4",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34286,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34287,
+                  "BrainSite": "CSCG95-MST",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 2440,
+          "BrainSite": "PS82-Opt",
+          "PDC_Site": "E",
+          "SiteType": "Area_IsoCtx_2D",
+          "Reference_Text": "p. 180",
+          "Reference_Figures": "Fig. 1",
+          "Citation": "The WGA-HRP injection involved the apex of the IPL (area 7a or Opt of Pandya and Seltzer, 1982a), from which there was slight spread into the extreme caudal depth of the STS.\" p. 180",
+          "Hemisphere": "?",
+          "EC": "X",
+          "PDC_EC": "-",
+          "Volume": "1.5-3.0",
+          "Concentration": "1%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Pandya & Seltzer 1982 do not define area 7a, but state that their area PG is identical with area 7a of Vogt & Vogt 1919. Area PG differs from Opt. Coronal sections of these injection sites are shown in Cusick et al.(1995). p.180",
+          "Results": [
+            {
+              "ID": 2968,
+              "Citation": "\"As predicted, the frontal lobe injection produced terminal label in the posterior parietal cortex (area 7a and LIP), wheras the parietal injection resulted in terminal label in the depth and upper bank of, and cortex immediately dorsal to, the principal sulcus (dorsal area 46 and area 8b) and the rostral bank of the arcuate sulcus (area 8a). Within the STS, the following architectonic areas received projections from the prefrontal (Fig. 1, horizontal lines) and posterior parietal (Fig. 1, vertical lines) cortex: TPOc, TPOi, TPOr, V4t, MT, MST, FST, and IPa.\" p. 180",
+              "Reference_Text": "p. 180",
+              "Reference_Figures": "Fig. 1",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 34288,
+                  "BrainSite": "CSCG95-TPOi",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34289,
+                  "BrainSite": "W40-8A",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4896,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "E",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34290,
+                  "BrainSite": "CSCG95-IPa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4897,
+                      "Laminae": "000X00",
+                      "PDC_Laminae": "E",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34291,
+                  "BrainSite": "SCGMWC96-MT",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34292,
+                  "BrainSite": "CSCG95-FST",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34293,
+                  "BrainSite": "W40-8B",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4898,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "E",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34294,
+                  "BrainSite": "CSCG95-V4t",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34295,
+                  "BrainSite": "SP78-TAa",
+                  "PDC_Site": "K",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "J",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34296,
+                  "BrainSite": "W40-46",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 1,
+                  "Laminae": [
+                    {
+                      "ID": 4899,
+                      "Laminae": "XXXXXX",
+                      "PDC_Laminae": "E",
+                      "Sublaminae": 0
+                    }
+                  ]
+                },
+                {
+                  "ID": 34297,
+                  "BrainSite": "CSCG95-TPOc",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34298,
+                  "BrainSite": "CSCG95-TPOr",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 34299,
+                  "BrainSite": "CSCG95-MST",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "H",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

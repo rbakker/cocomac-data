@@ -1,0 +1,574 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 213,
+  "TextID": "LSB86",
+  "Summary": "Lysakowski, A et al. (LSB86)",
+  "Title": "Histochemical and architectonic differentiation of zones of pretectal and collicular inputs to the pulvinar and dorsal lateral geniculate nuclei in the macaque",
+  "Abstract": "The pattern of acetylcholinesterase (AChE) reactivity was studied in the pulvinar and dorsal lateral geniculate nucleus (DLG) of the adult macaque monkey. Discrete islands of AChE reactivity were found that correlated precisely in location with the pattern of projections from the superior colliculus and pretectum. Specifically, AChE overlies terminal fields of superior colliculus projections in the DLG, in four foci in the medial and lateral pulvinar, and in several foci in the inferior pulvinar. All of these tectal projection areas have very high AChE reactivity such that they are easily distinguished. In addition, the pretectum projects to a specific focus in the lateral pulvinar that also has a very dense AChE histochemical reaction. A number of these AChE foci could be further distinguished from other areas in the pulvinar by myeloarchitectonic characteristics. Some of the foci in the lateral and inferior pulvinars could also be distinguished by unique cytoarchitectonic features (as seen with both Nissl and Golgi stains). In an attempt to determine the possible origin of a cholinergic input to the pulvinar, horseradish peroxidase (HRP) injections and choline acetyltransferase immunohistochemistry were also done. The results of this experiment indicate that the AChE reactivity seen in the midbrain projection zones to the thalamus may be due to the precise overlap of terminal projections from the brainstem cholinergic cell groups, Ch5, Ch6, and Ch8. These results, taken together, imply that there are several anatomically and histochemically distinct zones related to extrageniculate pathways located within classically defined thalamic boundaries.",
+  "Year": 1986,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Lysakowski, A",
+    "Standage, GP",
+    "Benevento, LA"
+  ],
+  "JournalArticle": {
+    "ID": 204,
+    "PMID": 3760248,
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "250",
+    "Pages": "431-448"
+  },
+  "BrainMap": {
+    "ID": 213,
+    "BrainMap": "LSB86",
+    "Delineation_BrainSites": 9,
+    "UnspecificAdoption_BrainSites": 7,
+    "Delineation": {
+      "ID": 146
+    },
+    "UnspecificAdoption": {
+      "ID": 98
+    },
+    "Methods": [
+      {
+        "ID": 225,
+        "Criterion": "Immunohistochemistry",
+        "MethodicalDetails": "ChAT",
+        "Reference_Text": "p. 432"
+      },
+      {
+        "ID": 226,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "Golgi Stain",
+        "Reference_Text": "p. 432"
+      },
+      {
+        "ID": 227,
+        "Criterion": "Immunohistochemistry",
+        "MethodicalDetails": "AChE",
+        "Reference_Text": "p. 432"
+      },
+      {
+        "ID": 228,
+        "Criterion": "Cytoarchitecture",
+        "MethodicalDetails": "Nissl stain",
+        "Reference_Text": "p. 432"
+      },
+      {
+        "ID": 229,
+        "Criterion": "Myeloarchitecture",
+        "MethodicalDetails": "Gallyas stain",
+        "Reference_Text": "p. 432"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 3768,
+        "BrainSite": "LSB86-DLG",
+        "Acronym": "DLG - DORSAL LATERAL GENICULATE NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3769,
+        "BrainSite": "LSB86-DLGm",
+        "Acronym": "DLGM - DORSAL LATERAL GENICULATE NUCLEUS, MAGNOCEL",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3770,
+        "BrainSite": "LSB86-DLGp",
+        "Acronym": "DLGP - DORSAL LATERAL GENICULATE NUCLEUS, PARVOCEL",
+        "SiteClass": "Lamina_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3771,
+        "BrainSite": "LSB86-H",
+        "Acronym": "H - NUCLEUS HABENULARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3772,
+        "BrainSite": "LSB86-MG",
+        "Acronym": "MG - CORPUS GENICULATUM MEDIALE",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3773,
+        "BrainSite": "LSB86-PI",
+        "Acronym": "PI - NUCLEUS PULVINARIS INFERIOR THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3774,
+        "BrainSite": "LSB86-PL",
+        "Acronym": "PL - NUCLEUS PULVINARIS LATERALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3775,
+        "BrainSite": "LSB86-PM",
+        "Acronym": "PM - NUCLEUS PULVINARIS MEDIALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3776,
+        "BrainSite": "LSB86-Pul",
+        "Acronym": "PUL - NUCLEUS PULVINARIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 3777,
+        "BrainSite": "LSB86-DLT",
+        "Acronym": "DLT - DORSOLATERAL TEGMENTAL NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3778,
+        "BrainSite": "LSB86-IC",
+        "Acronym": "IC - INFERIOR COLLICULUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3779,
+        "BrainSite": "LSB86-NOT",
+        "Acronym": "NOT - NUCLEUS OF THE OPTIC TRACT",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3780,
+        "BrainSite": "LSB86-PB",
+        "Acronym": "PB - PARABIGEMINAL NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3781,
+        "BrainSite": "LSB86-PPN",
+        "Acronym": "PPN - PERIPEDUNCULAR NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3782,
+        "BrainSite": "LSB86-PPT",
+        "Acronym": "PPT - PEDUNCULOPONTINE TEGMENTAL NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 3783,
+        "BrainSite": "LSB86-SC",
+        "Acronym": "SC - SUPERIOR COLLICULUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 4657,
+      "BrainSite_A": "LSB86-Pul",
+      "BrainSite_B": "O52-Pul",
+      "RelationCode": "I",
+      "Reference_Text": "p. 431",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "\"Traditionally, the primate pulvinar has been divided by neuroanatomists into four main regions: ... (e.g. Walker, '38; Olszewski, '52)\""
+    },
+    {
+      "ID": 4658,
+      "BrainSite_A": "LSB86-DLG",
+      "BrainSite_B": "LSB86-DLGm",
+      "RelationCode": "L",
+      "Reference_Text": "p. 436",
+      "Reference_Figures": "3",
+      "PDC_Relation": "C",
+      "Citation": "\"... the magnocellular layers of the DLG (those closest to the PI) can be seen to be darker than the parvocellular layers...\""
+    },
+    {
+      "ID": 4659,
+      "BrainSite_A": "LSB86-DLG",
+      "BrainSite_B": "LSB86-DLGp",
+      "RelationCode": "L",
+      "Reference_Text": "p. 436",
+      "Reference_Figures": "3",
+      "PDC_Relation": "C",
+      "Citation": "-"
+    },
+    {
+      "ID": 4660,
+      "BrainSite_A": "LSB86-PI",
+      "BrainSite_B": "LSB86-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "p. 432 (Table of Abbreviations)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...inferior pulvinar...\""
+    },
+    {
+      "ID": 4661,
+      "BrainSite_A": "LSB86-PL",
+      "BrainSite_B": "LSB86-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "p. 432 (Table of Abbreviations)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "\"...lateral pulvinar...\""
+    },
+    {
+      "ID": 4662,
+      "BrainSite_A": "LSB86-PM",
+      "BrainSite_B": "LSB86-Pul",
+      "RelationCode": "S",
+      "Reference_Text": "p. 432 (Table of Abbreviations)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 380,
+      "Reference_Text": "pp. 432 - 434",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": -1,
+      "InjectionMethod": "P",
+      "SurvivalTime": "42 h",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 380,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "adult",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 410,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "18"
+          },
+          {
+            "ID": 411,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "1"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1512,
+          "BrainSite": "LSB86-Pul",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 444 (legend of FIg. 10)",
+          "Reference_Figures": "Fig. 10 C",
+          "Citation": "\".. HRP injection into the pulvinar, case CN4520.\"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "N",
+          "Volume": "0.015 - 0.02",
+          "Concentration": "30%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0
+        }
+      ]
+    },
+    {
+      "ID": 381,
+      "Reference_Text": "pp. 432 - 434",
+      "Reference_Figures": "Fig. 10",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": -1,
+      "InjectionMethod": "P",
+      "SurvivalTime": "42 h",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 381,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "adult",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 412,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 413,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1513,
+          "BrainSite": "LSB86-Pul",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 444 (legend of Fig. 10)",
+          "Reference_Figures": "Fig. 10",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "L",
+          "Volume": "0.015 - 0.02",
+          "Concentration": "30%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1955,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 10",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21773,
+                  "BrainSite": "LSB86-DLT",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21774,
+                  "BrainSite": "LSB86-PPT",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21775,
+                  "BrainSite": "LSB86-SC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21776,
+                  "BrainSite": "LSB86-PPN",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21777,
+                  "BrainSite": "LSB86-NOT",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ID": 1514,
+          "BrainSite": "LSB86-Pul",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 444 (legend of Fig. 10)",
+          "Reference_Figures": "Fig. 10",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "L",
+          "Volume": "0.015 - 0.02",
+          "Concentration": "30%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1956,
+              "Reference_Text": "-",
+              "Reference_Figures": "Fig. 10",
+              "Hemisphere": "C",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21778,
+                  "BrainSite": "LSB86-PL",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21779,
+                  "BrainSite": "LSB86-IC",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21780,
+                  "BrainSite": "LSB86-PM",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            },
+            {
+              "ID": 1957,
+              "Reference_Text": "p. 444 (legend of Fig. 10)",
+              "Reference_Figures": "Fig. 10",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21781,
+                  "BrainSite": "LSB86-SC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                },
+                {
+                  "ID": 21782,
+                  "BrainSite": "LSB86-IC",
+                  "PDC_Site": "L",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "-",
+                  "Density": "0",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 382,
+      "Reference_Text": "pp. 432 - 434",
+      "Reference_Figures": "-",
+      "TracerSubstance": "HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "42 h",
+      "Thickness_Sections": "40",
+      "Animals": {
+        "ID": 382,
+        "Nbr_AllAnimals": "?",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "adult",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 414,
+            "MacaqueSpecies": "Macaca fascicularis",
+            "Gender": "?",
+            "Nbr": "?"
+          },
+          {
+            "ID": 415,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "?"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1515,
+          "BrainSite": "LSB86-Pul",
+          "PDC_Site": "C",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 444 (legend of Fig. 10)",
+          "Reference_Figures": "Fig. 10 A",
+          "Citation": "\"Plot of retrogradely filled cells in SC and midbrain reticular formation after HRP injection into pulvinar, case CN4576.\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "N",
+          "Volume": "0.015 - 0.02",
+          "Concentration": "30%",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Results": [
+            {
+              "ID": 1958,
+              "Reference_Text": "p. 144 (legend of Fig. 10)",
+              "Reference_Figures": "Fig. 10",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "LabelledSites": [
+                {
+                  "ID": 21783,
+                  "BrainSite": "LSB86-SC",
+                  "PDC_Site": "A",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "L",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

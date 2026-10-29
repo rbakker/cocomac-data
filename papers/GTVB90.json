@@ -1,0 +1,217 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 140,
+  "TextID": "GTVB90",
+  "Summary": "Graff-Radford, NR et al. (GTVB90)",
+  "Title": "Diencephalic Amnesia",
+  "Abstract": "The anatomical basis and cognitive profile of diencephalic amnesia remain unclear. We report a two-part study. First, we studied 4 patients with bilateral medial thalamic infarctions using magnetic resonance imaging and comprehensive neuropsychological testing. All patients were followed for more than 1 year. Using a stereotactic method, we plotted the lesions in an atlas delineating the probable structure involved. Secondly, in 2 monkeys, using autoradiography, we traced the pathway from the amygdala to the dorsomedial nucleus, paying particular attention to the intrathalamic course of the amygdalothalamic projections. Our findings were (1) patients develop amnesia when infarctions are located anteriorly; (2) in patients with amnesia, the lesions can be small and strategically located,\r\nprobably interfering with both hippocampal-related neural structures such as the mamillothalamic tract, and amygdala-related neural structures such as the ventroamygdalofugal pathway; and (3) a specific component of the latter is situated lateral but immediately adjacent to the mamillothalamic tract in the monkey, enabling both structures to be damaged bilaterally by small mirror image lesions. The amnesia is characterized by deficits in anterograde verbal and visual learning and in retrograde amnesia, but motor learning is preserved. We raise the possibility that bilateral diencephalic lesions may interfere particularly with temporal aspects of memory.",
+  "Year": 1990,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Graff-Radford, NR",
+    "Tranel, D",
+    "Van Hoesen, GW",
+    "Brandt, JP"
+  ],
+  "JournalArticle": {
+    "ID": 134,
+    "PMID": 2302527,
+    "Journal": "Brain",
+    "Volume": "113",
+    "Pages": "1-25"
+  },
+  "BrainMap": {
+    "ID": 140,
+    "BrainMap": "GTVB90",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 5,
+    "UnspecificAdoption": {
+      "ID": 66,
+      "Reference_Text": "p. 11",
+      "Citation": "\"These axons form a part of inferior thalamic pedunle and terminate in the dorsomedial nucleus of the thalamus.\""
+    },
+    "BrainSites": [
+      {
+        "ID": 2810,
+        "BrainSite": "GTVB90-AccB",
+        "Acronym": "ACC-B - ACCESSORY BASAL NUCLEUS",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2811,
+        "BrainSite": "GTVB90-amg",
+        "Acronym": "AMG - AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2812,
+        "BrainSite": "GTVB90-ENT",
+        "Acronym": "ENT - ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2813,
+        "BrainSite": "GTVB90-MB",
+        "Acronym": "MB - MEDIAL BASAL NUCLEUS OF THE AMYGDALA",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      },
+      {
+        "ID": 2814,
+        "BrainSite": "GTVB90-MD",
+        "Acronym": "MD - NUCLEUS MEDIALIS DORSALIS THALAMI",
+        "SiteClass": "Nucl_SubCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 3991,
+      "BrainSite_A": "GTVB90-AccB",
+      "BrainSite_B": "AM84-ACCB",
+      "RelationCode": "I",
+      "BrainSite_B_text": "AM84-AccB",
+      "Reference_Text": "p. 11",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "This relation is choosen, because AM84 is one of the reviewed articles and they also delineate the named structures (like the accesory basal and the mediobasal nuclei)."
+    },
+    {
+      "ID": 3992,
+      "BrainSite_A": "GTVB90-amg",
+      "BrainSite_B": "AM84-amg",
+      "RelationCode": "I",
+      "BrainSite_A_text": "GTVB90-Amg",
+      "BrainSite_B_text": "AM84-Amg",
+      "Reference_Text": "p. 11",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "This relation is choosen, because AM84 is one of the reviewed articles and they also delineate the named structures (like the accesory basal and the mediobasal nuclei)."
+    },
+    {
+      "ID": 3993,
+      "BrainSite_A": "GTVB90-MB",
+      "BrainSite_B": "AM84-MB",
+      "RelationCode": "I",
+      "Reference_Text": "p. 11",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "This relation is choosen, because AM84 is one of the reviewed articles and they also delineate the named structures (like the accesory basal and the mediobasal nuclei)."
+    },
+    {
+      "ID": 3994,
+      "BrainSite_A": "PHT00-ENT",
+      "BrainSite_B": "GTVB90-ENT",
+      "RelationCode": "I",
+      "BrainSite_A_text": "PHT00-Ent",
+      "BrainSite_B_text": "GTVB90-Ent",
+      "Reference_Text": "p. 11",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "This relation is choosen, because PHT99 is our standard reference for unspecific adopted brain sites."
+    },
+    {
+      "ID": 3995,
+      "BrainSite_A": "GTVB90-MD",
+      "BrainSite_B": "O52-MD",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "This relation is entered, because O52 is our standard reference for the thalamic nuclei."
+    }
+  ],
+  "Methods": [
+    {
+      "ID": 243,
+      "Reference_Text": "p. 6 and legend to Figure 6",
+      "Reference_Figures": "-",
+      "TracerSubstance": "TAA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "SurvivalTime": "?",
+      "Thickness_Sections": "?",
+      "Animals": {
+        "ID": 243,
+        "Nbr_AllAnimals": "2",
+        "Nbr_AllFemaleAnimals": "?",
+        "AgeRange": "?",
+        "WeightRange": "?",
+        "Details": [
+          {
+            "ID": 237,
+            "MacaqueSpecies": "Macaca mulatta",
+            "Gender": "?",
+            "Nbr": "2"
+          }
+        ]
+      },
+      "Injections": [
+        {
+          "ID": 1031,
+          "BrainSite": "GTVB90-amg",
+          "PDC_Site": "B",
+          "SiteType": "Nucl_SubCtx_3D",
+          "Reference_Text": "p. 11 and legend to figure 6",
+          "Reference_Figures": "Fig. 6",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "E",
+          "Volume": "?",
+          "Concentration": "?",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "The textual information is contradictive about the injection_site (subnuclei of the amygdala) so that we have choosen the whole amygdala as injectied site.",
+          "AffectedSites": [
+            {
+              "ID": 492,
+              "BrainSite": "GTVB90-ENT",
+              "PDC_Site": "C",
+              "SiteType": "Area_AlloCtx_3D",
+              "EC": "X",
+              "PDC_EC": "-"
+            }
+          ],
+          "Results": [
+            {
+              "ID": 1418,
+              "Citation": "\"The axons form a part of the thalamic peduncle and terminate in the dorsomedial nucleus of the thalamus.\"",
+              "Reference_Text": "p. 11",
+              "Reference_Figures": "Fig. 6",
+              "Hemisphere": "?",
+              "Terminal_vs_Soma": "T",
+              "LabelledSites": [
+                {
+                  "ID": 16698,
+                  "BrainSite": "GTVB90-MD",
+                  "PDC_Site": "F",
+                  "SiteType": "Nucl_SubCtx_3D",
+                  "EC": "X",
+                  "PDC_EC": "-",
+                  "Density": "X",
+                  "PDC_Density": "-",
+                  "QuantitativeData": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

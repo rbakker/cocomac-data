@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 115,
+  "TextID": "GBBRL07",
+  "Summary": "Gerbella, M et al. (GBBRL07)",
+  "Title": "Multimodal architectonic subdivision of the caudal ventrolateral prefrontal cortex of the macaque monkey.",
+  "Abstract": "\"The caudal part of the macaque ventrolateral prefrontal cortex (VLPF) is part of several functionally distinct domains. In the present study we combined a cyto- and a myeloarchitectonic approach with a chemoarchitectonic approach based on the distribution of SMI-32 and Calbindin immunoreactivity, to determine the number and extent of architectonically distinct areas occupying this region. Several architectonically distinct areas, completely or partially located in the caudal VLPF, were identified. Two areas are almost completely limited to the anterior bank of the inferior arcuate sulcus, a dorsal one—8/FEF—which extends also more dorsally and should represent the architectonic counterpart of the frontal eye field, and a ventral one—45B—which occupies the ventral half of the bank. Two other areas occupy the ventral prearcuate convexity cortex, a caudal one—area 8r—located just rostral to area 8/FEF and a rostral one—area 45A—which extends as far as the inferior frontal sulcus. Area 45A borders dorsally, in the proximity of the principal sulcus, with area 46 and, ventrally, with area 12. The present data show the existence of two distinct prearcuate convexity areas (8r and 45A), extending other architectonic subdivisions of the caudal VLPF and providing a new, multiarchitectonic frame of reference for this region. The present architectonic data, together with other functional and connectional data, suggest that areas 8/FEF, 45B and 8r are part of the oculomotor frontal cortex, while area 45A is a distinct entity of the VLPF domain involved in high-order processing of nonspatial information.\"",
+  "Year": 2007,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Gerbella, M",
+    "Belmalih, A",
+    "Borra, E",
+    "Rozzi, S",
+    "Luppino, G"
+  ],
+  "JournalArticle": {
+    "ID": 111,
+    "PMID": 17899184,
+    "Journal": "Brain Struct Funct",
+    "Volume": "",
+    "Number": "212",
+    "Pages": "269-301"
+  },
+  "BrainMap": {
+    "ID": 115,
+    "BrainMap": "GBBRL07",
+    "Delineation_BrainSites": 6,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 88
+    },
+    "Methods": [
+      {
+        "ID": 137,
+        "Criterion": "Histology",
+        "MethodicalDetails": "nissl",
+        "Reference_Text": "p.271-272"
+      },
+      {
+        "ID": 138,
+        "Criterion": "Myeloarchitecture",
+        "MethodicalDetails": "staining for myelin",
+        "Reference_Text": "p.271-272"
+      },
+      {
+        "ID": 139,
+        "Criterion": "Enzyme Distributions",
+        "MethodicalDetails": "SMI-32 antibody",
+        "Reference_Text": "p.271-272"
+      },
+      {
+        "ID": 140,
+        "Criterion": "Chemoarchitecture",
+        "MethodicalDetails": "Calbindin",
+        "Reference_Text": "p.271-272"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 2311,
+        "BrainSite": "GBBRL07-8/FEF",
+        "Acronym": "8/FEF - CAUDALMOST PART OF PREARCUATE CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2312,
+        "BrainSite": "GBBRL07-45B",
+        "Acronym": "45B - CORTICAL AREA 45B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2313,
+        "BrainSite": "GBBRL07-46v",
+        "Acronym": "46V - VENTRAL AREA 46",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2314,
+        "BrainSite": "GBBRL07-8r",
+        "Acronym": "8R - CAUDALMOST PART OF PREARCUATE CONVEVITY CORTE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2315,
+        "BrainSite": "GBBRL07-45A",
+        "Acronym": "45A - CORTICAL AREA 45A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 2316,
+        "BrainSite": "GBBRL07-12",
+        "Acronym": "12 - AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  }
+}

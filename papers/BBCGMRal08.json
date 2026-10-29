@@ -1,0 +1,935 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 34,
+  "TextID": "BBCGMRal08",
+  "Summary": "Borra, E et al. (BBCGMRal08)",
+  "Title": "Cortical connections of the macaque anterior intraparietal (AIP) area.",
+  "Abstract": "We traced the cortical connections of the anterior intraparietal (AIP) area, which is known to play a crucial role in visuomotor transformations for grasping. AIP displayed major connections with 1) areas of the inferior parietal lobule convexity, the rostral part of the lateral intraparietal area and the SII region; 2) ventral visual stream areas of the lower bank of the superior temporal sulcus and the middle temporal gyrus; and 3) the premotor area F5 and prefrontal areas 46 and 12. Additional connections were observed with the caudal intraparietal area and the ventral part of the frontal eye field. This study suggests that visuomotor transformations for object-oriented actions, processed in AIP, rely not only on dorsal visual stream information related to the object's physical properties but also on ventral visual stream information related to object identity. The identification of direct anatomical connections with the inferotemporal cortex suggests that AIP also has a unique role in linking the parietofrontal network of areas involved in sensorimotor transformations for grasping with areas involved in object recognition. Thus, AIP could represent a crucial node in a cortical circuit in which hand-related sensory and motor signals gain access to representations of object identity for tactile object recognition.",
+  "Year": 2008,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 0,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Comments": "",
+  "Authors": [
+    "Borra, E",
+    "Belmalih, A",
+    "Calzavara, R",
+    "Gerbella, M",
+    "Murata, A",
+    "Rozzi, S",
+    "Luppino, G"
+  ],
+  "JournalArticle": {
+    "ID": 31,
+    "PMID": 17720686,
+    "Journal": "Cereb. Cortex",
+    "Volume": "",
+    "Number": "18",
+    "Pages": "1094-1111"
+  },
+  "BrainMap": {
+    "ID": 34,
+    "BrainMap": "BBCGMRal08",
+    "Delineation_BrainSites": 0,
+    "UnspecificAdoption_BrainSites": 1,
+    "UnspecificAdoption": {
+      "ID": 17
+    },
+    "BrainSites": [
+      {
+        "ID": 812,
+        "BrainSite": "BBCGMRal08-CIP",
+        "Acronym": "CIP - CAUDAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "A"
+      }
+    ]
+  },
+  "Methods": [
+    {
+      "ID": 39,
+      "Reference_Text": "p.1094-1098",
+      "Reference_Figures": "Fig.2, 3",
+      "TracerSubstance": "DY",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "60",
+      "Comments": "",
+      "Animals": {
+        "ID": 39
+      },
+      "Injections": [
+        {
+          "ID": 199,
+          "BrainSite": "LV00a-AIP",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.1095 Table 1",
+          "Reference_Figures": "Fig. 2, 3, 4",
+          "Citation": "\"In Case 13, DY (1 injection, 0.2 µl) was injected in the cortical convexity immediately adjacent to the inferior arcuate sulcus.\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.2",
+          "Concentration": "2",
+          "AffectedNeighbours": 1,
+          "MethodicalProblems": 0,
+          "Comments": "Case 20",
+          "AffectedSites": [
+            {
+              "ID": 184,
+              "BrainSite": "PS82-PFG",
+              "PDC_Site": "A",
+              "SiteType": "Area_IsoCtx_3D",
+              "EC": "P",
+              "PDC_EC": "A"
+            }
+          ]
+        },
+        {
+          "ID": 200,
+          "BrainSite": "LV00a-AIP",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.1095 Table 1",
+          "Reference_Figures": "Fig. 3",
+          "Citation": "\"In Case 17l, the cores of the DY and FB injection sites (especially the DY injection site) were rather limited to the superficial layers. \"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "D",
+          "Volume": "3x0.6",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case 17l"
+        },
+        {
+          "ID": 201,
+          "BrainSite": "LV00a-AIP",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.1095 Table 1; 1098",
+          "Reference_Figures": "Fig. 2, 3",
+          "Citation": "\"The locations of the injection sites in AIP are shown in Figure 2. Across the cases, the injection sites varied in size, from relatively large (Case 17r) to relatively small (Case 20), [...] In Cases 17r, 20, and 30l, the injection core involved at least the middle cortical layers and the halo did not extend into the white matter.\"",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "0.2",
+          "Concentration": "2",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case 20",
+          "Results": [
+            {
+              "ID": 245,
+              "Citation": "\"Strong connections were found with areas PF, PFG, and PG of the IPL cortical convexity (Fig. 3, upper part), in full agreement with data from injections in these IPL convexity areas [...] In Cases 20 (Figs 3 and 4, j–o) and 14r (Fig. 3), the labeling tended to be confined to the dorsal part of the gyral cortex, [..] In the lIPS (Fig. 3, lower part), very dense intrinsic labeling extended throughout almost the entire AIP in all cases. The labeling also extended caudally for approximately 4 mm and involved the rostral portion of dorsal LIP (LIPd; Figs 3, 4, m and n, and 5, k and l). This location appears to correspond to the rostral part of LIPd in Blatt et al. (1990)Go, where there is a central visual field representation and fixation-related and/or saccadic-related neuronal activity predominate (Blatt et al. 1990Go; Ben Hamed and Duhamel 2002Go). In addition, clusters of labeled cells or terminals were consistently observed more caudally and deeply in the bank, at about the level of the rostral end of the annectant gyrus (Figs 3, 4, n and o, and 5, m). This labeled zone, which appears to be mostly located within the ventral subdivision of LIP (LIPv, Blatt et al. 1990Go), may correspond to area CIP, identified by Sakata et al. (see, e.g., Tsutsui et al. 2001Go). Some weak labeling was also observed ventral to AIP in VIP (Figs 3 and 5, i–k). [...] In Cases 20, 30l, and 17r, rich labeling was mostly concentrated in 2 zones, one more rostral and medial (Figs 4, f and g, 5, e, and 6) the other more caudal and lateral, close to the lip of the upper bank of the LF (Figs 4, h, 5, g and h, and 6). [...] In all cases, relatively weak labeling was observed in 2 sectors of the superior parietal lobule. One sector was located caudally in the medial bank of the IPS (Fig. 5, l and m) in the location of area MIP. The other was located dorsally in the anterior wall of the parieto-occipital sulcus (Figs 4, p and 5, n), in the dorsal part of area V6A (Galletti et al. 1999Go), that is, in architectonic area V6Ad (Luppino et al. 2005Go). No labeling was observed in other parietal sectors or the occipital extrastriate areas. n all cases, dense labeling was observed in area F5. Furthermore, in agreement with previous observations (Luppino et al. 1999Go), the AIP connections with the agranular frontal cortex were virtually all confined to F5, except for the minor involvement of the caudal PMv area F4 in Case 17r (Fig. 7). The labeling in F4 may reflect the involvement of PFG by the injection site in this case (Rozzi et al. 2006Go). Within F5, dense clusters of labeled cells were observed at different rostrocaudal levels of the posterior bank of the inferior arcuate sulcus and in the immediately adjacent cortical convexity (Figs 4, c and d, 5, c and d, and 7). Accordingly, AIP appears to be connected with a large part of F5, as also expected by the observation of retrograde labeling in AIP following injections in different parts of this premotor area. In Case 30l, very likely because of the high sensitivity of BDA for tracing anterograde projections, some very sparse terminals were also observed in the hand representation of F1 (area 4) and in the rostroventral part of F2 (Figs 3, 5, d, and 7), which contains a further premotor hand representation (Raos et al. 2004Go).",
+              "Reference_Text": "",
+              "Reference_Figures": "",
+              "Hemisphere": "$",
+              "Terminal_vs_Soma": "$",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 4133,
+                  "BrainSite": "PS82-PG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4134,
+                  "BrainSite": "PS82-PF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4135,
+                  "BrainSite": "WBU93-TEO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "A",
+                  "Density": "0",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4136,
+                  "BrainSite": "ZR03-TEpd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "N",
+                  "PDC_EC": "A",
+                  "Density": "0",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4137,
+                  "BrainSite": "SP78-TEm",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "C",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4138,
+                  "BrainSite": "SP78-TEa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4139,
+                  "BrainSite": "PS82-PFG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4140,
+                  "BrainSite": "SMKB95-LIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "A",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4141,
+                  "BrainSite": "BBCGMRal08-CIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4142,
+                  "BrainSite": "KCTEC95-SII",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4143,
+                  "BrainSite": "MLR85-F5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4144,
+                  "BrainSite": "CP94-46",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4145,
+                  "BrainSite": "CP94-12l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4146,
+                  "BrainSite": "SZ95-FEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 40,
+      "Reference_Text": "p.1094-1098",
+      "Reference_Figures": "Fig. 2, 3, 6, 7",
+      "TracerSubstance": "MR",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "60",
+      "Comments": "",
+      "Animals": {
+        "ID": 40
+      },
+      "Injections": [
+        {
+          "ID": 202,
+          "BrainSite": "LV00a-AIP",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p. 1095 Table 1; 1098",
+          "Reference_Figures": "Fig. 2, 3",
+          "Citation": "\"Across the cases, the injection sites varied in size, from relatively large (Case 17r) to relatively small (Case 20), and in location, from relatively caudal (Case 14r) to relatively rostral (e.g., Case 30l). \"",
+          "Hemisphere": "?",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "2x1",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case 14r",
+          "Results": [
+            {
+              "ID": 246,
+              "Citation": "\"\"Strong connections were found with areas PF, PFG, and PG of the IPL cortical convexity (Fig. 3, upper part), in full agreement with data from injections in these IPL convexity areas [...] In Cases 20 (Figs 3 and 4, j–o) and 14r (Fig. 3), the labeling tended to be confined to the dorsal part of the gyral cortex, [..] In the lIPS (Fig. 3, lower part), very dense intrinsic labeling extended throughout almost the entire AIP in all cases. The labeling also extended caudally for approximately 4 mm and involved the rostral portion of dorsal LIP (LIPd; Figs 3, 4, m and n, and 5, k and l). This location appears to correspond to the rostral part of LIPd in Blatt et al. (1990)Go, where there is a central visual field representation and fixation-related and/or saccadic-related neuronal activity predominate (Blatt et al. 1990Go; Ben Hamed and Duhamel 2002Go). In addition, clusters of labeled cells or terminals were consistently observed more caudally and deeply in the bank, at about the level of the rostral end of the annectant gyrus (Figs 3, 4, n and o, and 5, m). This labeled zone, which appears to be mostly located within the ventral subdivision of LIP (LIPv, Blatt et al. 1990Go), may correspond to area CIP, identified by Sakata et al. (see, e.g., Tsutsui et al. 2001Go). Some weak labeling was also observed ventral to AIP in VIP (Figs 3 and 5, i–k). [...] In Cases 20, 30l, and 17r, rich labeling was mostly concentrated in 2 zones, one more rostral and medial (Figs 4, f and g, 5, e, and 6) the other more caudal and lateral, close to the lip of the upper bank of the LF (Figs 4, h, 5, g and h, and 6). [...] In all cases, relatively weak labeling was observed in 2 sectors of the superior parietal lobule. One sector was located caudally in the medial bank of the IPS (Fig. 5, l and m) in the location of area MIP. The other was located dorsally in the anterior wall of the parieto-occipital sulcus (Figs 4, p and 5, n), in the dorsal part of area V6A (Galletti et al. 1999Go), that is, in architectonic area V6Ad (Luppino et al. 2005Go). No labeling was observed in other parietal sectors or the occipital extrastriate areas. n all cases, dense labeling was observed in area F5. Furthermore, in agreement with previous observations (Luppino et al. 1999Go), the AIP connections with the agranular frontal cortex were virtually all confined to F5, except for the minor involvement of the caudal PMv area F4 in Case 17r (Fig. 7). The labeling in F4 may reflect the involvement of PFG by the injection site in this case (Rozzi et al. 2006Go). Within F5, dense clusters of labeled cells were observed at different rostrocaudal levels of the posterior bank of the inferior arcuate sulcus and in the immediately adjacent cortical convexity (Figs 4, c and d, 5, c and d, and 7). Accordingly, AIP appears to be connected with a large part of F5, as also expected by the observation of retrograde labeling in AIP following injections in different parts of this premotor area. In Case 30l, very likely because of the high sensitivity of BDA for tracing anterograde projections, some very sparse terminals were also observed in the hand representation of F1 (area 4) and in the rostroventral part of F2 (Figs 3, 5, d, and 7), which contains a further premotor hand representation (Raos et al. 2004Go).\"",
+              "Reference_Text": "p.1098-1105",
+              "Reference_Figures": "Fig. 3, 6, 7, 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 4147,
+                  "BrainSite": "PS82-PG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4148,
+                  "BrainSite": "PS82-PFG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4149,
+                  "BrainSite": "WBU93-TEO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_2D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4150,
+                  "BrainSite": "ZR03-TEpd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4151,
+                  "BrainSite": "SP78-TEm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4152,
+                  "BrainSite": "SP78-TEa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4153,
+                  "BrainSite": "PS82-PF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4154,
+                  "BrainSite": "SMKB95-LIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4155,
+                  "BrainSite": "BBCGMRal08-CIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4156,
+                  "BrainSite": "KCTEC95-SII",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4157,
+                  "BrainSite": "MLR85-F5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4158,
+                  "BrainSite": "CP94-46",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4159,
+                  "BrainSite": "CP94-12l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4160,
+                  "BrainSite": "SZ95-FEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 41,
+      "Reference_Text": "p.1094-1098",
+      "Reference_Figures": "Fig. 2, 3, 6, 7, 8",
+      "TracerSubstance": "WGA-HRP",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "60",
+      "Comments": "",
+      "Animals": {
+        "ID": 41
+      },
+      "Injections": [
+        {
+          "ID": 203,
+          "BrainSite": "LV00a-AIP",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.1095 Table 1; 1098",
+          "Reference_Figures": "Fig. 3, 6, 7, 8",
+          "Citation": "\"Across the cases, the injection sites varied in size, from relatively large (Case 17r) to relatively small (Case 20), and in location, from relatively caudal (Case 14r) to relatively rostral (e.g., Case 30l). \"",
+          "Hemisphere": "R",
+          "EC": "P",
+          "PDC_EC": "A",
+          "Volume": "7x0.1",
+          "Concentration": "4",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case 17r",
+          "Results": [
+            {
+              "ID": 247,
+              "Citation": "\"Strong connections were found with areas PF, PFG, and PG of the IPL cortical convexity (Fig. 3, upper part), in full agreement with data from injections in these IPL convexity areas [...] In Cases 20 (Figs 3 and 4, j–o) and 14r (Fig. 3), the labeling tended to be confined to the dorsal part of the gyral cortex, [..] In the lIPS (Fig. 3, lower part), very dense intrinsic labeling extended throughout almost the entire AIP in all cases. The labeling also extended caudally for approximately 4 mm and involved the rostral portion of dorsal LIP (LIPd; Figs 3, 4, m and n, and 5, k and l). This location appears to correspond to the rostral part of LIPd in Blatt et al. (1990)Go, where there is a central visual field representation and fixation-related and/or saccadic-related neuronal activity predominate (Blatt et al. 1990Go; Ben Hamed and Duhamel 2002Go). In addition, clusters of labeled cells or terminals were consistently observed more caudally and deeply in the bank, at about the level of the rostral end of the annectant gyrus (Figs 3, 4, n and o, and 5, m). This labeled zone, which appears to be mostly located within the ventral subdivision of LIP (LIPv, Blatt et al. 1990Go), may correspond to area CIP, identified by Sakata et al. (see, e.g., Tsutsui et al. 2001Go). Some weak labeling was also observed ventral to AIP in VIP (Figs 3 and 5, i–k). [...] In Cases 20, 30l, and 17r, rich labeling was mostly concentrated in 2 zones, one more rostral and medial (Figs 4, f and g, 5, e, and 6) the other more caudal and lateral, close to the lip of the upper bank of the LF (Figs 4, h, 5, g and h, and 6). [...] In all cases, relatively weak labeling was observed in 2 sectors of the superior parietal lobule. One sector was located caudally in the medial bank of the IPS (Fig. 5, l and m) in the location of area MIP. The other was located dorsally in the anterior wall of the parieto-occipital sulcus (Figs 4, p and 5, n), in the dorsal part of area V6A (Galletti et al. 1999Go), that is, in architectonic area V6Ad (Luppino et al. 2005Go). No labeling was observed in other parietal sectors or the occipital extrastriate areas. n all cases, dense labeling was observed in area F5. Furthermore, in agreement with previous observations (Luppino et al. 1999Go), the AIP connections with the agranular frontal cortex were virtually all confined to F5, except for the minor involvement of the caudal PMv area F4 in Case 17r (Fig. 7). The labeling in F4 may reflect the involvement of PFG by the injection site in this case (Rozzi et al. 2006Go). Within F5, dense clusters of labeled cells were observed at different rostrocaudal levels of the posterior bank of the inferior arcuate sulcus and in the immediately adjacent cortical convexity (Figs 4, c and d, 5, c and d, and 7). Accordingly, AIP appears to be connected with a large part of F5, as also expected by the observation of retrograde labeling in AIP following injections in different parts of this premotor area. In Case 30l, very likely because of the high sensitivity of BDA for tracing anterograde projections, some very sparse terminals were also observed in the hand representation of F1 (area 4) and in the rostroventral part of F2 (Figs 3, 5, d, and 7), which contains a further premotor hand representation (Raos et al. 2004Go).\"",
+              "Reference_Text": "p.1098-1105",
+              "Reference_Figures": "Fig. 3, 6, 7, 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "S",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 4161,
+                  "BrainSite": "PS82-PG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4162,
+                  "BrainSite": "PS82-PFG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4163,
+                  "BrainSite": "WBU93-TEO",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4164,
+                  "BrainSite": "ZR03-TEpd",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4165,
+                  "BrainSite": "SP78-TEm",
+                  "PDC_Site": "C",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "E",
+                  "Density": "X",
+                  "PDC_Density": "C",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4166,
+                  "BrainSite": "SP78-TEa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4167,
+                  "BrainSite": "PS82-PF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "3",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4168,
+                  "BrainSite": "SMKB95-LIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4169,
+                  "BrainSite": "BBCGMRal08-CIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4170,
+                  "BrainSite": "KCTEC95-SII",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4171,
+                  "BrainSite": "MLR85-F5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4172,
+                  "BrainSite": "CP94-46",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4173,
+                  "BrainSite": "CP94-12l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4174,
+                  "BrainSite": "SZ95-FEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            },
+            {
+              "ID": 248,
+              "Citation": "",
+              "Reference_Text": "p.1098-1105",
+              "Reference_Figures": "Fig. 3, 6, 7, 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "The same sights are labeled anterogradely as they are retrogradely (statement above)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": 42,
+      "Reference_Text": "p.1094-1098",
+      "Reference_Figures": "Fig. 2, 3, 5, 6, 7, 8",
+      "TracerSubstance": "BDA",
+      "BilateralUse_Tracer": 0,
+      "InjectionMethod": "P",
+      "Thickness_Sections": "60",
+      "Comments": "",
+      "Animals": {
+        "ID": 42
+      },
+      "Injections": [
+        {
+          "ID": 204,
+          "BrainSite": "LV00a-AIP",
+          "PDC_Site": "A",
+          "SiteType": "Area_IsoCtx_3D",
+          "Reference_Text": "p.1098",
+          "Reference_Figures": "Fig. 2, 3, 5, 6, 7, 8",
+          "Citation": "-",
+          "Hemisphere": "L",
+          "EC": "P",
+          "PDC_EC": "H",
+          "Volume": "4x1",
+          "Concentration": "10",
+          "AffectedNeighbours": 0,
+          "MethodicalProblems": 0,
+          "Comments": "Case 30l",
+          "Results": [
+            {
+              "ID": 249,
+              "Citation": "",
+              "Reference_Text": "p.1098-1105",
+              "Reference_Figures": "Fig. 2, 3, 5, 6, 7, 8",
+              "Hemisphere": "I",
+              "Terminal_vs_Soma": "T",
+              "Comments": "",
+              "LabelledSites": [
+                {
+                  "ID": 4175,
+                  "BrainSite": "PS82-PG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4176,
+                  "BrainSite": "PS82-PFG",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4177,
+                  "BrainSite": "SP78-TEm",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4178,
+                  "BrainSite": "SP78-TEa",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4179,
+                  "BrainSite": "PS82-PF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4180,
+                  "BrainSite": "SMKB95-LIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4181,
+                  "BrainSite": "BBCGMRal08-CIP",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4182,
+                  "BrainSite": "KCTEC95-SII",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4183,
+                  "BrainSite": "CP94-46",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4184,
+                  "BrainSite": "MLR85-F5",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4185,
+                  "BrainSite": "CP94-12l",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                },
+                {
+                  "ID": 4186,
+                  "BrainSite": "SZ95-FEF",
+                  "PDC_Site": "A",
+                  "SiteType": "Area_IsoCtx_3D",
+                  "EC": "P",
+                  "PDC_EC": "D",
+                  "Density": "X",
+                  "PDC_Density": "A",
+                  "QuantitativeData": 0,
+                  "Comments": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

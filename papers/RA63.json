@@ -1,0 +1,218 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 303,
+  "TextID": "RA63",
+  "Summary": "Roberts, TS et al. (RA63)",
+  "Title": "Insular and opercular cortex and its thalamic projection in Macaca mulatta",
+  "Abstract": "",
+  "Year": 1963,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Roberts, TS",
+    "Akert, K"
+  ],
+  "JournalArticle": {
+    "ID": 287,
+    "PMID": 0,
+    "Journal": "Schweiz. Arch. Neurol. Neurochir. Psychiatr.",
+    "Volume": "92",
+    "Pages": "1-43"
+  },
+  "BrainMap": {
+    "ID": 303,
+    "BrainMap": "RA63",
+    "Delineation_BrainSites": 11,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 212,
+      "Region_Parcellation": "Insular and opercular cortex"
+    },
+    "BrainSites": [
+      {
+        "ID": 5594,
+        "BrainSite": "RA63-1",
+        "Acronym": "1 - AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5595,
+        "BrainSite": "RA63-1-2",
+        "Acronym": "1-2 - OPERCULAR PART OF SOMATOSENSORY AREAS 1 AND ",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5596,
+        "BrainSite": "RA63-SSII",
+        "Acronym": "SSII - SECONDARY SOMATOSENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5597,
+        "BrainSite": "RA63-2",
+        "Acronym": "2 - AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5598,
+        "BrainSite": "RA63-3",
+        "Acronym": "3 - AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5599,
+        "BrainSite": "RA63-Allo",
+        "Acronym": "ALLO - ",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5600,
+        "BrainSite": "RA63-InsA",
+        "Acronym": "INSA - AGRANULAR INSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5601,
+        "BrainSite": "RA63-InsD",
+        "Acronym": "INSD - DYSGRANULAR INSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5602,
+        "BrainSite": "RA63-InsG",
+        "Acronym": "INSG - GRANULAR INSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5603,
+        "BrainSite": "RA63-OFO",
+        "Acronym": "OFO - ORBITOFRONTAL OPERCULAR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5604,
+        "BrainSite": "RA63-PrCO",
+        "Acronym": "PRCO - PRECENTRAL OPERCULAR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 6390,
+      "BrainSite_A": "RA63-InsA",
+      "BrainSite_B": "BB47-IA",
+      "RelationCode": "I",
+      "Reference_Text": "p. 12",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 6391,
+      "BrainSite_A": "RA63-OFO",
+      "BrainSite_B": "VV19-6b-beta",
+      "RelationCode": "I",
+      "Reference_Text": "p. 6",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 6392,
+      "BrainSite_A": "RA63-PrCO",
+      "BrainSite_B": "VV19-6b-alpha",
+      "RelationCode": "I",
+      "Reference_Text": "p. 7",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 6393,
+      "BrainSite_A": "RA63-SSII",
+      "BrainSite_B": "WF46-SII",
+      "RelationCode": "I",
+      "Reference_Text": "p. 9",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "ID": 6394,
+      "BrainSite_A": "RA63-3",
+      "BrainSite_B": "VV19-3a",
+      "RelationCode": "L",
+      "Reference_Text": "p. 8",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 6395,
+      "BrainSite_A": "RA63-3",
+      "BrainSite_B": "VV19-3b",
+      "RelationCode": "L",
+      "Reference_Text": "p. 8",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 6396,
+      "BrainSite_A": "RA63-1-2",
+      "BrainSite_B": "B05-1",
+      "RelationCode": "O",
+      "Reference_Text": "p. 8",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 6397,
+      "BrainSite_A": "RA63-1-2",
+      "BrainSite_B": "B05-2",
+      "RelationCode": "O",
+      "Reference_Text": "p. 8",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 6398,
+      "BrainSite_A": "RA63-1",
+      "BrainSite_B": "B05-1",
+      "RelationCode": "S",
+      "Reference_Text": "p. 8",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    },
+    {
+      "ID": 6399,
+      "BrainSite_A": "RA63-2",
+      "BrainSite_B": "B05-2",
+      "RelationCode": "S",
+      "Reference_Text": "p. 8",
+      "Reference_Figures": "-",
+      "PDC_Relation": "E",
+      "Citation": "-"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "ID": 286,
+  "TextID": "PM59",
+  "Summary": "Powell, TPS et al. (PM59)",
+  "Title": "The cytoarchitecture of the postcentral gyrus of the monkey Macaca mulatta.",
+  "Abstract": "",
+  "Year": 1959,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_MappingData": "?",
+  "Status_Proofreading_TracingData": "?",
+  "Status_Proofreading_MappingData": "?",
+  "Authors": [
+    "Powell, TPS",
+    "Mountcastle, VB"
+  ],
+  "JournalArticle": {
+    "ID": 274,
+    "PMID": 0,
+    "Journal": "Bull. Johns Hopkins Hosp.",
+    "Volume": "105",
+    "Pages": "108-132"
+  },
+  "BrainMap": {
+    "ID": 286,
+    "BrainMap": "PM59",
+    "Delineation_BrainSites": 4,
+    "UnspecificAdoption_BrainSites": 0,
+    "Delineation": {
+      "ID": 201,
+      "Region_Parcellation": "Postcentral gyrus"
+    },
+    "Methods": [
+      {
+        "ID": 304,
+        "Criterion": "Cytoarchitecture"
+      }
+    ],
+    "BrainSites": [
+      {
+        "ID": 5269,
+        "BrainSite": "PM59-1",
+        "Acronym": "1 - AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5270,
+        "BrainSite": "PM59-2",
+        "Acronym": "2 - AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5271,
+        "BrainSite": "PM59-3",
+        "Acronym": "3 - AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "ID": 5272,
+        "BrainSite": "PM59-3a",
+        "Acronym": "3A - POSTCENTRAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "ID": 6111,
+      "BrainSite_A": "BB47-PA",
+      "BrainSite_B": "VV19-3a",
+      "RelationCode": "I",
+      "Reference_Text": "p. 111",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "p. 111: \"The junction with cortex of area 4 anteriorly is not sharp, but is marked by a short area of transition labelled 3a by the Vogts and PA by Bonin and Bailey.\""
+    },
+    {
+      "ID": 6112,
+      "BrainSite_A": "PM59-3",
+      "BrainSite_B": "BB47-PB",
+      "RelationCode": "I",
+      "Reference_Text": "p. 112",
+      "Reference_Figures": "2-5",
+      "PDC_Relation": "K",
+      "Citation": "p. 112: \"...[area 3] is exposed on the surface of the brain only in the medial part of the postcentral gyrus where the central sulcus is either quite shallow or completely absent. Over the rest of the gyrus it forms the posterior wall of the sulcus.\""
+    },
+    {
+      "ID": 6113,
+      "BrainSite_A": "PM59-3a",
+      "BrainSite_B": "BB47-PA",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 111-112",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "p. 111: \"The junction with cortex of area 4 anteriorly is not sharp, but is marked by a short area of transition labelled 3a by the Vogts and PA by Bonin and Bailey.\" p. 112: \" In the transition zone between areas 3 and 4, area 3a,...\""
+    },
+    {
+      "ID": 6114,
+      "BrainSite_A": "PM59-3a",
+      "BrainSite_B": "VV19-3a",
+      "RelationCode": "I",
+      "Reference_Text": "pp. 111-112",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "p. 111: \"The junction with cortex of area 4 anteriorly is not sharp, but is marked by a short area of transition labelled 3a by the Vogts and PA by Bonin and Bailey.\" p. 112: \" In the transition zone between areas 3 and 4, area 3a,...\""
+    },
+    {
+      "ID": 6115,
+      "BrainSite_A": "BB47-PC",
+      "BrainSite_B": "B05-1",
+      "RelationCode": "L",
+      "Reference_Text": "p. 109",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "p. 109: \"Brodmann...recognized three subdivisions, areas 3, 1, and 2 respectively from before backwards, but...Bonin and Bailey...could not distinguish a separate area 2...\""
+    },
+    {
+      "ID": 6116,
+      "BrainSite_A": "BB47-PC",
+      "BrainSite_B": "B05-2",
+      "RelationCode": "L",
+      "Reference_Text": "p. 109",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "p. 109: \"Brodmann...recognized three subdivisions, areas 3, 1, and 2 respectively from before backwards, but...Bonin and Bailey...could not distinguish a separate area 2...\""
+    },
+    {
+      "ID": 6117,
+      "BrainSite_A": "PM59-1",
+      "BrainSite_B": "B05-1",
+      "RelationCode": "S",
+      "Reference_Text": "p. 117",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "p. 117: \"Our map of the sensory cortex and the criteria used for distinguishing the three areas agree closely with the original description of Brodmann [B05]...\"",
+      "Comments": "A comparison of PM59, Fig. 1 and Brodmann's map shows that the latter assigns a much lower ventral border to area 3."
+    },
+    {
+      "ID": 6118,
+      "BrainSite_A": "PM59-2",
+      "BrainSite_B": "B05-2",
+      "RelationCode": "S",
+      "Reference_Text": "p. 117",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "p. 117: \"Our map of the sensory cortex and the criteria used for distinguishing the three areas agree closely with the original description of Brodmann [B05]...\"",
+      "Comments": "A comparison of PM59, Fig. 1 and Brodmann's map shows that the latter assigns a much lower ventral border to area 3."
+    },
+    {
+      "ID": 6119,
+      "BrainSite_A": "PM59-3",
+      "BrainSite_B": "B05-3",
+      "RelationCode": "S",
+      "Reference_Text": "p. 117",
+      "Reference_Figures": "1",
+      "PDC_Relation": "E",
+      "Citation": "p. 117: \"Our map of the sensory cortex and the criteria used for distinguishing the three areas agree closely with the original description of Brodmann [B05]...\"",
+      "Comments": "A comparison of PM59, Fig. 1 and Brodmann's map shows that the latter assigns a much lower ventral border to area 3."
+    }
+  ]
+}
