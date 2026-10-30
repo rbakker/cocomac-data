@@ -13,7 +13,6 @@
   "Status_DataEntry_MappingData": "?",
   "Status_Proofreading_TracingData": "?",
   "Status_Proofreading_MappingData": "?",
-  "Comments": "",
   "Authors": [
     "Vann, SD",
     "Saunders, RC",
@@ -24,7 +23,6 @@
     "PMID": 17880392,
     "Journal": "Eur. J. Neurosci.",
     "Volume": "26",
-    "Number": "",
     "Pages": "1575-1586"
   },
   "BrainMap": {
@@ -38,7 +36,6 @@
       "Reference_Figures": "Fig.1",
       "Region_Parcellation": "Mammillary bodies",
       "Citation": "\"The primate mammillary bodies are located at the base of the brain in the posterior hypothalamus (Fig. 1A) and comprise two main nuclear groups, the medial and lateral mamillary nuclei (Rose, 1939; Veazey et al., 1982a). By far the larger of the two is the medial mammillary nucleus, which is surrounded by a dense, fiber capsule (Fig. 1B–D). The major afferent tract is the postcommissural fornix, which can be traced running into the rostral part of the medial mammillary nucleus. The mammillothalamic tract, the primary efferent tract, exits from the dorsal half of the same nucleus (Fig. 1A). Using the descriptions of the cynomolgus monkey brain by Veazey et al. (1982a), three cytoarchitectonic divisions can be observed within the medial mammillary nucleus: pars medialis, pars basalis and pars lateralis (Fig. 1B and 1D, see also Rose, 1939). Pars medialis is distinctive as it contains the largest neurons within the medial mammillary nucleus, while the cells in pars basalis are among the smallest in the posterior hypothalamus (Fig. 1B and D). The third component, pars lateralis, is the largest subdivision and occupies the lateral half of the medial nucleus. The medial and central parts of pars lateralis are distinguished from pars medialis by the lower density of cells, mainly as a consequence of the large number of fibers in this more lateral part of the medial nucleus. As a consequence there is not a sharp border with pars medialis. In the caudal half of the medial mammillary nucleus the more dorsal cells in pars lateralis form a distinctive 'cap' where they appear more densely aggregated (Fig. 1). This cap is sometimes more visible in myelin stained sections due to a reduction in fiber density (Fig. 1C).\"",
-      "ImportantNewBrainSites": "",
       "RelatedMaps": "R39",
       "Comments": "R39 has to be entered into database. No methods of delineation described, it is uncertain if they adopted these results or if they detected the delineation by own experimental approach."
     },
@@ -89,13 +86,10 @@
       "BilateralUse_Tracer": 0,
       "InjectionMethod": "P",
       "Thickness_Sections": "40",
-      "Comments": "",
       "Animals": {
         "ID": 698,
         "Nbr_AllAnimals": "3",
         "Nbr_AllFemaleAnimals": "?",
-        "AgeRange": "",
-        "WeightRange": "",
         "Comments": "Monkeys are decribed as adult, no specific age range is given.",
         "Details": [
           {
@@ -111,7 +105,7 @@
           "ID": 2984,
           "BrainSite": "O52-MD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1583",
           "Reference_Figures": "Fig. 3",
           "Citation": "\"Additional information came from three cases with fluorescent tracer injections (BRh1, BRh2, BRh6), where nucleus medialis dorsalis was the only target for one specific tracer.\"",
@@ -128,7 +122,7 @@
           "ID": 2985,
           "BrainSite": "O52-AM",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1580",
           "Reference_Figures": "Fig. 2",
           "Citation": "\"Very striking evidence of a topographic projection from the medial mammillary nucleus was found in case BRh2 after an injection of Fb placed in the mid anterior–posterior level of nucleus anterior medialis just lateral to the midline (Fig. 2).\"",
@@ -148,55 +142,50 @@
               "Reference_Figures": "Fig.4;5",
               "Hemisphere": "I",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40219,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "E",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40220,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "E",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40221,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "E",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40222,
                   "BrainSite": "VSA07-MMBlcap",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "C",
                   "PDC_EC": "D",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             },
@@ -207,31 +196,28 @@
               "Reference_Figures": "Fig.4",
               "Hemisphere": "C",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40223,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40224,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "D",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -256,7 +242,7 @@
               "ID": 1479,
               "BrainSite": "O52-AM",
               "PDC_Site": "A",
-              "SiteType": "Nucleus_SubCtx_3D",
+              "SiteType": "Nucl_SubCtx_3D",
               "EC": "P",
               "PDC_EC": "A"
             },
@@ -264,7 +250,7 @@
               "ID": 1480,
               "BrainSite": "O52-AD",
               "PDC_Site": "F",
-              "SiteType": "Nucleus_SubCtx_3D",
+              "SiteType": "Nucl_SubCtx_3D",
               "EC": "X",
               "PDC_EC": "F"
             }
@@ -277,67 +263,61 @@
               "Reference_Figures": "Fig.5E;7",
               "Hemisphere": "I",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40225,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40226,
                   "BrainSite": "VSA07-MMBb",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40227,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40228,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40229,
                   "BrainSite": "VSA07-MMBlcap",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             },
@@ -348,43 +328,39 @@
               "Reference_Figures": "Fig.5E;7",
               "Hemisphere": "C",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40230,
                   "BrainSite": "VSA07-MMBb",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40231,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40232,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -404,16 +380,12 @@
       "Animals": {
         "ID": 699,
         "Nbr_AllAnimals": "3",
-        "Nbr_AllFemaleAnimals": "",
-        "AgeRange": "",
-        "WeightRange": "",
         "Comments": "Adult",
         "Details": [
           {
             "ID": 722,
             "MacaqueSpecies": "Macaca mulatta",
-            "Gender": "$",
-            "Nbr": ""
+            "Gender": "$"
           }
         ]
       },
@@ -422,7 +394,7 @@
           "ID": 2987,
           "BrainSite": "O52-MD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576, 1581",
           "Reference_Figures": "Figs. 2, 6",
           "Citation": "\"In animals BRh3 and BRh4, separate injections were placed in the anterior thalamic nuclei and nucleus medialis dorsalis in the same hemisphere, but using different tracers (Fb and Dy). This procedure was then repeated in the opposite hemisphere, ensuring that the anterior thalamic nuclei were injected with Fb in one hemisphere and Dy in the other hemisphere (Table 1). [...] While case BRh3 had an injection of Fb centered in the nucleus anterior medialis, the injection tract clearly severed the mammillothalamic tract (Fig. 2).\"",
@@ -439,7 +411,7 @@
           "ID": 2988,
           "BrainSite": "O52-AM",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p. 1576, 1581",
           "Reference_Figures": "Figs. 2, 6",
           "Citation": "\"While case BRh3 had an injection of Fb centered in the nucleus anterior medialis, the injection tract clearly severed the mammillothalamic tract (Fig. 2). \"",
@@ -459,67 +431,61 @@
               "Reference_Figures": "Fig. 6",
               "Hemisphere": "I",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40233,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40234,
                   "BrainSite": "VSA07-MMBb",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40235,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40236,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "X",
                   "PDC_EC": "D",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40237,
                   "BrainSite": "VSA07-MMBlcap",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "X",
                   "PDC_EC": "D",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -529,7 +495,7 @@
           "ID": 2989,
           "BrainSite": "O52-AV",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576, 1581-1582",
           "Reference_Figures": "Figs. 2, 6",
           "Citation": "\"In animals BRh3 and BRh4, separate injections were placed in the anterior thalamic nuclei and nucleus medialis dorsalis in the same hemisphere, but using different tracers (Fb and Dy). [...] In case BRh4 an injection of Fb was centered in the mid anterior–posterior level of nucleus anterior ventralis, and is likely to have extended into adjacent parts of nuclei anterior dorsalis and anterior medialis (Fig. 2).",
@@ -546,7 +512,7 @@
               "ID": 1481,
               "BrainSite": "O52-AM",
               "PDC_Site": "A",
-              "SiteType": "Nucleus_SubCtx_3D",
+              "SiteType": "Nucl_SubCtx_3D",
               "EC": "P",
               "PDC_EC": "A"
             }
@@ -559,67 +525,61 @@
               "Reference_Figures": "5D;6",
               "Hemisphere": "I",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40238,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40239,
                   "BrainSite": "VSA07-MMBb",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40240,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40241,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40242,
                   "BrainSite": "VSA07-MMBlcap",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -629,7 +589,7 @@
           "ID": 2990,
           "BrainSite": "O52-MD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p. 1576 Table 1",
           "Reference_Figures": "Figs. 2, 3",
           "Citation": "-",
@@ -644,12 +604,9 @@
           "Results": [
             {
               "ID": 3498,
-              "Citation": "",
               "Reference_Text": "p.1576 (table 1)",
-              "Reference_Figures": "",
               "Hemisphere": "I",
-              "Terminal_vs_Soma": "S",
-              "Comments": ""
+              "Terminal_vs_Soma": "S"
             }
           ]
         }
@@ -663,14 +620,9 @@
       "BilateralUse_Tracer": 0,
       "InjectionMethod": "P",
       "Thickness_Sections": "40",
-      "Comments": "",
       "Animals": {
         "ID": 700,
         "Nbr_AllAnimals": "2",
-        "Nbr_AllFemaleAnimals": "",
-        "AgeRange": "",
-        "WeightRange": "",
-        "Comments": "",
         "Details": [
           {
             "ID": 723,
@@ -700,7 +652,7 @@
               "ID": 1482,
               "BrainSite": "O52-ML",
               "PDC_Site": "A",
-              "SiteType": "Nucleus_SubCtx_3D",
+              "SiteType": "Nucl_SubCtx_3D",
               "EC": "P",
               "PDC_EC": "A"
             }
@@ -710,7 +662,7 @@
           "ID": 2992,
           "BrainSite": "O52-LD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576, 1583",
           "Reference_Figures": "Fig. 3",
           "Citation": "\"In case BRh5, bilateral injections (one Fb, the other Dy) were placed in nucleus lateralis dorsalis in opposite hemispheres, [...] Two animals received bilateral injections of fluorescent tracers centered in nucleus lateralis dorsalis (BRh5, BRh6; Fig. 3). BRh5 had Dy in the left and Fb in the right nucleus lateralis dorsalis, as well as Fb in nucleus anterior ventralis (Table 1)",
@@ -727,22 +679,19 @@
               "ID": 3499,
               "Citation": "\"BRh5 had Dy in the left and Fb in the right nucleus lateralis dorsalis, as well as Fb in nucleus anterior ventralis (Table 1). Potential mammillary inputs to nucleus lateralis dorsalis can therefore only be inferred from the Dy injection in BRh5. While no Dy-positive cells were seen in the medial mammillary nucleus, a few Dy-positive cells were present in the lateral nucleus of the mammillary bodies.\"",
               "Reference_Text": "p.1576 (table 1);1583",
-              "Reference_Figures": "",
               "Hemisphere": "I",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40243,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "F",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "G",
                   "Density": "1",
                   "PDC_Density": "F",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -762,10 +711,6 @@
       "Animals": {
         "ID": 701,
         "Nbr_AllAnimals": "3",
-        "Nbr_AllFemaleAnimals": "",
-        "AgeRange": "",
-        "WeightRange": "",
-        "Comments": "",
         "Details": [
           {
             "ID": 724,
@@ -780,7 +725,7 @@
           "ID": 2993,
           "BrainSite": "O52-AV",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p. 1576, 1582",
           "Reference_Figures": "Figs. 2, 5, 6",
           "Citation": "\"A very similar pattern of retrograde label was found across the medial mammillary nucleus in case BRh3, which had a Dy injection involving the more medial parts of nucleus anterior ventralis (Figs 5C and 6).",
@@ -806,61 +751,56 @@
                   "ID": 40244,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "E",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40245,
                   "BrainSite": "VSA07-MMBb",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "E",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40246,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "E",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40247,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "E",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40248,
                   "BrainSite": "VSA07-MMBlcap",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "E",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -870,7 +810,7 @@
           "ID": 2994,
           "BrainSite": "O52-MD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576",
           "Reference_Figures": "Fig.3",
           "Citation": "\"In animals BRh3 and BRh4, separate injections were placed in the anterior thalamic nuclei and nucleus medialis dorsalis in the same hemisphere, but using different tracers (Fb and Dy)",
@@ -887,7 +827,7 @@
           "ID": 2995,
           "BrainSite": "O52-MD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576",
           "Reference_Figures": "Fig. 3",
           "Citation": "\"In animals BRh3 and BRh4, separate injections were placed in the anterior thalamic nuclei and nucleus medialis dorsalis in the same hemisphere, but using different tracers (Fb and Dy)\"",
@@ -904,7 +844,7 @@
           "ID": 2996,
           "BrainSite": "O52-AM",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576, 1581",
           "Reference_Figures": "Fig.2",
           "Citation": "\"In case BRh4, the Dy injection (Fig. 2) was centered in the caudal part of the nucleus anterior medialis,\"",
@@ -924,55 +864,50 @@
               "Reference_Figures": "Figs.4;5A",
               "Hemisphere": "I",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40249,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40250,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40251,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40252,
                   "BrainSite": "VSA07-MMBlcap",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -982,7 +917,7 @@
           "ID": 2997,
           "BrainSite": "O52-LD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576, 1583",
           "Reference_Figures": "Fig.3",
           "Citation": "BRh6 had bilateral injections of Dy in nucleus lateralis dorsalis, and an injection of Fb along the midline involving the midline thalamic nuclei and the nucleus medialis dorsalis (Table 1).\"",
@@ -999,22 +934,19 @@
               "ID": 3502,
               "Citation": "\"BRh6 had bilateral injections of Dy in nucleus lateralis dorsalis, and an injection of Fb along the midline involving the midline thalamic nuclei and the nucleus medialis dorsalis (Table 1). Once again, only a very few Dy cells were found in lateral nucleus of the mammillary bodies and none in medial mammillary nucleus.\"",
               "Reference_Text": "p.1583",
-              "Reference_Figures": "",
               "Hemisphere": "I",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40253,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "F",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "G",
                   "Density": "1",
                   "PDC_Density": "F",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -1024,7 +956,7 @@
           "ID": 2998,
           "BrainSite": "O52-LD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576, 1583",
           "Reference_Figures": "Fig. 3",
           "Citation": "\"BRh6 had bilateral injections of Dy in nucleus lateralis dorsalis, and an injection of Fb along the midline involving the midline thalamic nuclei and the nucleus medialis dorsalis (Table 1).\"",
@@ -1041,22 +973,19 @@
               "ID": 3503,
               "Citation": "\"BRh6 had bilateral injections of Dy in nucleus lateralis dorsalis, and an injection of Fb along the midline involving the midline thalamic nuclei and the nucleus medialis dorsalis (Table 1). Once again, only a very few Dy cells were found in lateral nucleus of the mammillary bodies and none in medial mammillary nucleus.\"",
               "Reference_Text": "p.1583",
-              "Reference_Figures": "",
               "Hemisphere": "I",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40254,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "F",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "G",
                   "Density": "1",
                   "PDC_Density": "F",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -1072,12 +1001,9 @@
       "BilateralUse_Tracer": 0,
       "InjectionMethod": "P",
       "Thickness_Sections": "40",
-      "Comments": "",
       "Animals": {
         "ID": 702,
         "Nbr_AllAnimals": "6",
-        "Nbr_AllFemaleAnimals": "",
-        "AgeRange": "",
         "WeightRange": "3.5-6.8",
         "Comments": "Adult monkeys",
         "Details": [
@@ -1094,7 +1020,7 @@
           "ID": 2999,
           "BrainSite": "O52-AM",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1577",
           "Reference_Figures": "Fig. 2",
           "Citation": "\"In three cases (ACy1, ACy2, ACy26) the injection tract was in or very close to the midline at the level of the anterior thalamic nuclei.[...]Four cases received a single injection of 40% HRP (Sigma, type IV) with a 1-µL Hamilton syringe. The volume injected ranged from 0.13 µL (ACy2) to 0.15 µL (ACy3, ACy5) to 0.22 µL (ACy1).\"",
@@ -1111,7 +1037,7 @@
               "ID": 1483,
               "BrainSite": "O52-Re",
               "PDC_Site": "A",
-              "SiteType": "Nucleus_SubCtx_3D",
+              "SiteType": "Nucl_SubCtx_3D",
               "EC": "P",
               "PDC_EC": "A"
             },
@@ -1119,7 +1045,7 @@
               "ID": 1484,
               "BrainSite": "O52-MD",
               "PDC_Site": "A",
-              "SiteType": "Nucleus_SubCtx_3D",
+              "SiteType": "Nucl_SubCtx_3D",
               "EC": "P",
               "PDC_EC": "A"
             }
@@ -1132,67 +1058,61 @@
               "Reference_Figures": "Fig.4",
               "Hemisphere": "?",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40255,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40256,
                   "BrainSite": "VSA07-MMBb",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40257,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40258,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40259,
                   "BrainSite": "VSA07-MMBlcap",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -1202,7 +1122,7 @@
           "ID": 3000,
           "BrainSite": "O52-AM",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1577",
           "Reference_Figures": "Fig. 2",
           "Citation": "\"In three cases (ACy1, ACy2, ACy26) the injection tract was in or very close to the midline at the level of the anterior thalamic nuclei.\"",
@@ -1222,55 +1142,50 @@
               "Reference_Figures": "Fig.4",
               "Hemisphere": "I",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40260,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40261,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40262,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40263,
                   "BrainSite": "VSA07-MMBlcap",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "C",
                   "PDC_EC": "A",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             },
@@ -1281,55 +1196,50 @@
               "Reference_Figures": "Fig.4",
               "Hemisphere": "C",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40264,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40265,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40266,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "A",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40267,
                   "BrainSite": "VSA07-MMBlcap",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "C",
                   "PDC_EC": "A",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -1339,7 +1249,7 @@
           "ID": 3001,
           "BrainSite": "O52-MD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576-1577",
           "Reference_Figures": "Fig. 3",
           "Citation": "\"In the remaining three cases (ACy3, ACy5, ACy7) the HRP injections were targeted at the magnocellular part of nucleus medialis dorsalis.\"",
@@ -1356,22 +1266,19 @@
               "ID": 3507,
               "Citation": "\"Consistent with this finding, an extremely small number of HRP-positive cells were seen in the lateral nucleus of the mammillary bodies in cases ACy3 and ACy5.\"",
               "Reference_Text": "p.1583",
-              "Reference_Figures": "",
               "Hemisphere": "?",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40268,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "F",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "F",
                   "Density": "1",
                   "PDC_Density": "F",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -1381,7 +1288,7 @@
           "ID": 3002,
           "BrainSite": "O52-MD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1577-1578",
           "Reference_Figures": "Fig.3",
           "Citation": "\"In the remaining three cases (ACy3, ACy5, ACy7) the HRP injections were targeted at the magnocellular part of nucleus medialis dorsalis.\"",
@@ -1398,22 +1305,19 @@
               "ID": 3508,
               "Citation": "\"Consistent with this finding, an extremely small number of HRP-positive cells were seen in the lateral nucleus of the mammillary bodies in cases ACy3 and ACy5.\"",
               "Reference_Text": "p.1583",
-              "Reference_Figures": "",
               "Hemisphere": "?",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40269,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "F",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "G",
                   "Density": "1",
                   "PDC_Density": "F",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -1423,7 +1327,7 @@
           "ID": 3003,
           "BrainSite": "O52-Re",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576-1577",
           "Reference_Figures": "Fig. 2",
           "Citation": "\"In animal ACy7 a 10% solution of HRP in Tris buffer was delivered iontophoretically through a glass pipette, while in ACy26 the injection consisted of 0.09 µL of a 4% solution of HRP\"",
@@ -1446,7 +1350,6 @@
       "BilateralUse_Tracer": 0,
       "InjectionMethod": "I",
       "Thickness_Sections": "40",
-      "Comments": "",
       "Animals": {
         "ID": 703
       },
@@ -1455,24 +1358,22 @@
           "ID": 3004,
           "BrainSite": "O52-MD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1577-1578",
           "Reference_Figures": "Fig.3",
           "Citation": "\"In the remaining three cases (ACy3, ACy5, ACy7) the HRP injections were targeted at the magnocellular part of nucleus medialis dorsalis.\"",
           "Hemisphere": "?",
           "EC": "P",
           "PDC_EC": "A",
-          "Volume": "",
           "Concentration": "10",
           "AffectedNeighbours": 1,
           "MethodicalProblems": 0,
-          "Comments": "",
           "AffectedSites": [
             {
               "ID": 1485,
               "BrainSite": "O52-AM",
               "PDC_Site": "A",
-              "SiteType": "Nucleus_SubCtx_3D",
+              "SiteType": "Nucl_SubCtx_3D",
               "EC": "P",
               "PDC_EC": "E"
             }
@@ -1485,55 +1386,50 @@
               "Reference_Figures": "Fig.5F;7",
               "Hemisphere": "?",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40270,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "2",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40271,
                   "BrainSite": "VSA07-MMBm",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40272,
                   "BrainSite": "VSA07-MMBl",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "3",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 },
                 {
                   "ID": 40273,
                   "BrainSite": "VSA07-MMBlcap",
                   "PDC_Site": "A",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
                   "PDC_Density": "A",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
@@ -1549,7 +1445,6 @@
       "BilateralUse_Tracer": 1,
       "InjectionMethod": "P",
       "Thickness_Sections": "40",
-      "Comments": "",
       "Animals": {
         "ID": 704
       },
@@ -1558,7 +1453,7 @@
           "ID": 3005,
           "BrainSite": "O52-MD",
           "PDC_Site": "A",
-          "SiteType": "Nucleus_SubCtx_3D",
+          "SiteType": "Nucl_SubCtx_3D",
           "Reference_Text": "p.1576 Table 1, 1583",
           "Reference_Figures": "Fig.3",
           "Citation": "\"Finally, in BRh6, two injections (one Fb, the other Dy) were placed in nucleus lateralis dorsalis in opposite hemispheres, while an injection of Fb was placed in the midline and so involved the most medial portion of medialis dorsalis in both hemispheres (Table 1).\"",
@@ -1575,22 +1470,19 @@
               "ID": 3510,
               "Citation": "\"In case BRh6, with a Fb injection into midline thalamus and nucleus medialis dorsalis, a couple of cells were present in lateral nucleus of the mammillary bodies.\"",
               "Reference_Text": "p.1576 Table 1, 1583",
-              "Reference_Figures": "",
               "Hemisphere": "I",
               "Terminal_vs_Soma": "S",
-              "Comments": "",
               "LabelledSites": [
                 {
                   "ID": 40274,
                   "BrainSite": "VSA07-LMB",
                   "PDC_Site": "F",
-                  "SiteType": "Nucleus_SubCtx_3D",
+                  "SiteType": "Nucl_SubCtx_3D",
                   "EC": "P",
                   "PDC_EC": "G",
                   "Density": "1",
                   "PDC_Density": "F",
-                  "QuantitativeData": 0,
-                  "Comments": ""
+                  "QuantitativeData": 0
                 }
               ]
             }
