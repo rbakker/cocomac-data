@@ -1,0 +1,29 @@
+{
+ "description": "Two relation codes that were placeholders, entered from their citations",
+ "patches": {
+  "MAT92": [
+   {
+    "op": "add",
+    "path": "/InterMapRelations/0/RelationCode",
+    "value": "S"
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/0/Comments",
+    "value": "RelationCode entered 2026-10-30 from the citation (it was a placeholder)."
+   }
+  ],
+  "SPH07": [
+   {
+    "op": "add",
+    "path": "/InterMapRelations/0/RelationCode",
+    "value": "I"
+   },
+   {
+    "op": "replace",
+    "path": "/InterMapRelations/0/Comments",
+    "value": "There are several detailed relations described for each individual staining method, so there are several possible relations indicated for each delineation. \nRelationCode entered 2026-10-30 from the citation (it was a placeholder)."
+   }
+  ]
+ }
+}
