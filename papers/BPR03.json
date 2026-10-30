@@ -9,7 +9,7 @@
   "Journal_Chapter_Book": "J",
   "ConnectivityData": 1,
   "MappingData": 1,
-  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_TracingData": "incomplete: 68 placeholder values ($) removed 2026-10-30",
   "Status_DataEntry_MappingData": "?",
   "Status_Proofreading_TracingData": "?",
   "Status_Proofreading_MappingData": "?",
@@ -96,7 +96,6 @@
         "ID": 1191,
         "BrainSite": "BPR03-TFO",
         "Acronym": "TFO - TEMPORAL AREA TF (ORBITAL PART)",
-        "SiteClass": "$_$",
         "SiteDef_Type": "D"
       },
       {
@@ -110,14 +109,12 @@
         "ID": 1193,
         "BrainSite": "BPR03-V4",
         "Acronym": "V4 - VISUAL AREA 4",
-        "SiteClass": "$_$",
         "SiteDef_Type": "A"
       },
       {
         "ID": 1194,
         "BrainSite": "BPR03-46",
         "Acronym": "46 - CORTICAL AREA 46",
-        "SiteClass": "$_$",
         "SiteDef_Type": "A"
       },
       {
@@ -131,42 +128,36 @@
         "ID": 1196,
         "BrainSite": "BPR03-V3",
         "Acronym": "V3 - VISUAL AREA 3",
-        "SiteClass": "$_$",
         "SiteDef_Type": "A"
       },
       {
         "ID": 1197,
         "BrainSite": "BPR03-STS",
         "Acronym": "STS - SUPERIOR TEMPORAL SULCUS",
-        "SiteClass": "$_$",
         "SiteDef_Type": "A"
       },
       {
         "ID": 1198,
         "BrainSite": "BPR03-FST",
         "Acronym": "FST - FLOOR OF SUPERIOR TEMPORAL SULCUS",
-        "SiteClass": "$_$",
         "SiteDef_Type": "A"
       },
       {
         "ID": 1199,
         "BrainSite": "BPR03-MT",
         "Acronym": "MT - MIDDLE TEMPORAL AREA",
-        "SiteClass": "$_$",
         "SiteDef_Type": "A"
       },
       {
         "ID": 1200,
         "BrainSite": "BPR03-PG-Opt",
         "Acronym": "PG-OPT - VISUOSPATIAL PARIETAL AREA",
-        "SiteClass": "$_$",
         "SiteDef_Type": "A"
       },
       {
         "ID": 1201,
         "BrainSite": "BPR03-V3A",
         "Acronym": "V3A - VISUAL AREA 3A",
-        "SiteClass": "$_$",
         "SiteDef_Type": "A"
       }
     ]
@@ -255,7 +246,6 @@
           {
             "ID": 77,
             "MacaqueSpecies": "Macaca mulatta",
-            "Gender": "$",
             "Nbr": "4"
           }
         ]
@@ -772,7 +762,6 @@
           {
             "ID": 78,
             "MacaqueSpecies": "Macaca mulatta",
-            "Gender": "$",
             "Nbr": "4"
           }
         ]
@@ -799,16 +788,11 @@
               "Citation": "\"As shown in Figure 5, caudal to the injection site labeled cells were found in areas TH, TL, and in both the medial and lateral banks of the occipitotemporal sulcus, including area TF. Rostrally, labeled neurons were found in area TLr and these extended all the way up to the temporal pole, including temporal proisocortex (Pro). Another stream of labeled neurons was found in the caudal half of perirhinal area 35 and in most of entorhinal cortex area 28. Ventromedially, labeled cells were clustered in the CA1 sector of the hippocampus (sections 4 and 5 in Fig. 5), and a few cells were found in the amygdala (not shown). Within the inferotemporal region, labeled neurons were found in areas TE1 and TE2 as well as in areas TEa, IPa, and FST in the lower bank and depth of the superior temporal sulcus. Few labeled neurons were noted in insular cortex. On the medial surface, labeled neurons were found at the junction of the anterior and posterior cingulate areas 24/23. A few labeled neurons were found in the most anterior part of the cingulate gyrus, area 25, as well as in orbital frontal area 13. Some labeled neurons were also seen in the rostral part of the claustrum (not shown).\"",
               "Reference_Text": "p. 165-166",
               "Reference_Figures": "Fig.5",
-              "Hemisphere": "$",
-              "Terminal_vs_Soma": "$",
               "LabelledSites": [
                 {
                   "ID": 7683,
                   "BrainSite": "BPR03-TH",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "X",
                   "PDC_Density": "D",
                   "QuantitativeData": 0
@@ -817,9 +801,6 @@
                   "ID": 7684,
                   "BrainSite": "BPR03-TL",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "X",
                   "PDC_Density": "D",
                   "QuantitativeData": 0
@@ -828,9 +809,6 @@
                   "ID": 7685,
                   "BrainSite": "SP78-IPa",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "X",
                   "PDC_Density": "D",
                   "QuantitativeData": 0
@@ -839,9 +817,6 @@
                   "ID": 7686,
                   "BrainSite": "BDU91-FST",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "2",
                   "PDC_Density": "A",
                   "QuantitativeData": 0
@@ -850,9 +825,6 @@
                   "ID": 7687,
                   "BrainSite": "B09-23",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "1",
                   "PDC_Density": "A",
                   "QuantitativeData": 0
@@ -861,9 +833,6 @@
                   "ID": 7688,
                   "BrainSite": "B09-24",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "2",
                   "PDC_Density": "A",
                   "QuantitativeData": 0
@@ -872,9 +841,6 @@
                   "ID": 7689,
                   "BrainSite": "B09-25",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "1",
                   "PDC_Density": "A",
                   "QuantitativeData": 0
@@ -883,9 +849,6 @@
                   "ID": 7690,
                   "BrainSite": "B09-13",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "3",
                   "PDC_Density": "A",
                   "QuantitativeData": 0
@@ -894,9 +857,6 @@
                   "ID": 7691,
                   "BrainSite": "BPR03-TF",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "X",
                   "PDC_Density": "D",
                   "QuantitativeData": 0
@@ -905,9 +865,6 @@
                   "ID": 7692,
                   "BrainSite": "BPR03-TLR",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "X",
                   "PDC_Density": "D",
                   "QuantitativeData": 0
@@ -916,9 +873,6 @@
                   "ID": 7693,
                   "BrainSite": "B09-35",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "X",
                   "PDC_Density": "D",
                   "QuantitativeData": 0
@@ -927,9 +881,6 @@
                   "ID": 7694,
                   "BrainSite": "BR98-28",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "X",
                   "PDC_Density": "D",
                   "QuantitativeData": 0
@@ -938,9 +889,6 @@
                   "ID": 7695,
                   "BrainSite": "BR98-CA1",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "X",
                   "PDC_Density": "D",
                   "QuantitativeData": 0
@@ -948,21 +896,12 @@
                 {
                   "ID": 7696,
                   "BrainSite": "SP78-TE1",
-                  "PDC_Site": "$",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
-                  "Density": "$",
-                  "PDC_Density": "$",
                   "QuantitativeData": 0
                 },
                 {
                   "ID": 7697,
                   "BrainSite": "SP78-TE2",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "3",
                   "PDC_Density": "D",
                   "QuantitativeData": 0
@@ -971,9 +910,6 @@
                   "ID": 7698,
                   "BrainSite": "SP78-TEa",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "3",
                   "PDC_Density": "D",
                   "QuantitativeData": 0
@@ -1583,7 +1519,6 @@
           {
             "ID": 79,
             "MacaqueSpecies": "Macaca mulatta",
-            "Gender": "$",
             "Nbr": "4"
           }
         ]
@@ -1713,7 +1648,6 @@
           {
             "ID": 80,
             "MacaqueSpecies": "Macaca mulatta",
-            "Gender": "$",
             "Nbr": "1"
           }
         ]
@@ -1739,9 +1673,7 @@
             {
               "ID": 620,
               "Citation": "\"Four control cases involved placement of FRT into surrounding areas to the PHG but not within the PHG. One of these cases (#12) was in the caudal part of entorhinal cortex, mainly in area 28s, with some spread into area 28m; two cases were in TE1, case #10 in rostral TE1 and case #11 in caudal TE1; and the last case (#13) was in perirhinal area 35 that spread into prorhinal and rostral entorhinal cortex. None of these four control cases had a resemblance to the cortical projection patterns demonstrated in the illustrated PHG cases in Figures 4-8. It should be pointed out that the transport of red and green beads was equal to the transport of the FB and DY with regard to retrograde labeling of local projection neurons. Although the distant projection neurons following a red or green bead injection had a similar labeling pattern compared to FB or DY, there were fewer labeled neurons.\"",
-              "Reference_Text": "p.169",
-              "Hemisphere": "$",
-              "Terminal_vs_Soma": "$"
+              "Reference_Text": "p.169"
             }
           ]
         }

@@ -526,10 +526,6 @@
           "title": "SiteClass",
           "oneOf": [
             {
-              "const": "$_$",
-              "title": "$_$: (not in BrainMaps_BrainSites_SiteClasses)"
-            },
-            {
               "const": "Area_AlloCtx",
               "title": "Area_AlloCtx"
             },
@@ -700,10 +696,6 @@
             {
               "const": "C",
               "title": "C: BrainSite A is a lamina within BrainSite B (A is \"collapsed\" to become part of a two-dimensional surface view of B)."
-            },
-            {
-              "const": "$_",
-              "title": "$_: (not defined in the CoCoMac codebook)"
             },
             {
               "type": "null",
@@ -899,10 +891,6 @@
               "title": "?: Animals(s) of unknown gender."
             },
             {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
-            },
-            {
               "type": "null",
               "title": "(empty)"
             }
@@ -1095,10 +1083,6 @@
               "title": "P: The author/s do not refer to a delineated brain site by its name or acronym, but \r\n(i) use broad topographic labels to describe data OR \r\n(ii) display data on figures which lack areal names and borders, and for which none of the map(s) defined or adopted in the article is valid."
             },
             {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
-            },
-            {
               "type": "null",
               "title": "(empty)"
             }
@@ -1107,10 +1091,6 @@
         "SiteType": {
           "title": "SiteType",
           "oneOf": [
-            {
-              "const": "$_$",
-              "title": "$_$: (not in BrainMaps_BrainSites_SiteTypes)"
-            },
             {
               "const": "Area_AlloCtx_2D",
               "title": "Area_AlloCtx_2D: This SiteType is used for the representation of experimental data referring to allocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. see the hippocampal brain sites CA1-CA4 in Blatt and Rosene 1998 and Barbas and Blatt 1995)."
@@ -1160,10 +1140,6 @@
             {
               "const": "C",
               "title": "C: The injection affects the BrainSite completely (i.e. all parts of it)."
-            },
-            {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
             },
             {
               "const": "N",
@@ -1234,10 +1210,6 @@
             {
               "const": "N",
               "title": "N: The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label, but no clear areal borders. They show brain sections of the regional cortex where the area is situated."
-            },
-            {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
             },
             {
               "const": "-",
@@ -1528,10 +1500,6 @@
               "title": "J: The only source of information about the laminar pattern of the projection is a general rule described in the text."
             },
             {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
-            },
-            {
               "type": "null",
               "title": "(empty)"
             }
@@ -1767,10 +1735,6 @@
               "title": "Q: The information about the area is not from an original research report, but from a review article."
             },
             {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
-            },
-            {
               "type": "null",
               "title": "(empty)"
             }
@@ -1779,10 +1743,6 @@
         "SiteType": {
           "title": "SiteType",
           "oneOf": [
-            {
-              "const": "$_$",
-              "title": "$_$: (not in BrainMaps_BrainSites_SiteTypes)"
-            },
             {
               "const": "Area_AlloCtx_2D",
               "title": "Area_AlloCtx_2D: This SiteType is used for the representation of experimental data referring to allocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. see the hippocampal brain sites CA1-CA4 in Blatt and Rosene 1998 and Barbas and Blatt 1995)."
@@ -1856,10 +1816,6 @@
             {
               "const": "C",
               "title": "C: Label is found in all parts of the brain site (i.e. label affects the brain site completely)."
-            },
-            {
-              "const": "$_",
-              "title": "$_: (not defined in the CoCoMac codebook)"
             },
             {
               "const": "nu",
@@ -1936,10 +1892,6 @@
               "title": "O: The extent of the label within an area is not stated by the text/tables. The figures neither show a precise description of the label nor areas with clear borders. They show brain sections of the regional cortex where the area is situated."
             },
             {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
-            },
-            {
               "const": "-",
               "title": "-: (not defined in the CoCoMac codebook)"
             },
@@ -1968,10 +1920,6 @@
             {
               "const": "3",
               "title": "3: Label is of strong/heavy/high density/strength (relative to label strength in other brain sites labelled by the same injection)."
-            },
-            {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
             },
             {
               "const": "X",
@@ -2026,10 +1974,6 @@
             {
               "const": "J",
               "title": "J: The density of labelling is not described with reference to a particular projection, but by a general rule.\r\nExample: \"All projections from area MII to prefrontal areas showed dense labelling\"."
-            },
-            {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
             },
             {
               "const": "-",
@@ -2159,10 +2103,6 @@
               "title": "?: The hemispheric location of the labelled brain sites relative to the injection site is unknown."
             },
             {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
-            },
-            {
               "type": "null",
               "title": "(empty)"
             }
@@ -2179,10 +2119,6 @@
             {
               "const": "S",
               "title": "S: Label is located at the somata of neurons (= retrograde transport of tracer)."
-            },
-            {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
             },
             {
               "type": "null",
@@ -2289,10 +2225,6 @@
               "title": "Q: The information about the area is not from an original research report, but from a review article."
             },
             {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
-            },
-            {
               "type": "null",
               "title": "(empty)"
             }
@@ -2301,10 +2233,6 @@
         "SiteType": {
           "title": "SiteType",
           "oneOf": [
-            {
-              "const": "$_$",
-              "title": "$_$: (not in BrainMaps_BrainSites_SiteTypes)"
-            },
             {
               "const": "Area_AlloCtx_2D",
               "title": "Area_AlloCtx_2D: This SiteType is used for the representation of experimental data referring to allocortical BrainSites that are shown by 2D projections, for example, lateral overviews of data projected onto the cortical surface or flat maps (e.g. see the hippocampal brain sites CA1-CA4 in Blatt and Rosene 1998 and Barbas and Blatt 1995)."
@@ -2378,10 +2306,6 @@
               "title": "?: It is unknown whether the tracer injection is placed in the left or right hemisphere."
             },
             {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
-            },
-            {
               "const": "B",
               "title": "B: (not defined in the CoCoMac codebook)"
             },
@@ -2406,10 +2330,6 @@
             {
               "const": "C",
               "title": "C: The injection affects the BrainSite completely (i.e. all parts of it)."
-            },
-            {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
             },
             {
               "type": "null",
@@ -2476,10 +2396,6 @@
             {
               "const": "N",
               "title": "N: The extent of the label within an area is not stated by the text/tables. \r\nThe figures show a precise description of the label, but no clear areal borders. They show brain sections of the regional cortex where the area is situated."
-            },
-            {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
             },
             {
               "const": "-",
@@ -2626,10 +2542,6 @@
             {
               "const": "?",
               "title": "?: The application method of the tracer substance is unknown."
-            },
-            {
-              "const": "$",
-              "title": "$: (not defined in the CoCoMac codebook)"
             },
             {
               "type": "null",

@@ -39,3 +39,60 @@
 | EC | `n` | 1 |  |
 | Hemisphere | `B` | 1 |  |
 | InjectionMethod | `$` | 1 |  |
+
+## Placeholders removed
+
+`tools/remove_placeholders.py` (2026-10-30): 974 values `$`, `$_`, `$_$` (a data-entry form's "not filled in" marker) removed from 29 papers; each has `Status_DataEntry_TracingData` = "incomplete: …".
+
+| paper | removed |
+|---|---|
+| RB98 | 571 |
+| PP06a | 86 |
+| BPR03 | 68 |
+| XB04 | 67 |
+| GHB07 | 48 |
+| KSP05 | 32 |
+| BTWR05 | 18 |
+| MH92 | 17 |
+| KSP03 | 11 |
+| BHSDS05 | 9 |
+| MI05 | 7 |
+| PVBD06 | 6 |
+| VVFB05 | 6 |
+| GBBRL09 | 4 |
+| MLFB07 | 3 |
+| SPH07 | 3 |
+| BBCGMRal08 | 2 |
+| MAT92 | 2 |
+| PP06 | 2 |
+| SHUKLJal07 | 2 |
+| VSA07 | 2 |
+| AP84 | 1 |
+| AVS05 | 1 |
+| BP89 | 1 |
+| BPMV08 | 1 |
+| GPFZBLal09 | 1 |
+| HDUKSS07 | 1 |
+| PP04 | 1 |
+| RCBBGMal06 | 1 |
+
+| field | removed |
+|---|---|
+| SiteType | 324 |
+| PDC_Density | 145 |
+| PDC_EC | 95 |
+| EC | 86 |
+| PDC_Site | 81 |
+| Hemisphere | 39 |
+| SiteClass | 32 |
+| Volume | 22 |
+| Density | 21 |
+| Reference_Text | 21 |
+| Reference_Figures | 21 |
+| Concentration | 21 |
+| Citation | 20 |
+| Gender | 19 |
+| Terminal_vs_Soma | 16 |
+| PDC_Laminae | 8 |
+| RelationCode | 2 |
+| InjectionMethod | 1 |

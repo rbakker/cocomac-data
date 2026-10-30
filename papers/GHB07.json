@@ -9,7 +9,7 @@
   "Journal_Chapter_Book": "J",
   "ConnectivityData": 1,
   "MappingData": 0,
-  "Status_DataEntry_TracingData": "?",
+  "Status_DataEntry_TracingData": "incomplete: 48 placeholder values ($) removed 2026-10-30",
   "Status_DataEntry_MappingData": "?",
   "Status_Proofreading_TracingData": "?",
   "Status_Proofreading_MappingData": "?",
@@ -38,7 +38,6 @@
         "ID": 2424,
         "BrainSite": "GHB07-BMpc",
         "Acronym": "BMPC - BASOMEDIAL NUCLEUS (AMYGDALA) PARVICELLULAR",
-        "SiteClass": "$_$",
         "SiteDef_Type": "A"
       },
       {
@@ -59,7 +58,6 @@
         "ID": 2427,
         "BrainSite": "GHB07-NLOT",
         "Acronym": "NLOT - NUCLEUS OF THE LATERAL OLFACTORY TRACT",
-        "SiteClass": "$_$",
         "SiteDef_Type": "A"
       },
       {
@@ -169,27 +167,15 @@
           "AffectedSites": [
             {
               "ID": 427,
-              "BrainSite": "GHB07-BMpc",
-              "PDC_Site": "$",
-              "SiteType": "$_$",
-              "EC": "$",
-              "PDC_EC": "$"
+              "BrainSite": "GHB07-BMpc"
             },
             {
               "ID": 428,
-              "BrainSite": "GHB07-BLpc",
-              "PDC_Site": "$",
-              "SiteType": "$_$",
-              "EC": "$",
-              "PDC_EC": "$"
+              "BrainSite": "GHB07-BLpc"
             },
             {
               "ID": 429,
-              "BrainSite": "GHB07-BLi",
-              "PDC_Site": "$",
-              "SiteType": "$_$",
-              "EC": "$",
-              "PDC_EC": "$"
+              "BrainSite": "GHB07-BLi"
             },
             {
               "ID": 430,
@@ -202,8 +188,6 @@
             {
               "ID": 431,
               "BrainSite": "PRA87-COa",
-              "PDC_Site": "$",
-              "SiteType": "$_$",
               "EC": "P",
               "PDC_EC": "G"
             }
@@ -276,9 +260,6 @@
             {
               "ID": 436,
               "BrainSite": "GHB07-BMmc",
-              "PDC_Site": "$",
-              "SiteType": "$_$",
-              "EC": "$",
               "PDC_EC": "D"
             },
             {
@@ -749,7 +730,6 @@
                     {
                       "ID": 2056,
                       "Laminae": "00X0XX",
-                      "PDC_Laminae": "$",
                       "Sublaminae": 0
                     }
                   ]
@@ -860,7 +840,6 @@
               "Reference_Text": "p.911-913",
               "Reference_Figures": "Fig.4",
               "Hemisphere": "I",
-              "Terminal_vs_Soma": "$",
               "LabelledSites": [
                 {
                   "ID": 15868,
@@ -1105,10 +1084,6 @@
                 {
                   "ID": 15889,
                   "BrainSite": "BP89-D10",
-                  "PDC_Site": "$",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "1",
                   "PDC_Density": "A",
                   "QuantitativeData": 1,
@@ -1124,10 +1099,6 @@
                 {
                   "ID": 15890,
                   "BrainSite": "GHB07-M10",
-                  "PDC_Site": "$",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "1",
                   "PDC_Density": "A",
                   "QuantitativeData": 1,
@@ -1144,7 +1115,6 @@
                   "ID": 15891,
                   "BrainSite": "BP89-25",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "C",
                   "PDC_EC": "D",
                   "Density": "3",
@@ -1155,7 +1125,6 @@
                   "ID": 15892,
                   "BrainSite": "BP89-13",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "C",
                   "PDC_EC": "D",
                   "Density": "2",
@@ -1166,7 +1135,6 @@
                   "ID": 15893,
                   "BrainSite": "BP89-O12",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "P",
                   "PDC_EC": "H",
                   "Density": "2",
@@ -1177,7 +1145,6 @@
                   "ID": 15894,
                   "BrainSite": "BP89-L12",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "C",
                   "PDC_EC": "H",
                   "Density": "2",
@@ -1188,7 +1155,6 @@
                   "ID": 15895,
                   "BrainSite": "BP89-PAll",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "C",
                   "PDC_EC": "D",
                   "Density": "2",
@@ -1199,7 +1165,6 @@
                   "ID": 15896,
                   "BrainSite": "BP89-Pro",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "3",
@@ -1210,7 +1175,6 @@
                   "ID": 15897,
                   "BrainSite": "BP89-proM",
                   "PDC_Site": "B",
-                  "SiteType": "$_$",
                   "EC": "C",
                   "PDC_EC": "H",
                   "Density": "3",
@@ -1220,19 +1184,13 @@
                 {
                   "ID": 15898,
                   "BrainSite": "BP89-V46",
-                  "PDC_Site": "$",
-                  "SiteType": "$_$",
-                  "EC": "$_",
-                  "PDC_EC": "$",
                   "Density": "2",
-                  "PDC_Density": "$",
                   "QuantitativeData": 0
                 },
                 {
                   "ID": 15899,
                   "BrainSite": "BP89-11",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
@@ -1243,7 +1201,6 @@
                   "ID": 15900,
                   "BrainSite": "BP89-O14",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
@@ -1254,7 +1211,6 @@
                   "ID": 15901,
                   "BrainSite": "BP89-M14",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "1",
@@ -1265,7 +1221,6 @@
                   "ID": 15902,
                   "BrainSite": "BP89-9",
                   "PDC_Site": "H",
-                  "SiteType": "$_$",
                   "EC": "P",
                   "PDC_EC": "H",
                   "Density": "1",
@@ -1276,7 +1231,6 @@
                   "ID": 15903,
                   "BrainSite": "BP89-D46",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "2",
@@ -1287,7 +1241,6 @@
                   "ID": 15904,
                   "BrainSite": "GHB07-D24",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "P",
                   "PDC_EC": "D",
                   "Density": "3",
@@ -1298,7 +1251,6 @@
                   "ID": 15905,
                   "BrainSite": "GHB07-V24",
                   "PDC_Site": "A",
-                  "SiteType": "$_$",
                   "EC": "P",
                   "PDC_EC": "H",
                   "Density": "3",
