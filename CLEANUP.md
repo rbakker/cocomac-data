@@ -96,3 +96,23 @@
 | PDC_Laminae | 8 |
 | RelationCode | 2 |
 | InjectionMethod | 1 |
+
+## Tracers
+
+`tools/apply_tracers.py`: the tracer vocabulary went from 55 rows to 40 tracers, each with a Direction and a Class (the Anterograde / Retrograde columns were cached result counts and are gone). Merged: duplicate rows (DY, BDA, FR, LY, FE, NY, Ctb), WGA-HRP = HRP-WGA, RB = Rh, CTB = CB = Ctb. New: FB/DY (Fast Blue or Diamidino Yellow, not specified per injection). BB is unidentified (used only in OAO02).
+
+| change in the methods | times |
+|---|---|
+| radioactive spelling | 52 |
+| CB -> CTB | 5 |
+| radioactive tracer added | 5 |
+| Ctb -> CTB | 5 |
+| Rh -> RB | 4 |
+| Ctb green -> CTB-AF488 | 3 |
+| Ctb red -> CTB-AF594 | 2 |
+| '[3H]-leucine' -> TAA | 2 |
+| '3H labelled leucine and 3H labelled proline' -> TAA | 2 |
+| Ctb A -> CTB | 2 |
+| '3H labelled leucine ' -> TAA | 1 |
+| BB -> Bis | 1 |
+| HRP-WGA -> WGA-HRP | 1 |

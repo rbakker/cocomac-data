@@ -139,7 +139,7 @@
       "ID": 498,
       "Reference_Text": "p.228-230",
       "Reference_Figures": "Fig.1",
-      "TracerSubstance": "[3H]-leucine",
+      "TracerSubstance": "TAA",
       "BilateralUse_Tracer": 0,
       "InjectionMethod": "I",
       "Thickness_Sections": "16",
@@ -158,8 +158,11 @@
       "RadioactiveTracers": [
         {
           "ID": 137,
-          "TracerSubstance": "H3-Leucine, H3-Proline",
+          "TracerSubstance": "[3H]-leucine + [3H]-proline",
           "Activity": "40-80"
+        },
+        {
+          "TracerSubstance": "[3H]-leucine"
         }
       ],
       "Injections": [
