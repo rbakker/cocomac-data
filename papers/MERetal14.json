@@ -1,0 +1,569 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "TextID": "MERetal14",
+  "Summary": "Markov, NT et al. (2014)",
+  "Title": "A weighted and directed interareal connectivity matrix for macaque cerebral cortex",
+  "Year": 2014,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 1,
+  "MappingData": 1,
+  "Comments": "Entered from the core-nets.org tables (Cercor_2012-Table.xls, PNAS_2013.xls). Volume and pages from memory: check.",
+  "JournalArticle": {
+    "Journal": "Cereb Cortex",
+    "Volume": "24",
+    "Number": "1",
+    "Pages": "17-36"
+  },
+  "BrainMap": {
+    "BrainMap": "MERetal14",
+    "Comments": "The M132 atlas: 91 cortical areas, delineated on one hemisphere and used for all injections of the Kennedy lab (core-nets.org).",
+    "BrainSites": [
+      {
+        "BrainSite": "MERetal14-PERI",
+        "Acronym": "PERI - PERIRHINAL",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-TH-TF",
+        "Acronym": "TH-TF - AREA TH/TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-TEpv",
+        "Acronym": "TEpv - AREA TE, POSTERIOR-VENTRAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-ENTO",
+        "Acronym": "ENTO - ENTORHINAL",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-TEav",
+        "Acronym": "TEav - AREA TE, ANTERIOR-VENTRAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-V3",
+        "Acronym": "V3 - VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-TEad",
+        "Acronym": "TEad - AREA TE, ANTERIOR-DORSAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-TEO",
+        "Acronym": "TEO - AREA TEO",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-TEpd",
+        "Acronym": "TEpd - AREA TE, POSTERIOR-DORSAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-SUB",
+        "Acronym": "SUB - SUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-POLE",
+        "Acronym": "POLE - TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-STPr",
+        "Acronym": "STPr - SUPERIOR TEMPORAL POLYSENSORY, ROSTRAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-V1",
+        "Acronym": "V1 - VISUAL AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-IPa",
+        "Acronym": "IPa - AREA IPA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-PGa",
+        "Acronym": "PGa - AREA PGA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-PBr",
+        "Acronym": "PBr - PARABELT, ROSTRAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-INS",
+        "Acronym": "INS - INSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-STPi",
+        "Acronym": "STPi - SUPERIOR TEMPORAL POLYSENSORY, INTERMEDIATE PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-Pi",
+        "Acronym": "Pi - PARAINSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-ProSt",
+        "Acronym": "ProSt - PROSTRIATA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-FST",
+        "Acronym": "FST - FUNDUS OF SUPERIOR TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-TEOm",
+        "Acronym": "TEOm - AREA TEO MEDIAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-MT",
+        "Acronym": "MT - MIDDLE TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-MB",
+        "Acronym": "MB - MEDIAL BELT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-PIR",
+        "Acronym": "PIR - PIRIFORM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-OPRO",
+        "Acronym": "OPRO - ORBITAL PROISOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-OPAI",
+        "Acronym": "OPAI - ORBITAL PERIALLOCORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-25",
+        "Acronym": "25 - AREA 25",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-14",
+        "Acronym": "14 - AREA 14",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-PBc",
+        "Acronym": "PBc - PARABELT, CAUDAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-Core",
+        "Acronym": "Core - CORE REGION OF THE AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-23",
+        "Acronym": "23 - AREA 23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-LB",
+        "Acronym": "LB - LATERAL BELT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-12",
+        "Acronym": "12 - AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-STPc",
+        "Acronym": "STPc - SUPERIOR TEMPORAL POLYSENSORY, CAUDAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-V3A",
+        "Acronym": "V3A - VISUAL AREA 3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-V4t",
+        "Acronym": "V4t - TRANSITIONAL VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-MST",
+        "Acronym": "MST - MEDIAL SUPERIOR TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-ProM",
+        "Acronym": "ProM - AREA PROM",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-V6",
+        "Acronym": "V6 - AREA V6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-24a",
+        "Acronym": "24A - AREA 24A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-Gu",
+        "Acronym": "GU - GUSTATORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-13",
+        "Acronym": "13 - AREA 13",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-PIP",
+        "Acronym": "PIP - POSTERIOR INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-V6A",
+        "Acronym": "V6A - AREA V6A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-2",
+        "Acronym": "2 - SOMATOSENSORY AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-SII",
+        "Acronym": "SII - SECONDARY SOMATOSENSORY AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-3",
+        "Acronym": "3 - SOMATOSENSORY AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-10",
+        "Acronym": "10 - AREA 10",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-TPt",
+        "Acronym": "TPt - TEMPORO-PARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-44",
+        "Acronym": "44 - AREA 44",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-F5",
+        "Acronym": "F5 - FRONTAL AREA F5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-32",
+        "Acronym": "32 - AREA 32",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-29-30",
+        "Acronym": "29-30 - AREA 29/30",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-F1",
+        "Acronym": "F1 - FRONTAL AREA F1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-45B",
+        "Acronym": "45B - AREA 45B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-45A",
+        "Acronym": "45A - AREA 45A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-7op",
+        "Acronym": "7op - AREA 7OP (PARIETAL OPERCULUM)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-DP",
+        "Acronym": "DP - DORSAL PRELUNATE AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-VIP",
+        "Acronym": "VIP - VENTRAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-31",
+        "Acronym": "31 - AREA 31",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-7A",
+        "Acronym": "7A - AREA 7A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-7B",
+        "Acronym": "7B - AREA 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-11",
+        "Acronym": "11 - AREA 11",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-LIP",
+        "Acronym": "LIP - LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-MIP",
+        "Acronym": "MIP - MEDIAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-8m",
+        "Acronym": "8m - MEDIAL PART OF AREA 8",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-8l",
+        "Acronym": "8l - LATERAL PART OF AREA 8",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-7m",
+        "Acronym": "7M - AREA 7M",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-F4",
+        "Acronym": "F4 - FRONTAL AREA F4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-46v",
+        "Acronym": "46v - AREA 46, VENTRAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-AIP",
+        "Acronym": "AIP - ANTERIOR INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-46d",
+        "Acronym": "46d - AREA 46, DORSAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-24c",
+        "Acronym": "24c - AREA 24C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-9-46v",
+        "Acronym": "9-46v - AREA 9/46, VENTRAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-24b",
+        "Acronym": "24B - AREA 24B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-5",
+        "Acronym": "5 - SOMATOSENSORY AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-8r",
+        "Acronym": "8r - ROSTRAL PART OF AREA 8",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-8B",
+        "Acronym": "8B - AREA 8B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-24d",
+        "Acronym": "24d - AREA 24D",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-9-46d",
+        "Acronym": "9-46d - AREA 9/46, DORSAL PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-1",
+        "Acronym": "1 - SOMATOSENSORY AREA 1",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-9",
+        "Acronym": "9 - AREA 9",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-F2",
+        "Acronym": "F2 - FRONTAL AREA F2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-F6",
+        "Acronym": "F6 - FRONTAL AREA F6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-F3",
+        "Acronym": "F3 - FRONTAL AREA F3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-F7",
+        "Acronym": "F7 - FRONTAL AREA F7",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-TEam-a",
+        "Acronym": "TEam-a - AREA TE OF THE SUPERIOR TEMPORAL SULCUS, ANT PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "MERetal14-TEam-p",
+        "Acronym": "TEam-p - AREA TE OF THE SUPERIOR TEMPORAL SULCUS, POST PART",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  }
+}
