@@ -1,0 +1,21 @@
+{
+ "description": "RM: the correction to PHT00-6M+ = RM-PMCm now points at PHT00-6M+",
+ "patches": {
+  "RM": [
+   {
+    "op": "remove",
+    "path": "/InterMapRelations/220/BrainSite_A_text"
+   },
+   {
+    "op": "replace",
+    "path": "/InterMapRelations/220/BrainSite_A",
+    "value": "PHT00-6M+"
+   },
+   {
+    "op": "replace",
+    "path": "/InterMapRelations/220/Corrected_Why",
+    "value": "By introducing PHT00-6M+, this relation now becomes an identity [Dec 2026: BrainSite_A now points to PHT00-6M+; it pointed to PHT00-6M, so the correction had no effect.]"
+   }
+  ]
+ }
+}
