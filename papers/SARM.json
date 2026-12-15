@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "TextID": "SARM",
+  "Summary": "SARM (inferred relations)",
+  "Title": "SARM: inter-map relations inferred by CoCoMac curators",
+  "Year": 2026,
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Comments": "Atlas-only document (Dec 2026). It holds no brain map of its own: its relations link the sites of HGJetal21 (Hartig, R et al. (2021) SARM) to other maps, and none of them is stated in that publication. So far they come from the anchor pairs of label-driven registrations of other atlases to NMT v2 sym; each relation's Comments say which pair and how well it fit.",
+  "InterMapRelations": [
+    {
+      "BrainSite_A": "HGJetal21-Pu",
+      "BrainSite_B": "PHT00-Pu",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Anchor pair of the label-driven registration of PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), tools/register_civm_labels.py, atlases/civm_pht00_anchor_pairs.txt to NMT v2 sym: 'Pu = SARM Pu'. Final fit: Dice 0.937, centroid distance 0.3 mm."
+    },
+    {
+      "BrainSite_A": "HGJetal21-La",
+      "BrainSite_B": "PHT00-La",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Anchor pair of the label-driven registration of PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), tools/register_civm_labels.py, atlases/civm_pht00_anchor_pairs.txt to NMT v2 sym: 'La = SARM La'. Final fit: Dice 0.64, centroid distance 0.6 mm."
+    },
+    {
+      "BrainSite_A": "HGJetal21-BM",
+      "BrainSite_B": "PHT00-BM",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Anchor pair of the label-driven registration of PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), tools/register_civm_labels.py, atlases/civm_pht00_anchor_pairs.txt to NMT v2 sym: 'BM = SARM BM'. Final fit: Dice 0.676, centroid distance 0.7 mm."
+    },
+    {
+      "BrainSite_A": "HGJetal21-Ce",
+      "BrainSite_B": "PHT00-CE",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Anchor pair of the label-driven registration of PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), tools/register_civm_labels.py, atlases/civm_pht00_anchor_pairs.txt to NMT v2 sym: 'CeL+Cem = SARM Ce'. Final fit: Dice 0.599, centroid distance 0.3 mm."
+    },
+    {
+      "BrainSite_A": "HGJetal21-AA",
+      "BrainSite_B": "PHT00-AA",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Anchor pair of the label-driven registration of PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), tools/register_civm_labels.py, atlases/civm_pht00_anchor_pairs.txt to NMT v2 sym: 'AA = SARM AA'. Final fit: Dice 0.425, centroid distance 1.4 mm."
+    },
+    {
+      "BrainSite_A": "HGJetal21-APir",
+      "BrainSite_B": "PHT00-APir",
+      "RelationCode": "I",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Anchor pair of the label-driven registration of PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), tools/register_civm_labels.py, atlases/civm_pht00_anchor_pairs.txt to NMT v2 sym: 'APir = SARM APir'. Final fit: Dice 0.587, centroid distance 0.7 mm."
+    },
+    {
+      "BrainSite_A": "HGJetal21-S",
+      "BrainSite_B": "PHT00-S",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Anchor pair of the label-driven registration of PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), tools/register_civm_labels.py, atlases/civm_pht00_anchor_pairs.txt to NMT v2 sym: 'S+ProS+PrS+PaS = SARM S'. Final fit: Dice 0.697, centroid distance 0.4 mm."
+    },
+    {
+      "BrainSite_A": "HGJetal21-S",
+      "BrainSite_B": "PHT00-ProS",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Anchor pair of the label-driven registration of PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), tools/register_civm_labels.py, atlases/civm_pht00_anchor_pairs.txt to NMT v2 sym: 'S+ProS+PrS+PaS = SARM S'. Final fit: Dice 0.697, centroid distance 0.4 mm."
+    },
+    {
+      "BrainSite_A": "HGJetal21-S",
+      "BrainSite_B": "PHT00-PrS",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Anchor pair of the label-driven registration of PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), tools/register_civm_labels.py, atlases/civm_pht00_anchor_pairs.txt to NMT v2 sym: 'S+ProS+PrS+PaS = SARM S'. Final fit: Dice 0.697, centroid distance 0.4 mm."
+    },
+    {
+      "BrainSite_A": "HGJetal21-S",
+      "BrainSite_B": "PHT00-PaS",
+      "RelationCode": "L",
+      "Reference_Text": "-",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Anchor pair of the label-driven registration of PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), tools/register_civm_labels.py, atlases/civm_pht00_anchor_pairs.txt to NMT v2 sym: 'S+ProS+PrS+PaS = SARM S'. Final fit: Dice 0.697, centroid distance 0.4 mm."
+    }
+  ]
+}

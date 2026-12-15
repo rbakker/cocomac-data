@@ -1,0 +1,2803 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "TextID": "JTSetal21",
+  "Summary": "Jung, B et al. (2021) CHARM",
+  "Title": "A comprehensive macaque fMRI pipeline and hierarchical atlas",
+  "Abstract": "The Cortical Hierarchy Atlas of the Rhesus Macaque (CHARM), introduced with NMT v2 in this paper: the cortex at six levels, from four lobes to the finest level, which follows the D99 atlas.",
+  "Year": 2021,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Comments": "Entered Dec 2026 with its brain map (CHARM), the hierarchy it states from level 4 down. Relations to other maps stated in the paper: still to be entered. Relations inferred by CoCoMac curators are in the separate document CHARM.",
+  "Authors": [
+    "Jung, B",
+    "Taylor, PA",
+    "Seidlitz, J",
+    "Sponheim, C",
+    "Perkins, P",
+    "Ungerleider, LG",
+    "Glen, D",
+    "Messinger, A"
+  ],
+  "JournalArticle": {
+    "PMID": 33789138,
+    "DOI": "10.1016/j.neuroimage.2021.117997",
+    "Journal": "NeuroImage",
+    "Volume": "235",
+    "Pages": "117997"
+  },
+  "BrainMap": {
+    "BrainMap": "JTSetal21",
+    "Comments": "The CHARM: cortical regions of all six levels, one site per abbreviation; a region that recurs on several levels is one site.",
+    "BrainSites": [
+      {
+        "BrainSite": "JTSetal21-Frontal",
+        "Acronym": "Frontal - FRONTAL LOBE",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Occipital",
+        "Acronym": "Occipital - OCCIPITAL LOBE",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Parietal",
+        "Acronym": "Parietal - PARIETAL LOBE",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Temporal",
+        "Acronym": "Temporal - TEMPORAL LOBE",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-ACgG",
+        "Acronym": "ACgG - ANTERIOR CINGULATE GYRUS",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-core/belt",
+        "Acronym": "core/belt - CORE AND BELT AREAS OF AUDITORY CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-floor_of_ls",
+        "Acronym": "floor_of_ls - FLOOR OF THE LATERAL SULCUS",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-IPL",
+        "Acronym": "IPL - INFERIOR PARIETAL LOBULE",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-ITC",
+        "Acronym": "ITC - INFERIOR TEMPORAL CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-lat_PFC",
+        "Acronym": "lat_PFC - LATERAL PREFRONTAL CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-motor",
+        "Acronym": "motor - MOTOR CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-MT",
+        "Acronym": "MT - MIDDLE TEMPORAL AREA",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-MTL",
+        "Acronym": "MTL - MEDIAL TEMPORAL LOBE",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-OFC",
+        "Acronym": "OFC - ORBITAL FRONTAL CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PMC",
+        "Acronym": "PMC - POSTERIOR MEDIAL CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-SI/SII",
+        "Acronym": "SI/SII - SOMATOSENSORY CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-SPL",
+        "Acronym": "SPL - SUPERIOR PARIETAL LOBULE",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-STG/STSd",
+        "Acronym": "STG/STSd - SUPERIOR TEMPORAL REGION",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TG",
+        "Acronym": "TG - TEMPORAL POLE",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V1",
+        "Acronym": "V1 - PRIMARY VISUAL CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V2-V4",
+        "Acronym": "V2-V4 - EXTRASTRIATE VISUAL AREAS 2-4",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-ACC",
+        "Acronym": "ACC - ANTERIOR CINGULATE CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_5",
+        "Acronym": "area_5 - AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_7_in_IPL",
+        "Acronym": "area_7_in_IPL - AREA 7 IN THE INFERIOR PARIETAL LOBULE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_7m",
+        "Acronym": "area_7m - AREA 7 (PGM) ON THE MEDIAL WALL",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_8A",
+        "Acronym": "area_8A - PERIARCUATE AREA 8A (FRONTAL EYE FIELDS)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-belt",
+        "Acronym": "belt - BELT AREAS OF AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-caudal_OFC",
+        "Acronym": "caudal_OFC - CAUDAL ORBITAL FRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-core",
+        "Acronym": "core - CORE AREAS OF AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-dlPFC",
+        "Acronym": "dlPFC - DORSOLATERAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-HC",
+        "Acronym": "HC - HIPPOCAMPUS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-lat_IPS",
+        "Acronym": "lat_IPS - LATERAL INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-lat_OFC",
+        "Acronym": "lat_OFC - LATERAL ORBITAL FRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-M1/PM",
+        "Acronym": "M1/PM - LATERAL MOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-MCC",
+        "Acronym": "MCC - MIDCINGULATE CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-med_OFC",
+        "Acronym": "med_OFC - MEDIAL ORBITAL FRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-MST",
+        "Acronym": "MST - MEDIAL SUPERIOR TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-paraHipp",
+        "Acronym": "paraHipp - PARAHIPPOCAMPAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PCgG",
+        "Acronym": "PCgG - POSTERIOR CINGULATE GYRUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Rh",
+        "Acronym": "RH - RHINAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-RTp",
+        "Acronym": "RTp - POLAR ROSTROTEMPORAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-SI",
+        "Acronym": "SI - PRIMARY SOMATOSENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-SII",
+        "Acronym": "SII - SECONDARY SOMATOSENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-SMA/preSMA",
+        "Acronym": "SMA/preSMA - MEDIAL SUPPLEMENTARY MOTOR AREAS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-STGc",
+        "Acronym": "STGc - CAUDAL SUPERIOR TEMPORAL GYRUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-STGr/STSd",
+        "Acronym": "STGr/STSd - ROSTRAL SUPERIOR TEMPORAL REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-STSf",
+        "Acronym": "STSf - FUNDUS OF THE SUPERIOR TEMPORAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TE",
+        "Acronym": "TE - AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TEO",
+        "Acronym": "TEO - AREA TEO",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V2-V3",
+        "Acronym": "V2-V3 - PREOCCIPITAL VISUAL AREAS 2-3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V4",
+        "Acronym": "V4 - VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V6/V6A",
+        "Acronym": "V6/V6A - VISUAL AREAS V6 AND V6A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-vlPFC",
+        "Acronym": "vlPFC - VENTROLATERAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-vm_IPS",
+        "Acronym": "vm_IPS - VENTROMEDIAL INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_10",
+        "Acronym": "area_10 - FRONTAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_12m/o",
+        "Acronym": "area_12m/o - MEDIAL AND ORBITAL AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_14",
+        "Acronym": "area_14 - GYRUS RECTUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_24",
+        "Acronym": "area_24 - AREA 24",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_25",
+        "Acronym": "area_25 - SUBGENUAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_32",
+        "Acronym": "area_32 - AREA 32",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_8B",
+        "Acronym": "area_8B - AREA 8B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-areas_11/13",
+        "Acronym": "areas_11/13 - AREAS 11 AND 13",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-caudal_vlPFC",
+        "Acronym": "caudal_vlPFC - CAUDAL VENTROLATERAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-cl_OFC",
+        "Acronym": "cl_OFC - CAUDOLATERAL ORBITOFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-ERh",
+        "Acronym": "ERH - ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-gyral_TE",
+        "Acronym": "gyral_TE - GYRAL ASPECT OF AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-HiF",
+        "Acronym": "HiF - HIPPOCAMPAL FORMATION",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Ins/Pi",
+        "Acronym": "Ins/Pi - INSULA AND PARAINSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-lat_belt",
+        "Acronym": "lat_belt - LATERAL BELT AREAS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-M1",
+        "Acronym": "M1 - PRIMARY MOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-med_belt",
+        "Acronym": "med_belt - MEDIAL BELT AREAS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-OFa-p",
+        "Acronym": "OFa-p - AGRANULAR ORBITOFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-OLF",
+        "Acronym": "OLF - PRIMARY OLFACTORY CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PCC",
+        "Acronym": "PCC - POSTERIOR CINGULATE CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PM",
+        "Acronym": "PM - PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-preS/paraS",
+        "Acronym": "preS/paraS - PRESUBICULUM AND PARASUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PRh",
+        "Acronym": "PRH - PERIRHINAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Ri",
+        "Acronym": "Ri - RETROINSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-rostral_dlPFC",
+        "Acronym": "rostral_dlPFC - ROSTRAL DORSOLATERAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-rostral_vlPFC",
+        "Acronym": "rostral_vlPFC - ROSTRAL VENTROLATERAL PREFRONTAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-RSC",
+        "Acronym": "RSC - RETROSPLENIAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-STGr",
+        "Acronym": "STGr - ROSTRAL SUPERIOR TEMPORAL GYRUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-STSd",
+        "Acronym": "STSd - DORSAL BANK OF THE SUPERIOR TEMPORAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TE_in_STSv",
+        "Acronym": "TE_in_STSv - AREA TE IN THE VENTRAL STS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TGa",
+        "Acronym": "TGa - AGRANULAR TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TGg/TGd",
+        "Acronym": "TGg/TGd - GRANULAR AND DYSGRANULAR TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V3",
+        "Acronym": "V3 - VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V6",
+        "Acronym": "V6 - VISUAL AREA V6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V6A",
+        "Acronym": "V6A - VISUAL AREA V6A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-AI",
+        "Acronym": "AI - PRIMARY AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-AIP",
+        "Acronym": "AIP - ANTERIOR INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-AL/RTL",
+        "Acronym": "AL/RTL - ROSTRAL AREAS OF THE LATERAL BELT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-ant_STSf",
+        "Acronym": "ant_STSf - ANTERIOR FUNDUS OF THE SUPERIOR TEMPORAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-ant_TE",
+        "Acronym": "ant_TE - ANTERIOR AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_11",
+        "Acronym": "area_11 - AREA 11",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_12r/l",
+        "Acronym": "area_12r/l - ROSTRAL AND LATERAL AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_13",
+        "Acronym": "area_13 - AREA 13",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_23",
+        "Acronym": "area_23 - AREA 23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_24a/b",
+        "Acronym": "area_24a/b - AREAS 24A AND 24B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_24a/b_prime",
+        "Acronym": "area_24a/b_prime - AREAS 24A' AND 24B'",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_24c",
+        "Acronym": "area_24c - AREA 24C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_24c_prime",
+        "Acronym": "area_24c_prime - AREA 24C'",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_29",
+        "Acronym": "area_29 - AREA 29",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_30",
+        "Acronym": "area_30 - AREA 30",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_31",
+        "Acronym": "area_31 - AREA 31",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_35",
+        "Acronym": "area_35 - AREA 35",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_36",
+        "Acronym": "area_36 - AREA 36",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_3a/b",
+        "Acronym": "area_3a/b - AREAS 3A AND 3B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_44",
+        "Acronym": "area_44 - AREA 44",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_45",
+        "Acronym": "area_45 - AREA 45",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_46d",
+        "Acronym": "area_46d - DORSAL AREA 46",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_46v/f",
+        "Acronym": "area_46v/f - VENTRAL AND FUNDUS PORTION OF AREA 46",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_5d",
+        "Acronym": "area_5d - DORSAL AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_7a/b",
+        "Acronym": "area_7a/b - INFERIOR PARIETAL LOBULE AREAS 7A AND 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_7op",
+        "Acronym": "area_7op - PARIETAL OPERCULUM",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_9",
+        "Acronym": "area_9 - AREA 9",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_v23",
+        "Acronym": "area_v23 - AREA V23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-areas_1-2",
+        "Acronym": "areas_1-2 - AREAS 1-2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-CA_fields",
+        "Acronym": "CA_fields - HIPPOCAMPUS PROPER",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-caudal_ERh",
+        "Acronym": "caudal_ERh - CAUDAL ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-CL/ML",
+        "Acronym": "CL/ML - CAUDAL AREAS OF THE LATERAL BELT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-CM",
+        "Acronym": "CM - CAUDOMEDIAL BELT REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-DG",
+        "Acronym": "DG - DENTATE GYRUS",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-FST",
+        "Acronym": "FST - FLOOR OF THE SUPERIOR TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-fundus_IPS",
+        "Acronym": "fundus_IPS - FUNDUS OF THE INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-G",
+        "Acronym": "G - GUSTATORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Iam/Iapm",
+        "Acronym": "Iam/Iapm - MEDIAL AGRANULAR INSULAR REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Ins",
+        "Acronym": "INS - INSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-lat_Ia",
+        "Acronym": "lat_Ia - LATERAL AGRANULAR INSULAR REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-LIP",
+        "Acronym": "LIP - LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-LOP",
+        "Acronym": "LOP - LATERAL OCCIPITAL PARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-mid_ERh",
+        "Acronym": "mid_ERh - MIDDLE ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-MIP",
+        "Acronym": "MIP - MEDIAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-parabelt",
+        "Acronym": "parabelt - PARABELT AREAS OF AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PEa",
+        "Acronym": "PEa - AREA PEA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Pi",
+        "Acronym": "Pi - PARAINSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PMd",
+        "Acronym": "PMd - DORSAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PMv",
+        "Acronym": "PMv - VENTRAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-post_TE",
+        "Acronym": "post_TE - POSTERIOR AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PrCO",
+        "Acronym": "PrCO - PRECENTRAL OPERULAR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-preSMA",
+        "Acronym": "preSMA - PRESUPPLEMENTARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-R/RT",
+        "Acronym": "R/RT - ROSTRAL AREAS OF THE CORE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-RM/RTM",
+        "Acronym": "RM/RTM - ROSTRAL AREAS OF THE MEDIAL BELT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-rostral_ERh",
+        "Acronym": "rostral_ERh - ROSTRAL ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-SMA",
+        "Acronym": "SMA - SUPPLEMENTARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Sub/proS",
+        "Acronym": "Sub/proS - SUBICULUM AND PROSUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TAa",
+        "Acronym": "TAa - AREA TAA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TF/TFO",
+        "Acronym": "TF/TFO - AREAS TF AND TFO",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TGd",
+        "Acronym": "TGd - DYSGRANULAR TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TGg",
+        "Acronym": "TGg - GRANULAR TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TH",
+        "Acronym": "TH - AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TPO",
+        "Acronym": "TPO - TEMPORAL PARIETOOCCIPITAL ASSOCIATED AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Tpt",
+        "Acronym": "TPt - TEMPORO-PARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V3d/V3A",
+        "Acronym": "V3d/V3A - VISUAL AREAS V3D AND V3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V3v",
+        "Acronym": "V3V - VENTRAL VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V4d",
+        "Acronym": "V4d - DORSAL VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V4v",
+        "Acronym": "V4v - VENTRAL VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-AL",
+        "Acronym": "AL - ANTERIOR LATERAL BELT REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-AON/TTv",
+        "Acronym": "AON/TTv - ANTERIOR OLFACTORY CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_10mc",
+        "Acronym": "area_10mc - CAUDAL MEDIAL FRONTAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_10mr",
+        "Acronym": "area_10mr - ROSTRAL MEDIAL FRONTAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_10o",
+        "Acronym": "area_10o - ORBITAL FRONTAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_11l",
+        "Acronym": "area_11l - LATERAL AREA 11",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_11m",
+        "Acronym": "area_11m - MEDIAL AREA 11",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_12l",
+        "Acronym": "area_12l - LATERAL AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_12m",
+        "Acronym": "area_12m - MEDIAL AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_12o",
+        "Acronym": "area_12o - ORBITAL AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_12r",
+        "Acronym": "area_12r - ROSTRAL AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_13a/b",
+        "Acronym": "area_13a/b - AREAS 13A AND 13B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_13l",
+        "Acronym": "area_13l - LATERAL AREA 13",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_13m",
+        "Acronym": "area_13m - MEDIAL AREA 13",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_14c",
+        "Acronym": "area_14c - CAUDAL GYRUS RECTUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_14r",
+        "Acronym": "area_14r - ROSTRAL GYRUS RECTUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_23a",
+        "Acronym": "area_23a - AREA 23A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_23b",
+        "Acronym": "area_23b - AREA 23B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_23c",
+        "Acronym": "area_23c - AREA 23C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_24a",
+        "Acronym": "area_24a - AREA 24A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_24a_prime",
+        "Acronym": "area_24a_prime - AREA 24A'",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_24b",
+        "Acronym": "area_24b - AREA 24B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_24b_prime",
+        "Acronym": "area_24b_prime - AREA 24B'",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_36c",
+        "Acronym": "area_36c - CAUDAL AREA 36",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_36r/p",
+        "Acronym": "area_36r/p - ROSTRAL AND POLAR AREA 36",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_45a",
+        "Acronym": "area_45a - AREA 45A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_45b",
+        "Acronym": "area_45b - AREA 45B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_46f",
+        "Acronym": "area_46f - AREA 46 IN FUNDUS OF THE PRINCIPAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_46v",
+        "Acronym": "area_46v - VENTRAL AREA 46",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_7a",
+        "Acronym": "area_7a - CAUDAL INFERIOR PARIETAL LOBULE AREA 7A (OPT/PG)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_7b",
+        "Acronym": "area_7b - ROSTRAL INFERIOR PARIETAL LOBULE AREA 7B (PFG/PF)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_8Ad",
+        "Acronym": "area_8Ad - DORSAL PERIARCUATE AREA 8A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_8Av",
+        "Acronym": "area_8Av - VENTRAL PERIARCUATE AREA 8A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_8Bd",
+        "Acronym": "area_8Bd - DORSAL AREA 8B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_8Bm",
+        "Acronym": "area_8Bm - MEDIAL AREA 8B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_8Bs",
+        "Acronym": "area_8Bs - ARCUATE SULCUS AREA 8B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_9d",
+        "Acronym": "area_9d - DORSAL AREA 9",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-area_9m",
+        "Acronym": "area_9m - MEDIAL AREA 9",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-CA1-CA3",
+        "Acronym": "CA1-CA3 - HIPPOCAMPAL SUBFIELDS CA1-CA3",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-CA4",
+        "Acronym": "CA4 - HIPPOCAMPAL SUBFIELD CA4",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-CL",
+        "Acronym": "CL - CAUDAL LATERAL BELT REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-clearly_V2",
+        "Acronym": "clearly_V2 - CLEARLY PART OF VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-CPB",
+        "Acronym": "CPB - CAUDAL PARABELT REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-EC",
+        "Acronym": "EC - CAUDAL DIVISION OF ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-ECL",
+        "Acronym": "ECL - CAUDAL LIMITING DIVISION OF ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-F4",
+        "Acronym": "F4 - AREA F4 OF VENTRAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-F5",
+        "Acronym": "F5 - AREA F5 OF VENTRAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Ia/Id",
+        "Acronym": "Ia/Id - AGRANULAR AND DYSGRANULAR INSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Iai",
+        "Acronym": "Iai - INTERMEDIATE AGRANULAR INSULA AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Ial",
+        "Acronym": "Ial - LATERAL AGRANULAR INSULA AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Iapl",
+        "Acronym": "Iapl - POSTERIOR LATERAL AGRANULAR INSULA AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-Ig",
+        "Acronym": "Ig - GRANULAR INSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-IPa",
+        "Acronym": "IPa - AREA IPA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-LIPd",
+        "Acronym": "LIPd - DORSAL LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-LIPv",
+        "Acronym": "LIPv - VENTRAL LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-ML",
+        "Acronym": "ML - MIDDLE LATERAL BELT REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-OT/Pir",
+        "Acronym": "OT/Pir - POSTERIOR OLFACTORY CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PE",
+        "Acronym": "PE - AREA PE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PEc/PEci",
+        "Acronym": "PEc/PEci - AREAS PEC AND PECI",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PGa",
+        "Acronym": "PGa - AREA PGA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PIP",
+        "Acronym": "PIP - POSTERIOR INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PMdc",
+        "Acronym": "PMdc - CAUDAL DORSAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-PMdr",
+        "Acronym": "PMdr - ROSTRAL DORSAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-possibly_V2",
+        "Acronym": "possibly_V2 - POSSIBLY PART OF VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-R",
+        "Acronym": "R - ROSTRAL CORE REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-RM",
+        "Acronym": "RM - ROSTROMEDIAL BELT REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-RPB",
+        "Acronym": "RPB - ROSTRAL PARABELT REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-RT",
+        "Acronym": "RT - ROSTROTEMPORAL CORE REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-RTL",
+        "Acronym": "RTL - LATERAL ROSTROTEMPORAL BELT REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-RTM",
+        "Acronym": "RTM - MEDIAL ROSTROTEMPORAL BELT REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TEa",
+        "Acronym": "TEa - AREA TEA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TEad",
+        "Acronym": "TEad - ANTERIOR DORSAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TEav",
+        "Acronym": "TEav - ANTERIOR VENTRAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TEm",
+        "Acronym": "TEm - AREA TEM",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TEpd",
+        "Acronym": "TEpd - POSTERIOR DORSAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TEpv",
+        "Acronym": "TEpv - POSTERIOR VENTRAL AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TF",
+        "Acronym": "TF - AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TFO",
+        "Acronym": "TFO - AREA TFO",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TGdd",
+        "Acronym": "TGdd - DORSAL DYSGRANULAR TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TGdg",
+        "Acronym": "TGdg - DORSAL GRANULAR TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TGsts",
+        "Acronym": "TGsts - STS PART OF TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TGvd",
+        "Acronym": "TGvd - VENTRAL DYSGRANULAR TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-TGvg",
+        "Acronym": "TGvg - VENTRAL GRANULAR TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V3A",
+        "Acronym": "V3A - VISUAL AREA V3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V3d",
+        "Acronym": "V3D - DORSAL VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V6Ad",
+        "Acronym": "V6Ad - DORSAL VISUAL AREA 6A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-V6Av",
+        "Acronym": "V6Av - VENTRAL VISUAL AREA 6A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "JTSetal21-VIP",
+        "Acronym": "VIP - VENTRAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "BrainSite_A": "JTSetal21-AL/RTL",
+      "BrainSite_B": "JTSetal21-lat_belt",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-ant_TE",
+      "BrainSite_B": "JTSetal21-gyral_TE",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_11",
+      "BrainSite_B": "JTSetal21-areas_11/13",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_12r/l",
+      "BrainSite_B": "JTSetal21-rostral_vlPFC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_13",
+      "BrainSite_B": "JTSetal21-areas_11/13",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_23",
+      "BrainSite_B": "JTSetal21-PCC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_24a/b",
+      "BrainSite_B": "JTSetal21-area_24",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_24c",
+      "BrainSite_B": "JTSetal21-area_24",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_29",
+      "BrainSite_B": "JTSetal21-RSC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_30",
+      "BrainSite_B": "JTSetal21-RSC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_31",
+      "BrainSite_B": "JTSetal21-PCC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_35",
+      "BrainSite_B": "JTSetal21-PRh",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_36",
+      "BrainSite_B": "JTSetal21-PRh",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_44",
+      "BrainSite_B": "JTSetal21-caudal_vlPFC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_45",
+      "BrainSite_B": "JTSetal21-caudal_vlPFC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_46d",
+      "BrainSite_B": "JTSetal21-rostral_dlPFC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_46v/f",
+      "BrainSite_B": "JTSetal21-rostral_vlPFC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_9",
+      "BrainSite_B": "JTSetal21-rostral_dlPFC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_v23",
+      "BrainSite_B": "JTSetal21-PCC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-CA_fields",
+      "BrainSite_B": "JTSetal21-HiF",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-caudal_ERh",
+      "BrainSite_B": "JTSetal21-ERh",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-CL/ML",
+      "BrainSite_B": "JTSetal21-lat_belt",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-CM",
+      "BrainSite_B": "JTSetal21-med_belt",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-DG",
+      "BrainSite_B": "JTSetal21-HiF",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-G",
+      "BrainSite_B": "JTSetal21-cl_OFC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-Iam/Iapm",
+      "BrainSite_B": "JTSetal21-OFa-p",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-Ins",
+      "BrainSite_B": "JTSetal21-Ins/Pi",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-lat_Ia",
+      "BrainSite_B": "JTSetal21-OFa-p",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-mid_ERh",
+      "BrainSite_B": "JTSetal21-ERh",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-Pi",
+      "BrainSite_B": "JTSetal21-Ins/Pi",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-PMd",
+      "BrainSite_B": "JTSetal21-PM",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-PMv",
+      "BrainSite_B": "JTSetal21-PM",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-post_TE",
+      "BrainSite_B": "JTSetal21-gyral_TE",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-PrCO",
+      "BrainSite_B": "JTSetal21-cl_OFC",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-RM/RTM",
+      "BrainSite_B": "JTSetal21-med_belt",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-rostral_ERh",
+      "BrainSite_B": "JTSetal21-ERh",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-Sub/proS",
+      "BrainSite_B": "JTSetal21-HiF",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TAa",
+      "BrainSite_B": "JTSetal21-STSd",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TGd",
+      "BrainSite_B": "JTSetal21-TGg/TGd",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TGg",
+      "BrainSite_B": "JTSetal21-TGg/TGd",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TPO",
+      "BrainSite_B": "JTSetal21-STSd",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-V3d/V3A",
+      "BrainSite_B": "JTSetal21-V3",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-V3v",
+      "BrainSite_B": "JTSetal21-V3",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 5 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-AL",
+      "BrainSite_B": "JTSetal21-AL/RTL",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-AON/TTv",
+      "BrainSite_B": "JTSetal21-OLF",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_10mc",
+      "BrainSite_B": "JTSetal21-area_10",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_10mr",
+      "BrainSite_B": "JTSetal21-area_10",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_10o",
+      "BrainSite_B": "JTSetal21-area_10",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_11l",
+      "BrainSite_B": "JTSetal21-area_11",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_11m",
+      "BrainSite_B": "JTSetal21-area_11",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_12l",
+      "BrainSite_B": "JTSetal21-area_12r/l",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_12m",
+      "BrainSite_B": "JTSetal21-area_12m/o",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_12o",
+      "BrainSite_B": "JTSetal21-area_12m/o",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_12r",
+      "BrainSite_B": "JTSetal21-area_12r/l",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_13a/b",
+      "BrainSite_B": "JTSetal21-area_13",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_13l",
+      "BrainSite_B": "JTSetal21-area_13",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_13m",
+      "BrainSite_B": "JTSetal21-area_13",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_14c",
+      "BrainSite_B": "JTSetal21-area_14",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_14r",
+      "BrainSite_B": "JTSetal21-area_14",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_23a",
+      "BrainSite_B": "JTSetal21-area_23",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_23b",
+      "BrainSite_B": "JTSetal21-area_23",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_23c",
+      "BrainSite_B": "JTSetal21-area_23",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_24a",
+      "BrainSite_B": "JTSetal21-area_24a/b",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_24a_prime",
+      "BrainSite_B": "JTSetal21-area_24a/b_prime",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_24b",
+      "BrainSite_B": "JTSetal21-area_24a/b",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_24b_prime",
+      "BrainSite_B": "JTSetal21-area_24a/b_prime",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_36c",
+      "BrainSite_B": "JTSetal21-area_36",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_36r/p",
+      "BrainSite_B": "JTSetal21-area_36",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_45a",
+      "BrainSite_B": "JTSetal21-area_45",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_45b",
+      "BrainSite_B": "JTSetal21-area_45",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_46f",
+      "BrainSite_B": "JTSetal21-area_46v/f",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_46v",
+      "BrainSite_B": "JTSetal21-area_46v/f",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_7a",
+      "BrainSite_B": "JTSetal21-area_7a/b",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_7b",
+      "BrainSite_B": "JTSetal21-area_7a/b",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_8Bd",
+      "BrainSite_B": "JTSetal21-area_8B",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_8Bm",
+      "BrainSite_B": "JTSetal21-area_8B",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_8Bs",
+      "BrainSite_B": "JTSetal21-area_8B",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_9d",
+      "BrainSite_B": "JTSetal21-area_9",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-area_9m",
+      "BrainSite_B": "JTSetal21-area_9",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-CA1-CA3",
+      "BrainSite_B": "JTSetal21-CA_fields",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-CA4",
+      "BrainSite_B": "JTSetal21-CA_fields",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-CL",
+      "BrainSite_B": "JTSetal21-CL/ML",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-clearly_V2",
+      "BrainSite_B": "JTSetal21-V2",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-CPB",
+      "BrainSite_B": "JTSetal21-parabelt",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-EC",
+      "BrainSite_B": "JTSetal21-caudal_ERh",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-ECL",
+      "BrainSite_B": "JTSetal21-caudal_ERh",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-F4",
+      "BrainSite_B": "JTSetal21-PMv",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-F5",
+      "BrainSite_B": "JTSetal21-PMv",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-Ia/Id",
+      "BrainSite_B": "JTSetal21-Ins",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-Iai",
+      "BrainSite_B": "JTSetal21-lat_Ia",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-Ial",
+      "BrainSite_B": "JTSetal21-lat_Ia",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-Iapl",
+      "BrainSite_B": "JTSetal21-lat_Ia",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-Ig",
+      "BrainSite_B": "JTSetal21-Ins",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-IPa",
+      "BrainSite_B": "JTSetal21-ant_STSf",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-LIPd",
+      "BrainSite_B": "JTSetal21-LIP",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-LIPv",
+      "BrainSite_B": "JTSetal21-LIP",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-ML",
+      "BrainSite_B": "JTSetal21-CL/ML",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-OT/Pir",
+      "BrainSite_B": "JTSetal21-OLF",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-PE",
+      "BrainSite_B": "JTSetal21-area_5d",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-PEc/PEci",
+      "BrainSite_B": "JTSetal21-area_5d",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-PGa",
+      "BrainSite_B": "JTSetal21-ant_STSf",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-PIP",
+      "BrainSite_B": "JTSetal21-fundus_IPS",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-PMdc",
+      "BrainSite_B": "JTSetal21-PMd",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-PMdr",
+      "BrainSite_B": "JTSetal21-PMd",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-possibly_V2",
+      "BrainSite_B": "JTSetal21-V2",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-R",
+      "BrainSite_B": "JTSetal21-R/RT",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-RM",
+      "BrainSite_B": "JTSetal21-RM/RTM",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-RPB",
+      "BrainSite_B": "JTSetal21-parabelt",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-RT",
+      "BrainSite_B": "JTSetal21-R/RT",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-RTL",
+      "BrainSite_B": "JTSetal21-AL/RTL",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-RTM",
+      "BrainSite_B": "JTSetal21-RM/RTM",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TEa",
+      "BrainSite_B": "JTSetal21-TE_in_STSv",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TEad",
+      "BrainSite_B": "JTSetal21-ant_TE",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TEav",
+      "BrainSite_B": "JTSetal21-ant_TE",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TEm",
+      "BrainSite_B": "JTSetal21-TE_in_STSv",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TEpd",
+      "BrainSite_B": "JTSetal21-post_TE",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TEpv",
+      "BrainSite_B": "JTSetal21-post_TE",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TF",
+      "BrainSite_B": "JTSetal21-TF/TFO",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TFO",
+      "BrainSite_B": "JTSetal21-TF/TFO",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TGdd",
+      "BrainSite_B": "JTSetal21-TGd",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TGdg",
+      "BrainSite_B": "JTSetal21-TGg",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TGsts",
+      "BrainSite_B": "JTSetal21-TGg",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TGvd",
+      "BrainSite_B": "JTSetal21-TGd",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-TGvg",
+      "BrainSite_B": "JTSetal21-TGg",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-V3A",
+      "BrainSite_B": "JTSetal21-V3d/V3A",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-V3d",
+      "BrainSite_B": "JTSetal21-V3d/V3A",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-V6Ad",
+      "BrainSite_B": "JTSetal21-V6A",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-V6Av",
+      "BrainSite_B": "JTSetal21-V6A",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 4 parent."
+    },
+    {
+      "BrainSite_A": "JTSetal21-VIP",
+      "BrainSite_B": "JTSetal21-fundus_IPS",
+      "RelationCode": "S",
+      "Reference_Text": "CHARM hierarchy (key table of the atlas release)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "CHARM level 6 region within its level 5 parent."
+    }
+  ]
+}
