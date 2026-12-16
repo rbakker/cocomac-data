@@ -1,0 +1,864 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "TextID": "SA03",
+  "Summary": "Suzuki, WA and Amaral, DG (2003)",
+  "Title": "Perirhinal and parahippocampal cortices of the macaque monkey: cytoarchitectonic and chemoarchitectonic organization",
+  "Year": 2003,
+  "Journal_Chapter_Book": "J",
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Comments": "Atlasing paper of the Amaral group: Nissl, SMI-32, myelin, parvalbumin and AChE in Macaca fascicularis; no injections (the tracing data are in SA90, SA94a,b, SSA96 and LSA02). Entered Dec 2026 from the Results and Discussion. Area 36 now extends 2-3 mm more laterally than in Insausti et al. 1987 and Saleem and Tanaka 1996 (L relations), which revises the I relations to Insausti et al. 1987 stated in SA94b and SSA96.",
+  "Authors": [
+    "Suzuki, WA",
+    "Amaral, DG"
+  ],
+  "JournalArticle": {
+    "DOI": "10.1002/cne.10744",
+    "Journal": "J. Comp. Neurol.",
+    "Volume": "463",
+    "Pages": "67-91"
+  },
+  "BrainMap": {
+    "BrainMap": "SA03",
+    "Comments": "Perirhinal (35, 36 with five subdivisions) and parahippocampal (TH, TF with two subdivisions) cortices.",
+    "BrainSites": [
+      {
+        "BrainSite": "SA03-PRh",
+        "Acronym": "PRH - PERIRHINAL CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-35",
+        "Acronym": "35 - AREA 35",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-36",
+        "Acronym": "36 - AREA 36",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-36r",
+        "Acronym": "36r - AREA 36, ROSTRAL SUBDIVISION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-36rm",
+        "Acronym": "36RM - AREA 36, ROSTROMEDIAL SUBDIVISION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-36rl",
+        "Acronym": "36RL - AREA 36, ROSTROLATERAL SUBDIVISION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-36c",
+        "Acronym": "36c - AREA 36, CAUDAL SUBDIVISION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-36cm",
+        "Acronym": "36CM - AREA 36, CAUDOMEDIAL SUBDIVISION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-36cl",
+        "Acronym": "36CL - AREA 36, CAUDOLATERAL SUBDIVISION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-36d",
+        "Acronym": "36D - AREA 36, DORSAL SUBDIVISION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-PH",
+        "Acronym": "PH - PARAHIPPOCAMPAL CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-TH",
+        "Acronym": "TH - AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-TF",
+        "Acronym": "TF - AREA TF",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-TFm",
+        "Acronym": "TFm - AREA TF, MEDIAL SUBDIVISION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "SA03-TFl",
+        "Acronym": "TFl - AREA TF, LATERAL SUBDIVISION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "BrainSite_A": "SA03-36rm",
+      "BrainSite_B": "SA03-36r",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36rl",
+      "BrainSite_B": "SA03-36r",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36cm",
+      "BrainSite_B": "SA03-36c",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36cl",
+      "BrainSite_B": "SA03-36c",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36r",
+      "BrainSite_B": "SA03-36",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36c",
+      "BrainSite_B": "SA03-36",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36d",
+      "BrainSite_B": "SA03-36",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-35",
+      "BrainSite_B": "SA03-PRh",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36",
+      "BrainSite_B": "SA03-PRh",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "SA03-PH",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TF",
+      "BrainSite_B": "SA03-PH",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TFm",
+      "BrainSite_B": "SA03-TF",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TFl",
+      "BrainSite_B": "SA03-TF",
+      "RelationCode": "S",
+      "Reference_Text": "Results, Table 1, Figs. 2 and 15: subdivisions of the perirhinal and parahippocampal cortices",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-35",
+      "BrainSite_B": "SA90-35",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-35",
+      "BrainSite_B": "SA94a-35",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-35",
+      "BrainSite_B": "SA94b-35",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-35",
+      "BrainSite_B": "SSA96-35",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36",
+      "BrainSite_B": "SA90-36",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36",
+      "BrainSite_B": "SA94a-36",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36",
+      "BrainSite_B": "SA94b-36",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36",
+      "BrainSite_B": "SSA96-36",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36r",
+      "BrainSite_B": "SA94a-36r",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36r",
+      "BrainSite_B": "SA94b-36r",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36r",
+      "BrainSite_B": "SSA96-36r",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36rm",
+      "BrainSite_B": "SA94a-36rm",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36rm",
+      "BrainSite_B": "SA94b-36rm",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36rm",
+      "BrainSite_B": "SSA96-36rm",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36rl",
+      "BrainSite_B": "SA94a-36rl",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36rl",
+      "BrainSite_B": "SA94b-36rl",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36rl",
+      "BrainSite_B": "SSA96-36rl",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36c",
+      "BrainSite_B": "SA94a-36c",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36c",
+      "BrainSite_B": "SA94b-36c",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36c",
+      "BrainSite_B": "SSA96-36c",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36cm",
+      "BrainSite_B": "SA94a-36cm",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36cm",
+      "BrainSite_B": "SA94b-36cm",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36cm",
+      "BrainSite_B": "SSA96-36cm",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36cl",
+      "BrainSite_B": "SA94a-36cl",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36cl",
+      "BrainSite_B": "SA94b-36cl",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36cl",
+      "BrainSite_B": "SSA96-36cl",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36d",
+      "BrainSite_B": "SA94a-36d",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36d",
+      "BrainSite_B": "SA94b-36d",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36d",
+      "BrainSite_B": "SSA96-36d",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "SA90-TH",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "SA94a-TH",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "SA94b-TH",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "SSA96-TH",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TF",
+      "BrainSite_B": "SA90-TF",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TF",
+      "BrainSite_B": "SA94a-TF",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TF",
+      "BrainSite_B": "SA94b-TF",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TF",
+      "BrainSite_B": "SSA96-TF",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TFm",
+      "BrainSite_B": "SA94a-TFM",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TFm",
+      "BrainSite_B": "SA94b-TFM",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TFm",
+      "BrainSite_B": "SSA96-TFM",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TFl",
+      "BrainSite_B": "SA94a-TFL",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TFl",
+      "BrainSite_B": "SA94b-TFL",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TFl",
+      "BrainSite_B": "SSA96-TFL",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: boundaries from Nissl and SMI-32 \"in excellent agreement\" with those from the tract-tracing studies (Suzuki and Amaral 1990, 1994a,b; Stefanacci et al. 1996; Lavenex et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "SA94a-THr",
+      "RelationCode": "L",
+      "Reference_Text": "Discussion: TH was previously divided into THr and THc (Suzuki and Amaral 1994b); the changes in layer IV are now considered too gradual to subdivide the area",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "SA94a-THc",
+      "RelationCode": "L",
+      "Reference_Text": "Discussion: TH was previously divided into THr and THc (Suzuki and Amaral 1994b); the changes in layer IV are now considered too gradual to subdivide the area",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "SA94b-THr",
+      "RelationCode": "L",
+      "Reference_Text": "Discussion: TH was previously divided into THr and THc (Suzuki and Amaral 1994b); the changes in layer IV are now considered too gradual to subdivide the area",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "SA94b-THc",
+      "RelationCode": "L",
+      "Reference_Text": "Discussion: TH was previously divided into THr and THc (Suzuki and Amaral 1994b); the changes in layer IV are now considered too gradual to subdivide the area",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36",
+      "BrainSite_B": "IAC87a-36",
+      "RelationCode": "L",
+      "Reference_Text": "Introduction and Discussion: the lateral boundary of the perirhinal cortex lies several millimetres more lateral than the border of Insausti et al. (1987)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36",
+      "BrainSite_B": "AIC87-36",
+      "RelationCode": "L",
+      "Reference_Text": "Introduction and Discussion: the lateral boundary of the perirhinal cortex lies several millimetres more lateral than the border of Insausti et al. (1987)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-35",
+      "BrainSite_B": "IAC87a-35",
+      "RelationCode": "I",
+      "Reference_Text": "Results: area 35 follows the fundus of the rhinal sulcus; its caudal end is at the level of EC of Amaral et al. (1987)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-35",
+      "BrainSite_B": "AIC87-35",
+      "RelationCode": "I",
+      "Reference_Text": "Results: area 35 follows the fundus of the rhinal sulcus; its caudal end is at the level of EC of Amaral et al. (1987)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "IAC87a-TH",
+      "RelationCode": "I",
+      "Reference_Text": "Introduction: parahippocampal boundaries consistent with Van Hoesen and Pandya (1975a,b), Seltzer and Pandya (1976) and Insausti et al. (1987)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TF",
+      "BrainSite_B": "IAC87a-TF",
+      "RelationCode": "I",
+      "Reference_Text": "Introduction: parahippocampal boundaries consistent with Van Hoesen and Pandya (1975a,b), Seltzer and Pandya (1976) and Insausti et al. (1987)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-35",
+      "BrainSite_B": "B09-35",
+      "RelationCode": "I",
+      "Reference_Text": "Results: the perirhinal cortex comprises areas 35 and 36 (Brodmann 1909)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "name adopted from Brodmann; extents not compared"
+    },
+    {
+      "BrainSite_A": "SA03-36",
+      "BrainSite_B": "B09-36",
+      "RelationCode": "I",
+      "Reference_Text": "Results: the perirhinal cortex comprises areas 35 and 36 (Brodmann 1909)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "name adopted from Brodmann; extents not compared"
+    },
+    {
+      "BrainSite_A": "SA03-36",
+      "BrainSite_B": "ST96-36",
+      "RelationCode": "L",
+      "Reference_Text": "Discussion: Saleem and Tanaka (1996) recognised 36r, 36c and 36p with a similar perirhinal-TE border, except a 2-3 mm strip medial to the amts that they assign to TE and Suzuki and Amaral to lateral area 36",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-36rm",
+      "BrainSite_B": "ST96-36",
+      "RelationCode": "S",
+      "Reference_Text": "Discussion: Saleem and Tanaka (1996) recognised 36r, 36c and 36p with a similar perirhinal-TE border, except a 2-3 mm strip medial to the amts that they assign to TE and Suzuki and Amaral to lateral area 36",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "the medial subdivisions lie away from the disputed lateral strip"
+    },
+    {
+      "BrainSite_A": "SA03-36cm",
+      "BrainSite_B": "ST96-36",
+      "RelationCode": "S",
+      "Reference_Text": "Discussion: Saleem and Tanaka (1996) recognised 36r, 36c and 36p with a similar perirhinal-TE border, except a 2-3 mm strip medial to the amts that they assign to TE and Suzuki and Amaral to lateral area 36",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "the medial subdivisions lie away from the disputed lateral strip"
+    },
+    {
+      "BrainSite_A": "SA03-36rl",
+      "BrainSite_B": "ST96-36",
+      "RelationCode": "O",
+      "Reference_Text": "Discussion: Saleem and Tanaka (1996) recognised 36r, 36c and 36p with a similar perirhinal-TE border, except a 2-3 mm strip medial to the amts that they assign to TE and Suzuki and Amaral to lateral area 36",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "the lateral subdivisions include the disputed strip"
+    },
+    {
+      "BrainSite_A": "SA03-36cl",
+      "BrainSite_B": "ST96-36",
+      "RelationCode": "O",
+      "Reference_Text": "Discussion: Saleem and Tanaka (1996) recognised 36r, 36c and 36p with a similar perirhinal-TE border, except a 2-3 mm strip medial to the amts that they assign to TE and Suzuki and Amaral to lateral area 36",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "the lateral subdivisions include the disputed strip"
+    },
+    {
+      "BrainSite_A": "SA03-36d",
+      "BrainSite_B": "ST96-36p",
+      "RelationCode": "O",
+      "Reference_Text": "Discussion: Saleem and Tanaka (1996) recognised 36r, 36c and 36p with a similar perirhinal-TE border, except a 2-3 mm strip medial to the amts that they assign to TE and Suzuki and Amaral to lateral area 36",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "the rostrodorsal extent of 36p was not specified by Saleem and Tanaka"
+    },
+    {
+      "BrainSite_A": "SA03-PRh",
+      "BrainSite_B": "VP75-35",
+      "RelationCode": "L",
+      "Reference_Text": "Discussion: early studies depicted the perirhinal cortex as a narrow region mainly on the lateral bank of the rhinal sulcus (Van Hoesen and Pandya 1975a; Seltzer and Pandya 1976; Iwai and Yukie 1988)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-PRh",
+      "BrainSite_B": "IY88-35",
+      "RelationCode": "L",
+      "Reference_Text": "Discussion: early studies depicted the perirhinal cortex as a narrow region mainly on the lateral bank of the rhinal sulcus (Van Hoesen and Pandya 1975a; Seltzer and Pandya 1976; Iwai and Yukie 1988)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TF",
+      "BrainSite_B": "IY88-TF",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: the lateral boundary of TF lies at about the medial lip of the ots, as in Turner et al. (1980), Iwai and Yukie (1988) and Wellman and Rockland (1997)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TF",
+      "BrainSite_B": "WR97-TF",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: the lateral boundary of TF lies at about the medial lip of the ots, as in Turner et al. (1980), Iwai and Yukie (1988) and Wellman and Rockland (1997)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TF",
+      "BrainSite_B": "Y00-TF",
+      "RelationCode": "S",
+      "Reference_Text": "Discussion: other groups extend TF slightly further, into the fundus or onto the lateral lip of the ots (Yukie 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TF",
+      "BrainSite_B": "BR98-TF",
+      "RelationCode": "S",
+      "Reference_Text": "Discussion: Blatt and Rosene (1998) extend the lateral boundary of TF even further, to part of the middle temporal gyrus",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "BR98-TH",
+      "RelationCode": "I",
+      "Reference_Text": "Discussion: agreement with Tranel et al. (1988) and Blatt and Rosene (1998) that caudal and lateral TH has a meagre granular layer",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "SA03-TH",
+      "BrainSite_B": "Y00-TH",
+      "RelationCode": "O",
+      "Reference_Text": "Discussion: some variability in the placement of the lateral border of TH (Tranel et al. 1988; Yukie 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    }
+  ]
+}
