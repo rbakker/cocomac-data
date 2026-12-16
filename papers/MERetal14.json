@@ -590,6 +590,830 @@
       }
     ]
   },
+  "InterMapRelations": [
+    {
+      "BrainSite_A": "MERetal14-7op",
+      "BrainSite_B": "PG91b-7op",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): area 7op caudal to SII (Pandya and Seltzer 1982; Preuss and Goldman-Rakic 1991)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "PS82 has no 7op site"
+    },
+    {
+      "BrainSite_A": "MERetal14-V6",
+      "BrainSite_B": "LHGMG05-V6",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): PO split into V6 and V6A (Colby et al. 1988; Luppino et al. 2005)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-V6A",
+      "BrainSite_B": "LHGMG05-V6A",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): PO split into V6 and V6A (Colby et al. 1988; Luppino et al. 2005)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-V6",
+      "BrainSite_B": "CGOG88-PO",
+      "RelationCode": "S",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: V6 and V6A combined into the single complex PO (Colby et al. 1988; Luppino et al. 2005); split again in M132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-V6A",
+      "BrainSite_B": "CGOG88-PO",
+      "RelationCode": "S",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: V6 and V6A combined into the single complex PO (Colby et al. 1988; Luppino et al. 2005); split again in M132",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-7m",
+      "BrainSite_B": "PS82-PGm",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): areas PGm and PEcg combined into area 7m (Pandya and Seltzer 1982; Morecraft et al. 2004)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "PEcg (Morecraft et al. 2004) has no site in CoCoMac"
+    },
+    {
+      "BrainSite_A": "MERetal14-STPr",
+      "BrainSite_B": "CSCG95-TPOr",
+      "RelationCode": "O",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): STP subdivided into STPr, STPi and STPc (Cusick et al. 1995; Padberg et al. 2003)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "rostral/intermediate/caudal parts matched by position; STP also includes TAa"
+    },
+    {
+      "BrainSite_A": "MERetal14-STPr",
+      "BrainSite_B": "SP78-TAa",
+      "RelationCode": "O",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: STP includes cytoarchitectonic areas TAa and TPO (Padberg et al. 2003)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "STPr + STPi + STPc = TAa + TPO"
+    },
+    {
+      "BrainSite_A": "MERetal14-STPr",
+      "BrainSite_B": "SP78-TPO",
+      "RelationCode": "O",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: STP includes cytoarchitectonic areas TAa and TPO (Padberg et al. 2003)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "STPr + STPi + STPc = TAa + TPO"
+    },
+    {
+      "BrainSite_A": "MERetal14-STPi",
+      "BrainSite_B": "CSCG95-TPOi",
+      "RelationCode": "O",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): STP subdivided into STPr, STPi and STPc (Cusick et al. 1995; Padberg et al. 2003)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "rostral/intermediate/caudal parts matched by position; STP also includes TAa"
+    },
+    {
+      "BrainSite_A": "MERetal14-STPi",
+      "BrainSite_B": "SP78-TAa",
+      "RelationCode": "O",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: STP includes cytoarchitectonic areas TAa and TPO (Padberg et al. 2003)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "STPr + STPi + STPc = TAa + TPO"
+    },
+    {
+      "BrainSite_A": "MERetal14-STPi",
+      "BrainSite_B": "SP78-TPO",
+      "RelationCode": "O",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: STP includes cytoarchitectonic areas TAa and TPO (Padberg et al. 2003)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "STPr + STPi + STPc = TAa + TPO"
+    },
+    {
+      "BrainSite_A": "MERetal14-STPc",
+      "BrainSite_B": "CSCG95-TPOc",
+      "RelationCode": "O",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): STP subdivided into STPr, STPi and STPc (Cusick et al. 1995; Padberg et al. 2003)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "rostral/intermediate/caudal parts matched by position; STP also includes TAa"
+    },
+    {
+      "BrainSite_A": "MERetal14-STPc",
+      "BrainSite_B": "SP78-TAa",
+      "RelationCode": "O",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: STP includes cytoarchitectonic areas TAa and TPO (Padberg et al. 2003)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "STPr + STPi + STPc = TAa + TPO"
+    },
+    {
+      "BrainSite_A": "MERetal14-STPc",
+      "BrainSite_B": "SP78-TPO",
+      "RelationCode": "O",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: STP includes cytoarchitectonic areas TAa and TPO (Padberg et al. 2003)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "STPr + STPi + STPc = TAa + TPO"
+    },
+    {
+      "BrainSite_A": "MERetal14-45A",
+      "BrainSite_B": "GBBRL07-45A",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): 45A rostral to 45B (Gerbella et al. 2010); 45B ventral to 8/FEF and 8r at the caudal tip of the principal sulcus (Gerbella et al. 2007)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-45B",
+      "BrainSite_B": "GBBRL07-45B",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): 45A rostral to 45B (Gerbella et al. 2010); 45B ventral to 8/FEF and 8r at the caudal tip of the principal sulcus (Gerbella et al. 2007)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-8r",
+      "BrainSite_B": "GBBRL07-8r",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): 45A rostral to 45B (Gerbella et al. 2010); 45B ventral to 8/FEF and 8r at the caudal tip of the principal sulcus (Gerbella et al. 2007)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-8m",
+      "BrainSite_B": "GBBRL07-8/FEF",
+      "RelationCode": "S",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): area 8/FEF subdivided into 8m (large saccades) and 8l (small saccades)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-8m",
+      "BrainSite_B": "SMKB95-FEF",
+      "RelationCode": "S",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): area 8/FEF subdivided into 8m (large saccades) and 8l (small saccades) (Schall et al. 1995)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-8l",
+      "BrainSite_B": "GBBRL07-8/FEF",
+      "RelationCode": "S",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): area 8/FEF subdivided into 8m (large saccades) and 8l (small saccades)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-8l",
+      "BrainSite_B": "SMKB95-FEF",
+      "RelationCode": "S",
+      "Reference_Text": "Markov et al. 2014, Supplementary Methods (changes from the M129 atlas): area 8/FEF subdivided into 8m (large saccades) and 8l (small saccades) (Schall et al. 1995)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-8m",
+      "BrainSite_B": "BP89-8",
+      "RelationCode": "S",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: area 8 extends over a major portion of the inferior arcuate sulcus (Barbas and Pandya 1989); M132 subdivides it into 8m, 8l, 8r and 45B (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-8l",
+      "BrainSite_B": "BP89-8",
+      "RelationCode": "S",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: area 8 extends over a major portion of the inferior arcuate sulcus (Barbas and Pandya 1989); M132 subdivides it into 8m, 8l, 8r and 45B (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-8r",
+      "BrainSite_B": "BP89-8",
+      "RelationCode": "S",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: area 8 extends over a major portion of the inferior arcuate sulcus (Barbas and Pandya 1989); M132 subdivides it into 8m, 8l, 8r and 45B (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-45B",
+      "BrainSite_B": "BP89-8",
+      "RelationCode": "S",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: area 8 extends over a major portion of the inferior arcuate sulcus (Barbas and Pandya 1989); M132 subdivides it into 8m, 8l, 8r and 45B (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-9-46d",
+      "BrainSite_B": "PP99-9/46d",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: transitional areas 9/46d and 9/46v (Barbas and Pandya 1989; Petrides and Pandya 1999; Paxinos et al. 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-9-46v",
+      "BrainSite_B": "PP99-9/46v",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: transitional areas 9/46d and 9/46v (Barbas and Pandya 1989; Petrides and Pandya 1999; Paxinos et al. 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-8B",
+      "BrainSite_B": "PG91a-8Bd",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: area 8B in the dorsal bank of the superior arcuate sulcus, extending medially (Preuss and Goldman-Rakic 1991)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-8B",
+      "BrainSite_B": "PG91a-8Bm",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: area 8B in the dorsal bank of the superior arcuate sulcus, extending medially (Preuss and Goldman-Rakic 1991)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-Core",
+      "BrainSite_B": "HSK98a-core",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature and subdivisions of the Kaas group (Hackett et al. 1998; Kaas and Hackett 1998)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-LB",
+      "BrainSite_B": "HSK98a-lateral-belt",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature and subdivisions of the Kaas group (Hackett et al. 1998; Kaas and Hackett 1998)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-MB",
+      "BrainSite_B": "HSK98a-medial-belt",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature and subdivisions of the Kaas group (Hackett et al. 1998; Kaas and Hackett 1998)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-PBc",
+      "BrainSite_B": "HSK98a-CP",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature and subdivisions of the Kaas group (Hackett et al. 1998; Kaas and Hackett 1998)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-PBr",
+      "BrainSite_B": "HSK98a-RP",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature and subdivisions of the Kaas group (Hackett et al. 1998; Kaas and Hackett 1998)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-LIP",
+      "BrainSite_B": "AAES90-LIP",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-7A",
+      "BrainSite_B": "AAES90-7a",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-7A",
+      "BrainSite_B": "LV00a-7a",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-7B",
+      "BrainSite_B": "AAES90-7b",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-7B",
+      "BrainSite_B": "LV00a-7b",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-DP",
+      "BrainSite_B": "AAES90-DP",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-DP",
+      "BrainSite_B": "LV00a-DP",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-VIP",
+      "BrainSite_B": "LV00a-VIP",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-MIP",
+      "BrainSite_B": "LV00a-MIP",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-PIP",
+      "BrainSite_B": "LV00a-PIP",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-AIP",
+      "BrainSite_B": "LV00a-AIP",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-7op",
+      "BrainSite_B": "LV00a-7op",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-LIP",
+      "BrainSite_B": "LV00a-LIPd",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-LIP",
+      "BrainSite_B": "LV00a-LIPv",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: nomenclature of Van Essen and Andersen for parietal cortex (Andersen et al. 1990; Lewis and Van Essen 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-INS",
+      "BrainSite_B": "JB76a-Ia",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: all insular complexes combined into a single entity, Insula (Jones and Burton 1976; Mesulam and Mufson 1982)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "M132 keeps Pi and Gu apart from INS"
+    },
+    {
+      "BrainSite_A": "MERetal14-INS",
+      "BrainSite_B": "JB76a-Id",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: all insular complexes combined into a single entity, Insula (Jones and Burton 1976; Mesulam and Mufson 1982)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "M132 keeps Pi and Gu apart from INS"
+    },
+    {
+      "BrainSite_A": "MERetal14-INS",
+      "BrainSite_B": "JB76a-Ig",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: all insular complexes combined into a single entity, Insula (Jones and Burton 1976; Mesulam and Mufson 1982)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "M132 keeps Pi and Gu apart from INS"
+    },
+    {
+      "BrainSite_A": "MERetal14-INS",
+      "BrainSite_B": "MM82a-Ia-p",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: all insular complexes combined into a single entity, Insula (Jones and Burton 1976; Mesulam and Mufson 1982)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "M132 keeps Pi and Gu apart from INS"
+    },
+    {
+      "BrainSite_A": "MERetal14-INS",
+      "BrainSite_B": "MM82a-Idg",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: all insular complexes combined into a single entity, Insula (Jones and Burton 1976; Mesulam and Mufson 1982)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "M132 keeps Pi and Gu apart from INS"
+    },
+    {
+      "BrainSite_A": "MERetal14-INS",
+      "BrainSite_B": "MM82a-Ig",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: all insular complexes combined into a single entity, Insula (Jones and Burton 1976; Mesulam and Mufson 1982)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-",
+      "Comments": "M132 keeps Pi and Gu apart from INS"
+    },
+    {
+      "BrainSite_A": "MERetal14-F1",
+      "BrainSite_B": "MLR85-F1",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: frontal cortex subdivided into areas F1-F7 (Luppino and Rizzolatti 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "Luppino and Rizzolatti 2000 is not in CoCoMac; F1-F5 are those of Matelli et al. 1985"
+    },
+    {
+      "BrainSite_A": "MERetal14-F2",
+      "BrainSite_B": "MLR85-F2",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: frontal cortex subdivided into areas F1-F7 (Luppino and Rizzolatti 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "Luppino and Rizzolatti 2000 is not in CoCoMac; F1-F5 are those of Matelli et al. 1985"
+    },
+    {
+      "BrainSite_A": "MERetal14-F3",
+      "BrainSite_B": "MLR85-F3",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: frontal cortex subdivided into areas F1-F7 (Luppino and Rizzolatti 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "Luppino and Rizzolatti 2000 is not in CoCoMac; F1-F5 are those of Matelli et al. 1985"
+    },
+    {
+      "BrainSite_A": "MERetal14-F4",
+      "BrainSite_B": "MLR85-F4",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: frontal cortex subdivided into areas F1-F7 (Luppino and Rizzolatti 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "Luppino and Rizzolatti 2000 is not in CoCoMac; F1-F5 are those of Matelli et al. 1985"
+    },
+    {
+      "BrainSite_A": "MERetal14-F5",
+      "BrainSite_B": "MLR85-F5",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: frontal cortex subdivided into areas F1-F7 (Luppino and Rizzolatti 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "Luppino and Rizzolatti 2000 is not in CoCoMac; F1-F5 are those of Matelli et al. 1985; M132 splits ProM off F5"
+    },
+    {
+      "BrainSite_A": "MERetal14-F6",
+      "BrainSite_B": "MLR91-F6",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: frontal cortex subdivided into areas F1-F7 (Luppino and Rizzolatti 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "Luppino and Rizzolatti 2000 is not in CoCoMac; F6 and F7 are those of Matelli et al. 1991"
+    },
+    {
+      "BrainSite_A": "MERetal14-F7",
+      "BrainSite_B": "MLR91-F7",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: frontal cortex subdivided into areas F1-F7 (Luppino and Rizzolatti 2000)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "Luppino and Rizzolatti 2000 is not in CoCoMac; F6 and F7 are those of Matelli et al. 1991"
+    },
+    {
+      "BrainSite_A": "MERetal14-PGa",
+      "BrainSite_B": "SP78-PGa",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: areas PGa and IPa in the fundus of the STS, rostral to FST and MST (Seltzer and Pandya 1978)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-IPa",
+      "BrainSite_B": "SP78-IPa",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: areas PGa and IPa in the fundus of the STS, rostral to FST and MST (Seltzer and Pandya 1978)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-TEad",
+      "BrainSite_B": "SPH07-TEad",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: TE borders the perirhinal and parahippocampal (TH/TF) cortices (Suzuki and Amaral 2003; Saleem et al. 2007); TE subdivided in M132 (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Saleem et al. 2007"
+    },
+    {
+      "BrainSite_A": "MERetal14-TEav",
+      "BrainSite_B": "SPH07-TEav",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: TE borders the perirhinal and parahippocampal (TH/TF) cortices (Suzuki and Amaral 2003; Saleem et al. 2007); TE subdivided in M132 (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Saleem et al. 2007"
+    },
+    {
+      "BrainSite_A": "MERetal14-TEpd",
+      "BrainSite_B": "SPH07-TEpd",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: TE borders the perirhinal and parahippocampal (TH/TF) cortices (Suzuki and Amaral 2003; Saleem et al. 2007); TE subdivided in M132 (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Saleem et al. 2007"
+    },
+    {
+      "BrainSite_A": "MERetal14-TEpv",
+      "BrainSite_B": "SPH07-TEpv",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: TE borders the perirhinal and parahippocampal (TH/TF) cortices (Suzuki and Amaral 2003; Saleem et al. 2007); TE subdivided in M132 (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Saleem et al. 2007"
+    },
+    {
+      "BrainSite_A": "MERetal14-TH-TF",
+      "BrainSite_B": "SPH07-TH",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: TE borders the perirhinal and parahippocampal (TH/TF) cortices (Suzuki and Amaral 2003; Saleem et al. 2007); TE subdivided in M132 (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-TH-TF",
+      "BrainSite_B": "SPH07-TF",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: TE borders the perirhinal and parahippocampal (TH/TF) cortices (Suzuki and Amaral 2003; Saleem et al. 2007); TE subdivided in M132 (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-TH-TF",
+      "BrainSite_B": "SPH07-TFO",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: TE borders the perirhinal and parahippocampal (TH/TF) cortices (Suzuki and Amaral 2003; Saleem et al. 2007); TE subdivided in M132 (2014)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-PERI",
+      "BrainSite_B": "SPH07-35",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: PERI = perirhinal cortex (areas 35 and 36) (abbreviation list)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-PERI",
+      "BrainSite_B": "SPH07-36",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: PERI = perirhinal cortex (areas 35 and 36) (abbreviation list)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-PERI",
+      "BrainSite_B": "AIC87-35",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: PERI = perirhinal cortex (areas 35 and 36) (abbreviation list)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-PERI",
+      "BrainSite_B": "AIC87-36",
+      "RelationCode": "L",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: PERI = perirhinal cortex (areas 35 and 36) (abbreviation list)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-ENTO",
+      "BrainSite_B": "AIC87-E",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: the entorhinal cortex is medial to the perirhinal (Amaral et al. 1987)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "H",
+      "Citation": "-"
+    },
+    {
+      "BrainSite_A": "MERetal14-V1",
+      "BrainSite_B": "HM95-V1",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    },
+    {
+      "BrainSite_A": "MERetal14-V2",
+      "BrainSite_B": "HM95-V2",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    },
+    {
+      "BrainSite_A": "MERetal14-V3",
+      "BrainSite_B": "HM95-V3",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    },
+    {
+      "BrainSite_A": "MERetal14-V3A",
+      "BrainSite_B": "HM95-V3A",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    },
+    {
+      "BrainSite_A": "MERetal14-V4",
+      "BrainSite_B": "HM95-V4",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    },
+    {
+      "BrainSite_A": "MERetal14-V4t",
+      "BrainSite_B": "HM95-V4t",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    },
+    {
+      "BrainSite_A": "MERetal14-MT",
+      "BrainSite_B": "HM95-MT",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    },
+    {
+      "BrainSite_A": "MERetal14-MST",
+      "BrainSite_B": "HM95-MST",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    },
+    {
+      "BrainSite_A": "MERetal14-FST",
+      "BrainSite_B": "HM95-FST",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    },
+    {
+      "BrainSite_A": "MERetal14-DP",
+      "BrainSite_B": "HM95-DP",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    },
+    {
+      "BrainSite_A": "MERetal14-ProSt",
+      "BrainSite_B": "HM95-ProS",
+      "RelationCode": "I",
+      "Reference_Text": "Markov et al. 2011 (M129 atlas, carried over into M132), Criteria for cortical parcellation: chemo- and cytoarchitectonic criteria for visual areas (Hof and Morrison 1995; Barone et al. 2000; Falchier et al. 2002)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "I",
+      "Citation": "-",
+      "Comments": "same names as Hof and Morrison 1995"
+    }
+  ],
   "Methods": [
     {
       "TracerSubstance": "FB/DY",
