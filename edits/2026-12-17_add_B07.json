@@ -1,0 +1,65 @@
+{
+ "description": "Add Barbas 2007 (B07) for the correspondences it states between the caudal orbitofrontal areas of BP89, MGM92 and CP94",
+ "add_papers": {
+  "B07": {
+   "$schema": "../schema/paper.schema.json",
+   "TextID": "B07",
+   "Summary": "Barbas, H (2007)",
+   "Title": "Flow of information for emotions through temporal and orbitofrontal pathways",
+   "Year": 2007,
+   "Journal_Chapter_Book": "J",
+   "ConnectivityData": 0,
+   "MappingData": 1,
+   "Comments": "Review; entered Dec 2026 for the correspondences it states between the caudal orbitofrontal areas of Barbas & Pandya 1989 (BP89), Morecraft et al. 1992 (MGM92) and Carmichael & Price 1994 (CP94). BP89's text calls OPro 'proisocortex' (site BP89-Pro). No brain map of its own; no injections.",
+   "Authors": [
+    "Barbas, H"
+   ],
+   "JournalArticle": {
+    "DOI": "10.1111/j.1469-7580.2007.00777.x",
+    "Journal": "J. Anat.",
+    "Volume": "211",
+    "Pages": "237-249"
+   },
+   "InterMapRelations": [
+    {
+     "BrainSite_A": "BP89-Pro",
+     "BrainSite_B": "MGM92-OFdg",
+     "RelationCode": "I",
+     "Reference_Text": "Section 'Architecture of the orbitofrontal cortex' (p. 238) and Fig. 1: \"Behind areas 12 and 13 there is another cortical area, the orbital proisocortex [area OPro in Barbas & Pandya (1989), area OFdg in Morecraft et al. (1992); Iai, Ial in Carmichael & Price (1994)] ... the orbital periallocortex [area OPAll (Barbas & Pandya, 1989); or area OFap (Morecraft et al. 1992)]\"",
+     "Reference_Figures": "Fig. 1",
+     "PDC_Relation": "I",
+     "Citation": "-"
+    },
+    {
+     "BrainSite_A": "CP94-Iai",
+     "BrainSite_B": "BP89-Pro",
+     "RelationCode": "S",
+     "Reference_Text": "Section 'Architecture of the orbitofrontal cortex' (p. 238) and Fig. 1: \"Behind areas 12 and 13 there is another cortical area, the orbital proisocortex [area OPro in Barbas & Pandya (1989), area OFdg in Morecraft et al. (1992); Iai, Ial in Carmichael & Price (1994)] ... the orbital periallocortex [area OPAll (Barbas & Pandya, 1989); or area OFap (Morecraft et al. 1992)]\"",
+     "Reference_Figures": "Fig. 1",
+     "PDC_Relation": "I",
+     "Citation": "-",
+     "Comments": "OPro corresponds to Iai and Ial together; each is contained in it."
+    },
+    {
+     "BrainSite_A": "CP94-Ial",
+     "BrainSite_B": "BP89-Pro",
+     "RelationCode": "S",
+     "Reference_Text": "Section 'Architecture of the orbitofrontal cortex' (p. 238) and Fig. 1: \"Behind areas 12 and 13 there is another cortical area, the orbital proisocortex [area OPro in Barbas & Pandya (1989), area OFdg in Morecraft et al. (1992); Iai, Ial in Carmichael & Price (1994)] ... the orbital periallocortex [area OPAll (Barbas & Pandya, 1989); or area OFap (Morecraft et al. 1992)]\"",
+     "Reference_Figures": "Fig. 1",
+     "PDC_Relation": "I",
+     "Citation": "-",
+     "Comments": "OPro corresponds to Iai and Ial together; each is contained in it."
+    },
+    {
+     "BrainSite_A": "BP89-PAll",
+     "BrainSite_B": "MGM92-OFap",
+     "RelationCode": "I",
+     "Reference_Text": "Section 'Architecture of the orbitofrontal cortex' (p. 238) and Fig. 1: \"Behind areas 12 and 13 there is another cortical area, the orbital proisocortex [area OPro in Barbas & Pandya (1989), area OFdg in Morecraft et al. (1992); Iai, Ial in Carmichael & Price (1994)] ... the orbital periallocortex [area OPAll (Barbas & Pandya, 1989); or area OFap (Morecraft et al. 1992)]\"",
+     "Reference_Figures": "Fig. 1",
+     "PDC_Relation": "I",
+     "Citation": "-"
+    }
+   ]
+  }
+ }
+}
