@@ -1,0 +1,73 @@
+{
+ "description": "BP89: one site for the orbital proisocortex (Pro = OPro); XB04's injections and labelled sites moved to it",
+ "patches": {
+  "BP89": [
+   {
+    "op": "remove",
+    "path": "/BrainMap/BrainSites/26"
+   }
+  ],
+  "XB04": [
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/0/BrainSite",
+    "value": "BP89-Pro"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/0/Comments",
+    "value": "Case AF [Dec 2026] Site was BP89-OPro, merged into BP89-Pro: XB04's 'area OPro' is the orbital proisocortex that BP89 call proisocortex (Pro); Barbas 2007 (J Anat 211:237) gives OPro as the BP89 name."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/6/BrainSite",
+    "value": "BP89-Pro"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/6/Comments",
+    "value": "Case AG [Dec 2026] Site was BP89-OPro, merged into BP89-Pro: XB04's 'area OPro' is the orbital proisocortex that BP89 call proisocortex (Pro); Barbas 2007 (J Anat 211:237) gives OPro as the BP89 name."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/2/Injections/1/BrainSite",
+    "value": "BP89-Pro"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/2/Injections/1/Comments",
+    "value": "Case MAR [Dec 2026] Site was BP89-OPro, merged into BP89-Pro: XB04's 'area OPro' is the orbital proisocortex that BP89 call proisocortex (Pro); Barbas 2007 (J Anat 211:237) gives OPro as the BP89 name."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/3/Injections/1/BrainSite",
+    "value": "BP89-Pro"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/3/Injections/1/Comments",
+    "value": "Case BCb [Dec 2026] Site was BP89-OPro, merged into BP89-Pro: XB04's 'area OPro' is the orbital proisocortex that BP89 call proisocortex (Pro); Barbas 2007 (J Anat 211:237) gives OPro as the BP89 name."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/3/Injections/3/Results/0/LabelledSites/10/BrainSite",
+    "value": "BP89-Pro"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/4/Injections/0/BrainSite",
+    "value": "BP89-Pro"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/4/Injections/0/Comments",
+    "value": "Case BAg [Dec 2026] Site was BP89-OPro, merged into BP89-Pro: XB04's 'area OPro' is the orbital proisocortex that BP89 call proisocortex (Pro); Barbas 2007 (J Anat 211:237) gives OPro as the BP89 name."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/4/Injections/2/Results/0/LabelledSites/9/BrainSite",
+    "value": "BP89-Pro"
+   }
+  ]
+ }
+}
