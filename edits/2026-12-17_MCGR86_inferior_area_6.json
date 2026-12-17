@@ -1,0 +1,124 @@
+{
+ "description": "MCGR86: area 4 fields inside FA (not FBA), a site for inferior area 6 with its fields, and the figure captions of three injections",
+ "patches": {
+  "MCGR86": [
+   {
+    "op": "add",
+    "path": "/BrainMap/BrainSites/-",
+    "value": {
+     "BrainSite": "MCGR86-6inf",
+     "Acronym": "6INF - INFERIOR AREA 6",
+     "SiteClass": "Area_IsoCtx",
+     "SiteDef_Type": "D"
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "MCGR86-4-leg",
+     "BrainSite_B": "BB47-FA",
+     "RelationCode": "S",
+     "Reference_Text": "pp. 281,284",
+     "Reference_Figures": "-",
+     "PDC_Relation": "H",
+     "Citation": "p. 281: \"Area 4, which corresponds to area of von Bonin and Bailey…\"; p. 284: \"…injecting somatotopically specific areas of the motor cortex as defined by electrical stimulation.\"",
+     "Comments": "[Dec 2026] Replaces MCGR86-4-leg S BB47-FBA (entered with that target by mistake); text p. 281: 'Area 4, which corresponds to area FA of Von Bonin and Bailey'."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "MCGR86-4-mouth",
+     "BrainSite_B": "BB47-FA",
+     "RelationCode": "S",
+     "Reference_Text": "pp. 281,284",
+     "Reference_Figures": "-",
+     "PDC_Relation": "H",
+     "Citation": "p. 281: \"Area 4, which corresponds to area of von Bonin and Bailey…\"; p. 284: \"…injecting somatotopically specific areas of the motor cortex as defined by electrical stimulation.\"",
+     "Comments": "[Dec 2026] Replaces MCGR86-4-mouth S BB47-FBA (entered with that target by mistake); text p. 281: 'Area 4, which corresponds to area FA of Von Bonin and Bailey'."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "MCGR86-6inf",
+     "BrainSite_B": "BB47-FBA",
+     "RelationCode": "L",
+     "Reference_Text": "p. 281",
+     "Reference_Figures": "-",
+     "PDC_Relation": "H",
+     "Citation": "p. 281: \"Inferior area 6 is formed by two subareas: area FBA and area FCBm.\"",
+     "Comments": "[Dec 2026] Site for inferior area 6 added so that the injection fields of inferior area 6 relate within their own paper."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "MCGR86-6inf",
+     "BrainSite_B": "BB47-FCBm",
+     "RelationCode": "L",
+     "Reference_Text": "p. 281",
+     "Reference_Figures": "-",
+     "PDC_Relation": "H",
+     "Citation": "p. 281: \"Inferior area 6 is formed by two subareas: area FBA and area FCBm.\"",
+     "Comments": "[Dec 2026] As the relation to BB47-FBA."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "MCGR86-6-hand",
+     "BrainSite_B": "MCGR86-6inf",
+     "RelationCode": "S",
+     "Reference_Text": "p. 281",
+     "Reference_Figures": "-",
+     "PDC_Relation": "H",
+     "Citation": "p. 281: \"still more medially, near the junction of the superior and inferior arcuate sulci the hand and the arm are represented.\"",
+     "Comments": "[Dec 2026] Hand field of inferior area 6; the text does not say whether it lies in FBA or FCBm."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "MCGR86-6-mouth",
+     "BrainSite_B": "MCGR86-6inf",
+     "RelationCode": "S",
+     "Reference_Text": "p. 281",
+     "Reference_Figures": "-",
+     "PDC_Relation": "H",
+     "Citation": "p. 281: \"Laterally there are neurons responding to the tongue, the inside of the mouth ... more medially there is a representation of the perioral regions\"",
+     "Comments": "[Dec 2026] Mouth field of inferior area 6; the text does not say whether it lies in FBA or FCBm."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/7/Comments",
+    "value": "Figs. 4, 5: injection in the zone intermediate between the hand and mouth fields (of inferior area 6). [Dec 2026]"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/2/Injections/0/Comments",
+    "value": "Fig. 8: dy injection 'in the lateral part of inferior postarcuate cortex'; the caption does not say F4 (FBA) or F5 (FCBm). [Dec 2026]"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/2/Injections/1/Comments",
+    "value": "Fig. 17: dy 'injected in the mouth field of the postarcuate cortex', together with fb in the hand field of area 4 (the fb injection of Fig. 17). [Dec 2026]"
+   }
+  ]
+ },
+ "acronyms": [
+  {
+   "Key": "6INF - INFERIOR AREA 6",
+   "Summary": "6inf - inferior area 6",
+   "Acronym": "6inf",
+   "FullName": "inferior area 6"
+  }
+ ]
+}
