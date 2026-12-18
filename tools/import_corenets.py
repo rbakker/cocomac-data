@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """(Dec 2026: the Case objects it writes were turned into Case names, Comments and SameAs by
-edits/2026-12-18_kennedy_cases.json; the schema no longer has them.)
+edits/2026-12-18_kennedy_cases.json; the schema no longer has them. The names are the tables' own
+(MONKEY, e.g. M81LH; with the injected area where one hemisphere had more than one injection):
+edits/2026-12-18_kennedy_case_names.json.)
 
 Import the Kennedy lab's retrograde tracer data (core-nets.org) as two CoCoMac papers.
 

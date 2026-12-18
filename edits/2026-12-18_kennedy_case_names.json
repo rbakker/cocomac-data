@@ -1,0 +1,659 @@
+{
+ "description": "Kennedy lab injections (MERetal14, FBDetal21): Case is the case name as written in the papers' tables (animal and hemisphere, e.g. M81LH), with the injected area added where one hemisphere had more than one injection (e.g. M121RH 8m); the FBDetal21 SameAs links follow. Replaces the default names (tracer-site#n) given in edits/2026-12-18_kennedy_cases.json.",
+ "patches": {
+  "MERetal14": [
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/0/Case",
+    "value": "M81LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/1/Case",
+    "value": "M85LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/2/Case",
+    "value": "M85RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/3/Case",
+    "value": "M88RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/4/Case",
+    "value": "M121RH V1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/5/Case",
+    "value": "M101LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/6/Case",
+    "value": "M101RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/7/Case",
+    "value": "M103LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/8/Case",
+    "value": "M121RH V4"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/9/Case",
+    "value": "M123LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/10/Case",
+    "value": "M119LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/11/Case",
+    "value": "M106LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/12/Case",
+    "value": "M106RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/13/Case",
+    "value": "BB272LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/14/Case",
+    "value": "BB135LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/15/Case",
+    "value": "M89LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/16/Case",
+    "value": "M98LH 2"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/17/Case",
+    "value": "M70LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/18/Case",
+    "value": "M68LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/19/Case",
+    "value": "BB289LH STPr"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/20/Case",
+    "value": "BB289LH STPi"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/21/Case",
+    "value": "M90RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/22/Case",
+    "value": "M108LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/23/Case",
+    "value": "M128LH TEpd"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/24/Case",
+    "value": "NICO"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/25/Case",
+    "value": "M69LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/26/Case",
+    "value": "M102LH F2"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/27/Case",
+    "value": "M102LH F7"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/28/Case",
+    "value": "M98LH ProM"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/29/Case",
+    "value": "BB272RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/30/Case",
+    "value": "M116RH 9-46v"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/31/Case",
+    "value": "M116RH 46d"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/32/Case",
+    "value": "M128LH 8B"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/33/Case",
+    "value": "M131LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/34/Case",
+    "value": "M133LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/35/Case",
+    "value": "M136LH 7m"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/36/Case",
+    "value": "M136LH 10"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/37/Case",
+    "value": "M137LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/38/Case",
+    "value": "BB341LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Comments",
+    "value": "Retrograde tracers Fast Blue and Diamidino Yellow; the core-nets tables don't say which was used for which injection. Cases named as in Cercor_2012-Table.xls (animal and hemisphere, e.g. M81LH), with the injected area added where one hemisphere had more than one injection."
+   }
+  ],
+  "FBDetal21": [
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/0/Case",
+    "value": "M88RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/1/Case",
+    "value": "M85RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/2/Case",
+    "value": "M85LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/3/Case",
+    "value": "M81LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/4/Case",
+    "value": "M121RH V1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/5/Case",
+    "value": "M101LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/6/Case",
+    "value": "M101RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/7/Case",
+    "value": "M103LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/8/Case",
+    "value": "M123LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/9/Case",
+    "value": "M121RH V4"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/10/Case",
+    "value": "M140LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/11/Case",
+    "value": "M119LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/12/Case",
+    "value": "M128LH TEpd"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/13/Case",
+    "value": "BB135LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/14/Case",
+    "value": "M68LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/15/Case",
+    "value": "M89LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/16/Case",
+    "value": "M133LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/17/Case",
+    "value": "M124LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/18/Case",
+    "value": "M136LH 7m"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/19/Case",
+    "value": "BB289LH STPr"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/20/Case",
+    "value": "M90RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/21/Case",
+    "value": "BB289LH STPi"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/22/Case",
+    "value": "M108LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/23/Case",
+    "value": "M144LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/24/Case",
+    "value": "M98LH 2"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/25/Case",
+    "value": "M151RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/26/Case",
+    "value": "M70LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/27/Case",
+    "value": "M69LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/28/Case",
+    "value": "M102LH F2"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/29/Case",
+    "value": "M102LH F7"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/30/Case",
+    "value": "M106RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/31/Case",
+    "value": "M155RH F4"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/32/Case",
+    "value": "M155RH F3"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/33/Case",
+    "value": "NICO"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/34/Case",
+    "value": "M98LH ProM"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/35/Case",
+    "value": "BB272LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/36/Case",
+    "value": "BB272RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/37/Case",
+    "value": "M106LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/38/Case",
+    "value": "M116RH 9-46v"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/39/Case",
+    "value": "M116RH 46d"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/40/Case",
+    "value": "M128LH 8B"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/41/Case",
+    "value": "M131LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/42/Case",
+    "value": "M136LH 10"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/43/Case",
+    "value": "M137LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/44/Case",
+    "value": "BB341LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/45/Case",
+    "value": "M140RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/46/Case",
+    "value": "M146LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/47/Case",
+    "value": "M155RH 32"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/48/Case",
+    "value": "M152RH 25"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/49/Case",
+    "value": "M152RH 45A"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/0/SameAs",
+    "value": "MERetal14-M88RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/1/SameAs",
+    "value": "MERetal14-M85RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/2/SameAs",
+    "value": "MERetal14-M85LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/3/SameAs",
+    "value": "MERetal14-M81LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/4/SameAs",
+    "value": "MERetal14-M121RH_V1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/5/SameAs",
+    "value": "MERetal14-M101LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/6/SameAs",
+    "value": "MERetal14-M101RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/7/SameAs",
+    "value": "MERetal14-M103LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/8/SameAs",
+    "value": "MERetal14-M123LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/9/SameAs",
+    "value": "MERetal14-M121RH_V4"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/11/SameAs",
+    "value": "MERetal14-M119LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/12/SameAs",
+    "value": "MERetal14-M128LH_TEpd"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/13/SameAs",
+    "value": "MERetal14-BB135LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/14/SameAs",
+    "value": "MERetal14-M68LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/15/SameAs",
+    "value": "MERetal14-M89LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/16/SameAs",
+    "value": "MERetal14-M133LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/18/SameAs",
+    "value": "MERetal14-M136LH_7m"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/19/SameAs",
+    "value": "MERetal14-BB289LH_STPr"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/20/SameAs",
+    "value": "MERetal14-M90RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/21/SameAs",
+    "value": "MERetal14-BB289LH_STPi"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/22/SameAs",
+    "value": "MERetal14-M108LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/24/SameAs",
+    "value": "MERetal14-M98LH_2"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/26/SameAs",
+    "value": "MERetal14-M70LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/27/SameAs",
+    "value": "MERetal14-M69LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/28/SameAs",
+    "value": "MERetal14-M102LH_F2"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/29/SameAs",
+    "value": "MERetal14-M102LH_F7"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/30/SameAs",
+    "value": "MERetal14-M106RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/33/SameAs",
+    "value": "MERetal14-NICO"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/34/SameAs",
+    "value": "MERetal14-M98LH_ProM"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/35/SameAs",
+    "value": "MERetal14-BB272LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/36/SameAs",
+    "value": "MERetal14-BB272RH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/37/SameAs",
+    "value": "MERetal14-M106LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/38/SameAs",
+    "value": "MERetal14-M116RH_9-46v"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/39/SameAs",
+    "value": "MERetal14-M116RH_46d"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/40/SameAs",
+    "value": "MERetal14-M128LH_8B"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/41/SameAs",
+    "value": "MERetal14-M131LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/42/SameAs",
+    "value": "MERetal14-M136LH_10"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/43/SameAs",
+    "value": "MERetal14-M137LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/44/SameAs",
+    "value": "MERetal14-BB341LH"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Comments",
+    "value": "Retrograde tracers Fast Blue and Diamidino Yellow; the core-nets tables don't say which was used for which injection. Cases named as in Neuron_2021_Database.xlsx (animal and hemisphere, e.g. M81LH), with the injected area added where one hemisphere had more than one injection."
+   }
+  ]
+ }
+}
