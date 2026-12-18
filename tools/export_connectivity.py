@@ -14,6 +14,7 @@ not decisions taken here. This script only publishes what it needs, into <out> (
                      site's group); CHARM-5 lists the regions without voxels in the fitted volume
                      ("not_in_volume", from atlases/CHARM_level5.csv)
   connectivity.json  injections by ID and their labelled sites (see export_connectivity)
+  bibliography.json  each paper's reference, keyed by TextID, for citation lists (see bibliography)
 
     python tools/export_connectivity.py . [out]
 """
@@ -126,6 +127,25 @@ def relations_of(docs):
              d["TextID"], r.get("PDC_Relation")] for d in docs for r in d.get("InterMapRelations") or []]
 
 
+def bibliography(docs):
+    """{TextID: {type: article|incollection|book, authors: ["Last, FM", ...], year, title, and when known
+    journal, volume, number, pages, doi, pmid, editors, booktitle, publisher, address, isbn}}"""
+    out = {}
+    for d in docs:
+        kind = {"J": "article", "C": "incollection", "B": "book"}.get(d.get("Journal_Chapter_Book"), "misc")
+        e = {"type": kind, "authors": d.get("Authors") or [], "year": d.get("Year"), "title": d.get("Title")}
+        ja, ch, bk = d.get("JournalArticle") or {}, d.get("BookChapter") or {}, d.get("Book") or {}
+        for k, v in [("journal", ja.get("Journal")), ("volume", ja.get("Volume")), ("number", ja.get("Number")),
+                     ("pages", ja.get("Pages") or ch.get("Pages")), ("pmid", ja.get("PMID")),
+                     ("doi", ja.get("DOI") or ch.get("DOI") or bk.get("DOI")), ("editors", ch.get("Editors")),
+                     ("booktitle", bk.get("Title_Book")), ("publisher", ch.get("Publisher") or bk.get("Publisher")),
+                     ("address", bk.get("Place")), ("isbn", ch.get("ISBN") or bk.get("ISBN"))]:
+            if v not in (None, ""):
+                e[k] = str(v) if k != "pmid" else v
+        out[d["TextID"]] = e
+    return out
+
+
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else "."
     out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(root, "build", "connectivity")
@@ -138,6 +158,7 @@ def main():
     dump("atlases.json", atlases(root, docs))
     conn = export_connectivity(docs)
     dump("connectivity.json", conn)
+    dump("bibliography.json", bibliography(docs))
     print(f"connectivity: {len(rels)} relations, {len(conn['injections'])} injections, {len(conn['labels'])} labelled sites")
 
 
