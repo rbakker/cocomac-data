@@ -1,0 +1,35 @@
+{
+ "description": "PHT00: area 36 is temporal area TL (PHT00-36 I PHT00-TL), and 36o its occipital part TLO",
+ "patches": {
+  "PHT00": [
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-36",
+     "BrainSite_B": "PHT00-TL",
+     "RelationCode": "I",
+     "Reference_Text": "-",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "Paxinos et al. 2000 name temporal area TL as area 36: the Calabrese et al. 2015 labels of their atlas read TLR(R36) and TLO(36O), and PHT00 relates both TL and 36 to Amaral's area 36 (AIC87-36). Stated Dec 2026 so that the two names are one area within the map, not a tie between two."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-36o",
+     "BrainSite_B": "PHT00-TLO",
+     "RelationCode": "I",
+     "Reference_Text": "-",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "Paxinos et al. 2000: the occipital part of TL is area 36O (Calabrese label TLO(36O)). Stated Dec 2026 with PHT00-36 I PHT00-TL."
+    }
+   }
+  ]
+ }
+}
