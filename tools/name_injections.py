@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Give every injection without a Case the default name tracer-site#n, unique within the paper.
-The injection itself is then <paper>-<Case>, e.g. BP89-TAA-D46#2. When the paper names its cases
+The injection's ID is then <paper>-<Case>, spaces as one _ (spec.injection_id), e.g. BP89-TAA-D46#2. When the paper names its cases
 ('Case 3', 'M131LH'), enter those instead; this tool only fills the gaps.
 
     python tools/name_injections.py .            # all papers

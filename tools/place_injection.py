@@ -42,6 +42,7 @@ import nibabel as nib
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import canon  # noqa: E402
+from spec import injection_id  # noqa: E402
 from atlas_names import itksnap_labels, m132_names, m132_norm as norm, PREFIX  # noqa: E402
 
 AXIS = {"anterior": (1, 1), "posterior": (1, -1), "dorsal": (2, 1), "ventral": (2, -1),
@@ -145,14 +146,13 @@ def main():
         label = inj.get("Case")
         if source != a.paper:          # the same injection as the figure's own paper names it (SameAs)
             label = None
-            if (inj.get("SameAs") or "").startswith(source + "-"):
-                label = inj["SameAs"][len(source) + 1:]
             sp = os.path.join(a.root, "papers", f"{source}.json")
-            if label is None and os.path.exists(sp):
+            if os.path.exists(sp):                # the injection of the figure's paper that this one is, or that is this one
                 for m in json.load(open(sp, encoding="utf-8")).get("Methods", []):
                     for other in m.get("Injections", []):
-                        if other.get("SameAs") == f"{a.paper}-{inj.get('Case')}":
-                            label = other.get("Case")
+                        if other.get("Case") and (inj.get("SameAs") == injection_id(source, other["Case"])
+                                                  or other.get("SameAs") == injection_id(a.paper, inj.get("Case") or "")):
+                            label = other["Case"]
         coord["figure_file"] = figures.name(a.root, source, label, figures.as_png(open(a.figure_file, "rb").read()))
         if not a.dry_run:
             figures.store(a.root, source, label, a.figure_file)
@@ -160,7 +160,7 @@ def main():
     old = inj.get("Coordinates", [])
     keep = [c for c in old if not (c.get("placed_by") == a.placed_by and c.get("figure") == a.figure)]
     inj["Coordinates"] = keep + [coord]
-    print(f"injection {a.paper}-{inj.get('Case')} ({acr}): ({coord['x']}, {coord['y']}, {coord['z']}) — {how}"
+    print(f"injection {injection_id(a.paper, inj.get('Case') or '?')} ({acr}): ({coord['x']}, {coord['y']}, {coord['z']}) — {how}"
           + (f"; replaces {len(old) - len(keep)} earlier" if len(old) > len(keep) else ""))
     if not a.dry_run:
         canon.write(path, doc, a.root)

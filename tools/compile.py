@@ -22,7 +22,7 @@ import os
 import sys
 
 import canon
-from spec import PAPER, VOCABULARIES, VOCABULARY_KEY, Node, name_injections, with_extra_columns
+from spec import PAPER, VOCABULARIES, VOCABULARY_KEY, Node, injection_id, name_injections, with_extra_columns
 
 NULL = "\\N"
 NEW_TABLES = {
@@ -250,12 +250,12 @@ def main():
 
 
 def check_same_as(docs):
-    """SameAs: <paper>-<Case> of the same injection in an earlier paper, which has no SameAs itself."""
+    """SameAs: the ID (<paper>-<Case>, spaces as one _) of the same injection in an earlier paper, which has no SameAs itself."""
     inj = {}
     for p, d in docs:
         for m in d.get("Methods") or []:
             for i in m.get("Injections") or []:
-                inj[f"{d['TextID']}-{i['Case']}"] = (d, i)
+                inj[injection_id(d["TextID"], i["Case"])] = (d, i)
     for p, d in docs:
         for m in d.get("Methods") or []:
             for i in m.get("Injections") or []:
@@ -264,7 +264,7 @@ def check_same_as(docs):
                     continue
                 where = f"{os.path.basename(p)}: injection {i['Case']!r}: SameAs {t!r}"
                 if t not in inj:
-                    raise Fail(f"{where} is not an injection (<paper>-<Case>)")
+                    raise Fail(f"{where} is not an injection ID (<paper>-<Case>, spaces as one _)")
                 d0, i0 = inj[t]
                 if d0 is d:
                     raise Fail(f"{where} is in the same paper")

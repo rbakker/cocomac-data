@@ -17,6 +17,8 @@ A Node is one relational table seen as an object in the document:
 
 Every object keeps its row's "ID" (optional for new data: the compiler assigns one).
 """
+import re
+
 
 
 class Node:
@@ -131,11 +133,18 @@ EXTRA_COLUMNS = {
         {"name": "Case", "type": "string",
          "description": "the injection's name, unique within its paper: as the paper names it ('Case 3', 'M131LH'), "
                         "else tracer-site#n, e.g. FB-PGm#1 (tools/name_injections.py fills it in). Elsewhere the "
-                        "injection is <paper>-<Case>; the same Case in two papers means nothing"},
+                        "injection's ID is <paper>-<Case>, spaces as one _ (BP89-Case_3); the same Case in two papers means nothing"},
         {"name": "SameAs", "type": "string",
-         "description": "<paper>-<Case> of this same injection (same animal, same tracer deposit) in an earlier "
+         "description": "the ID (<paper>-<Case>, spaces as one _) of this same injection (same animal, same tracer deposit) in an earlier "
                         "publication, which has no SameAs itself; explain the evidence in Comments"}]),
 }
+
+
+def injection_id(paper, case):
+    """An injection's ID, used in SameAs: <paper>-<Case>, the Case trimmed and each run of spaces as one _
+    ('Case 3' and 'Case  3' in BP89 -> BP89-Case_3). The editor (rbakker/cocomac, src/editor/editor.js, injId)
+    does the same."""
+    return f"{paper}-{re.sub(r'\s+', '_', case.strip())}"
 
 
 def injection_case_name(tracer, site, taken):
@@ -153,13 +162,13 @@ def name_injections(doc):
     Names are never reused or renumbered, so a name stays with its injection.
     Returns the injections that got a name; raises ValueError on a name used twice."""
     injs = [i for m in doc.get("Methods") or [] for i in m.get("Injections") or []]
-    taken = set()
+    taken, ids = set(), set()
     for i in injs:
         t = i.get("Case")
         if t is not None:
-            if t in taken:
+            if injection_id("", t) in ids:         # 'Case 3' and 'Case  3' are the same injection ID
                 raise ValueError(f"Case {t!r} is used by two injections")
-            taken.add(t)
+            taken.add(t); ids.add(injection_id("", t))
     named = []
     for m in doc.get("Methods") or []:
         for i in m.get("Injections") or []:

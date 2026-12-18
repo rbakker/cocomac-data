@@ -12,7 +12,8 @@ descriptions and categories), so it can't drift from the data.
 Conventions an editor can rely on:
   - coded fields are "oneOf": [{"const": value, "title": label}, ...]: a labelled select
   - "x-vocabulary": "<name>" on a string field: its value is a key in that vocabulary
-    (brainsites, acronyms, tracers); "x-vocabulary-suggest" for tracers: a suggestion
+    (brainsites, acronyms, tracers), or the name of an object in any paper (injections: their ID, <paper>-<Case> with spaces as one _,
+    listed in build/injections.json of the published data); "x-vocabulary-suggest" for tracers: a suggestion
     list, other values allowed
   - "x-multiline": true on a long text field (quotes, comments): a text area
   - "ID" is the row's ID in cocomac-db; leave it out for new entries
@@ -35,6 +36,8 @@ REQUIRED = {
 }
 SUGGEST = {}
 VOCAB_FIELDS = {("Methods", "TracerSubstance"): "tracers"}     # plain columns whose value is a vocabulary key
+# columns whose value names an object in another paper: an editor offers a search box over those names
+X_VOCABULARY = {("Injections", "SameAs"): "injections"}     # an injection ID: <paper>-<Case>, spaces as one _
 TYPES = {"integer": "integer", "number": "number", "string": "string"}
 # yes/no columns that also hold -1: MS Access, where CoCoMac began, stores "true" as -1
 ACCESS_TRUE = {"BilateralUse_Tracer"}
@@ -189,6 +192,8 @@ def build(node, fields_of, defs):
         s = field_schema(f, table=node.table)
         if (node.table, name) in SUGGEST:
             s["x-vocabulary-suggest"] = SUGGEST[(node.table, name)]
+        if (node.table, name) in X_VOCABULARY:
+            s["x-vocabulary"] = X_VOCABULARY[(node.table, name)]
         props[name] = s
     for key, (child, card) in node.children.items():
         if card == "list":

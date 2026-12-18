@@ -28,6 +28,19 @@ for n in names:
     cat.append({"TextID": d.get("TextID", n[:-5]), "Title": d.get("Title"), "Year": d.get("Year"),
                 "Authors": au[0].split(",")[0] + (" et al." if len(au) > 2 else f" & {au[1].split(',')[0]}" if len(au) == 2 else "") if au else None})
 json.dump(cat, open(os.path.join(out, "build", "catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+# every injection by its ID (<paper>-<Case>, spaces as one _), for the editor's SameAs search box (unnamed ones named as compile.py does)
+sys.path.insert(0, "tools")
+from spec import injection_id, name_injections
+inj = []
+for n in names:
+    d = json.load(open(os.path.join(out, "papers", n), encoding="utf-8"))
+    name_injections(d)
+    for m in d.get("Methods") or []:
+        for i in m.get("Injections") or []:
+            inj.append({"id": injection_id(d["TextID"], i["Case"]), "Paper": d["TextID"], "Case": i["Case"], "Year": d.get("Year"),
+                        "BrainSite": i.get("BrainSite"), "Tracer": m.get("TracerSubstance"), "SameAs": i.get("SameAs")})
+json.dump(inj, open(os.path.join(out, "build", "injections.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+print(f"{len(inj)} injections")
 print(f"{len(names)} papers, commit {sha[:7]} ({date})")
 PY
 cat > "$OUT/index.html" <<'HTML'
@@ -40,6 +53,7 @@ and the services of <a href="https://cocomac.org/">cocomac.org</a>.</p>
 <li><a href="schema/paper.schema.json">schema/paper.schema.json</a></li>
 <li>vocabulary/, figures/</li>
 <li><a href="build/catalog.json">build/catalog.json</a>: TextID, title, year and authors of every paper</li>
+<li><a href="build/injections.json">build/injections.json</a>: every injection by its ID (&lt;paper&gt;-&lt;Case&gt;, spaces as one _), with site, tracer and SameAs</li>
 <li><a href="build/cocomac-db/datapackage.json">build/cocomac-db/</a>: the compiled relational tables (CSV) and brainsites.json</li></ul>
 HTML
 touch "$OUT/.nojekyll"

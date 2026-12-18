@@ -2107,7 +2107,7 @@
             "null"
           ],
           "title": "Case",
-          "description": "the injection's name, unique within its paper: as the paper names it ('Case 3', 'M131LH'), else tracer-site#n, e.g. FB-PGm#1 (tools/name_injections.py fills it in). Elsewhere the injection is <paper>-<Case>; the same Case in two papers means nothing"
+          "description": "the injection's name, unique within its paper: as the paper names it ('Case 3', 'M131LH'), else tracer-site#n, e.g. FB-PGm#1 (tools/name_injections.py fills it in). Elsewhere the injection's ID is <paper>-<Case>, spaces as one _ (BP89-Case_3); the same Case in two papers means nothing"
         },
         "SameAs": {
           "type": [
@@ -2115,7 +2115,8 @@
             "null"
           ],
           "title": "SameAs",
-          "description": "<paper>-<Case> of this same injection (same animal, same tracer deposit) in an earlier publication, which has no SameAs itself; explain the evidence in Comments"
+          "description": "the ID (<paper>-<Case>, spaces as one _) of this same injection (same animal, same tracer deposit) in an earlier publication, which has no SameAs itself; explain the evidence in Comments",
+          "x-vocabulary": "injections"
         },
         "BrainSite": {
           "type": "string",
