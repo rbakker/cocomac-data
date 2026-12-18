@@ -20,6 +20,14 @@ json.dump(names, open(os.path.join(out, "papers", "index.json"), "w"), indent=0)
 sha = os.environ.get("GITHUB_SHA") or subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
 date = subprocess.run(["git", "log", "-1", "--format=%cI", sha], capture_output=True, text=True).stdout.strip()
 json.dump({"sha": sha, "date": date}, open(os.path.join(out, "build", "commit.json"), "w"))
+# the list of papers with title, year and authors, for the paper list of the editor
+cat = []
+for n in names:
+    d = json.load(open(os.path.join(out, "papers", n), encoding="utf-8"))
+    au = d.get("Authors") or []
+    cat.append({"TextID": d.get("TextID", n[:-5]), "Title": d.get("Title"), "Year": d.get("Year"),
+                "Authors": au[0].split(",")[0] + (" et al." if len(au) > 2 else f" & {au[1].split(',')[0]}" if len(au) == 2 else "") if au else None})
+json.dump(cat, open(os.path.join(out, "build", "catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(f"{len(names)} papers, commit {sha[:7]} ({date})")
 PY
 cat > "$OUT/index.html" <<'HTML'
@@ -31,6 +39,7 @@ and the services of <a href="https://cocomac.org/">cocomac.org</a>.</p>
 <ul><li><a href="papers/index.json">papers/</a>: one JSON document per publication</li>
 <li><a href="schema/paper.schema.json">schema/paper.schema.json</a></li>
 <li>vocabulary/, figures/</li>
+<li><a href="build/catalog.json">build/catalog.json</a>: TextID, title, year and authors of every paper</li>
 <li><a href="build/cocomac-db/datapackage.json">build/cocomac-db/</a>: the compiled relational tables (CSV) and brainsites.json</li></ul>
 HTML
 touch "$OUT/.nojekyll"
