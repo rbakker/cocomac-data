@@ -12,7 +12,9 @@
                         publications: for now those from the anchor pairs of the label-driven registrations to
                         NMT v2 sym (PHT00 and MERetal14/M132), plus atlases/<atlas>_curated_relations.csv
                         (CHARM: M132 areas placed by name and by their overlap with D99/CHARM in the final fit),
-                        which replace a generated relation between the same two sites (--stated-only refreshes
+                        which replace a generated relation between the same two sites, and
+                        atlases/<atlas>_volume_relations.csv (tools/volume_relations.py: the overlap of the fitted
+                        label volumes, PDC_Relation V) for the pairs not related otherwise (--stated-only refreshes
                         them too). BrainSite_A is a site of JTSetal21 or HGJetal21.
 
     python tools/make_atlas_papers.py . --pht00-qc <PHT00 output_final>/qc.json --m132-qc <M132 output_final>/qc.json \
@@ -130,7 +132,7 @@ def merge_curated(root, atlas, tid, rels):
     path = os.path.join(root, "atlases", f"{atlas}_curated_relations.csv")
     rels = [r for r in rels if r.get("Reference_Text") != CURATED_REF]
     if not os.path.exists(path):
-        return rels
+        return merge_volume(root, atlas, tid, rels, set())
     cur, drop = [], set()
     for r in csv.DictReader(open(path, encoding="utf-8")):
         if r["code"] == "-":                       # drop the generated relation of this pair
@@ -140,7 +142,28 @@ def merge_curated(root, atlas, tid, rels):
                     "Reference_Text": CURATED_REF, "Reference_Figures": "-", "PDC_Relation": r["PDC"],
                     "Citation": "-", "Comments": r["note"] or None})
     pairs = {(r["BrainSite_A"], r["BrainSite_B"]) for r in cur} | drop
-    return [r for r in rels if (r["BrainSite_A"], r["BrainSite_B"]) not in pairs] + cur
+    out = [r for r in rels if (r["BrainSite_A"], r["BrainSite_B"]) not in pairs] + cur
+    return merge_volume(root, atlas, tid, out, drop)
+
+
+VOLUME_REF = "Overlap of the fitted label volumes in NMT v2 sym (tools/volume_relations.py)"
+
+
+def merge_volume(root, atlas, tid, rels, drop):
+    """Add atlases/<atlas>_volume_relations.csv (PDC V) for the pairs the document does not relate yet
+    (registration or curated relations, or a curated '-')."""
+    rels = [r for r in rels if r.get("Reference_Text") != VOLUME_REF]
+    path = os.path.join(root, "atlases", f"{atlas}_volume_relations.csv")
+    if not os.path.exists(path):
+        return rels
+    have = {(r["BrainSite_A"], r["BrainSite_B"]) for r in rels} | drop
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        pair = (f"{tid}-{r[atlas]}", r["target"])
+        if pair not in have:
+            rels.append({"BrainSite_A": pair[0], "BrainSite_B": pair[1], "RelationCode": r["code"],
+                         "Reference_Text": VOLUME_REF, "Reference_Figures": "-", "PDC_Relation": "V",
+                         "Citation": "-", "Comments": r["note"]})
+    return rels
 
 
 def hierarchy(atlas, tid, regs, hfrom):
