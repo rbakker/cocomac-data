@@ -11,6 +11,12 @@ fi
 rm -rf "$OUT"; mkdir -p "$OUT/build"
 cp -r schema vocabulary papers figures "$OUT/"
 cp -r build/cocomac-db "$OUT/build/"
+# the atlas tables (key tables, curated, registration and volume relations, the PHT00 and CHARM level-5 lists);
+# not the fitted volumes
+mkdir -p "$OUT/atlases"
+find atlases -type f \( -name "*.csv" -o -name "*.json" -o -name "*.txt" \) | while read -r f; do
+  mkdir -p "$OUT/$(dirname "$f")"; cp "$f" "$OUT/$f"
+done
 # static hosts have no directory listing: readers use papers/index.json
 python - "$OUT" <<'PY'
 import json, os, subprocess, sys
@@ -54,6 +60,7 @@ and the services of <a href="https://cocomac.org/">cocomac.org</a>.</p>
 <ul><li><a href="papers/index.json">papers/</a>: one JSON document per publication</li>
 <li><a href="schema/paper.schema.json">schema/paper.schema.json</a></li>
 <li>vocabulary/, figures/</li>
+<li>atlases/: the atlas tables (key tables, curated, registration and volume relations, CHARM_level5.csv, PHT00_hierarchy.csv, PHT00_sites_level5.csv), not the volumes</li>
 <li><a href="build/catalog.json">build/catalog.json</a>: TextID, title, year and authors of every paper</li>
 <li><a href="build/injections.json">build/injections.json</a>: every injection by its ID (&lt;paper&gt;-&lt;Case&gt;, spaces as one _), with site, tracer and SameAs</li>
 <li>build/connectivity/: every inter-map relation (relations.json), the atlases offered for grouping (atlases.json), injections and labelled sites by name (connectivity.json); see tools/export_connectivity.py</li>
