@@ -1,0 +1,21 @@
+name: Check papers
+
+# Compiles the papers (schema validation, every name resolves, no duplicate IDs)
+# whenever the data or the tools change, including in every pull request.
+on:
+  pull_request:
+    paths: ['papers/**', 'vocabulary/**', 'schema/**', 'tools/**', 'figures/**']
+  push:
+    branches: [main]
+    paths: ['papers/**', 'vocabulary/**', 'schema/**', 'tools/**', 'figures/**']
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install jsonschema
+      - run: python tools/compile.py . --out build/cocomac-db --no-write-ids

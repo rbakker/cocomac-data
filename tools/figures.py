@@ -4,7 +4,7 @@ A figure is stored once, as PNG, under the paper it comes from:
   figures/<TextID>/case-<label>_injection.png    when the case has a Label ("Case 25" -> case-25);
                                                  -2, -3 ... when that name holds a different image
   figures/<TextID>/<first 12 hex of sha256>.png  otherwise
-The same rule is implemented in editor/index.html (figureName).
+The same rule is implemented in the editor (rbakker/cocomac, public/editor/index.html, figureName).
 """
 import hashlib
 import io

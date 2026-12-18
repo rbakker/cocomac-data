@@ -9,7 +9,6 @@ between the brain maps of different publications. These files are the master cop
 papers/          one document per publication: papers/<TextID>.json
 vocabulary/      tables shared by all papers: acronyms, tracers, codebook, site classes and types
 schema/          paper.schema.json, the JSON Schema of a paper (generated), and the table definitions of cocomac-db
-editor/          a form editor for one paper at a time (no install)
 tools/           the tools that change the papers, and the compiler
 atlases/         the tables those tools read: brain maps of atlases and the relations stated in their publications,
                  curated relations, the relations inferred from registering atlases to NMT v2 sym, corrections;
@@ -118,41 +117,20 @@ The naming rule is in `tools/figures.py` and, the same, in the editor.
 
 ## The editor
 
-`editor/index.html` edits one paper at a time, driven entirely by the schema: a new field
-or code in the schema appears in the editor without changing it. No install, no build.
+The paper editor lives in the website repository ([rbakker/cocomac](https://github.com/rbakker/cocomac),
+`public/editor/`) and runs at <https://cocomac.org/editor/>. It is driven by `schema/paper.schema.json`:
+a new field or code in the schema appears in the editor without changing it.
 
-Two ways to run it:
+- **View**: <https://cocomac.org/editor/?paper=BP89> reads the files that `.github/workflows/pages.yml`
+  publishes from `main` (<https://rbakker.github.io/cocomac-data/>, built by `tools/build_site.sh`). The
+  status line shows the commit it read. Save downloads the file.
+- **Edit**: in Chrome or Edge, click **Open folder** and choose your clone of this repository. Save writes
+  `papers/<TextID>.json` (and a vocabulary file if you added an author or acronym) into the clone;
+  commit and open a pull request from there. A paper saved without changes is byte-identical, so the
+  diff shows only real changes. `.github/workflows/check.yml` compiles every pull request.
 
-- **Chrome or Edge, saving into the folder**: open `editor/index.html` from a local web
-  server (below) or directly, click **Open folder** and choose this `cocomac-papers`
-  folder. Save writes `papers/<TextID>.json` (and a vocabulary file if you added an author
-  or acronym).
-- **Any browser**: in this folder run `python -m http.server 8000` and open
-  <http://localhost:8000/editor/>. It loads everything by itself; Save downloads the
-  file(s), which you then put in `papers/` (or `vocabulary/`).
-  `http://localhost:8000/editor/?paper=BP89` opens a paper directly.
-
-What it does:
-
-- an outline of the paper (publication, brain map, inter-map relations, methods, injections,
-  results); a form for the selected part; lists of things (authors, sites, relations,
-  labelled sites) as tables, with paging and a filter for long ones, and a ▸ per row for
-  its details
-- codes as labelled select boxes; brain sites, authors and acronyms as search boxes
-  (brain site search by name or full name, the paper's own map first); "＋ new" for an
-  author or acronym that isn't in the vocabulary yet; a new brain site is added in the
-  paper's brain map and can be used at once
-- the schema's checks live, plus: every brain site exists, a new site's name starts with
-  its map's code and isn't defined elsewhere. The problem list jumps to the field.
-- saving keeps the file layout of the migration: a paper saved without changes is
-  byte-identical, so git diffs show only real changes.
-
-It reads the brain site list from `build/cocomac-db/brainsites.json` (written by
-`compile.py`); without a build it collects the sites from all papers when it starts.
-
-Tested in Chromium (on the 459 papers of 2014): all open and save unchanged, and a new paper entered
-through the interface (author, brain map, site, relation, method, injection, coordinate,
-result, labelled site) compiles into the relational tables.
+The editor reads the brain site list from `build/cocomac-db/brainsites.json` (written by `compile.py`);
+in a clone without a build it collects the sites from all papers when it starts.
 
 ## For other editors
 
