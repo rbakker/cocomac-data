@@ -71,7 +71,6 @@ PAPER = Node("Literature", title="Publication", children={
                                    refs={"ID_AffectedSite": ("BrainSite", SITE)},
                                    title="Affected site"), "many"),
             "Laminae": (Node("Injections_Laminae", parent="ID_Injection", title="Injection laminae"), "many"),
-            "Case": ("new:case", "one"),
             "Coordinates": ("new:coordinates", "many"),
             "Results": (Node("LabelledSites_Descriptions", parent="ID_Injection", title="Result",
                              description="A description of the label found after this injection", children={
@@ -128,7 +127,47 @@ EXTRA_COLUMNS = {
     "Literature_BookChapters": ("ID", [
         {"name": "DOI", "type": "string", "description": "DOI of the chapter (or of the book), without the https://doi.org/ prefix"},
         {"name": "ISBN", "type": "string", "description": "ISBN-13 of the book, with hyphens"}]),
+    "Injections": ("ID", [
+        {"name": "Case", "type": "string",
+         "description": "the injection's name, unique within its paper: as the paper names it ('Case 3', 'M131LH'), "
+                        "else tracer-site#n, e.g. FB-PGm#1 (tools/name_injections.py fills it in). Elsewhere the "
+                        "injection is <paper>-<Case>; the same Case in two papers means nothing"},
+        {"name": "SameAs", "type": "string",
+         "description": "<paper>-<Case> of this same injection (same animal, same tracer deposit) in an earlier "
+                        "publication, which has no SameAs itself; explain the evidence in Comments"}]),
 }
+
+
+def injection_case_name(tracer, site, taken):
+    """The next free name tracer-site#n (site without its map's prefix) that is not in taken."""
+    acr = site.split("-", 1)[1] if site and "-" in site else (site or "?")
+    prefix = f"{tracer or '?'}-{acr}#"
+    n = 1
+    while f"{prefix}{n}" in taken:
+        n += 1
+    return f"{prefix}{n}"
+
+
+def name_injections(doc):
+    """Give every injection of a paper without a Case the next free one, in file order.
+    Names are never reused or renumbered, so a name stays with its injection.
+    Returns the injections that got a name; raises ValueError on a name used twice."""
+    injs = [i for m in doc.get("Methods") or [] for i in m.get("Injections") or []]
+    taken = set()
+    for i in injs:
+        t = i.get("Case")
+        if t is not None:
+            if t in taken:
+                raise ValueError(f"Case {t!r} is used by two injections")
+            taken.add(t)
+    named = []
+    for m in doc.get("Methods") or []:
+        for i in m.get("Injections") or []:
+            if i.get("Case") is None:
+                i["Case"] = injection_case_name(m.get("TracerSubstance"), i.get("BrainSite"), taken)
+                taken.add(i["Case"])
+                named.append(i)
+    return named
 
 
 def with_extra_columns(table, fields):

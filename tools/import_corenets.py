@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Import the Kennedy lab's retrograde tracer data (core-nets.org) as two CoCoMac papers.
+"""(Dec 2026: the Case objects it writes were turned into Case names, Comments and SameAs by
+edits/2026-12-18_kennedy_cases.json; the schema no longer has them.)
+
+Import the Kennedy lab's retrograde tracer data (core-nets.org) as two CoCoMac papers.
 
     pip install pandas xlrd openpyxl
     python tools/import_corenets.py . sources/corenets

@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Place an injection at a point in NMT v2 sym and record it in its paper (Injections > Coordinates).
 
-    python tools/place_injection.py . atlases/M132 FBDetal21 --case M131LH --area 10 \\
+    python tools/place_injection.py . atlases/M132 FBDetal21 --animal M131LH --area 10 \\
         --part anterior --mm 1 --figure "Markov et al. 2014, Fig. 5P-Q" --placed-by "R. Bakker"
-    python tools/place_injection.py . atlases/M132 FBDetal21 --case M131LH --area 10 \\
+    python tools/place_injection.py . atlases/M132 FBDetal21 --case "FB/DY-10#1" \\
         --xyz -2.1 31.5 6.8 --figure "..." --placed-by "..."
 
-The injection is found by --case (animal + hemisphere, e.g. M131LH, as in the markers' case_id)
-and --area (the injected M132 area), or by --id (its CoCoMac injection ID).
+The injection is found by --case (its Case, the name within the paper), or for the Kennedy
+lab papers by --animal (animal + hemisphere, e.g. M131LH, as their Comments give them) and --area
+(the injected M132 area).
 
 --part DIRECTION --mm D   from the figure: the injection lies in the part of its area within D mm
                           of the area's extreme in DIRECTION (anterior, posterior, dorsal, ventral,
@@ -18,8 +19,8 @@ The area comes from the fitted M132 labels in atlases/M132 (M132_labels_in_NMTv2
 final fit to NMT v2 sym) with their lookup table M132_labels.txt.
 
 --figure-file stores a screenshot of the figure in figures/<source paper>/ (as PNG):
-case-<label>_injection.png when the case has a Label (Case > Label, as the figure's paper names
-it), else <sha256, 12 hex>.png; see tools/figures.py.
+case-<Case>_injection.png, with the injection's Case in the figure's paper (via SameAs when the
+figure is from the other report of the same injection), else <sha256, 12 hex>.png; see tools/figures.py.
 
 The point is added to the injection's Coordinates (x, y, z, space, hemisphere_placed L,
 confidence, figure, figure_source, figure_page, figure_file, placed_by, date, and how it was
@@ -32,6 +33,8 @@ import datetime
 import json
 import os
 import sys
+
+import re
 
 import numpy as np
 import nibabel as nib
@@ -74,14 +77,20 @@ def deepest(img, mask, ijk, xyz, sel):
     return pick, float(d.max())
 
 
+def animal_of(inj):
+    """M131LH from the Kennedy lab comment 'animal M131, left hemisphere'"""
+    m = re.search(r"animal (\S+), (left|right) hemisphere", inj.get("Comments") or "")
+    return m and m.group(1) + m.group(2)[0].upper() + "H"
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("root")
     ap.add_argument("fit_dir")
     ap.add_argument("paper", help="TextID, e.g. FBDetal21")
-    ap.add_argument("--case")
+    ap.add_argument("--case", help="the injection's Case, e.g. 'FB/DY-10#1'")
+    ap.add_argument("--animal", help="Kennedy lab papers: animal + hemisphere, e.g. M131LH (with --area)")
     ap.add_argument("--area")
-    ap.add_argument("--id", type=int)
     ap.add_argument("--part", choices=sorted(AXIS))
     ap.add_argument("--mm", type=float, default=1.0)
     ap.add_argument("--xyz", type=float, nargs=3)
@@ -95,19 +104,19 @@ def main():
     a = ap.parse_args()
     if (a.part is None) == (a.xyz is None):
         sys.exit("give either --part (with --mm) or --xyz")
+    if (a.case is None) == (a.animal is None):
+        sys.exit("give either --case or --animal (with --area)")
 
     path = os.path.join(a.root, "papers", f"{a.paper}.json")
     doc = json.load(open(path, encoding="utf-8"))
     hits = []
     for m in doc.get("Methods", []):
         for inj in m.get("Injections", []):
-            c = inj.get("Case", {})
-            cid = c.get("Animal", "") + (c.get("Hemisphere", "") + "H" if c.get("Hemisphere") in ("L", "R") else "")
-            if (a.id is not None and inj.get("ID") == a.id) or \
-               (a.id is None and cid == a.case and inj["BrainSite"] == PREFIX + (a.area or "")):
+            if (a.case is not None and inj.get("Case") == a.case) or \
+               (a.animal is not None and animal_of(inj) == a.animal and inj["BrainSite"] == PREFIX + (a.area or "")):
                 hits.append(inj)
     if len(hits) != 1:
-        sys.exit(f"{len(hits)} injections match; give --case and --area, or --id")
+        sys.exit(f"{len(hits)} injections match; give --case, or --animal and --area")
     inj = hits[0]
     acr = inj["BrainSite"][len(PREFIX):]
 
@@ -133,17 +142,17 @@ def main():
     if a.figure_file:
         import figures
         source = a.figure_source or a.paper
-        label = (inj.get("Case") or {}).get("Label")
-        if source != a.paper:          # the case as the figure's own paper names it, if it has it
+        label = inj.get("Case")
+        if source != a.paper:          # the same injection as the figure's own paper names it (SameAs)
+            label = None
+            if (inj.get("SameAs") or "").startswith(source + "-"):
+                label = inj["SameAs"][len(source) + 1:]
             sp = os.path.join(a.root, "papers", f"{source}.json")
-            if os.path.exists(sp):
-                c0 = inj.get("Case", {})
+            if label is None and os.path.exists(sp):
                 for m in json.load(open(sp, encoding="utf-8")).get("Methods", []):
                     for other in m.get("Injections", []):
-                        c1 = other.get("Case", {})
-                        if (c1.get("Animal"), c1.get("Hemisphere"), other.get("BrainSite")) == \
-                                (c0.get("Animal"), c0.get("Hemisphere"), inj.get("BrainSite")) and c1.get("Label"):
-                            label = c1["Label"]
+                        if other.get("SameAs") == f"{a.paper}-{inj.get('Case')}":
+                            label = other.get("Case")
         coord["figure_file"] = figures.name(a.root, source, label, figures.as_png(open(a.figure_file, "rb").read()))
         if not a.dry_run:
             figures.store(a.root, source, label, a.figure_file)
@@ -151,7 +160,7 @@ def main():
     old = inj.get("Coordinates", [])
     keep = [c for c in old if not (c.get("placed_by") == a.placed_by and c.get("figure") == a.figure)]
     inj["Coordinates"] = keep + [coord]
-    print(f"injection {inj.get('ID')} ({acr}): ({coord['x']}, {coord['y']}, {coord['z']}) — {how}"
+    print(f"injection {a.paper}-{inj.get('Case')} ({acr}): ({coord['x']}, {coord['y']}, {coord['z']}) — {how}"
           + (f"; replaces {len(old) - len(keep)} earlier" if len(old) > len(keep) else ""))
     if not a.dry_run:
         canon.write(path, doc, a.root)

@@ -1289,59 +1289,6 @@
         }
       }
     },
-    "Case": {
-      "type": "object",
-      "title": "Case",
-      "description": "The animal and hemisphere this injection was made in, as the lab names them; the same injection reported by two papers has the same case",
-      "x-table": "Injections_Cases",
-      "additionalProperties": false,
-      "required": [
-        "Animal"
-      ],
-      "properties": {
-        "ID": {
-          "type": "integer",
-          "description": "row ID (leave out for new entries)"
-        },
-        "Animal": {
-          "type": "string",
-          "description": "the lab's name for the animal, e.g. M81"
-        },
-        "Hemisphere": {
-          "type": "string",
-          "oneOf": [
-            {
-              "const": "L",
-              "title": "Left"
-            },
-            {
-              "const": "R",
-              "title": "Right"
-            },
-            {
-              "const": "?",
-              "title": "Unknown"
-            }
-          ]
-        },
-        "CaseNumber": {
-          "type": "integer",
-          "description": "the case number in the source table"
-        },
-        "Label": {
-          "type": "string",
-          "description": "how the paper names the case or injection, e.g. 'Case 25', 'M131LH', 'BB135'; also names its figure files (figures/<paper>/case-<label>_injection.png)"
-        },
-        "Lab": {
-          "type": "string",
-          "description": "e.g. Kennedy (Lyon)"
-        },
-        "Comments": {
-          "type": "string",
-          "x-multiline": true
-        }
-      }
-    },
     "Coordinates": {
       "type": "object",
       "title": "Injection coordinate",
@@ -1421,7 +1368,7 @@
           "type": "string",
           "x-format": "image",
           "pattern": "^[A-Za-z0-9_]+/[A-Za-z0-9_.-]+\\.(png|webp|jpg)$",
-          "description": "the screenshot, in figures/: <source paper>/case-<label>_injection.png when the case has a Label, else <source paper>/<sha256, 12>.png"
+          "description": "the screenshot, in figures/: <source paper>/case-<label>_injection.png when the injection has a Case, else <source paper>/<sha256, 12>.png"
         },
         "placed_by": {
           "type": "string"
@@ -2154,6 +2101,22 @@
           "title": "ID",
           "description": "row ID in cocomac-db (leave out for new entries)"
         },
+        "Case": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "title": "Case",
+          "description": "the injection's name, unique within its paper: as the paper names it ('Case 3', 'M131LH'), else tracer-site#n, e.g. FB-PGm#1 (tools/name_injections.py fills it in). Elsewhere the injection is <paper>-<Case>; the same Case in two papers means nothing"
+        },
+        "SameAs": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "title": "SameAs",
+          "description": "<paper>-<Case> of this same injection (same animal, same tracer deposit) in an earlier publication, which has no SameAs itself; explain the evidence in Comments"
+        },
         "BrainSite": {
           "type": "string",
           "title": "BrainSite",
@@ -2454,9 +2417,6 @@
           "items": {
             "$ref": "#/$defs/Injections_Laminae"
           }
-        },
-        "Case": {
-          "$ref": "#/$defs/Case"
         },
         "Coordinates": {
           "type": "array",

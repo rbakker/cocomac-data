@@ -67,12 +67,10 @@ def main():
         vpath = os.path.join(root, "vocabulary", "acronyms.json")
         voc = json.load(open(vpath, encoding="utf-8"))
         keys = {r["Key"] for r in voc["rows"]}
-        nid = max(r["ID"] for r in voc["rows"]) + 1
-        for r in e["acronyms"]:
+        for r in e["acronyms"]:          # no ID: compile.py numbers new rows for each build
             if r["Key"] not in keys:
-                voc["rows"].append({"ID": nid, "Key": r["Key"], "Summary": r.get("Summary"), "Acronym": r["Acronym"],
+                voc["rows"].append({"Key": r["Key"], "Summary": r.get("Summary"), "Acronym": r["Acronym"],
                                     "FullName": r["FullName"], "LegacyID": None, "BrainInfoID": None})
-                nid += 1
         with open(vpath, "w", encoding="utf-8") as f:
             json.dump(voc, f, indent=1, ensure_ascii=False)
             f.write("\n")

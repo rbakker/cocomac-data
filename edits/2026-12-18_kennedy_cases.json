@@ -1,0 +1,1094 @@
+{
+ "description": "Kennedy lab injections: the Case object (animal, hemisphere, case number, lab) becomes a name (tracer-site#n) and a comment; the 39 FBDetal21 injections that MERetal14 reported first (same animal, hemisphere and area) get SameAs",
+ "patches": {
+  "MERetal14": [
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/0/Case",
+    "value": "FB/DY-V1#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/0/Comments",
+    "value": "Kennedy lab (Lyon): animal M81, left hemisphere; case 1 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/1/Case",
+    "value": "FB/DY-V1#2"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/1/Comments",
+    "value": "Kennedy lab (Lyon): animal M85, left hemisphere; case 2 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/2/Case",
+    "value": "FB/DY-V1#3"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/2/Comments",
+    "value": "Kennedy lab (Lyon): animal M85, right hemisphere; case 3 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/3/Case",
+    "value": "FB/DY-V1#4"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/3/Comments",
+    "value": "Kennedy lab (Lyon): animal M88, right hemisphere; case 4 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/4/Case",
+    "value": "FB/DY-V1#5"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/4/Comments",
+    "value": "Kennedy lab (Lyon): animal M121, right hemisphere; case 5 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/5/Case",
+    "value": "FB/DY-V2#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/5/Comments",
+    "value": "Kennedy lab (Lyon): animal M101, left hemisphere; case 6 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/6/Case",
+    "value": "FB/DY-V2#2"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/6/Comments",
+    "value": "Kennedy lab (Lyon): animal M101, right hemisphere; case 7 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/7/Case",
+    "value": "FB/DY-V2#3"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/7/Comments",
+    "value": "Kennedy lab (Lyon): animal M103, left hemisphere; case 8 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/8/Case",
+    "value": "FB/DY-V4#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/8/Comments",
+    "value": "Kennedy lab (Lyon): animal M121, right hemisphere; case 9 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/9/Case",
+    "value": "FB/DY-V4#2"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/9/Comments",
+    "value": "Kennedy lab (Lyon): animal M123, left hemisphere; case 10 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/10/Case",
+    "value": "FB/DY-TEO#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/10/Comments",
+    "value": "Kennedy lab (Lyon): animal M119, left hemisphere; case 11 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/11/Case",
+    "value": "FB/DY-9-46d#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/11/Comments",
+    "value": "Kennedy lab (Lyon): animal M106, left hemisphere; case 12 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/12/Case",
+    "value": "FB/DY-F5#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/12/Comments",
+    "value": "Kennedy lab (Lyon): animal M106, right hemisphere; case 13 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/13/Case",
+    "value": "FB/DY-8m#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/13/Comments",
+    "value": "Kennedy lab (Lyon): animal BB272, left hemisphere; case 14 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/14/Case",
+    "value": "FB/DY-7A#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/14/Comments",
+    "value": "Kennedy lab (Lyon): animal BB135, left hemisphere; case 15 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/15/Case",
+    "value": "FB/DY-DP#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/15/Comments",
+    "value": "Kennedy lab (Lyon): animal M89, left hemisphere; case 16 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/16/Case",
+    "value": "FB/DY-2#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/16/Comments",
+    "value": "Kennedy lab (Lyon): animal M98, left hemisphere; case 17 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/17/Case",
+    "value": "FB/DY-5#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/17/Comments",
+    "value": "Kennedy lab (Lyon): animal M70, left hemisphere; case 18 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/18/Case",
+    "value": "FB/DY-7B#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/18/Comments",
+    "value": "Kennedy lab (Lyon): animal M68, left hemisphere; case 19 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/19/Case",
+    "value": "FB/DY-STPr#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/19/Comments",
+    "value": "Kennedy lab (Lyon): animal BB289, left hemisphere; case 20 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/20/Case",
+    "value": "FB/DY-STPi#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/20/Comments",
+    "value": "Kennedy lab (Lyon): animal BB289, left hemisphere; case 21 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/21/Case",
+    "value": "FB/DY-STPc#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/21/Comments",
+    "value": "Kennedy lab (Lyon): animal M90, right hemisphere; case 22 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/22/Case",
+    "value": "FB/DY-PBr#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/22/Comments",
+    "value": "Kennedy lab (Lyon): animal M108, left hemisphere; case 23 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/23/Case",
+    "value": "FB/DY-TEpd#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/23/Comments",
+    "value": "Kennedy lab (Lyon): animal M128, left hemisphere; case 24 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/24/Case",
+    "value": "FB/DY-24c#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/24/Comments",
+    "value": "Kennedy lab (Lyon): animal NICO, unknown hemisphere; case 25 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/25/Case",
+    "value": "FB/DY-F1#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/25/Comments",
+    "value": "Kennedy lab (Lyon): animal M69, left hemisphere; case 26 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/26/Case",
+    "value": "FB/DY-F2#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/26/Comments",
+    "value": "Kennedy lab (Lyon): animal M102, left hemisphere; case 27 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/27/Case",
+    "value": "FB/DY-F7#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/27/Comments",
+    "value": "Kennedy lab (Lyon): animal M102, left hemisphere; case 28 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/28/Case",
+    "value": "FB/DY-ProM#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/28/Comments",
+    "value": "Kennedy lab (Lyon): animal M98, left hemisphere; case 29 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/29/Case",
+    "value": "FB/DY-8l#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/29/Comments",
+    "value": "Kennedy lab (Lyon): animal BB272, right hemisphere; case 30 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/30/Case",
+    "value": "FB/DY-9-46v#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/30/Comments",
+    "value": "Kennedy lab (Lyon): animal M116, right hemisphere; case 31 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/31/Case",
+    "value": "FB/DY-46d#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/31/Comments",
+    "value": "Kennedy lab (Lyon): animal M116, right hemisphere; case 32 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/32/Case",
+    "value": "FB/DY-8B#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/32/Comments",
+    "value": "Kennedy lab (Lyon): animal M128, left hemisphere; case 33 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/33/Case",
+    "value": "FB/DY-10#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/33/Comments",
+    "value": "Kennedy lab (Lyon): animal M131, left hemisphere; case 34 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/34/Case",
+    "value": "FB/DY-MT#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/34/Comments",
+    "value": "Kennedy lab (Lyon): animal M133, left hemisphere; case 35 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/35/Case",
+    "value": "FB/DY-7m#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/35/Comments",
+    "value": "Kennedy lab (Lyon): animal M136, left hemisphere; case 36 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/36/Case",
+    "value": "FB/DY-10#2"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/36/Comments",
+    "value": "Kennedy lab (Lyon): animal M136, left hemisphere; case 37 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/37/Case",
+    "value": "FB/DY-10#3"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/37/Comments",
+    "value": "Kennedy lab (Lyon): animal M137, left hemisphere; case 38 in Cercor_2012-Table.xls."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/38/Case",
+    "value": "FB/DY-10#4"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/38/Comments",
+    "value": "Kennedy lab (Lyon): animal BB341, left hemisphere; case 39 in Cercor_2012-Table.xls."
+   }
+  ],
+  "FBDetal21": [
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/0/Case",
+    "value": "FB/DY-V1#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/0/Comments",
+    "value": "Kennedy lab (Lyon): animal M88, right hemisphere; case 1 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-V1#4 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/0/SameAs",
+    "value": "MERetal14-FB/DY-V1#4"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/1/Case",
+    "value": "FB/DY-V1#2"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/1/Comments",
+    "value": "Kennedy lab (Lyon): animal M85, right hemisphere; case 2 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-V1#3 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/1/SameAs",
+    "value": "MERetal14-FB/DY-V1#3"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/2/Case",
+    "value": "FB/DY-V1#3"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/2/Comments",
+    "value": "Kennedy lab (Lyon): animal M85, left hemisphere; case 3 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-V1#2 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/2/SameAs",
+    "value": "MERetal14-FB/DY-V1#2"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/3/Case",
+    "value": "FB/DY-V1#4"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/3/Comments",
+    "value": "Kennedy lab (Lyon): animal M81, left hemisphere; case 4 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-V1#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/3/SameAs",
+    "value": "MERetal14-FB/DY-V1#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/4/Case",
+    "value": "FB/DY-V1#5"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/4/Comments",
+    "value": "Kennedy lab (Lyon): animal M121, right hemisphere; case 5 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-V1#5 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/4/SameAs",
+    "value": "MERetal14-FB/DY-V1#5"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/5/Case",
+    "value": "FB/DY-V2#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/5/Comments",
+    "value": "Kennedy lab (Lyon): animal M101, left hemisphere; case 6 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-V2#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/5/SameAs",
+    "value": "MERetal14-FB/DY-V2#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/6/Case",
+    "value": "FB/DY-V2#2"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/6/Comments",
+    "value": "Kennedy lab (Lyon): animal M101, right hemisphere; case 7 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-V2#2 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/6/SameAs",
+    "value": "MERetal14-FB/DY-V2#2"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/7/Case",
+    "value": "FB/DY-V2#3"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/7/Comments",
+    "value": "Kennedy lab (Lyon): animal M103, left hemisphere; case 8 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-V2#3 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/7/SameAs",
+    "value": "MERetal14-FB/DY-V2#3"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/8/Case",
+    "value": "FB/DY-V4#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/8/Comments",
+    "value": "Kennedy lab (Lyon): animal M123, left hemisphere; case 9 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-V4#2 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/8/SameAs",
+    "value": "MERetal14-FB/DY-V4#2"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/9/Case",
+    "value": "FB/DY-V4#2"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/9/Comments",
+    "value": "Kennedy lab (Lyon): animal M121, right hemisphere; case 10 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-V4#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/9/SameAs",
+    "value": "MERetal14-FB/DY-V4#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/10/Case",
+    "value": "FB/DY-V6#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/10/Comments",
+    "value": "Kennedy lab (Lyon): animal M140, left hemisphere; case 11 in Neuron_2021_Database.xlsx."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/11/Case",
+    "value": "FB/DY-TEO#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/11/Comments",
+    "value": "Kennedy lab (Lyon): animal M119, left hemisphere; case 12 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-TEO#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/11/SameAs",
+    "value": "MERetal14-FB/DY-TEO#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/12/Case",
+    "value": "FB/DY-TEpd#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/12/Comments",
+    "value": "Kennedy lab (Lyon): animal M128, left hemisphere; case 13 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-TEpd#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/12/SameAs",
+    "value": "MERetal14-FB/DY-TEpd#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/13/Case",
+    "value": "FB/DY-7A#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/13/Comments",
+    "value": "Kennedy lab (Lyon): animal BB135, left hemisphere; case 14 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-7A#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/13/SameAs",
+    "value": "MERetal14-FB/DY-7A#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/14/Case",
+    "value": "FB/DY-7B#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/14/Comments",
+    "value": "Kennedy lab (Lyon): animal M68, left hemisphere; case 15 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-7B#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/14/SameAs",
+    "value": "MERetal14-FB/DY-7B#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/15/Case",
+    "value": "FB/DY-DP#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/15/Comments",
+    "value": "Kennedy lab (Lyon): animal M89, left hemisphere; case 16 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-DP#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/15/SameAs",
+    "value": "MERetal14-FB/DY-DP#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/16/Case",
+    "value": "FB/DY-MT#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/16/Comments",
+    "value": "Kennedy lab (Lyon): animal M133, left hemisphere; case 17 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-MT#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/16/SameAs",
+    "value": "MERetal14-FB/DY-MT#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/17/Case",
+    "value": "FB/DY-LIP#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/17/Comments",
+    "value": "Kennedy lab (Lyon): animal M124, left hemisphere; case 18 in Neuron_2021_Database.xlsx."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/18/Case",
+    "value": "FB/DY-7m#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/18/Comments",
+    "value": "Kennedy lab (Lyon): animal M136, left hemisphere; case 19 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-7m#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/18/SameAs",
+    "value": "MERetal14-FB/DY-7m#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/19/Case",
+    "value": "FB/DY-STPr#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/19/Comments",
+    "value": "Kennedy lab (Lyon): animal BB289, left hemisphere; case 20 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-STPr#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/19/SameAs",
+    "value": "MERetal14-FB/DY-STPr#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/20/Case",
+    "value": "FB/DY-STPc#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/20/Comments",
+    "value": "Kennedy lab (Lyon): animal M90, right hemisphere; case 21 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-STPc#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/20/SameAs",
+    "value": "MERetal14-FB/DY-STPc#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/21/Case",
+    "value": "FB/DY-STPi#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/21/Comments",
+    "value": "Kennedy lab (Lyon): animal BB289, left hemisphere; case 22 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-STPi#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/21/SameAs",
+    "value": "MERetal14-FB/DY-STPi#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/22/Case",
+    "value": "FB/DY-PBr#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/22/Comments",
+    "value": "Kennedy lab (Lyon): animal M108, left hemisphere; case 23 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-PBr#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/22/SameAs",
+    "value": "MERetal14-FB/DY-PBr#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/23/Case",
+    "value": "FB/DY-1#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/23/Comments",
+    "value": "Kennedy lab (Lyon): animal M144, left hemisphere; case 24 in Neuron_2021_Database.xlsx."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/24/Case",
+    "value": "FB/DY-2#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/24/Comments",
+    "value": "Kennedy lab (Lyon): animal M98, left hemisphere; case 25 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-2#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/24/SameAs",
+    "value": "MERetal14-FB/DY-2#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/25/Case",
+    "value": "FB/DY-3#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/25/Comments",
+    "value": "Kennedy lab (Lyon): animal M151, right hemisphere; case 26 in Neuron_2021_Database.xlsx."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/26/Case",
+    "value": "FB/DY-5#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/26/Comments",
+    "value": "Kennedy lab (Lyon): animal M70, left hemisphere; case 27 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-5#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/26/SameAs",
+    "value": "MERetal14-FB/DY-5#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/27/Case",
+    "value": "FB/DY-F1#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/27/Comments",
+    "value": "Kennedy lab (Lyon): animal M69, left hemisphere; case 28 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-F1#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/27/SameAs",
+    "value": "MERetal14-FB/DY-F1#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/28/Case",
+    "value": "FB/DY-F2#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/28/Comments",
+    "value": "Kennedy lab (Lyon): animal M102, left hemisphere; case 29 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-F2#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/28/SameAs",
+    "value": "MERetal14-FB/DY-F2#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/29/Case",
+    "value": "FB/DY-F7#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/29/Comments",
+    "value": "Kennedy lab (Lyon): animal M102, left hemisphere; case 30 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-F7#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/29/SameAs",
+    "value": "MERetal14-FB/DY-F7#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/30/Case",
+    "value": "FB/DY-F5#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/30/Comments",
+    "value": "Kennedy lab (Lyon): animal M106, right hemisphere; case 31 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-F5#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/30/SameAs",
+    "value": "MERetal14-FB/DY-F5#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/31/Case",
+    "value": "FB/DY-F4#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/31/Comments",
+    "value": "Kennedy lab (Lyon): animal M155, right hemisphere; case 32 in Neuron_2021_Database.xlsx."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/32/Case",
+    "value": "FB/DY-F3#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/32/Comments",
+    "value": "Kennedy lab (Lyon): animal M155, right hemisphere; case 33 in Neuron_2021_Database.xlsx."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/33/Case",
+    "value": "FB/DY-24c#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/33/Comments",
+    "value": "Kennedy lab (Lyon): animal NICO, unknown hemisphere; case 34 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-24c#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/33/SameAs",
+    "value": "MERetal14-FB/DY-24c#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/34/Case",
+    "value": "FB/DY-ProM#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/34/Comments",
+    "value": "Kennedy lab (Lyon): animal M98, left hemisphere; case 35 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-ProM#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/34/SameAs",
+    "value": "MERetal14-FB/DY-ProM#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/35/Case",
+    "value": "FB/DY-8m#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/35/Comments",
+    "value": "Kennedy lab (Lyon): animal BB272, left hemisphere; case 36 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-8m#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/35/SameAs",
+    "value": "MERetal14-FB/DY-8m#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/36/Case",
+    "value": "FB/DY-8l#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/36/Comments",
+    "value": "Kennedy lab (Lyon): animal BB272, right hemisphere; case 37 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-8l#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/36/SameAs",
+    "value": "MERetal14-FB/DY-8l#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/37/Case",
+    "value": "FB/DY-9-46d#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/37/Comments",
+    "value": "Kennedy lab (Lyon): animal M106, left hemisphere; case 38 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-9-46d#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/37/SameAs",
+    "value": "MERetal14-FB/DY-9-46d#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/38/Case",
+    "value": "FB/DY-9-46v#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/38/Comments",
+    "value": "Kennedy lab (Lyon): animal M116, right hemisphere; case 39 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-9-46v#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/38/SameAs",
+    "value": "MERetal14-FB/DY-9-46v#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/39/Case",
+    "value": "FB/DY-46d#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/39/Comments",
+    "value": "Kennedy lab (Lyon): animal M116, right hemisphere; case 40 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-46d#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/39/SameAs",
+    "value": "MERetal14-FB/DY-46d#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/40/Case",
+    "value": "FB/DY-8B#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/40/Comments",
+    "value": "Kennedy lab (Lyon): animal M128, left hemisphere; case 41 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-8B#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/40/SameAs",
+    "value": "MERetal14-FB/DY-8B#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/41/Case",
+    "value": "FB/DY-10#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/41/Comments",
+    "value": "Kennedy lab (Lyon): animal M131, left hemisphere; case 42 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-10#1 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/41/SameAs",
+    "value": "MERetal14-FB/DY-10#1"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/42/Case",
+    "value": "FB/DY-10#2"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/42/Comments",
+    "value": "Kennedy lab (Lyon): animal M136, left hemisphere; case 43 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-10#2 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/42/SameAs",
+    "value": "MERetal14-FB/DY-10#2"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/43/Case",
+    "value": "FB/DY-10#3"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/43/Comments",
+    "value": "Kennedy lab (Lyon): animal M137, left hemisphere; case 44 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-10#3 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/43/SameAs",
+    "value": "MERetal14-FB/DY-10#3"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/44/Case",
+    "value": "FB/DY-10#4"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/44/Comments",
+    "value": "Kennedy lab (Lyon): animal BB341, left hemisphere; case 45 in Neuron_2021_Database.xlsx. The same injection as MERetal14-FB/DY-10#4 (same animal, hemisphere and area)."
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/44/SameAs",
+    "value": "MERetal14-FB/DY-10#4"
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/45/Case",
+    "value": "FB/DY-9#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/45/Comments",
+    "value": "Kennedy lab (Lyon): animal M140, right hemisphere; case 46 in Neuron_2021_Database.xlsx."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/46/Case",
+    "value": "FB/DY-OPRO#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/46/Comments",
+    "value": "Kennedy lab (Lyon): animal M146, left hemisphere; case 47 in Neuron_2021_Database.xlsx."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/47/Case",
+    "value": "FB/DY-32#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/47/Comments",
+    "value": "Kennedy lab (Lyon): animal M155, right hemisphere; case 48 in Neuron_2021_Database.xlsx."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/48/Case",
+    "value": "FB/DY-25#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/48/Comments",
+    "value": "Kennedy lab (Lyon): animal M152, right hemisphere; case 49 in Neuron_2021_Database.xlsx."
+   },
+   {
+    "op": "replace",
+    "path": "/Methods/0/Injections/49/Case",
+    "value": "FB/DY-45A#1"
+   },
+   {
+    "op": "add",
+    "path": "/Methods/0/Injections/49/Comments",
+    "value": "Kennedy lab (Lyon): animal M152, right hemisphere; case 50 in Neuron_2021_Database.xlsx."
+   }
+  ]
+ }
+}

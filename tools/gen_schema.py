@@ -47,26 +47,6 @@ AUTHOR_LIST = {
 }
 
 NEW_DEFS = {
-    "Case": {
-        "type": "object", "title": "Case",
-        "description": "The animal and hemisphere this injection was made in, as the lab names them; "
-                       "the same injection reported by two papers has the same case",
-        "x-table": "Injections_Cases",
-        "additionalProperties": False,
-        "required": ["Animal"],
-        "properties": {
-            "ID": {"type": "integer", "description": "row ID (leave out for new entries)"},
-            "Animal": {"type": "string", "description": "the lab's name for the animal, e.g. M81"},
-            "Hemisphere": {"type": "string", "oneOf": [{"const": "L", "title": "Left"}, {"const": "R", "title": "Right"},
-                                                       {"const": "?", "title": "Unknown"}]},
-            "CaseNumber": {"type": "integer", "description": "the case number in the source table"},
-            "Label": {"type": "string",
-                      "description": "how the paper names the case or injection, e.g. 'Case 25', 'M131LH', "
-                                     "'BB135'; also names its figure files (figures/<paper>/case-<label>_injection.png)"},
-            "Lab": {"type": "string", "description": "e.g. Kennedy (Lyon)"},
-            "Comments": {"type": "string", "x-multiline": True},
-        },
-    },
     "Coordinates": {
         "type": "object", "title": "Injection coordinate",
         "description": "Where the injection is, in a template space, as placed by a curator",
@@ -91,7 +71,7 @@ NEW_DEFS = {
             "figure_file": {"type": "string", "x-format": "image",
                             "pattern": "^[A-Za-z0-9_]+/[A-Za-z0-9_.-]+\\.(png|webp|jpg)$",
                             "description": "the screenshot, in figures/: <source paper>/case-<label>_injection.png "
-                                           "when the case has a Label, else <source paper>/<sha256, 12>.png"},
+                                           "when the injection has a Case, else <source paper>/<sha256, 12>.png"},
             "placed_by": {"type": "string"},
             "date": {"type": "string", "format": "date"},
             "Comments": {"type": "string", "x-multiline": True},

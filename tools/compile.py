@@ -4,11 +4,15 @@
     python tools/compile.py . --out build/cocomac-db
 
 Checks while compiling: every document against schema/paper.schema.json (if jsonschema
-is installed), every name reference resolves, no ID is used twice. Objects without an
-"ID" (new entries) get the next free ID of their table, in file order, and the ID is
-written into their document (--no-write-ids to leave the files alone), so it stays
-theirs whatever is edited later. Also writes <out>/brainsites.json, the site list an
-editor uses for the BrainSite fields.
+is installed), every name reference resolves, no ID is used twice, no Case is used by
+two injections of a paper, and every SameAs names an injection of an earlier paper that has
+no SameAs itself. Never changes the papers or the vocabularies.
+
+Numeric IDs exist for the relational tables only. Objects and vocabulary rows that have
+one (the 2014 database) keep it; the others get the next free ID of their table, in file
+order, for this build only. Injections without a Case are named as
+tools/name_injections.py would name them. Also writes <out>/brainsites.json, the site list
+an editor uses for the BrainSite fields.
 """
 import argparse
 import csv
@@ -18,15 +22,13 @@ import os
 import sys
 
 import canon
-from spec import PAPER, VOCABULARIES, VOCABULARY_KEY, Node, with_extra_columns
+from spec import PAPER, VOCABULARIES, VOCABULARY_KEY, Node, name_injections, with_extra_columns
 
 NULL = "\\N"
 NEW_TABLES = {
     "Coordinates": ("Injections_Coordinates", "ID_Injection",
                     ["ID", "ID_Injection", "x", "y", "z", "space", "hemisphere_placed", "confidence",
                      "figure", "figure_source", "figure_page", "figure_file", "placed_by", "date", "Comments"]),
-    "Case": ("Injections_Cases", "ID_Injection",
-             ["ID", "ID_Injection", "Animal", "Hemisphere", "CaseNumber", "Label", "Lab", "Comments"]),
     "Pathway": ("LabelledSites_Data_Pathways", "ID_LabelledSites_Data",
                 ["ID", "ID_LabelledSites_Data", "Pathway", "Reference_Text", "Reference_Figures",
                  "Citation", "Comments"]),
@@ -55,8 +57,8 @@ def main():
     ap.add_argument("--legacy", action="store_true",
                     help="accept tracer names that are not in the tracer vocabulary, as in the 2014 database "
                          "(for the round trip of freshly migrated papers)")
-    ap.add_argument("--no-write-ids", dest="write_ids", action="store_false",
-                    help="don't write newly assigned IDs back into the paper files")
+    ap.add_argument("--no-write-ids", action="store_true",
+                    help="no effect (IDs are never written into the files); kept for old scripts")
     a = ap.parse_args()
 
     tmpl = json.load(open(a.template or os.path.join(a.root, "schema", "cocomac-db.datapackage.json"), encoding="utf-8"))
@@ -74,6 +76,11 @@ def main():
     for vocab, table in VOCABULARIES.items():
         v = json.load(open(os.path.join(a.root, "vocabulary", f"{vocab}.json"), encoding="utf-8"))
         tables[table] = v["rows"]
+        nid = max((r["ID"] for r in v["rows"] if r.get("ID") is not None), default=0)
+        for r in v["rows"]:                  # a new row (e.g. an acronym added in the editor)
+            if r.get("ID") is None:
+                nid += 1
+                r["ID"] = nid
         file_cols = list(dict.fromkeys(k for r in v["rows"] for k in r))
         if table in cols and file_cols != cols[table]:     # the vocabulary changed shape
             cols[table] = file_cols
@@ -85,10 +92,16 @@ def main():
     papers = sorted(glob.glob(os.path.join(a.root, "papers", "*.json")))
     docs = [(p, json.load(open(p, encoding="utf-8"))) for p in papers]
     validate(a.root, docs)
+    unnamed = 0
+    for p, d in docs:
+        try:
+            unnamed += len(name_injections(d))
+        except ValueError as e:
+            raise Fail(f"{os.path.basename(p)}: {e}")
+    check_same_as(docs)
     check_figures(a.root, docs)
 
-    # 1. IDs: keep given ones, check uniqueness, then give new objects the next free ID
-    #    and write it into their document, so it stays theirs in every later build.
+    # 1. IDs: keep given ones, check uniqueness, then give new objects the next free ID (this build only)
     used = {t: set() for t in tables}
     pending = []
 
@@ -127,11 +140,6 @@ def main():
     for table, obj, where, doc in pending:          # brain maps of brand-new papers
         if table == "BrainMaps" and "ID" not in obj:
             obj["ID"] = next(d for p, d in docs if p == doc)["ID"]
-    changed = sorted({doc for *_, doc in pending})
-    if a.write_ids:
-        for p, d in docs:
-            if p in changed:
-                canon.write(p, d, a.root)
 
     # 2. names of brain sites, from every paper's brain map
     keys["brainsites"] = {}
@@ -220,7 +228,7 @@ def main():
             write_csv(a.out, path, c, tables[t])
             out_res.append({"name": t.lower(), "title": t, "type": "table", "path": path, "format": "csv",
                             "schema": {"fields": [{"name": x, "type": "number" if x in ("x", "y", "z", "confidence")
-                                                   else "integer" if x.startswith("ID") or x == "CaseNumber"
+                                                   else "integer" if x.startswith("ID")
                                                    else "string"} for x in c],
                                        "missingValues": [NULL], "primaryKey": ["ID"]},
                             "rowCount": len(tables[t])})
@@ -237,8 +245,33 @@ def main():
     with open(os.path.join(a.out, "brainsites.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
     print(f"compiled {len(docs)} papers into {a.out}: {len(out_res)} tables, "
-          f"{sum(len(v) for v in tables.values())} rows; {len(pending)} new IDs"
-          + (f", written into {len(changed)} file(s)" if pending and a.write_ids else ""))
+          f"{sum(len(v) for v in tables.values())} rows; {len(pending)} objects numbered for this build"
+          + (f"; {unnamed} injections named in memory (tools/name_injections.py writes the names)" if unnamed else ""))
+
+
+def check_same_as(docs):
+    """SameAs: <paper>-<Case> of the same injection in an earlier paper, which has no SameAs itself."""
+    inj = {}
+    for p, d in docs:
+        for m in d.get("Methods") or []:
+            for i in m.get("Injections") or []:
+                inj[f"{d['TextID']}-{i['Case']}"] = (d, i)
+    for p, d in docs:
+        for m in d.get("Methods") or []:
+            for i in m.get("Injections") or []:
+                t = i.get("SameAs")
+                if t is None:
+                    continue
+                where = f"{os.path.basename(p)}: injection {i['Case']!r}: SameAs {t!r}"
+                if t not in inj:
+                    raise Fail(f"{where} is not an injection (<paper>-<Case>)")
+                d0, i0 = inj[t]
+                if d0 is d:
+                    raise Fail(f"{where} is in the same paper")
+                if i0.get("SameAs"):
+                    raise Fail(f"{where} has a SameAs itself; point to {i0['SameAs']!r}")
+                if (d0.get("Year") or 0) > (d.get("Year") or 9999):
+                    raise Fail(f"{where} is in a later paper ({d0.get('Year')})")
 
 
 def with_id_first(obj):
