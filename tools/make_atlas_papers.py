@@ -3,10 +3,11 @@
 
   JTSetal21, HGJetal21  the publications (Jung et al. 2021, CHARM; Hartig et al. 2021, SARM): bibliographic
                         data, the brain map they delineate, and the relations they state themselves. For now that
-                        is the hierarchy, from level --hierarchy-from (4) down: each region S its parent, within
+                        is the hierarchy of the key table, every level (--hierarchy-from 1): each region S its parent, within
                         the map; plus the relations to other maps in atlases/<TextID>_stated_relations.csv
                         (curated by hand; JTSetal21: level 6 to the D99 areas of SL12). After editing that file,
-                        --stated-only refreshes them in the existing paper without the registration inputs.
+                        --stated-only refreshes them, and the hierarchy, in the existing paper without the
+                        registration inputs.
   CHARM, SARM           atlas-only documents with the relations that CoCoMac curators inferred, not stated in the
                         publications: for now those from the anchor pairs of the label-driven registrations to
                         NMT v2 sym (PHT00 and MERetal14/M132), plus atlases/<atlas>_curated_relations.csv
@@ -88,7 +89,8 @@ REG = {"PHT00": ("PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label
 
 
 def key_table(path):
-    """abbreviation -> dict(name, level (first level it appears on), parent abbreviation, leaves (level-6 indices))"""
+    """abbreviation -> dict(name, level (first level it appears on), last (deepest level it appears on),
+    parent abbreviation, leaves (level-6 indices))"""
     regs = {}
     for line in open(path, encoding="utf-8"):
         ch = [(int(m.group(1)), m.group(2), m.group(3)) for m in KEY_RX.finditer(line.rstrip("\n"))]
@@ -96,6 +98,7 @@ def key_table(path):
             continue
         for lev, (_, name, ab) in enumerate(ch, 1):
             r = regs.setdefault(ab, {"name": name.replace("_", " "), "level": lev, "parent": None, "leaves": set()})
+            r["last"] = max(r.get("last", lev), lev)
             r["leaves"].add(ch[5][0])
             if lev > 1 and ch[lev - 2][2] != ab and r["parent"] is None:
                 r["parent"] = ch[lev - 2][2]
@@ -140,22 +143,41 @@ def merge_curated(root, atlas, tid, rels):
     return [r for r in rels if (r["BrainSite_A"], r["BrainSite_B"]) not in pairs] + cur
 
 
+def hierarchy(atlas, tid, regs, hfrom):
+    """each region S its parent, for the parents that reach level hfrom or deeper (a region that recurs on several
+    levels counts at its deepest: CHARM area_8A is on levels 3 to 5)"""
+    out = []
+    for ab, r in sorted(regs.items(), key=lambda kv: (kv[1]["level"], kv[0].lower())):
+        par = r["parent"]
+        if par and regs[par]["last"] >= hfrom:
+            out.append({"BrainSite_A": f"{tid}-{ab}", "BrainSite_B": f"{tid}-{par}", "RelationCode": "S",
+                        "Reference_Text": f"{atlas} hierarchy (key table of the atlas release)",
+                        "Reference_Figures": "-", "PDC_Relation": "H", "Citation": "-",
+                        "Comments": f"{atlas} level {r['level']} region within its level "
+                                    f"{regs[par]['level']} parent."})
+    return out
+
+
 def pub_comments(atlas, hfrom, n_stated):
-    return (f"Entered Dec 2026 with its brain map ({atlas}), the hierarchy it states from level {hfrom} down"
+    return (f"Entered Dec 2026 with its brain map ({atlas}), the hierarchy it states "
+            + ("(every level of its key table)" if hfrom <= 1 else f"from level {hfrom} down")
             + (f", and {n_stated} relations to other maps that it states" if n_stated else
                ". Relations to other maps stated in the paper: still to be entered")
             + f". Relations inferred by CoCoMac curators are in the separate document {atlas}.")
 
 
-def refresh_stated(root):
+def refresh_stated(root, hfrom):
     for tid, meta in PAPERS.items():
         path = os.path.join(root, "papers", f"{tid}.json")
         doc = json.load(open(path, encoding="utf-8"))
         names = {x["BrainSite"] for x in doc["BrainMap"]["BrainSites"]}
-        own = [r for r in doc["InterMapRelations"] if r["BrainSite_B"].startswith(tid + "-")]
+        regs = key_table(os.path.join(root, "atlases", f"{meta['atlas']}_key_table.csv"))
+        own = hierarchy(meta["atlas"], tid, regs, hfrom)
+        missing = {x for r in own for x in (r["BrainSite_A"], r["BrainSite_B"])} - names
+        if missing:
+            sys.exit(f"{tid}: key table regions without a site: {sorted(missing)[:5]}")
         st = stated_relations(root, tid, names)
         doc["InterMapRelations"] = own + st
-        hfrom = min((int(r["Comments"].split("level ")[2].split()[0]) for r in own), default=4)
         doc["Comments"] = pub_comments(meta["atlas"], hfrom, len(st))
         canon.write(path, doc, root)
         print(f"{tid}: {len(own)} hierarchy relations, {len(st)} stated relations to other maps")
@@ -175,13 +197,13 @@ def main():
                     help="only refresh the stated relations (atlases/<TextID>_stated_relations.csv) in the papers")
     ap.add_argument("--pht00-volume", help="PHT00_labels_in_NMTv2sym_left.nii.gz of the final fit")
     ap.add_argument("--charm-volume", help="CHARM_SARM_in_NMTv2sym.nii.gz (level 6) of the same output")
-    ap.add_argument("--hierarchy-from", type=int, default=4,
+    ap.add_argument("--hierarchy-from", type=int, default=1,
                     help="state the hierarchy from this level down (each region S its parent)")
     ap.add_argument("--dry-run", action="store_true", help="report only; write nothing")
     a = ap.parse_args()
     root = a.root
     if a.stated_only:
-        return refresh_stated(root)
+        return refresh_stated(root, a.hierarchy_from)
     if bool(a.pht00_qc) != bool(a.m132_qc):
         ap.error("give both --pht00-qc and --m132-qc (a new fit), or neither (the relations kept in "
                  "atlases/CHARM_registration_relations.csv and SARM_registration_relations.csv)")
@@ -329,15 +351,7 @@ def main():
                    "Area_IsoCtx" if atlas == "CHARM" else "Nucl_SubCtx")
             sites.append({"BrainSite": f"{tid}-{ab}", "Acronym": key, "SiteClass": cls, "SiteDef_Type": "D"})
         # the hierarchy the paper states: from --hierarchy-from down, each region S its parent
-        hier = []
-        for ab, r in sorted(regs.items(), key=lambda kv: (kv[1]["level"], kv[0].lower())):
-            par = r["parent"]
-            if par and regs[par]["level"] >= a.hierarchy_from:
-                hier.append({"BrainSite_A": f"{tid}-{ab}", "BrainSite_B": f"{tid}-{par}", "RelationCode": "S",
-                             "Reference_Text": f"{atlas} hierarchy (key table of the atlas release)",
-                             "Reference_Figures": "-", "PDC_Relation": "H", "Citation": "-",
-                             "Comments": f"{atlas} level {r['level']} region within its level "
-                                         f"{regs[par]['level']} parent."})
+        hier = hierarchy(atlas, tid, regs, a.hierarchy_from)
         stated = stated_relations(root, tid, {x["BrainSite"] for x in sites})
         pub = {
             "TextID": tid, "Summary": meta["Summary"], "Title": meta["Title"], "Abstract": meta["Abstract"],
