@@ -10,28 +10,28 @@ from import_m132 import ALIASES
 # a region in a CHARM/SARM key table: "12: area_7a_(Opt/PG) (area_7a)"; names may contain brackets
 KEY_RX = re.compile(r"(\d+): ([^,]*?) \(([^(),]+)\)(?=,|\s*$)")
 
-# CoCoMac PHT00 sites whose CIVM label name differs (checked by full name, Dec 2026); name-matched sites need none
-SITE2CIVM = {
-    "PHT00-PF": ["PFCx"],                 # not Pf (parafascicular thalamic nucleus)
-    "PHT00-PGm": ["PGM/31"],
-    "PHT00-CE": ["CeL", "Cem"],
-    "PHT00-F1": ["4"],
-    "PHT00-36": ["TL", "TLR(R36)", "TLO(36O)"],
-    "PHT00-5": ["PE", "PEa"],
-    "PHT00-LIP": ["POaE", "POaI"],        # LIP external and internal parts = POa external and internal
-    "PHT00-LIPe": ["POaE"],
-    "PHT00-LIPi": ["POaI"],
-    "PHT00-EOr": ["EOl"],                 # entorhinal cortex, olfactory part
-    "PHT00-ST2": ["ST2g", "ST2s"],
-    "PHT00-46": ["46D", "46V"],
-    "PHT00-EL": ["ELC", "ELR"],
-    "PHT00-VIP": ["DIP"],                 # Calabrese DIP (depth intraparietal) lies 82% on CHARM VIP after the fit
-}
+ATLASES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "atlases")
+
+
+def _rows(name):
+    import csv
+    return list(csv.DictReader(open(os.path.join(ATLASES, name), encoding="utf-8")))
+
+
+# CoCoMac PHT00 sites whose CIVM label name differs, and sites without a label (atlases/PHT00_label_names.csv,
+# curated); name-matched sites need no entry
+SITE2CIVM = {r["BrainSite"]: r["labels"].split("+") for r in _rows("PHT00_label_names.csv") if r["labels"]}
+NO_COUNTERPART = {r["BrainSite"] for r in _rows("PHT00_label_names.csv") if not r["labels"]}
 # a CoCoMac site for a parent area stands for all labels of its group; X(remainder) for the label X alone
 for _p, _labs in GROUP_LABELS.items():
     SITE2CIVM[f"PHT00-{_p}"] = _labs
     SITE2CIVM[f"PHT00-{_p}(remainder)"] = [GROUPS[_p][1]]
-NO_COUNTERPART = {"PHT00-PITd", "PHT00-6VV"}
+
+
+def volume_skip(atlas):
+    """areas of a fitted atlas (PHT00: CIVM label names; FV91: area names) whose volume is not used for
+    placing injections or for volume relations (atlases/volume_skip.csv, with the reasons)"""
+    return {r["area"] for r in _rows("volume_skip.csv") if r["atlas"] == atlas}
 
 
 def norm(s):
