@@ -8,7 +8,10 @@ not decisions taken here. This script only publishes what it needs, into <out> (
   relations.json     [[BrainSite_A, RelationCode, Corrected_RelationCode or null, BrainSite_B, paper, PDC_Relation], ...]:
                      every inter-map relation, as entered
   atlases.json       the maps offered for grouping, as lists of their sites: CHARM and SARM levels 5 and 6
-                     (from the key tables in atlases/), M132, PHT00, FV91, RM
+                     (from the key tables in atlases/), M132, PHT00, FV91, RM, and PHT00-5, the PHT00 sites
+                     grouped like CHARM level 5 (atlases/PHT00_sites_level5.csv: "group_of" names each
+                     site's group); CHARM level 5 lists the regions without voxels in the fitted volume
+                     ("not_in_volume", from atlases/CHARM_level5.csv)
   connectivity.json  injections by ID and their labelled sites (see export_connectivity)
 
     python tools/export_connectivity.py . [out]
@@ -61,12 +64,21 @@ def atlases(root, docs):
         if missing:
             print(f"warning: {label}: {len(missing)} sites not in any brain map, e.g. {missing[:3]}", file=sys.stderr)
         return {"label": label, "sites": [s for s in sites if s in known]}
+    def csv_rows(name):
+        path = os.path.join(root, "atlases", name)
+        return list(csv.DictReader(open(path, encoding="utf-8"))) if os.path.exists(path) else []
+    charm5 = entry("CHARM level 5 (Jung et al. 2021)", charm[5])
+    charm5["not_in_volume"] = [r["BrainSite"] for r in csv_rows("CHARM_level5.csv") if r.get("in_volume") == "no"]
+    p5 = [r for r in csv_rows("PHT00_sites_level5.csv") if r.get("group_level") == "5" and r.get("group")]
+    pht00_5 = entry("PHT00 grouped like CHARM level 5", [r["BrainSite"] for r in p5])
+    pht00_5["group_of"] = {r["BrainSite"]: r["group"] for r in p5 if r["BrainSite"] in known}
     return {
         "cortical": {
-            "CHARM5": entry("CHARM level 5 (Jung et al. 2021)", charm[5]),
+            "CHARM5": charm5,
             "CHARM6": entry("CHARM level 6 (Jung et al. 2021)", charm[6]),
             "M132": entry("M132 (Markov et al. 2014)", sites_of.get("MERetal14", [])),
             "PHT00": entry("Paxinos et al. 2000", sites_of.get("PHT00", [])),
+            "PHT00_5": pht00_5,
             "FV91": entry("Felleman & Van Essen 1991", sites_of.get("FV91", [])),
             "RM": entry("Regional map (Kötter & Wanke 2005)", sites_of.get("RM", [])),
         },
