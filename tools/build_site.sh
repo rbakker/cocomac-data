@@ -43,6 +43,8 @@ json.dump(inj, open(os.path.join(out, "build", "injections.json"), "w", encoding
 print(f"{len(inj)} injections")
 print(f"{len(names)} papers, commit {sha[:7]} ({date})")
 PY
+# inputs of the connectivity services of cocomac.org (relations, atlases, injections and labels, by name)
+python tools/export_connectivity.py . "$OUT/build/connectivity"
 cat > "$OUT/index.html" <<'HTML'
 <!DOCTYPE html><meta charset="utf-8"><title>CoCoMac data</title>
 <h1>CoCoMac data</h1>
@@ -54,6 +56,7 @@ and the services of <a href="https://cocomac.org/">cocomac.org</a>.</p>
 <li>vocabulary/, figures/</li>
 <li><a href="build/catalog.json">build/catalog.json</a>: TextID, title, year and authors of every paper</li>
 <li><a href="build/injections.json">build/injections.json</a>: every injection by its ID (&lt;paper&gt;-&lt;Case&gt;, spaces as one _), with site, tracer and SameAs</li>
+<li>build/connectivity/: every inter-map relation (relations.json), the atlases offered for grouping (atlases.json), injections and labelled sites by name (connectivity.json); see tools/export_connectivity.py</li>
 <li><a href="build/cocomac-db/datapackage.json">build/cocomac-db/</a>: the compiled relational tables (CSV) and brainsites.json</li></ul>
 HTML
 touch "$OUT/.nojekyll"

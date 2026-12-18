@@ -108,6 +108,14 @@ Publication                    Literature
 - `Position` (authors) and `BrainSite_A_text` / `BrainSite_B_text` (relations) appear only where
   they differ from the default, which is the list order and the site's own name.
 
+## Connectivity on cocomac.org
+
+`tools/export_connectivity.py` (run by `tools/build_site.sh`) publishes, in `build/connectivity/`, what the
+connectivity services of cocomac.org need, by name: every inter-map relation as entered (both codes), the
+atlases offered for grouping (CHARM and SARM levels 5 and 6 from the key tables, M132, PHT00, FV91, RM), and
+the injections with their labelled sites. The website follows the relations through chains itself (QRT,
+`src/lib/qrt.js` in rbakker/cocomac), so its rules are options there.
+
 ## Figures
 
 An injection placed by hand (Injections > Coordinates) can carry a screenshot of the figure it

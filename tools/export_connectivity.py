@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""The inputs of the connectivity services of cocomac.org, by name (run by tools/build_site.sh).
+
+The website follows the inter-map relations through chains itself (QRT, the quick version of ORT, in
+rbakker/cocomac src/lib/qrt.js), so that its rules (chain length, SORT, pruning) are options there,
+not decisions taken here. This script only publishes what it needs, into <out> (default build/connectivity):
+
+  relations.json     [[BrainSite_A, RelationCode, Corrected_RelationCode or null, BrainSite_B, paper, PDC_Relation], ...]:
+                     every inter-map relation, as entered
+  atlases.json       the maps offered for grouping, as lists of their sites: CHARM and SARM levels 5 and 6
+                     (from the key tables in atlases/), M132, PHT00, FV91, RM
+  connectivity.json  injections by ID and their labelled sites (see export_connectivity)
+
+    python tools/export_connectivity.py . [out]
+"""
+import csv
+import glob
+import json
+import os
+import re
+import sys
+from collections import defaultdict
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from spec import injection_id, name_injections  # noqa: E402
+
+
+def load_papers(root):
+    docs = []
+    for f in sorted(glob.glob(os.path.join(root, "papers", "*.json"))):
+        d = json.load(open(f, encoding="utf-8"))
+        name_injections(d)                 # as compile.py: unnamed injections get their default Case
+        docs.append(d)
+    return docs
+
+
+def atlas_levels(root, table, prefix):
+    """CHARM / SARM: the sites of each level, from the key table of the atlas release."""
+    levels = defaultdict(list)
+    path = os.path.join(root, "atlases", table)
+    if not os.path.exists(path):
+        return levels
+    for row in csv.DictReader(open(path, encoding="utf-8")):
+        for col, v in row.items():
+            m = re.match(r"Level (\d+)", col or "")
+            a = re.search(r"\(([^)]*)\)\s*$", v or "")
+            if m and a:
+                site = f"{prefix}-{a.group(1)}"
+                if site not in levels[int(m.group(1))]:
+                    levels[int(m.group(1))].append(site)
+    return levels
+
+
+def atlases(root, docs):
+    sites_of = {d["TextID"]: [s["BrainSite"] for s in (d.get("BrainMap") or {}).get("BrainSites") or []] for d in docs}
+    known = {s for v in sites_of.values() for s in v}
+    charm = atlas_levels(root, "CHARM_key_table.csv", "JTSetal21")
+    sarm = atlas_levels(root, "SARM_key_table.csv", "HGJetal21")
+    def entry(label, sites):
+        missing = [s for s in sites if s not in known]
+        if missing:
+            print(f"warning: {label}: {len(missing)} sites not in any brain map, e.g. {missing[:3]}", file=sys.stderr)
+        return {"label": label, "sites": [s for s in sites if s in known]}
+    return {
+        "cortical": {
+            "CHARM5": entry("CHARM level 5 (Jung et al. 2021)", charm[5]),
+            "CHARM6": entry("CHARM level 6 (Jung et al. 2021)", charm[6]),
+            "M132": entry("M132 (Markov et al. 2014)", sites_of.get("MERetal14", [])),
+            "PHT00": entry("Paxinos et al. 2000", sites_of.get("PHT00", [])),
+            "FV91": entry("Felleman & Van Essen 1991", sites_of.get("FV91", [])),
+            "RM": entry("Regional map (Kötter & Wanke 2005)", sites_of.get("RM", [])),
+        },
+        "subcortical": {
+            "SARM5": entry("SARM level 5 (Hartig et al. 2021)", sarm[5]),
+            "SARM6": entry("SARM level 6 (Hartig et al. 2021)", sarm[6]),
+            "PHT00": entry("Paxinos et al. 2000", sites_of.get("PHT00", [])),
+            "RM": entry("Regional map (Kötter & Wanke 2005)", sites_of.get("RM", [])),
+        },
+    }
+
+
+def export_connectivity(docs):
+    """Injections by ID and their labelled sites: everything a connectivity query needs, by name.
+    labels: [injection ID, T|S, hemisphere of the label (I|C|?), labelled site, Density, EC]"""
+    injections, labels = {}, []
+    for d in docs:
+        for m in d.get("Methods") or []:
+            for i in m.get("Injections") or []:
+                iid = injection_id(d["TextID"], i["Case"])
+                injections[iid] = {
+                    "Paper": d["TextID"], "Year": d.get("Year"), "Case": i["Case"], "BrainSite": i.get("BrainSite"),
+                    "Tracer": m.get("TracerSubstance"), "EC": i.get("EC"), "Hemisphere": i.get("Hemisphere"),
+                    "AffectedNeighbours": i.get("AffectedNeighbours"),
+                    "Affected": [[a.get("BrainSite"), a.get("EC")] for a in i.get("AffectedSites") or []],
+                    "SameAs": i.get("SameAs"),
+                }
+                for r in i.get("Results") or []:
+                    for ls in r.get("LabelledSites") or []:
+                        labels.append([iid, r.get("Terminal_vs_Soma"), r.get("Hemisphere"), ls.get("BrainSite"),
+                                       ls.get("Density"), ls.get("EC")])
+    return {"injections": injections, "labels": labels}
+
+
+def relations_of(docs):
+    return [[r.get("BrainSite_A"), r.get("RelationCode"), r.get("Corrected_RelationCode"), r.get("BrainSite_B"),
+             d["TextID"], r.get("PDC_Relation")] for d in docs for r in d.get("InterMapRelations") or []]
+
+
+def main():
+    root = sys.argv[1] if len(sys.argv) > 1 else "."
+    out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(root, "build", "connectivity")
+    os.makedirs(out, exist_ok=True)
+    docs = load_papers(root)
+    dump = lambda name, obj: json.dump(obj, open(os.path.join(out, name), "w", encoding="utf-8"),
+                                       ensure_ascii=False, separators=(",", ":"))
+    rels = relations_of(docs)
+    dump("relations.json", rels)
+    dump("atlases.json", atlases(root, docs))
+    conn = export_connectivity(docs)
+    dump("connectivity.json", conn)
+    print(f"connectivity: {len(rels)} relations, {len(conn['injections'])} injections, {len(conn['labels'])} labelled sites")
+
+
+if __name__ == "__main__":
+    main()
