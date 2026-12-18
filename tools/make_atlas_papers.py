@@ -369,7 +369,7 @@ def main():
         for atlas in ("CHARM", "SARM"):
             tid = pub_of[atlas]
             with open(os.path.join(atl, f"{atlas}_registration_relations.csv"), "w", newline="", encoding="utf-8") as f:
-                w = csv.writer(f, quoting=csv.QUOTE_ALL)
+                w = csv.writer(f, quoting=csv.QUOTE_ALL, lineterminator="\n")
                 w.writerow([atlas, "code", "target", "note"])
                 for r in rel[atlas]:
                     w.writerow([r["BrainSite_A"][len(tid) + 1:], r["RelationCode"], r["BrainSite_B"], r["Comments"]])
