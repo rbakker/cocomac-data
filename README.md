@@ -42,6 +42,23 @@ by a tool in `tools/` (reading its input from `atlases/` or `edits/`) or in the 
 | PHT00 hierarchy | `add_pht00_hierarchy.py` | Paxinos et al.: undivided remainders and subdivisions inside their parent |
 | spaces | `rename_spaced_acronyms.py` | no spaces in site names and acronyms |
 | one-off edits | `apply_edits.py` | `edits/*.json`, each with its description |
+| volume relations | `volume_relations.py`, `make_atlas_papers.py --stated-only` | CHARM/SARM regions related to PHT00, M132 and FV91 areas by the overlap of the fitted label volumes (PDC_Relation V) |
+
+## Relations derived from the atlas volumes
+
+The `CHARM` and `SARM` documents hold relations that no publication states, each marked by its `PDC_Relation`:
+P for the anchor pairs of the registrations and the curated name relations, and **V** for relations measured as the
+overlap of fitted label volumes in NMT v2 sym (`atlases/*_volume_relations.csv`, written by
+`tools/volume_relations.py` from the volumes of the atlas fits, which are not in this repository). For an area A and a
+CHARM/SARM region R: I when each holds at least 70% of the other, A inside R when R holds at least 50% of A (only the
+deepest such region; the hierarchy relations lead from there upwards), R inside A when A holds at least 50% of R. The
+shares are in the Comments. A query can include or leave out V relations as a whole.
+
+Curation decisions behind these and the coverage counts are tables in `atlases/`: `volume_skip.csv` (areas whose
+fitted volume is not used, with the reason), `PHT00_label_names.csv` (PHT00 sites named differently in the label
+volume), `PHT00_hierarchy.csv` (the PHT00 labels grouped like CHARM; level N ~ CHARM level 5), `PHT00_sites_level5.csv`
+(every PHT00 site with its level-5 group, `tools/pht00_level5.py`) and `CHARM_level5.csv` (the 92 level-5 regions; 88
+have voxels in the fitted volume, the hippocampal formation is SARM's there, `tools/charm_level5.py`).
 
 ## Names, not numbers
 
