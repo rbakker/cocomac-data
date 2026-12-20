@@ -13,7 +13,7 @@ tools/           the tools that change the papers, and the compiler
 atlases/         the tables those tools read: brain maps of atlases and the relations stated in their publications,
                  curated relations, the relations inferred from registering atlases to NMT v2 sym, corrections;
                  CBCetal15/ the names of the Calabrese et al. 2015 labels of PHT00, M132/ the M132 labels fitted to
-                 NMT v2 sym (for tools/place_injection.py)
+                 NMT v2 sym (for tools/place_injection.py), PHT00ctx/ its label volumes at levels 5 and 6
 edits/           curated one-off changes that no table-driven tool makes, each with its reason
 sources/         the three tables from core-nets.org (Kennedy lab) that tools/import_corenets.py reads
 figures/         screenshots of figures documenting curated injection coordinates
@@ -42,7 +42,19 @@ by a tool in `tools/` (reading its input from `atlases/` or `edits/`) or in the 
 | PHT00 hierarchy | `add_pht00_hierarchy.py` | Paxinos et al.: undivided remainders and subdivisions inside their parent |
 | spaces | `rename_spaced_acronyms.py` | no spaces in site names and acronyms |
 | one-off edits | `apply_edits.py` | `edits/*.json`, each with its description |
+| PHT00ctx | `make_pht00ctx.py` | Paxinos et al. 2000 cortex grouped like CHARM level 5, as a brain map of its own (`PHT00ctx`) |
 | volume relations | `volume_relations.py`, `make_atlas_papers.py --stated-only` | CHARM/SARM regions related to PHT00, M132 and FV91 areas by the overlap of the fitted label volumes (PDC_Relation V) |
+
+## PHT00ctx: Paxinos cortex in two levels
+
+`papers/PHT00ctx.json` is a cortex-only hierarchical parcellation made from Paxinos et al. 2000, for use like CHARM
+level 5 and 6. Level 5: the 83 sites of the map `PHT00ctx`, groups of Paxinos areas, each named after the CHARM-5
+region it corresponds to (`PHT00ctx-area_46d`), though it keeps Paxinos's borders. Level 6: the Paxinos areas
+themselves; every PHT00 site whose labels lie in one group is inside it (156 relations, PDC P), so relation chains reach
+level 5 as they reach CHARM-5. PHT00-46, PHT00-5 and PHT00-EL span two groups and reach none. The grouping is
+`atlases/PHT00_hierarchy.csv`; `atlases/PHT00ctx_key_table.csv` lists each label of the fitted volume with its
+group; `atlases/PHT00ctx/` holds the label volumes of both levels in NMT v2 sym, both hemispheres (right = left + 2000,
+as in CHARM). Subcortex, cerebellum, white matter and ventricles are not in it.
 
 ## Relations derived from the atlas volumes
 

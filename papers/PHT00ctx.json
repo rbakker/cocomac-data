@@ -1,0 +1,2076 @@
+{
+  "$schema": "../schema/paper.schema.json",
+  "TextID": "PHT00ctx",
+  "Summary": "PHT00ctx: Paxinos et al. 2000 cortex grouped like CHARM level 5",
+  "Title": "The cortex of Paxinos et al. 2000 grouped like CHARM level 5 (CoCoMac curation, Dec 2026)",
+  "Year": 2026,
+  "ConnectivityData": 0,
+  "MappingData": 1,
+  "Comments": "Atlas-only document (Dec 2026), a cortex-only hierarchical parcellation in two levels. Level 5: the 83 sites of this map, groups of Paxinos areas, each named after the CHARM level-5 region it corresponds to; they follow Paxinos's borders, not CHARM's (median Dice with their CHARM region 0.52). Level 6: the Paxinos areas (PHT00 sites), each inside its group. The grouping is atlases/PHT00_hierarchy.csv; atlases/PHT00ctx_key_table.csv lists the labels of the fitted volume per group. Made by tools/make_pht00ctx.py.",
+  "BrainMap": {
+    "BrainMap": "PHT00ctx",
+    "Comments": "Paxinos et al. 2000 cortex at the level of CHARM 5; the sites below it are PHT00's.",
+    "BrainSites": [
+      {
+        "BrainSite": "PHT00ctx-AI",
+        "Acronym": "AI - PRIMARY AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-AL/RTL",
+        "Acronym": "AL/RTL - ROSTRAL AREAS OF THE LATERAL BELT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-ant_STSf",
+        "Acronym": "ant_STSf - ANTERIOR FUNDUS OF THE SUPERIOR TEMPORAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-ant_TE",
+        "Acronym": "ant_TE - ANTERIOR AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_10",
+        "Acronym": "area_10 - FRONTAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_11",
+        "Acronym": "area_11 - AREA 11",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_12m/o",
+        "Acronym": "area_12m/o - MEDIAL AND ORBITAL AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_12r/l",
+        "Acronym": "area_12r/l - ROSTRAL AND LATERAL AREA 12",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_13",
+        "Acronym": "area_13 - AREA 13",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_14",
+        "Acronym": "area_14 - GYRUS RECTUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_23",
+        "Acronym": "area_23 - AREA 23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_24a/b",
+        "Acronym": "area_24a/b - AREAS 24A AND 24B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_24a/b_prime",
+        "Acronym": "area_24a/b_prime - AREAS 24A' AND 24B'",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_24c",
+        "Acronym": "area_24c - AREA 24C",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_24c_prime",
+        "Acronym": "area_24c_prime - AREA 24C'",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_25",
+        "Acronym": "area_25 - SUBGENUAL CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_29",
+        "Acronym": "area_29 - AREA 29",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_30",
+        "Acronym": "area_30 - AREA 30",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_31",
+        "Acronym": "area_31 - AREA 31",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_32",
+        "Acronym": "area_32 - AREA 32",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_35",
+        "Acronym": "area_35 - AREA 35",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_36",
+        "Acronym": "area_36 - AREA 36",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_3a/b",
+        "Acronym": "area_3a/b - AREAS 3A AND 3B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_44",
+        "Acronym": "area_44 - AREA 44",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_45",
+        "Acronym": "area_45 - AREA 45",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_46d",
+        "Acronym": "area_46d - DORSAL AREA 46",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_46v/f",
+        "Acronym": "area_46v/f - VENTRAL AND FUNDUS PORTION OF AREA 46",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_5d",
+        "Acronym": "area_5d - DORSAL AREA 5",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_7a/b",
+        "Acronym": "area_7a/b - INFERIOR PARIETAL LOBULE AREAS 7A AND 7B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_7m",
+        "Acronym": "area_7m - AREA 7 (PGM) ON THE MEDIAL WALL",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_7op",
+        "Acronym": "area_7op - PARIETAL OPERCULUM",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_8A",
+        "Acronym": "area_8A - PERIARCUATE AREA 8A (FRONTAL EYE FIELDS)",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_8B",
+        "Acronym": "area_8B - AREA 8B",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_9",
+        "Acronym": "area_9 - AREA 9",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-area_v23",
+        "Acronym": "area_v23 - AREA V23",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-areas_1-2",
+        "Acronym": "areas_1-2 - AREAS 1-2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-CA_fields",
+        "Acronym": "CA_fields - HIPPOCAMPUS PROPER",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-caudal_ERh",
+        "Acronym": "caudal_ERh - CAUDAL ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-CM",
+        "Acronym": "CM - CAUDOMEDIAL BELT REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-FST",
+        "Acronym": "FST - FLOOR OF THE SUPERIOR TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-fundus_IPS",
+        "Acronym": "fundus_IPS - FUNDUS OF THE INTRAPARIETAL SULCUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-G",
+        "Acronym": "G - GUSTATORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-Iam/Iapm",
+        "Acronym": "Iam/Iapm - MEDIAL AGRANULAR INSULAR REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-Ins",
+        "Acronym": "INS - INSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-lat_Ia",
+        "Acronym": "lat_Ia - LATERAL AGRANULAR INSULAR REGION",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-LIP",
+        "Acronym": "LIP - LATERAL INTRAPARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-M1",
+        "Acronym": "M1 - PRIMARY MOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-mid_ERh",
+        "Acronym": "mid_ERh - MIDDLE ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-MST",
+        "Acronym": "MST - MEDIAL SUPERIOR TEMPORAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-MT",
+        "Acronym": "MT - MIDDLE TEMPORAL AREA",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-OLF",
+        "Acronym": "OLF - PRIMARY OLFACTORY CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-parabelt",
+        "Acronym": "parabelt - PARABELT AREAS OF AUDITORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-PEa",
+        "Acronym": "PEa - AREA PEA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-Pi",
+        "Acronym": "Pi - PARAINSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-PMd",
+        "Acronym": "PMd - DORSAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-PMv",
+        "Acronym": "PMv - VENTRAL PREMOTOR CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-post_TE",
+        "Acronym": "post_TE - POSTERIOR AREA TE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-preS/paraS",
+        "Acronym": "preS/paraS - PRESUBICULUM AND PARASUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-preSMA",
+        "Acronym": "preSMA - PRESUPPLEMENTARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-R/RT",
+        "Acronym": "R/RT - ROSTRAL AREAS OF THE CORE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-Ri",
+        "Acronym": "Ri - RETROINSULA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-RM/RTM",
+        "Acronym": "RM/RTM - ROSTRAL AREAS OF THE MEDIAL BELT",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-rostral_ERh",
+        "Acronym": "rostral_ERh - ROSTRAL ENTORHINAL CORTEX",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-SII",
+        "Acronym": "SII - SECONDARY SOMATOSENSORY CORTEX",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-SMA",
+        "Acronym": "SMA - SUPPLEMENTARY MOTOR AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-STGr",
+        "Acronym": "STGr - ROSTRAL SUPERIOR TEMPORAL GYRUS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-Sub/proS",
+        "Acronym": "Sub/proS - SUBICULUM AND PROSUBICULUM",
+        "SiteClass": "Area_AlloCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-TAa",
+        "Acronym": "TAa - AREA TAA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-TE_in_STSv",
+        "Acronym": "TE_in_STSv - AREA TE IN THE VENTRAL STS",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-TEO",
+        "Acronym": "TEO - AREA TEO",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-TF/TFO",
+        "Acronym": "TF/TFO - AREAS TF AND TFO",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-TGa",
+        "Acronym": "TGa - AGRANULAR TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-TGd",
+        "Acronym": "TGd - DYSGRANULAR TEMPORAL POLE",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-TH",
+        "Acronym": "TH - AREA TH",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-TPO",
+        "Acronym": "TPO - TEMPORAL PARIETOOCCIPITAL ASSOCIATED AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-Tpt",
+        "Acronym": "TPt - TEMPORO-PARIETAL AREA",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-V1",
+        "Acronym": "V1 - PRIMARY VISUAL CORTEX",
+        "SiteClass": "BrainRegion",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-V2",
+        "Acronym": "V2 - VISUAL AREA 2",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-V3d/V3A",
+        "Acronym": "V3d/V3A - VISUAL AREAS V3D AND V3A",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-V3v",
+        "Acronym": "V3V - VENTRAL VISUAL AREA 3",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-V4d",
+        "Acronym": "V4d - DORSAL VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-V4v",
+        "Acronym": "V4v - VENTRAL VISUAL AREA 4",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      },
+      {
+        "BrainSite": "PHT00ctx-V6",
+        "Acronym": "V6 - VISUAL AREA V6",
+        "SiteClass": "Area_IsoCtx",
+        "SiteDef_Type": "D"
+      }
+    ]
+  },
+  "InterMapRelations": [
+    {
+      "BrainSite_A": "PHT00-1",
+      "BrainSite_B": "PHT00ctx-areas_1-2",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 1 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-10d",
+      "BrainSite_B": "PHT00ctx-area_10",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 10D lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-10m",
+      "BrainSite_B": "PHT00ctx-area_10",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 10M lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-10v",
+      "BrainSite_B": "PHT00ctx-area_10",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 10V lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-11l",
+      "BrainSite_B": "PHT00ctx-area_11",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 11L lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-11m",
+      "BrainSite_B": "PHT00ctx-area_11",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 11m lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-13a",
+      "BrainSite_B": "PHT00ctx-area_13",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 13a lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-13L",
+      "BrainSite_B": "PHT00ctx-area_13",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 13L lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-13M",
+      "BrainSite_B": "PHT00ctx-area_13",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 13M lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-14M",
+      "BrainSite_B": "PHT00ctx-area_14",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 14M lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-14O",
+      "BrainSite_B": "PHT00ctx-area_14",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 14o lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-2",
+      "BrainSite_B": "PHT00ctx-areas_1-2",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 2 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-2/1",
+      "BrainSite_B": "PHT00ctx-areas_1-2",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 2/1 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-23a",
+      "BrainSite_B": "PHT00ctx-area_23",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 23a lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-23b",
+      "BrainSite_B": "PHT00ctx-area_23",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 23b lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-23c",
+      "BrainSite_B": "PHT00ctx-area_23",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 23c lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-24/23a",
+      "BrainSite_B": "PHT00ctx-area_24a/b_prime",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 24/23a lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-24/23b",
+      "BrainSite_B": "PHT00ctx-area_24a/b_prime",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 24/23b lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-24/23c",
+      "BrainSite_B": "PHT00ctx-area_24c_prime",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 24/23c lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-24a",
+      "BrainSite_B": "PHT00ctx-area_24a/b",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 24a lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-24b",
+      "BrainSite_B": "PHT00ctx-area_24a/b",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 24b lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-24c",
+      "BrainSite_B": "PHT00ctx-area_24c",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 24c lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-24d",
+      "BrainSite_B": "PHT00ctx-area_24c_prime",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 24d lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-25",
+      "BrainSite_B": "PHT00ctx-area_25",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 25 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-29a",
+      "BrainSite_B": "PHT00ctx-area_29",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 29a lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-29d",
+      "BrainSite_B": "PHT00ctx-area_29",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 29d lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-2Ve",
+      "BrainSite_B": "PHT00ctx-areas_1-2",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 2Ve lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-30",
+      "BrainSite_B": "PHT00ctx-area_30",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 30 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-31",
+      "BrainSite_B": "PHT00ctx-area_31",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 31 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-32",
+      "BrainSite_B": "PHT00ctx-area_32",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 32 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-35",
+      "BrainSite_B": "PHT00ctx-area_35",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 35 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-36o",
+      "BrainSite_B": "PHT00ctx-area_36",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TLO(36O) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-3a",
+      "BrainSite_B": "PHT00ctx-area_3a/b",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 3a lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-3b",
+      "BrainSite_B": "PHT00ctx-area_3a/b",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 3b lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-4",
+      "BrainSite_B": "PHT00ctx-M1",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 4 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-44",
+      "BrainSite_B": "PHT00ctx-area_44",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 44 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-45A",
+      "BrainSite_B": "PHT00ctx-area_45",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 45A lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-45B",
+      "BrainSite_B": "PHT00ctx-area_45",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 45B lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-46d",
+      "BrainSite_B": "PHT00ctx-area_46d",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 46D lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-46v",
+      "BrainSite_B": "PHT00ctx-area_46v/f",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 46V lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-47(12L)",
+      "BrainSite_B": "PHT00ctx-area_12r/l",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 47(12)L lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-47(12O)",
+      "BrainSite_B": "PHT00ctx-area_12m/o",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 47(12)O lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-6/32",
+      "BrainSite_B": "PHT00ctx-SMA",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6/32 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-6DC",
+      "BrainSite_B": "PHT00ctx-PMd",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6DC(F2) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-6DR",
+      "BrainSite_B": "PHT00ctx-PMd",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6DR(F7) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-6M",
+      "BrainSite_B": "PHT00ctx-SMA",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6M lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-6M+",
+      "BrainSite_B": "PHT00ctx-SMA",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6M lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-6VC",
+      "BrainSite_B": "PHT00ctx-PMv",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6VC(F4) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-6VR",
+      "BrainSite_B": "PHT00ctx-PMv",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6VR(F5) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-8/32",
+      "BrainSite_B": "PHT00ctx-preSMA",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 8/32 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-8Ad",
+      "BrainSite_B": "PHT00ctx-area_8A",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 8AD lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-8Av",
+      "BrainSite_B": "PHT00ctx-area_8A",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 8AV lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-8B",
+      "BrainSite_B": "PHT00ctx-area_8B",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 8B lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-9/32",
+      "BrainSite_B": "PHT00ctx-area_32",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 9/32 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-9/46d",
+      "BrainSite_B": "PHT00ctx-area_46d",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 9/46D lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-9/46v",
+      "BrainSite_B": "PHT00ctx-area_46v/f",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 9/46V lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-9L",
+      "BrainSite_B": "PHT00ctx-area_9",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 9L lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-9m",
+      "BrainSite_B": "PHT00ctx-area_9",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 9M lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-AI",
+      "BrainSite_B": "PHT00ctx-Ins",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) AI lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-AKL",
+      "BrainSite_B": "PHT00ctx-AI",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) AKL lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-AKM",
+      "BrainSite_B": "PHT00ctx-AI",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) AKM lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-DI",
+      "BrainSite_B": "PHT00ctx-Ins",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) DI lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-DIP",
+      "BrainSite_B": "PHT00ctx-fundus_IPS",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) DIP lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-DPt",
+      "BrainSite_B": "PHT00ctx-V4d",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) Dpt lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-EC",
+      "BrainSite_B": "PHT00ctx-caudal_ERh",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) EC lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ECL",
+      "BrainSite_B": "PHT00ctx-caudal_ERh",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ECL lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-EI",
+      "BrainSite_B": "PHT00ctx-mid_ERh",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) EI lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ELc",
+      "BrainSite_B": "PHT00ctx-mid_ERh",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ELC lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ELr",
+      "BrainSite_B": "PHT00ctx-rostral_ERh",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ELR lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-EOr",
+      "BrainSite_B": "PHT00ctx-rostral_ERh",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) EOl lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ER",
+      "BrainSite_B": "PHT00ctx-rostral_ERh",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ER lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-F1",
+      "BrainSite_B": "PHT00ctx-M1",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 4 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-F2",
+      "BrainSite_B": "PHT00ctx-PMd",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6DC(F2) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-F4",
+      "BrainSite_B": "PHT00ctx-PMv",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6VC(F4) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-F5",
+      "BrainSite_B": "PHT00ctx-PMv",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6VR(F5) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-F7",
+      "BrainSite_B": "PHT00ctx-PMd",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) 6DR(F7) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-FST",
+      "BrainSite_B": "PHT00ctx-FST",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) FST lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-GI",
+      "BrainSite_B": "PHT00ctx-Ins",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) GI lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-Gu",
+      "BrainSite_B": "PHT00ctx-G",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) Gu lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-IPa",
+      "BrainSite_B": "PHT00ctx-ant_STSf",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) IPa lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-IPro",
+      "BrainSite_B": "PHT00ctx-Ins",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) IPro lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-JxSt",
+      "BrainSite_B": "PHT00ctx-V2",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) JxSt lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-LIP",
+      "BrainSite_B": "PHT00ctx-LIP",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) POaE, POaI lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-LIPe",
+      "BrainSite_B": "PHT00ctx-LIP",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) POaE lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-LIPi",
+      "BrainSite_B": "PHT00ctx-LIP",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) POaI lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-MST",
+      "BrainSite_B": "PHT00ctx-MST",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) MST lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-MT",
+      "BrainSite_B": "PHT00ctx-MT",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) MT(V5) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-OPAl",
+      "BrainSite_B": "PHT00ctx-Iam/Iapm",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) OPAl lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-OPro",
+      "BrainSite_B": "PHT00ctx-lat_Ia",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) OPro lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-Opt",
+      "BrainSite_B": "PHT00ctx-area_7a/b",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) OPt lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-paAc",
+      "BrainSite_B": "PHT00ctx-CM",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PaAC lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-paAr",
+      "BrainSite_B": "PHT00ctx-R/RT",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PaAR lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PaIL",
+      "BrainSite_B": "PHT00ctx-Pi",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PaIL lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PaIM",
+      "BrainSite_B": "PHT00ctx-Pi",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PaIM lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PaS",
+      "BrainSite_B": "PHT00ctx-preS/paraS",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PaS lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PE",
+      "BrainSite_B": "PHT00ctx-area_5d",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PE lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PEa",
+      "BrainSite_B": "PHT00ctx-PEa",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PEa lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PEc",
+      "BrainSite_B": "PHT00ctx-area_5d",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PEC lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PECg",
+      "BrainSite_B": "PHT00ctx-area_5d",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PECg lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PF",
+      "BrainSite_B": "PHT00ctx-area_7a/b",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PFCx lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PFCx",
+      "BrainSite_B": "PHT00ctx-area_7a/b",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PFCx lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PFG",
+      "BrainSite_B": "PHT00ctx-area_7a/b",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PFG lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PFop",
+      "BrainSite_B": "PHT00ctx-area_7op",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PFOp lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PG",
+      "BrainSite_B": "PHT00ctx-area_7a/b",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PG lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PGa",
+      "BrainSite_B": "PHT00ctx-ant_STSf",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PGa lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PGm",
+      "BrainSite_B": "PHT00ctx-area_7m",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PGM/31 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PGm/31",
+      "BrainSite_B": "PHT00ctx-area_7m",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PGM/31 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PGop",
+      "BrainSite_B": "PHT00ctx-area_7op",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PGOp lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-Pir",
+      "BrainSite_B": "PHT00ctx-OLF",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) Pir lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PO",
+      "BrainSite_B": "PHT00ctx-V6",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PO lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-POaE",
+      "BrainSite_B": "PHT00ctx-LIP",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) POaE lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-POaI",
+      "BrainSite_B": "PHT00ctx-LIP",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) POaI lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PPt",
+      "BrainSite_B": "PHT00ctx-area_7a/b",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PPt lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ProKL",
+      "BrainSite_B": "PHT00ctx-RM/RTM",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ProKL lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ProKM",
+      "BrainSite_B": "PHT00ctx-RM/RTM",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ProKM lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-proM",
+      "BrainSite_B": "PHT00ctx-PMv",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) proM lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ProS",
+      "BrainSite_B": "PHT00ctx-Sub/proS",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ProS lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-PrS",
+      "BrainSite_B": "PHT00ctx-preS/paraS",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) PrS lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ReIP",
+      "BrainSite_B": "PHT00ctx-Ri",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ReIP lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-reIt",
+      "BrainSite_B": "PHT00ctx-Ri",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ReIT lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-S",
+      "BrainSite_B": "PHT00ctx-Sub/proS",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) S lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-S2E",
+      "BrainSite_B": "PHT00ctx-SII",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) S2E lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-S2I",
+      "BrainSite_B": "PHT00ctx-SII",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) S2I lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ST1",
+      "BrainSite_B": "PHT00ctx-STGr",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ST1 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ST2",
+      "BrainSite_B": "PHT00ctx-STGr",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ST2g, ST2s lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ST2G",
+      "BrainSite_B": "PHT00ctx-STGr",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ST2g lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ST2S",
+      "BrainSite_B": "PHT00ctx-STGr",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ST2s lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-ST3",
+      "BrainSite_B": "PHT00ctx-parabelt",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) ST3 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TE1",
+      "BrainSite_B": "PHT00ctx-ant_TE",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TE1 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TE2",
+      "BrainSite_B": "PHT00ctx-ant_TE",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TE2 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TE3",
+      "BrainSite_B": "PHT00ctx-post_TE",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TE3 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TEa",
+      "BrainSite_B": "PHT00ctx-TE_in_STSv",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) Tea lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TEm",
+      "BrainSite_B": "PHT00ctx-TE_in_STSv",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TEM lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TEO",
+      "BrainSite_B": "PHT00ctx-TEO",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TEO lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TEOm",
+      "BrainSite_B": "PHT00ctx-TEO",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TEOM lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TFL",
+      "BrainSite_B": "PHT00ctx-TF/TFO",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TFL lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TFM",
+      "BrainSite_B": "PHT00ctx-TF/TFO",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TFM lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TFO",
+      "BrainSite_B": "PHT00ctx-TF/TFO",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TFO lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-THO",
+      "BrainSite_B": "PHT00ctx-TH",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) Tho lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TLO",
+      "BrainSite_B": "PHT00ctx-area_36",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TLO(36O) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TLR",
+      "BrainSite_B": "PHT00ctx-area_36",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TLR(R36) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TPO",
+      "BrainSite_B": "PHT00ctx-TPO",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TPO lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TPOc",
+      "BrainSite_B": "PHT00ctx-TPO",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TPOC lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-TPPro",
+      "BrainSite_B": "PHT00ctx-TGd",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) TPPro lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-Tpt",
+      "BrainSite_B": "PHT00ctx-Tpt",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) Tpt lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-V1",
+      "BrainSite_B": "PHT00ctx-V1",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) V1 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-V2",
+      "BrainSite_B": "PHT00ctx-V2",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) V2 lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-V3A",
+      "BrainSite_B": "PHT00ctx-V3d/V3A",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) V3A lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-V3d",
+      "BrainSite_B": "PHT00ctx-V3d/V3A",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) V3D lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-V3v",
+      "BrainSite_B": "PHT00ctx-V3v",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) V3V lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-V4A",
+      "BrainSite_B": "PHT00ctx-V4d",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) V4A lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-V4d",
+      "BrainSite_B": "PHT00ctx-V4d",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) V4D lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-V4t",
+      "BrainSite_B": "PHT00ctx-V4d",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) V4T lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-V4v",
+      "BrainSite_B": "PHT00ctx-V4v",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) V4V lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-V5",
+      "BrainSite_B": "PHT00ctx-MT",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) MT(V5) lie in this group."
+    },
+    {
+      "BrainSite_A": "PHT00-VIP",
+      "BrainSite_B": "PHT00ctx-fundus_IPS",
+      "RelationCode": "S",
+      "Reference_Text": "PHT00ctx grouping (atlases/PHT00_hierarchy.csv, level N)",
+      "Reference_Figures": "-",
+      "PDC_Relation": "P",
+      "Citation": "-",
+      "Comments": "Its Calabrese et al. 2015 label(s) DIP lie in this group."
+    }
+  ]
+}
