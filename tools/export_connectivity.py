@@ -15,7 +15,7 @@ not decisions taken here. This script only publishes what it needs, into <out> (
                      ("not_in_volume", from atlases/CHARM_level5.csv)
   connectivity.json  injections by ID and their labelled sites (see export_connectivity)
   bibliography.json  each paper's reference, keyed by TextID, for citation lists (see bibliography)
-  hierarchy.json     CHARM and SARM: the sites of each level 1-6 and each site's parent (see hierarchy)
+  hierarchy.json     CHARM and SARM: the sites of each level 1-6 and each site's parent; PHT00ctx levels 5 and 6
 
     python tools/export_connectivity.py . [out]
 """
@@ -58,7 +58,8 @@ def atlas_levels(root, table, prefix):
 
 
 def hierarchy(root, docs):
-    """{CHARM: {levels: {"1": [sites], ..., "6": [...]}, parent: {site: parent site}, level: {site: first level}}, SARM: ...}
+    """{CHARM: {levels: {"1": [sites], ..., "6": [...]}, parent: {site: parent site}, level: {site: first level}}, SARM: ...,
+    PHT00ctx: levels 5 (the map PHT00ctx) and 6 (the PHT00 sites inside its groups)}
     from the key tables: a row is a region's path from level 1 to 6; a region that is not subdivided
     further repeats at the deeper levels (so it is a site of each of them)."""
     known = {s["BrainSite"] for d in docs for s in (d.get("BrainMap") or {}).get("BrainSites") or []}
@@ -84,6 +85,15 @@ def hierarchy(root, docs):
                 if up and site not in parent:
                     parent[site] = up
         out[name] = {"levels": {str(n): v for n, v in sorted(levels.items())}, "parent": parent, "level": first}
+    # PHT00ctx: two levels in two maps; level 5 the sites of the map PHT00ctx, level 6 the PHT00 sites inside them
+    # (its InterMapRelations 'PHT00-x S PHT00ctx-group'); a PHT00 site that spans two groups has no parent
+    ctx = next((d for d in docs if d["TextID"] == "PHT00ctx"), None)
+    if ctx:
+        l5 = [s["BrainSite"] for s in (ctx.get("BrainMap") or {}).get("BrainSites") or []]
+        parent = {r["BrainSite_A"]: r["BrainSite_B"] for r in ctx.get("InterMapRelations") or []
+                  if r.get("RelationCode") == "S" and r["BrainSite_B"] in l5 and r["BrainSite_A"] in known}
+        l6 = [s for g in l5 for s in parent if parent[s] == g]
+        out["PHT00ctx"] = {"levels": {"5": l5, "6": l6}, "parent": parent, "level": {**{s: 5 for s in l5}, **{s: 6 for s in l6}}}
     return out
 
 
@@ -100,6 +110,8 @@ def atlases(root, docs):
     def csv_rows(name):
         path = os.path.join(root, "atlases", name)
         return list(csv.DictReader(open(path, encoding="utf-8"))) if os.path.exists(path) else []
+    ctx = next((d for d in docs if d["TextID"] == "PHT00ctx"), None)
+    pht00ctx_6 = [r["BrainSite_A"] for r in (ctx or {}).get("InterMapRelations") or [] if r.get("RelationCode") == "S"]
     charm5 = entry("CHARM level 5 (Jung et al. 2021)", charm[5])
     charm5["not_in_volume"] = [r["BrainSite"] for r in csv_rows("CHARM_level5.csv") if r.get("in_volume") == "no"]
     p5 = [r for r in csv_rows("PHT00_sites_level5.csv") if r.get("group_level") == "5" and r.get("group")]
@@ -112,6 +124,8 @@ def atlases(root, docs):
             "M132": entry("M132 (Markov et al. 2014)", sites_of.get("MERetal14", [])),
             "PHT00": entry("Paxinos et al. 2000", sites_of.get("PHT00", [])),
             "PHT00-5": pht00_5,
+            "PHT00ctx-5": entry("PHT00ctx level 5 (Paxinos et al. 2000 cortex, grouped like CHARM level 5)", sites_of.get("PHT00ctx", [])),
+            "PHT00ctx-6": entry("PHT00ctx level 6 (the Paxinos et al. 2000 areas in those groups)", pht00ctx_6),
             "FV91": entry("Felleman & Van Essen 1991", sites_of.get("FV91", [])),
             "RM": entry("Regional map (Kötter & Wanke 2005)", sites_of.get("RM", [])),
         },
