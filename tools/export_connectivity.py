@@ -87,14 +87,29 @@ def hierarchy(root, docs):
         out[name] = {"levels": {str(n): v for n, v in sorted(levels.items())}, "parent": parent, "level": first}
     # PHT00ctx: two levels in two maps; level 5 the sites of the map PHT00ctx, level 6 the PHT00 sites inside them
     # (its InterMapRelations 'PHT00-x S PHT00ctx-group'); a PHT00 site that spans two groups has no parent
-    ctx = next((d for d in docs if d["TextID"] == "PHT00ctx"), None)
+    ctx = pht00ctx(docs, known)
     if ctx:
-        l5 = [s["BrainSite"] for s in (ctx.get("BrainMap") or {}).get("BrainSites") or []]
-        parent = {r["BrainSite_A"]: r["BrainSite_B"] for r in ctx.get("InterMapRelations") or []
-                  if r.get("RelationCode") == "S" and r["BrainSite_B"] in l5 and r["BrainSite_A"] in known}
+        l5, parent = ctx
         l6 = [s for g in l5 for s in parent if parent[s] == g]
         out["PHT00ctx"] = {"levels": {"5": l5, "6": l6}, "parent": parent, "level": {**{s: 5 for s in l5}, **{s: 6 for s in l6}}}
     return out
+
+
+def pht00ctx(docs, known):
+    """PHT00ctx: (its level-5 sites, {level-6 site: its group}). Level 6 are the finest PHT00 areas in a group: a
+    PHT00 area with a part in a group (PHT00-10, with 10d, 10m, 10v and 10(remainder)) is left out, so the regions
+    of level 6 do not overlap; it still lies inside its group (its own relation), so it counts at level 5."""
+    ctx = next((d for d in docs if d["TextID"] == "PHT00ctx"), None)
+    if not ctx:
+        return None
+    l5 = [s["BrainSite"] for s in (ctx.get("BrainMap") or {}).get("BrainSites") or []]
+    grouped = {r["BrainSite_A"]: r["BrainSite_B"] for r in ctx.get("InterMapRelations") or []
+               if r.get("RelationCode") == "S" and r["BrainSite_B"] in l5 and r["BrainSite_A"] in known}
+    # PHT00's own hierarchy (a part S its area, both in PHT00): an area with a grouped part is not finest
+    has_part = {r["BrainSite_B"] for d in docs for r in d.get("InterMapRelations") or []
+                if r.get("RelationCode") == "S" and r["BrainSite_A"] in grouped and r["BrainSite_B"] in grouped
+                and r["BrainSite_A"].split("-", 1)[0] == r["BrainSite_B"].split("-", 1)[0] == "PHT00"}
+    return l5, {s: g for s, g in grouped.items() if s not in has_part}
 
 
 def atlases(root, docs):
@@ -110,8 +125,8 @@ def atlases(root, docs):
     def csv_rows(name):
         path = os.path.join(root, "atlases", name)
         return list(csv.DictReader(open(path, encoding="utf-8"))) if os.path.exists(path) else []
-    ctx = next((d for d in docs if d["TextID"] == "PHT00ctx"), None)
-    pht00ctx_6 = [r["BrainSite_A"] for r in (ctx or {}).get("InterMapRelations") or [] if r.get("RelationCode") == "S"]
+    ctx = pht00ctx(docs, known)
+    pht00ctx_6 = [s for g in ctx[0] for s in ctx[1] if ctx[1][s] == g] if ctx else []
     charm5 = entry("CHARM level 5 (Jung et al. 2021)", charm[5])
     charm5["not_in_volume"] = [r["BrainSite"] for r in csv_rows("CHARM_level5.csv") if r.get("in_volume") == "no"]
     # the cortex of Paxinos et al. 2000 is PHT00ctx (levels 5 and 6); PHT00 itself is listed for the subcortex only
