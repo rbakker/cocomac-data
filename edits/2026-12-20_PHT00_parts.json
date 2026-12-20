@@ -1,0 +1,133 @@
+{
+ "description": "PHT00: nine parts inside their area (14M, 14O in 14; LIPe, LIPi in LIP; ST2G, ST2S in ST2; 36o in 36; TEOm in TEO; TPOc in TPO). EC and ECL, and 29a and 29a-c(remainder), are neighbouring fields, not area and part.",
+ "patches": {
+  "PHT00": [
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-14M",
+     "BrainSite_B": "PHT00-14",
+     "RelationCode": "S",
+     "Reference_Text": "Paxinos et al. 2000 nomenclature",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "The medial part of 14 lies inside it. Stated Dec 2026: without it a query cannot tell the area from its part."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-14O",
+     "BrainSite_B": "PHT00-14",
+     "RelationCode": "S",
+     "Reference_Text": "Paxinos et al. 2000 nomenclature",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "The orbital part of 14 lies inside it. Stated Dec 2026: without it a query cannot tell the area from its part."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-LIPe",
+     "BrainSite_B": "PHT00-LIP",
+     "RelationCode": "S",
+     "Reference_Text": "Paxinos et al. 2000 nomenclature",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "The external part of LIP lies inside it. Stated Dec 2026: without it a query cannot tell the area from its part."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-LIPi",
+     "BrainSite_B": "PHT00-LIP",
+     "RelationCode": "S",
+     "Reference_Text": "Paxinos et al. 2000 nomenclature",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "The internal part of LIP lies inside it. Stated Dec 2026: without it a query cannot tell the area from its part."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-ST2G",
+     "BrainSite_B": "PHT00-ST2",
+     "RelationCode": "S",
+     "Reference_Text": "Paxinos et al. 2000 nomenclature",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "The gyral part of ST2 lies inside it. Stated Dec 2026: without it a query cannot tell the area from its part."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-ST2S",
+     "BrainSite_B": "PHT00-ST2",
+     "RelationCode": "S",
+     "Reference_Text": "Paxinos et al. 2000 nomenclature",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "The sulcal part of ST2 lies inside it. Stated Dec 2026: without it a query cannot tell the area from its part."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-36o",
+     "BrainSite_B": "PHT00-36",
+     "RelationCode": "S",
+     "Reference_Text": "Paxinos et al. 2000 nomenclature",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "The occipital part (TLO, 36O) of 36 lies inside it. Stated Dec 2026: without it a query cannot tell the area from its part."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-TEOm",
+     "BrainSite_B": "PHT00-TEO",
+     "RelationCode": "S",
+     "Reference_Text": "Paxinos et al. 2000 nomenclature",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "The medial part (label TEOM, occipitomedial part of TE) of TEO lies inside it. Stated Dec 2026: without it a query cannot tell the area from its part."
+    }
+   },
+   {
+    "op": "add",
+    "path": "/InterMapRelations/-",
+    "value": {
+     "BrainSite_A": "PHT00-TPOc",
+     "BrainSite_B": "PHT00-TPO",
+     "RelationCode": "S",
+     "Reference_Text": "Paxinos et al. 2000 nomenclature",
+     "Reference_Figures": "-",
+     "PDC_Relation": "P",
+     "Citation": "-",
+     "Comments": "The caudal part of TPO lies inside it. Stated Dec 2026: without it a query cannot tell the area from its part."
+    }
+   }
+  ]
+ }
+}
