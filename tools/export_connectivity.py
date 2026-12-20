@@ -15,6 +15,7 @@ not decisions taken here. This script only publishes what it needs, into <out> (
                      ("not_in_volume", from atlases/CHARM_level5.csv)
   connectivity.json  injections by ID and their labelled sites (see export_connectivity)
   bibliography.json  each paper's reference, keyed by TextID, for citation lists (see bibliography)
+  hierarchy.json     CHARM and SARM: the sites of each level 1-6 and each site's parent (see hierarchy)
 
     python tools/export_connectivity.py . [out]
 """
@@ -54,6 +55,36 @@ def atlas_levels(root, table, prefix):
                 if site not in levels[int(m.group(1))]:
                     levels[int(m.group(1))].append(site)
     return levels
+
+
+def hierarchy(root, docs):
+    """{CHARM: {levels: {"1": [sites], ..., "6": [...]}, parent: {site: parent site}, level: {site: first level}}, SARM: ...}
+    from the key tables: a row is a region's path from level 1 to 6; a region that is not subdivided
+    further repeats at the deeper levels (so it is a site of each of them)."""
+    known = {s["BrainSite"] for d in docs for s in (d.get("BrainMap") or {}).get("BrainSites") or []}
+    out = {}
+    for name, table, prefix in [("CHARM", "CHARM_key_table.csv", "JTSetal21"), ("SARM", "SARM_key_table.csv", "HGJetal21")]:
+        path = os.path.join(root, "atlases", table)
+        if not os.path.exists(path):
+            continue
+        levels, parent, first = defaultdict(list), {}, {}
+        for row in csv.DictReader(open(path, encoding="utf-8")):
+            path_sites = []
+            for col, v in row.items():
+                m, a = re.match(r"Level (\d+)", col or ""), re.search(r"\(([^)]*)\)\s*$", v or "")
+                if m and a:
+                    path_sites.append((int(m.group(1)), f"{prefix}-{a.group(1)}"))
+            for i, (n, site) in enumerate(path_sites):
+                if site not in known:
+                    continue
+                if site not in levels[n]:
+                    levels[n].append(site)
+                first[site] = min(first.get(site, n), n)
+                up = next((s for _, s in reversed(path_sites[:i]) if s != site and s in known), None)
+                if up and site not in parent:
+                    parent[site] = up
+        out[name] = {"levels": {str(n): v for n, v in sorted(levels.items())}, "parent": parent, "level": first}
+    return out
 
 
 def atlases(root, docs):
@@ -159,6 +190,7 @@ def main():
     conn = export_connectivity(docs)
     dump("connectivity.json", conn)
     dump("bibliography.json", bibliography(docs))
+    dump("hierarchy.json", hierarchy(root, docs))
     print(f"connectivity: {len(rels)} relations, {len(conn['injections'])} injections, {len(conn['labels'])} labelled sites")
 
 
