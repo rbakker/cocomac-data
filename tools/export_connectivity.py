@@ -7,12 +7,12 @@ not decisions taken here. This script only publishes what it needs, into <out> (
 
   relations.json     [[BrainSite_A, RelationCode, Corrected_RelationCode or null, BrainSite_B, paper, PDC_Relation], ...]:
                      every inter-map relation, as entered
-  atlases.json       the maps offered for grouping, as lists of their sites, keyed CHARM-5, CHARM-6, M132, PHT00,
-                     PHT00-5, FV91, RM (cortical) and SARM-5, SARM-6, PHT00, RM (subcortical): CHARM and SARM levels 5 and 6
-                     (from the key tables in atlases/), M132, PHT00, FV91, RM, and PHT00 level 5, the PHT00
-                     sites grouped like CHARM level 5 (atlases/PHT00_sites_level5.csv: "group_of" names each
-                     site's group); CHARM-5 lists the regions without voxels in the fitted volume
-                     ("not_in_volume", from atlases/CHARM_level5.csv)
+  atlases.json       the maps offered for grouping, as lists of their sites, keyed CHARM-5, CHARM-6, M132, PHT00ctx-5,
+                     PHT00ctx-6, FV91, RM (cortical) and SARM-5, SARM-6, PHT00, RM (subcortical): CHARM and SARM levels 5
+                     and 6 (from the key tables in atlases/), PHT00ctx levels 5 (the map PHT00ctx) and 6 (the PHT00 sites
+                     inside its groups), M132, FV91, RM; PHT00 itself for the subcortex only (its cortex is PHT00ctx).
+                     CHARM-5 lists the regions without voxels in the fitted volume ("not_in_volume", from
+                     atlases/CHARM_level5.csv)
   connectivity.json  injections by ID and their labelled sites (see export_connectivity)
   bibliography.json  each paper's reference, keyed by TextID, for citation lists (see bibliography)
   hierarchy.json     CHARM and SARM: the sites of each level 1-6 and each site's parent; PHT00ctx levels 5 and 6
@@ -114,16 +114,12 @@ def atlases(root, docs):
     pht00ctx_6 = [r["BrainSite_A"] for r in (ctx or {}).get("InterMapRelations") or [] if r.get("RelationCode") == "S"]
     charm5 = entry("CHARM level 5 (Jung et al. 2021)", charm[5])
     charm5["not_in_volume"] = [r["BrainSite"] for r in csv_rows("CHARM_level5.csv") if r.get("in_volume") == "no"]
-    p5 = [r for r in csv_rows("PHT00_sites_level5.csv") if r.get("group_level") == "5" and r.get("group")]
-    pht00_5 = entry("PHT00 level 5 (Paxinos et al. 2000, grouped like CHARM level 5)", [r["BrainSite"] for r in p5])
-    pht00_5["group_of"] = {r["BrainSite"]: r["group"] for r in p5 if r["BrainSite"] in known}
+    # the cortex of Paxinos et al. 2000 is PHT00ctx (levels 5 and 6); PHT00 itself is listed for the subcortex only
     return {
         "cortical": {
             "CHARM-5": charm5,
             "CHARM-6": entry("CHARM level 6 (Jung et al. 2021)", charm[6]),
             "M132": entry("M132 (Markov et al. 2014)", sites_of.get("MERetal14", [])),
-            "PHT00": entry("Paxinos et al. 2000", sites_of.get("PHT00", [])),
-            "PHT00-5": pht00_5,
             "PHT00ctx-5": entry("PHT00ctx level 5 (Paxinos et al. 2000 cortex, grouped like CHARM level 5)", sites_of.get("PHT00ctx", [])),
             "PHT00ctx-6": entry("PHT00ctx level 6 (the Paxinos et al. 2000 areas in those groups)", pht00ctx_6),
             "FV91": entry("Felleman & Van Essen 1991", sites_of.get("FV91", [])),
