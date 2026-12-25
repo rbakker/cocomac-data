@@ -60,6 +60,15 @@ def m132_norm(s):
     return re.sub(r"[^0-9a-z]", "", s)
 
 
+def fv91_values(path):
+    """FV91 area -> label value, from either label file of the FV91 fit: the Yerkes19 FV91_itksnap.txt (all its atlases;
+    the FV91 areas named "<area>_FV91") or FV91_labels.txt of the fit's output ("<area>: <name>")."""
+    lab = itksnap_labels(path)
+    if any(v.endswith("_FV91") for v in lab.values()):
+        return {v[:-5]: k for k, v in lab.items() if v.endswith("_FV91")}
+    return {v.split(":")[0].strip(): k for k, v in lab.items() if k and ":" in v}
+
+
 def itksnap_labels(path):
     """index -> name from an ITK-SNAP label description file."""
     out = {}

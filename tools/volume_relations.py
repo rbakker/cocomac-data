@@ -6,7 +6,7 @@ tools/make_atlas_papers.py --stated-only puts them in the CHARM and SARM documen
     python tools/volume_relations.py . --charm <fit>/CHARM_SARM_in_NMTv2sym.nii.gz \\
         --pht00 <fit>/PHT00_labels_in_NMTv2sym_left.nii.gz \\
         --m132 <fit>/M132_labels_in_NMTv2sym_left.nii.gz --m132-lut <fit>/M132_labels.txt \\
-        --fv91 <fit>/FV91_final_in_NMTv2sym_left.nii.gz --fv91-lut <fit>/FV91_itksnap.txt
+        --fv91 <fit>/FV91_final_in_NMTv2sym_left.nii.gz --fv91-lut <fit>/FV91_labels.txt   (or Yerkes19 FV91_itksnap.txt)
 
 Sources: every CoCoMac site of PHT00 (its Calabrese et al. 2015 labels, atlases/PHT00_label_names.csv where the
 names differ; a parent area is the union of its subdivisions), of the M132 map (MERetal14) and of FV91, except the
@@ -37,8 +37,8 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from atlas_names import (NO_COUNTERPART, SITE2CIVM, civm_lookup, itksnap_labels, m132_names,  # noqa: E402
-                         m132_norm, norm, volume_skip)
+from atlas_names import (NO_COUNTERPART, SITE2CIVM, civm_lookup, fv91_values, itksnap_labels,  # noqa: E402
+                         m132_names, m132_norm, norm, volume_skip)
 from make_atlas_papers import key_table  # noqa: E402
 
 FIT = "the label-driven fits to NMT v2 sym (output_final, Dec 2026)"
@@ -89,7 +89,7 @@ def main():
         if st.split("-", 1)[1].lower() in m_idx:
             src[st] = ("M132", [m_idx[st.split("-", 1)[1].lower()]])
     fskip = volume_skip("FV91")
-    f_idx = {v[:-5]: k for k, v in itksnap_labels(a.fv91_lut).items() if v.endswith("_FV91")}
+    f_idx = fv91_values(a.fv91_lut)
     for st in site_list("FV91"):
         n = st.split("-", 1)[1]
         if n in f_idx and n not in fskip:
