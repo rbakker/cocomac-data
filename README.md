@@ -61,9 +61,13 @@ as in CHARM). Subcortex, cerebellum, white matter and ventricles are not in it.
 The `CHARM` and `SARM` documents hold relations that no publication states, each marked by its `PDC_Relation`:
 P for the anchor pairs of the registrations and the curated name relations, and **V** for relations measured as the
 overlap of fitted label volumes in NMT v2 sym (`atlases/*_volume_relations.csv`, written by
-`tools/volume_relations.py` from the volumes of the atlas fits, which are not in this repository). For an area A and a
-CHARM/SARM region R: I when each holds at least 70% of the other, A inside R when R holds at least 50% of A (only the
-deepest such region; the hierarchy relations lead from there upwards), R inside A when A holds at least 50% of R. The
+`tools/volume_relations.py` from the volumes of the atlas fits, which are not in this repository). The sources are the
+PHT00, M132 and FV91 areas and the PHT00ctx groups; the targets the CHARM/SARM regions of levels 4 to 6. For an area A
+and a region R: identical when each holds at least 70% of the other (60% when their names match, as PHT00-46d and
+area_46d), A inside R when R holds at least 70% of A (only the deepest such region; the hierarchy relations lead from
+there upwards), R inside A when A holds at least 70% of R (only the largest such regions). No overlap relations. Within
+one parcellation an area cannot lie in R and also contain a region outside R: then only the more plausible relation is
+kept, identity first, else the larger share; the others are listed in `atlases/volume_relation_conflicts.csv`. The
 shares are in the Comments. A query can include or leave out V relations as a whole.
 
 Curation decisions behind these and the coverage counts are tables in `atlases/`: `volume_skip.csv` (areas whose
