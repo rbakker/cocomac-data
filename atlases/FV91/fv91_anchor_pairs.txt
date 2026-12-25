@@ -1,0 +1,57 @@
+# Anchor pairs for the label fit of FV91 (Felleman and Van Essen 1991, as drawn on the Yerkes19 surface:
+# R.FV91.vol.nii.gz, 0.5 mm ribbon) to NMT v2 sym, through YRK_to_NMTv2.0-sym_CompositeWarp. FV91=TARGET, unions
+# with +, in sections [CHARM] and [SARM]. Run register_m132_labels.py with --tag FV91 --names FV91_itksnap.txt.
+# FV91 names as the script reads them: the _FV91 suffix dropped and its M132 spellings applied (7a, 7b read as 7A, 7B).
+# Draft of 17 Dec 2026. A pair is used only where two independent sources agree:
+#   (1) the name, or a stated CoCoMac relation, links the FV91 area to the CHARM target, and
+#   (2) on the Yerkes19 surface the FV91 area lies mostly in the M132 area(s) whose anchors (m132_anchor_pairs.txt)
+#       point to that same CHARM target (share of the FV91 area in brackets).
+# Left out where (1) and (2) disagree on the surface, e.g. VIP (86% in M132 LIP), MSTl (71% in FST), V4t (66% in
+# MT), PO/MDP/MIP (mostly in V6A), PIP, VOT, AITd/AITv (in TEp, not TEa), 35/36/ER, STPa/STPp, area 46, and every
+# frontal or medial label that is not an FV91 site in CoCoMac (9-14, 23-25, 29, 30, 32, 45, auditory, hippocampal):
+# M132's Yerkes19 version deviates in the frontal lobe, so the surface overlap is no check there.
+
+[CHARM]
+# visual
+V1=V1
+# (0.91 in M132 V1)
+V2=V2
+# (0.64)
+V4=V4
+# (0.62)
+V3A=V3A
+# (0.49 V3A, 0.43 V3)
+MT=MT
+# (0.86)
+#FST=FST
+# (0.47 FST, 0.40 TEam-p)
+# inferotemporal: FV91's CIT is posterior TE; PIT is TEO
+CITd=TEpd
+# (0.79)
+CITv=TEpv
+# (0.82)
+PITd+PITv=TEO
+# (0.31/0.47 TEO, 0.26 TEOm)
+TH+TF=TH+TF
+# (TF 0.61 TH-TF)
+# parietal
+LIP=LIP
+# (0.53)
+7A=area_7a
+# (0.56 7A)
+5=PE+PEa
+# (0.69)
+# somatomotor
+3a+3b=area_3a/b
+# (0.59/0.62 in M132 3)
+1+2=areas_1-2
+# (0.59 in 1, 0.51 in 2)
+4=M1
+# (0.61 F1)
+SMA=SMA
+# (0.41 F3, 0.27 F2, 0.25 F1; the weakest pair: check its held-out score)
+SII=SII
+# (0.52 SII, 0.45 INS)
+# frontal eye field: in CHARM, area_8A ("Frontal_Eye_Fields") = 8Ad + 8Av
+FEF=area_8Ad+area_8Av
+# (0.34 8m + 0.25 8l)

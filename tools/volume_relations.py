@@ -5,8 +5,8 @@ tools/make_atlas_papers.py --stated-only puts them in the CHARM and SARM documen
 
     python tools/volume_relations.py . --charm <fit>/CHARM_SARM_in_NMTv2sym.nii.gz \\
         --pht00 <fit>/PHT00_labels_in_NMTv2sym_left.nii.gz \\
-        --m132 <fit>/M132_labels_in_NMTv2sym_left.nii.gz --m132-lut <fit>/M132_labels.txt \\
-        --fv91 <fit>/FV91_final_in_NMTv2sym_left.nii.gz --fv91-lut <fit>/FV91_labels.txt   (or Yerkes19 FV91_itksnap.txt)
+        --m132 atlases/M132/M132_labels_in_NMTv2sym_left.nii.gz --m132-lut atlases/M132/M132_labels.txt \\
+        --fv91 atlases/FV91/FV91_labels_in_NMTv2sym_left.nii.gz --fv91-lut atlases/FV91/FV91_labels.txt
 
 Sources: every CoCoMac site of PHT00 (its Calabrese et al. 2015 labels, atlases/PHT00_label_names.csv where the
 names differ; a parent area is the union of its subdivisions), of the M132 map (MERetal14) and of FV91, except the
