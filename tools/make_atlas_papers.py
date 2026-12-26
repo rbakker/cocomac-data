@@ -51,7 +51,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import canon  # noqa: E402
-from atlas_names import KEY_RX, SITE2LABELS, label_lookup, norm  # noqa: E402
+from atlas_names import pht00_labels, KEY_RX, SITE2LABELS, label_lookup, norm  # noqa: E402
 
 ALLO = ("entorhinal", "piriform", "olfactory", "tenia", "taenia", "hippocamp", "subicul", "dentate",
         "cornu ammonis", "ca1", "ca2", "ca3", "induseum", "indusium")
@@ -248,7 +248,7 @@ def main():
     pub_of = {meta["atlas"]: tid for tid, meta in PAPERS.items()}           # CHARM -> JTSetal21
 
     # source sites in CoCoMac
-    i2a = {int(k): v for k, v in json.load(open(os.path.join(atl, "CBCetal15", "index2acr.json"))).items()}
+    i2a = pht00_labels(atl)
     look = label_lookup(i2a)
     pht = [s["BrainSite"] for s in json.load(open(os.path.join(root, "papers", "PHT00.json")))["BrainMap"]["BrainSites"]]
     civ2site = C.defaultdict(list)

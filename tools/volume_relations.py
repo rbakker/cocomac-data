@@ -44,7 +44,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from atlas_names import (NO_COUNTERPART, SITE2LABELS, label_lookup, fv91_values, itksnap_labels,  # noqa: E402
+from atlas_names import (pht00_labels, NO_COUNTERPART, SITE2LABELS, label_lookup, fv91_values, itksnap_labels,  # noqa: E402
                          m132_names, m132_norm, norm, volume_skip)
 from make_atlas_papers import key_table  # noqa: E402
 
@@ -89,7 +89,7 @@ def main():
     # sources: site -> (volume key, label values)
     vols = {"PHT00": load(a.pht00, keep_left=True), "M132": load(a.m132), "FV91": load(a.fv91)}
     src = {}
-    i2a = {int(k): v for k, v in json.load(open(os.path.join(atl, "CBCetal15", "index2acr.json"))).items()}
+    i2a = pht00_labels(atl)
     a2i, look, skip = {v: k for k, v in i2a.items()}, label_lookup(i2a), volume_skip("PHT00")
     for st in site_list("PHT00"):
         if st in NO_COUNTERPART:

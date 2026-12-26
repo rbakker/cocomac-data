@@ -18,7 +18,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from atlas_names import NO_COUNTERPART, SITE2LABELS, label_lookup, norm  # noqa: E402
+from atlas_names import pht00_labels, NO_COUNTERPART, SITE2LABELS, label_lookup, norm  # noqa: E402
 
 
 def main():
@@ -26,7 +26,7 @@ def main():
     atl = os.path.join(root, "atlases")
     H = list(csv.DictReader(open(os.path.join(atl, "PHT00_hierarchy.csv"), encoding="utf-8")))
     node = {r["acr"]: r for r in H if not r["index"]}
-    i2a = {int(k): v for k, v in json.load(open(os.path.join(atl, "CBCetal15", "index2acr.json"))).items()}
+    i2a = pht00_labels(atl)
     # by label index: the table names a parent's undivided rest "10(remainder)", the volume "10"
     leaf_group = {i2a[int(r["index"])]: r["parent"] for r in H if r["index"]}
     look = label_lookup(i2a)

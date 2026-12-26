@@ -168,19 +168,23 @@ def charm_sarm(raw, L, level, tab_path, hemi="both"):
 def load_names(path, tag):
     """Label names of a source atlas -> (names {value: (acronym, full name, colour)}, parents {acronym: parent},
     full names {acronym: full name}, groups included). `path` is one of:
-      - a folder with index2acr.json, acr2full.json, rgb2acr.json and acr2parent.json (atlases/CBCetal15, PHT00);
+      - an index2acr.json (value -> acronym) with, beside it and with the same prefix, acr2full.json, rgb2acr.json
+        and acr2parent.json (the hierarchy): the Calabrese et al. 2015 tables of PHT00 (civm_index2acr.json, ...);
       - a Scalable Brain Atlas table [[value, colour, acronym, name], ...] (atlases/M132_labels.json);
       - an ITK-SNAP table, "ACR: full name" per label; a suffix _TAG is dropped (Yerkes19 tables: --tag FV91).
     M132 and Yerkes19 spellings become CoCoMac's (ALIASES)."""
     names, parents, fulls = {}, {}, {}
-    if os.path.isdir(path):
-        j = lambda f: json.load(open(os.path.join(path, f), encoding="utf-8")) \
-            if os.path.exists(os.path.join(path, f)) else {}  # noqa: E731
+    if path.endswith("index2acr.json"):
+        d, pre = os.path.split(path)
+        pre = pre[:-len("index2acr.json")]                    # civm_index2acr.json -> civm_acr2full.json, ...
+        j = lambda f: json.load(open(os.path.join(d, pre + f), encoding="utf-8")) \
+            if os.path.exists(os.path.join(d, pre + f)) else {}  # noqa: E731
         i2a = {int(k): v for k, v in j("index2acr.json").items()}
         fulls = j("acr2full.json")
         rgb = {v: "#" + k.lower() for k, v in j("rgb2acr.json").items()}
         parents = {k: ("" if p == k else p) for k, p in j("acr2parent.json").items()}   # its own parent: top level
         names = {i: (acr, fulls.get(acr, acr), rgb.get(acr, colour(i))) for i, acr in i2a.items()}
+        print(f"names: {len(names)} labels from {path}" + ("" if parents else " (no acr2parent table beside it)"))
         return names, parents, fulls
     if path.lower().endswith(".txt"):
         for line in open(path, encoding="utf-8"):
@@ -196,7 +200,10 @@ def load_names(path, tag):
         for idx, col, acr, name in json.load(open(path, encoding="utf-8")):
             if not acr.startswith("["):
                 names[idx] = (ALIASES.get(acr, acr), name, "#" + col)
+    if not names:
+        sys.exit(f"--names {path}: no labels read")
     fulls = {acr: n for acr, n, _ in names.values()}
+    print(f"names: {len(names)} labels from {path}")
     return names, parents, fulls
 
 

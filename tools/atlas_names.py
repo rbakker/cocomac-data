@@ -69,6 +69,12 @@ def fv91_values(path):
     return {v.split(":")[0].strip(): k for k, v in lab.items() if k and ":" in v}
 
 
+def pht00_labels(atlases=ATLASES):
+    """value -> acronym of the Calabrese et al. 2015 labels (PHT00), from atlases/CBCetal15/PHT00_labels.txt"""
+    lab = itksnap_labels(os.path.join(atlases, "CBCetal15", "PHT00_labels.txt"))
+    return {k: v.split(":")[0].strip() for k, v in lab.items() if k}
+
+
 def itksnap_labels(path):
     """index -> name from an ITK-SNAP label description file."""
     out = {}

@@ -1,16 +1,14 @@
 # PHT00 (Calabrese et al. 2015) in NMT v2 sym
 
 The atlas of Paxinos et al. (2000), CoCoMac map PHT00, as drawn by Calabrese et al. (2015) in their label volume of the
-rhesus brain (CBCetal15), fitted to NMT v2 sym. This folder also holds the names of those labels, which the tools use
-to relate PHT00 sites to labels.
+rhesus brain (CBCetal15), fitted to NMT v2 sym.
 
 ## Files
 
 | file | content |
 |---|---|
 | `PHT00_labels_in_NMTv2sym_left.nii.gz` | the label volume: NMT v2 sym grid (256 x 312 x 200, 0.25 mm), left hemisphere only, 0 outside; 241 labels, cortex and subcortex, with the values of the Calabrese et al. volume |
-| `PHT00_labels.txt` | ITK-SNAP label table of these 241 values, `"<acronym>: <name>"` |
-| `index2acr.json`, `acr2full.json`, `rgb2acr.json`, `acr2parent.json` | the Calabrese et al. labels: value to acronym, acronym to full name and to colour, and the hierarchy above the labels |
+| `PHT00_labels.txt` | ITK-SNAP label table of all 278 Calabrese et al. labels, `"<acronym>: <name>"`; the tools read the acronyms from it to relate PHT00 sites to labels |
 | `pht00_anchor_pairs.txt` | the anchor pairs of the fit: PHT00 labels (or unions) and the CHARM or SARM regions they should land on, with the history of the set |
 | `qc.json` | the settings of the fit and its quality measures |
 
@@ -19,12 +17,14 @@ to relate PHT00 sites to labels.
 `tools/fit_label_volume.py`, with the settings in `qc.json`:
 
     python tools/fit_label_volume.py civm_rhesus_v1_labels.nii.gz NMT_v2.0_sym atlases/CBCetal15 --tag PHT00 \
-        --names atlases/CBCetal15 --pairs atlases/CBCetal15/pht00_anchor_pairs.txt --cortex-labels 77,84-239 \
+        --names civm_index2acr.json --pairs atlases/CBCetal15/pht00_anchor_pairs.txt --cortex-labels 77,84-239 \
         --src-midline -0.075 --edges --max-ratio 1.5 --src-mri civm_rhesus_v1_b0.nii.gz --mri-weight 1 \
         --save-channels
 
-Inputs from outside this repository: the label volume and the b0 MRI of Calabrese et al. 2015 (the file names are
-those of their distribution), and the NMT v2 sym folder with its masks, segmentation and the CHARM and SARM volumes.
+Inputs from outside this repository: the label volume and the b0 MRI of Calabrese et al. 2015, with the tables of
+their labels beside them (`civm_index2acr.json`: value to acronym; `civm_acr2full.json`, `civm_rgb2acr.json`:
+acronym to full name and to colour; `civm_acr2parent.json`: the hierarchy above the labels, for the region table),
+and the NMT v2 sym folder with its masks, segmentation and the CHARM and SARM volumes.
 
 The source covers both hemispheres; the left half is used. Its values 77 and 84 to 239 are cortex, the others are
 brain. An affine from the b0 against the NMT template (mutual information) places it; a SyN registration then matches

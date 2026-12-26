@@ -13,7 +13,7 @@ tools/           the tools that change the papers, and the compiler
 atlases/         the tables those tools read: brain maps of atlases and the relations stated in their publications,
                  curated relations, the relations inferred from registering atlases to NMT v2 sym, corrections;
                  the atlases fitted to NMT v2 sym, each with its anchor pairs, qc.json and README: CBCetal15/ (PHT00
-                 as the Calabrese et al. 2015 labels, with their name tables), M132/, FV91/; PHT00ctx/ its label
+                 as the Calabrese et al. 2015 labels), M132/, FV91/; PHT00ctx/ its label
                  volumes at levels 5 and 6
 edits/           curated one-off changes that no table-driven tool makes, each with its reason
 sources/         the three tables from core-nets.org (Kennedy lab) that tools/import_corenets.py reads

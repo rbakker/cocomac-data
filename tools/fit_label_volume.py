@@ -15,8 +15,8 @@ atlases/CBCetal15, atlases/M132 and atlases/FV91, each with its anchor pairs and
            Yerkes19  an atlas drawn on the Yerkes19 surface (Donahue et al. 2016) as its 0.5 mm ribbon volume
                      (R.FV91.vol.nii.gz), with --init-warp YRK_to_NMTv2.0-sym_CompositeWarp.nii.gz: pushed through
                      that warp and mirrored to the left; the SyN refines from there (no affine).
-           --names: a folder with index2acr.json, acr2full.json, rgb2acr.json, acr2parent.json (atlases/CBCetal15;
-           the hierarchy goes into the region table), a Scalable Brain Atlas table (atlases/M132_labels.json) or
+           --names: an index2acr.json with acr2full.json, rgb2acr.json and acr2parent.json beside it (PHT00:
+           civm_index2acr.json, next to the source; the hierarchy goes into the region table), a Scalable Brain Atlas table (atlases/M132_labels.json) or
            an ITK-SNAP table (Yerkes19's FV91_itksnap.txt; a suffix _TAG is dropped from the names). Labels named
            MEDIAL_WALL, UNK and the like are dropped.
   extent   cortex only (default): every label is cortex. Whole hemisphere: --cortex-labels lists the values that
@@ -85,7 +85,7 @@ def main():
                     help="the source atlas's name (PHT00, M132, FV91): the prefix of the output files and the suffix "
                          "of its Yerkes19 label names")
     ap.add_argument("--names", required=True,
-                    help="label names: a folder of JSON tables (atlases/CBCetal15), a Scalable Brain Atlas table "
+                    help="label names: an index2acr.json with its sibling tables (civm_index2acr.json), a Scalable Brain Atlas table "
                          "(atlases/M132_labels.json) or an ITK-SNAP table (FV91_itksnap.txt)")
     ap.add_argument("--pairs", required=True, help="the anchor pairs, e.g. atlases/M132/m132_anchor_pairs.txt")
     ap.add_argument("--cortex-labels",
