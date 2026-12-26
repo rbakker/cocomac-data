@@ -1,0 +1,87 @@
+# Anchor pairs for the label fit of M132 (Markov et al. 2014, MERetal14) to NMT v2 sym: M132=TARGET,
+# unions with +, in sections [CHARM] and [SARM]. M132 names in CoCoMac spelling (29-30, 9-46d, TEam-a, ...).
+# Draft of 15 Dec 2026: the "broad" set of the first M132 fit (areas defined alike, by name or an
+# established correspondence) plus further name-matched areas. The size filter (--max-ratio), the held-out
+# check (--check-every) and the far-apart list decide which hold; lessons from the PHT00 fit are applied:
+#   - CHARM has no area 9/46: its 46d/46v include it, so 46d+9-46d and 46v+9-46v.
+#   - CHARM's hippocampal formation is not in its NMT volume: the subiculum goes to SARM.
+#   - CHARM's abbreviation of 7m is area_7m (the old pair 7m=PGm never resolved).
+# Left out after scoring the version-1 fit (centres more than 4 mm apart; in PHT00 too for PIR, 24a/b, PGa):
+#   PIR (9.7 mm, no overlap), 24a (6.4 mm), 24b (7.7 mm), MIP (6.0 mm), PBr/RPB (6.0 mm), Gu/G (4.2 mm), PGa (4.0 mm).
+
+[CHARM]
+# visual
+V1=V1
+V2=V2
+V3=V3
+V4=V4
+MT=MT
+MST=MST
+FST=FST
+V3A=V3A
+V6=V6
+V6A=V6A
+TEO=TEO
+LIP=LIP
+PIP=PIP
+VIP=VIP
+AIP=AIP
+# temporal
+TEpd=TEpd
+TEpv=TEpv
+TEad=TEad
+TEav=TEav
+IPa=IPa
+POLE=TG
+ENTO=ERh
+PERI=PRh
+TH-TF=TH+TF
+TPt=Tpt
+Core=core
+LB=CL+ML+AL+RTL
+MB=CM+RM+RTM
+PBc=CPB
+Pi=Pi
+INS=Ins
+# sensorimotor
+F1=M1
+3=area_3a/b
+1+2=areas_1-2
+5=PE+PEa
+F2=PMdc
+F7=PMdr
+F3=SMA
+F6=preSMA
+F4=F4
+F5=F5
+SII=SII
+# frontal
+10=area_10
+9=area_9
+46d+9-46d=area_46d
+46v+9-46v=area_46v
+8B=area_8Bd+area_8Bm+area_8Bs
+8m=area_8Ad
+8l=area_8Av
+44=area_44
+45A=area_45a
+45B=area_45b
+14=area_14r+area_14c
+13=area_13a/b+area_13m+area_13l
+11=area_11m+area_11l
+12=area_12l+area_12o+area_12r+area_12m
+25=area_25
+32=area_32
+# cingulate and medial parietal
+24c=area_24c
+23=area_23
+29-30=area_29+area_30
+31=area_31
+7m=area_7m
+# lateral parietal
+7A=area_7a
+7B=area_7b
+7op=area_7op
+
+[SARM]
+SUB=S

@@ -1,5 +1,5 @@
 """Names shared by the tools that relate CoCoMac sites to atlas labels: the CHARM/SARM key tables, the PHT00 labels
-of Calabrese et al. (CIVM), and the M132 labels."""
+of Calabrese et al. 2015 (CBCetal15), and the M132 labels."""
 import json
 import os
 import re
@@ -18,28 +18,28 @@ def _rows(name):
     return list(csv.DictReader(open(os.path.join(ATLASES, name), encoding="utf-8")))
 
 
-# CoCoMac PHT00 sites whose CIVM label name differs, and sites without a label (atlases/PHT00_label_names.csv,
+# CoCoMac PHT00 sites whose CBCetal15 label name differs, and sites without a label (atlases/PHT00_label_names.csv,
 # curated); name-matched sites need no entry
-SITE2CIVM = {r["BrainSite"]: r["labels"].split("+") for r in _rows("PHT00_label_names.csv") if r["labels"]}
+SITE2LABELS = {r["BrainSite"]: r["labels"].split("+") for r in _rows("PHT00_label_names.csv") if r["labels"]}
 NO_COUNTERPART = {r["BrainSite"] for r in _rows("PHT00_label_names.csv") if not r["labels"]}
 # a CoCoMac site for a parent area stands for all labels of its group; X(remainder) for the label X alone
 for _p, _labs in GROUP_LABELS.items():
-    SITE2CIVM[f"PHT00-{_p}"] = _labs
-    SITE2CIVM[f"PHT00-{_p}(remainder)"] = [GROUPS[_p][1]]
+    SITE2LABELS[f"PHT00-{_p}"] = _labs
+    SITE2LABELS[f"PHT00-{_p}(remainder)"] = [GROUPS[_p][1]]
 
 
 def volume_skip(atlas):
-    """areas of a fitted atlas (PHT00: CIVM label names; FV91: area names) whose volume is not used for
+    """areas of a fitted atlas (PHT00: CBCetal15 label names; FV91: area names) whose volume is not used for
     placing injections or for volume relations (atlases/volume_skip.csv, with the reasons)"""
     return {r["area"] for r in _rows("volume_skip.csv") if r["atlas"] == atlas}
 
 
 def norm(s):
-    """CIVM label names compared without case, spaces and punctuation"""
+    """CBCetal15 label names compared without case, spaces and punctuation"""
     return re.sub(r"[^0-9a-z/]", "", s.lower())
 
 
-def civm_lookup(i2a):
+def label_lookup(i2a):
     look = {}
     for a in i2a.values():
         look.setdefault(norm(a), a)

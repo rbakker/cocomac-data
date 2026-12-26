@@ -1,0 +1,127 @@
+# Anchor pairs for a label-driven fit of the Calabrese et al. 2015 PHT00 atlas (CBCetal15) to NMT v2 sym:
+# PHT00=TARGET, unions with +, in the --pairs syntax of tools/fit_label_volume.py.
+# Draft of 14 Dec 2026, from names only. Only areas defined alike in both atlases; areas from a
+# different scheme (TE1-3, ST1-3, PaA*, ProK*, TL, 9L/9M, 6M, 24d, PGM/31, PFOp/PGOp) are left out
+# so they can serve as the check.
+# 14 Dec 2026, after the first fit: TF, TFO and TH removed (see [CHARM], temporal).
+# 15 Dec 2026, after the third fit: PGa removed, 46d/46v paired with 9/46d/9/46v.
+# 15 Dec 2026, after the --edges fit: cingulate, 31/PGM, area 10, dorsal premotor and auditory pairs revised from
+# the cross-tables of the fitted volume (see comments); pairs that were far apart barely shaped that fit.
+#
+# Name traps (same acronym, different structure):
+#   PHT00 Cl = centrolateral thalamic nucleus  / SARM Cl = claustrum
+#   PHT00 R  = reticular thalamic nucleus      / SARM Rt = reticular nucleus (SARM R is another structure)
+#   PHT00 CM = central medial thalamic nucleus / centre median = PHT00 CMnL+CMnM
+#   PHT00 AI = agranular insular cortex        / CHARM AI = primary auditory cortex (PHT00 AKM+AKL)
+
+[SARM]
+# basal ganglia
+Cd=Cd
+Pu=Pu
+Acb+AcbC+AcbSh=Acb
+EGP=EGP
+IGP=IGP
+VP=VP
+Tu=Tu
+# thalamus
+LGN=DLG
+MGD+MGM+MGV=MG
+MDC+MDD+MDL+MDM=MD
+Apul=APul
+Ipul=IPul
+Lpul=LPul
+MPul=MPul
+R=Rt
+VPL+VPM=VPM-VPL
+CMnL+CMnM+Pf=CMn-PF
+IAM=IAM
+IMD=IMD
+SG=SG
+# amygdala
+La=La
+BL+BLD+BLI+BLV+BLVL+BLVM=BL
+BM=BM
+Me=Me
+CeL+Cem=Ce
+PaL=PaL
+AA=AA
+AHi+AHiMC+AHiPC=AHi
+APir=APir
+VCo=VCo
+# other
+Hy=Hy
+# hippocampal formation (not in the CHARM volume in NMT; SARM has it)
+Hip=Hi
+S+ProS+PrS+PaS=S
+
+[CHARM]
+# visual
+V1=V1
+V2=clearly_V2+possibly_V2
+V3D=V3d
+V3V=V3v
+V3A=V3A
+V4D=V4d
+V4V=V4v
+MT(V5)=MT
+MST=MST
+FST=FST
+TEO=TEO
+# temporal
+TPO+TPOC=TPO
+TAa=TAa
+IPa=IPa
+# PGa left out: PHT00 PGa lies on CHARM PGa and IPa (44%, 43%), CHARM PGa on PHT00 PGa, MT and TPO; centres 8 mm apart
+Tpt=Tpt
+# TF, TFO and TH left out: the names refer to neighbouring strips in PHT00 and CHARM (after the first fit,
+# PHT00 TF/TFO lie on CHARM TEav/TEpv and CHARM TF on PHT00 TL/TLO/TH; centres 6-7 mm apart)
+35=area_35
+EC=EC
+ECL=ECL
+# AKM+AKL=AI left out: PHT00's koniocortex lies on CHARM R, AL, AI and CM; CHARM AI lies on PHT00 PaAC (61%)
+# motor and somatosensory
+4=M1
+# dorsal premotor as a whole: PHT00 F7 lies on CHARM PMdc (76%), CHARM PMdr on PHT00 F7 and 8B
+6DC(F2)+6DR(F7)=PMdc+PMdr
+6VC(F4)=F4
+6VR(F5)=F5
+3a+3b=area_3a/b
+1+2+2/1=areas_1-2
+S2+S2E+S2I=SII
+# frontal
+44=area_44
+45A=area_45a
+45B=area_45b
+# CHARM 46d/46v include the caudal 9/46 of PHT00 (CHARM has no 9/46)
+46D+9/46D=area_46d
+46V+9/46V=area_46v
+8AD=area_8Ad
+8AV=area_8Av
+# area 10 left out: PHT00 10D/10M extend into CHARM 9d/9m and CHARM 10mc lies on PHT00 14M/25; PHT00 10 alone is
+# a third of CHARM 10mr+10o
+11+11L+11m=area_11m+area_11l
+13+13L+13M+13a=area_13a/b+area_13m+area_13l
+47(12)+47(12)L+47(12)O=area_12l+area_12o+area_12r+area_12m
+25=area_25
+32=area_32
+Gu=G
+# cingulate
+# PHT00 24a-c reach back into CHARM's 24' (midcingulate) and PHT00's 24/23 areas are small: pair whole columns
+# 24a left out: CHARM 24a is a fifth of PHT00 24a (ratio 0.21), with or without 24a'
+24b+24/23b=area_24b+area_24b_prime
+24c+24d+24/23c=area_24c+area_24c_prime
+23a=area_23a
+23b=area_23b
+# PHT00 31 lies on CHARM 23c (51%); CHARM 31 lies on PHT00 PGM/31 (86%), which also covers CHARM 7m
+23c+31=area_23c
+29a+29a-c+29d=area_29
+30=area_30
+PGM/31=area_31+area_7m
+# parietal
+PE=PE
+PEa=PEa
+PEC=PEc/PEci
+PG+OPt=area_7a
+PFCx+PFG=area_7b
+GI=Ig
+Pir=OT/Pir

@@ -1,0 +1,721 @@
+{
+ "settings": {
+  "source": "MERetal14.nii.gz",
+  "nmt_dir": "NMT_v2.0_sym",
+  "out_dir": "atlases/M132",
+  "tag": "M132",
+  "names": "atlases/M132_labels.json",
+  "pairs": "atlases/M132/m132_anchor_pairs.txt",
+  "cortex_labels": null,
+  "src_midline": null,
+  "mask": null,
+  "check_every": 0,
+  "max_ratio": 1.33,
+  "ratio_ref": "cortex",
+  "res": 0.5,
+  "channel": "distance",
+  "pull": 2.0,
+  "anchor_weight": 3.0,
+  "syn_step": 0.2,
+  "flow_sigma": 3.0,
+  "edges": false,
+  "contacts": "areas",
+  "enclosed": 0.8,
+  "target_inner": "ribbon",
+  "affine": "masks",
+  "init_warp": null,
+  "src_mri": null,
+  "mri_weight": 0.0,
+  "seed": 1,
+  "save_channels": true,
+  "compare_level": 6,
+  "seg": null,
+  "cortex": null,
+  "brainmask": null,
+  "charm": null,
+  "sarm": null,
+  "charm_table": null,
+  "sarm_table": null,
+  "pairs_only": false,
+  "maps_only": false,
+  "quick": false
+ },
+ "after_affine": {
+  "cortex_dice": 0.744,
+  "cortex_volume_ratio_source_to_NMT": 1.006
+ },
+ "dice_cortex_vs_NMT_cortex_mask": 0.908,
+ "median_dice_anchors": 0.77,
+ "median_dice_held_out": null,
+ "far_apart": {
+  "FST = CHARM FST": 4.1
+ },
+ "dice_per_pair": {
+  "V1 = CHARM V1": {
+   "kind": "anchor",
+   "dice": 0.846,
+   "centroid_distance_mm": 0.7
+  },
+  "V2 = CHARM V2": {
+   "kind": "anchor",
+   "dice": 0.731,
+   "centroid_distance_mm": 1.5
+  },
+  "V3 = CHARM V3": {
+   "kind": "anchor",
+   "dice": 0.63,
+   "centroid_distance_mm": 2.0
+  },
+  "V4 = CHARM V4": {
+   "kind": "anchor",
+   "dice": 0.723,
+   "centroid_distance_mm": 2.5
+  },
+  "MST = CHARM MST": {
+   "kind": "anchor",
+   "dice": 0.622,
+   "centroid_distance_mm": 0.7
+  },
+  "FST = CHARM FST": {
+   "kind": "anchor",
+   "dice": 0.324,
+   "centroid_distance_mm": 4.1
+  },
+  "V3A = CHARM V3A": {
+   "kind": "anchor",
+   "dice": 0.589,
+   "centroid_distance_mm": 1.3
+  },
+  "TEO = CHARM TEO": {
+   "kind": "anchor",
+   "dice": 0.657,
+   "centroid_distance_mm": 2.0
+  },
+  "LIP = CHARM LIP": {
+   "kind": "anchor",
+   "dice": 0.843,
+   "centroid_distance_mm": 0.4
+  },
+  "AIP = CHARM AIP": {
+   "kind": "anchor",
+   "dice": 0.763,
+   "centroid_distance_mm": 0.4
+  },
+  "TEpd = CHARM TEpd": {
+   "kind": "anchor",
+   "dice": 0.889,
+   "centroid_distance_mm": 0.1
+  },
+  "TEpv = CHARM TEpv": {
+   "kind": "anchor",
+   "dice": 0.82,
+   "centroid_distance_mm": 0.5
+  },
+  "POLE = CHARM TG": {
+   "kind": "anchor",
+   "dice": 0.793,
+   "centroid_distance_mm": 1.3
+  },
+  "TPt = CHARM Tpt": {
+   "kind": "anchor",
+   "dice": 0.637,
+   "centroid_distance_mm": 0.8
+  },
+  "Core = CHARM core": {
+   "kind": "anchor",
+   "dice": 0.802,
+   "centroid_distance_mm": 0.6
+  },
+  "LB = CHARM CL+ML+AL+RTL": {
+   "kind": "anchor",
+   "dice": 0.785,
+   "centroid_distance_mm": 0.4
+  },
+  "MB = CHARM CM+RM+RTM": {
+   "kind": "anchor",
+   "dice": 0.746,
+   "centroid_distance_mm": 0.7
+  },
+  "PBc = CHARM CPB": {
+   "kind": "anchor",
+   "dice": 0.807,
+   "centroid_distance_mm": 0.7
+  },
+  "Pi = CHARM Pi": {
+   "kind": "anchor",
+   "dice": 0.659,
+   "centroid_distance_mm": 0.5
+  },
+  "F1 = CHARM M1": {
+   "kind": "anchor",
+   "dice": 0.871,
+   "centroid_distance_mm": 0.7
+  },
+  "1+2 = CHARM areas_1-2": {
+   "kind": "anchor",
+   "dice": 0.738,
+   "centroid_distance_mm": 1.4
+  },
+  "5 = CHARM PE+PEa": {
+   "kind": "anchor",
+   "dice": 0.599,
+   "centroid_distance_mm": 1.3
+  },
+  "F3 = CHARM SMA": {
+   "kind": "anchor",
+   "dice": 0.908,
+   "centroid_distance_mm": 0.2
+  },
+  "F6 = CHARM preSMA": {
+   "kind": "anchor",
+   "dice": 0.869,
+   "centroid_distance_mm": 0.3
+  },
+  "F4 = CHARM F4": {
+   "kind": "anchor",
+   "dice": 0.59,
+   "centroid_distance_mm": 3.4
+  },
+  "SII = CHARM SII": {
+   "kind": "anchor",
+   "dice": 0.778,
+   "centroid_distance_mm": 1.2
+  },
+  "10 = CHARM area_10": {
+   "kind": "anchor",
+   "dice": 0.571,
+   "centroid_distance_mm": 3.9
+  },
+  "46d+9-46d = CHARM area_46d": {
+   "kind": "anchor",
+   "dice": 0.77,
+   "centroid_distance_mm": 0.9
+  },
+  "46v+9-46v = CHARM area_46v": {
+   "kind": "anchor",
+   "dice": 0.803,
+   "centroid_distance_mm": 0.9
+  },
+  "8B = CHARM area_8Bd+area_8Bm+area_8Bs": {
+   "kind": "anchor",
+   "dice": 0.638,
+   "centroid_distance_mm": 1.5
+  },
+  "44 = CHARM area_44": {
+   "kind": "anchor",
+   "dice": 0.694,
+   "centroid_distance_mm": 0.3
+  },
+  "11 = CHARM area_11m+area_11l": {
+   "kind": "anchor",
+   "dice": 0.764,
+   "centroid_distance_mm": 1.6
+  },
+  "12 = CHARM area_12l+area_12o+area_12r+area_12m": {
+   "kind": "anchor",
+   "dice": 0.813,
+   "centroid_distance_mm": 0.5
+  },
+  "24c = CHARM area_24c": {
+   "kind": "anchor",
+   "dice": 0.809,
+   "centroid_distance_mm": 0.3
+  },
+  "31 = CHARM area_31": {
+   "kind": "anchor",
+   "dice": 0.775,
+   "centroid_distance_mm": 0.3
+  },
+  "7m = CHARM area_7m": {
+   "kind": "anchor",
+   "dice": 0.615,
+   "centroid_distance_mm": 3.7
+  },
+  "7A = CHARM area_7a": {
+   "kind": "anchor",
+   "dice": 0.797,
+   "centroid_distance_mm": 0.9
+  },
+  "7B = CHARM area_7b": {
+   "kind": "anchor",
+   "dice": 0.848,
+   "centroid_distance_mm": 0.2
+  },
+  "7op = CHARM area_7op": {
+   "kind": "anchor",
+   "dice": 0.773,
+   "centroid_distance_mm": 0.5
+  }
+ },
+ "lands_on_CHARM": {
+  "1": {
+   "areas_1-2": 0.82,
+   "area_3a/b": 0.09,
+   "-": 0.08
+  },
+  "10": {
+   "area_10mr": 0.42,
+   "area_10o": 0.26,
+   "area_11m": 0.09
+  },
+  "11": {
+   "area_11l": 0.56,
+   "area_11m": 0.29,
+   "-": 0.06
+  },
+  "12": {
+   "area_12r": 0.24,
+   "area_12m": 0.2,
+   "area_12o": 0.19
+  },
+  "13": {
+   "area_13m": 0.48,
+   "area_13l": 0.39,
+   "area_12m": 0.07
+  },
+  "14": {
+   "area_13a/b": 0.29,
+   "area_13m": 0.19,
+   "area_10mc": 0.19
+  },
+  "2": {
+   "areas_1-2": 0.83,
+   "-": 0.07,
+   "SII": 0.05
+  },
+  "23": {
+   "area_23c": 0.2,
+   "area_23b": 0.19,
+   "area_v23": 0.17
+  },
+  "24a": {
+   "-": 0.26,
+   "area_24a": 0.19,
+   "area_24b_prime": 0.19
+  },
+  "24b": {
+   "area_24b": 0.46,
+   "area_24b_prime": 0.36,
+   "area_24c": 0.07
+  },
+  "24c": {
+   "area_24c": 0.87,
+   "-": 0.1,
+   "preSMA": 0.01
+  },
+  "24d": {
+   "area_24c_prime": 0.62,
+   "-": 0.19,
+   "area_24c": 0.13
+  },
+  "25": {
+   "area_25": 0.26,
+   "area_32": 0.24,
+   "area_14c": 0.14
+  },
+  "29-30": {
+   "area_23a": 0.31,
+   "area_29": 0.24,
+   "area_30": 0.16
+  },
+  "3": {
+   "area_3a/b": 0.46,
+   "areas_1-2": 0.26,
+   "-": 0.15
+  },
+  "31": {
+   "area_31": 0.89,
+   "area_23b": 0.04,
+   "-": 0.03
+  },
+  "32": {
+   "area_32": 0.39,
+   "area_24b": 0.23,
+   "area_24c": 0.13
+  },
+  "44": {
+   "area_44": 0.73,
+   "F5": 0.19,
+   "-": 0.07
+  },
+  "45A": {
+   "area_45a": 0.88,
+   "area_12l": 0.07,
+   "-": 0.03
+  },
+  "45B": {
+   "area_45b": 0.38,
+   "area_45a": 0.24,
+   "-": 0.14
+  },
+  "46d": {
+   "area_46d": 0.73,
+   "area_46f": 0.14,
+   "-": 0.13
+  },
+  "46v": {
+   "area_46v": 0.67,
+   "area_46f": 0.18,
+   "-": 0.12
+  },
+  "5": {
+   "PEa": 0.28,
+   "PE": 0.26,
+   "PEc/PEci": 0.24
+  },
+  "7A": {
+   "area_7a": 0.81,
+   "-": 0.1,
+   "LIPd": 0.05
+  },
+  "7B": {
+   "area_7b": 0.88,
+   "-": 0.04,
+   "areas_1-2": 0.03
+  },
+  "7m": {
+   "area_7m": 0.58,
+   "area_23c": 0.14,
+   "-": 0.1
+  },
+  "7op": {
+   "area_7op": 0.78,
+   "-": 0.18,
+   "Ri": 0.02
+  },
+  "8B": {
+   "area_8Bd": 0.31,
+   "area_8Bm": 0.22,
+   "area_9d": 0.21
+  },
+  "8l": {
+   "area_45b": 0.41,
+   "-": 0.16,
+   "area_8Av": 0.13
+  },
+  "8m": {
+   "area_8Ad": 0.3,
+   "area_8Bs": 0.29,
+   "-": 0.17
+  },
+  "8r": {
+   "area_46d": 0.26,
+   "area_8Ad": 0.2,
+   "area_45a": 0.19
+  },
+  "9": {
+   "area_9d": 0.64,
+   "area_9m": 0.17,
+   "area_46d": 0.08
+  },
+  "9-46d": {
+   "area_46d": 0.87,
+   "-": 0.08,
+   "area_9d": 0.04
+  },
+  "9-46v": {
+   "area_46v": 0.88,
+   "-": 0.08,
+   "area_12r": 0.01
+  },
+  "AIP": {
+   "AIP": 0.79,
+   "-": 0.08,
+   "LIPd": 0.05
+  },
+  "Core": {
+   "AI": 0.42,
+   "R": 0.26,
+   "-": 0.15
+  },
+  "DP": {
+   "V4d": 0.6,
+   "-": 0.18,
+   "area_7a": 0.15
+  },
+  "ENTO": {
+   "rostral_ERh": 0.29,
+   "mid_ERh": 0.22,
+   "EC": 0.21
+  },
+  "F1": {
+   "M1": 0.86,
+   "-": 0.06,
+   "PMdc": 0.05
+  },
+  "F2": {
+   "PMdc": 0.94,
+   "-": 0.05,
+   "SMA": 0.0
+  },
+  "F3": {
+   "SMA": 0.91,
+   "-": 0.04,
+   "preSMA": 0.03
+  },
+  "F4": {
+   "F4": 0.66,
+   "PMdc": 0.23,
+   "F5": 0.08
+  },
+  "F5": {
+   "F5": 0.66,
+   "F4": 0.24,
+   "-": 0.08
+  },
+  "F6": {
+   "preSMA": 0.91,
+   "-": 0.04,
+   "PMdr": 0.03
+  },
+  "F7": {
+   "PMdr": 0.5,
+   "PMdc": 0.23,
+   "area_8Bd": 0.12
+  },
+  "FST": {
+   "FST": 0.41,
+   "IPa": 0.39,
+   "-": 0.1
+  },
+  "Gu": {
+   "PrCO": 0.56,
+   "G": 0.14,
+   "F5": 0.11
+  },
+  "INS": {
+   "Ia/Id": 0.38,
+   "Ig": 0.21,
+   "-": 0.19
+  },
+  "IPa": {
+   "IPa": 0.79,
+   "TEa": 0.11,
+   "-": 0.09
+  },
+  "LB": {
+   "AL": 0.42,
+   "ML": 0.15,
+   "RTL": 0.15
+  },
+  "LIP": {
+   "LIPd": 0.49,
+   "LIPv": 0.37,
+   "-": 0.11
+  },
+  "MB": {
+   "CM": 0.35,
+   "RM": 0.33,
+   "RTM": 0.12
+  },
+  "MIP": {
+   "PEa": 0.4,
+   "MIP": 0.29,
+   "-": 0.23
+  },
+  "MST": {
+   "MST": 0.69,
+   "-": 0.12,
+   "area_7a": 0.1
+  },
+  "MT": {
+   "MT": 0.32,
+   "FST": 0.24,
+   "-": 0.17
+  },
+  "OPAI": {
+   "Iam/Iapm": 0.24,
+   "area_13m": 0.21,
+   "AON/TTv": 0.19
+  },
+  "OPRO": {
+   "Iai": 0.32,
+   "area_13l": 0.21,
+   "PrCO": 0.2
+  },
+  "PBc": {
+   "CPB": 0.8,
+   "CL": 0.06,
+   "ML": 0.04
+  },
+  "PBr": {
+   "STGr": 0.5,
+   "RPB": 0.27,
+   "TAa": 0.14
+  },
+  "PERI": {
+   "TEav": 0.25,
+   "area_36r/p": 0.24,
+   "area_36c": 0.18
+  },
+  "PGa": {
+   "PGa": 0.55,
+   "IPa": 0.25,
+   "TPO": 0.11
+  },
+  "PIP": {
+   "V3A": 0.29,
+   "-": 0.2,
+   "PIP": 0.16
+  },
+  "PIR": {
+   "Ial": 0.53,
+   "-": 0.36,
+   "TGa": 0.07
+  },
+  "POLE": {
+   "TGdd": 0.21,
+   "TGa": 0.2,
+   "TGsts": 0.17
+  },
+  "Pi": {
+   "Pi": 0.77,
+   "RTM": 0.09,
+   "TGdd": 0.06
+  },
+  "ProM": {
+   "F5": 0.76,
+   "-": 0.09,
+   "SII": 0.08
+  },
+  "ProSt": {
+   "clearly_V2": 0.36,
+   "-": 0.34,
+   "V1": 0.16
+  },
+  "SII": {
+   "SII": 0.75,
+   "-": 0.11,
+   "area_7op": 0.05
+  },
+  "STPc": {
+   "TPO": 0.27,
+   "-": 0.2,
+   "Tpt": 0.17
+  },
+  "STPi": {
+   "TPO": 0.52,
+   "TAa": 0.28,
+   "-": 0.15
+  },
+  "STPr": {
+   "TPO": 0.49,
+   "TAa": 0.24,
+   "-": 0.15
+  },
+  "SUB": {
+   "-": 0.57,
+   "clearly_V2": 0.09,
+   "EC": 0.08
+  },
+  "TEO": {
+   "TEO": 0.82,
+   "V4v": 0.08,
+   "-": 0.05
+  },
+  "TEOm": {
+   "TEO": 0.61,
+   "-": 0.21,
+   "IPa": 0.1
+  },
+  "TEad": {
+   "TEad": 0.81,
+   "TEav": 0.06,
+   "TEm": 0.05
+  },
+  "TEam-a": {
+   "TEm": 0.5,
+   "TEa": 0.28,
+   "-": 0.15
+  },
+  "TEam-p": {
+   "TEm": 0.61,
+   "-": 0.16,
+   "TEa": 0.1
+  },
+  "TEav": {
+   "TEav": 0.81,
+   "-": 0.09,
+   "TEad": 0.07
+  },
+  "TEpd": {
+   "TEpd": 0.95,
+   "-": 0.02,
+   "TEO": 0.01
+  },
+  "TEpv": {
+   "TEpv": 0.82,
+   "TEav": 0.08,
+   "-": 0.05
+  },
+  "TH-TF": {
+   "TF": 0.36,
+   "TFO": 0.33,
+   "TEpv": 0.09
+  },
+  "TPt": {
+   "Tpt": 0.82,
+   "-": 0.12,
+   "area_7a": 0.03
+  },
+  "V1": {
+   "V1": 0.81,
+   "-": 0.15,
+   "clearly_V2": 0.04
+  },
+  "V2": {
+   "clearly_V2": 0.74,
+   "-": 0.19,
+   "V1": 0.05
+  },
+  "V3": {
+   "V3v": 0.46,
+   "V3d": 0.28,
+   "-": 0.13
+  },
+  "V3A": {
+   "V3A": 0.62,
+   "V3d": 0.16,
+   "-": 0.15
+  },
+  "V4": {
+   "V4d": 0.44,
+   "V4v": 0.38,
+   "-": 0.11
+  },
+  "V4t": {
+   "V4d": 0.73,
+   "-": 0.2,
+   "MT": 0.07
+  },
+  "V6": {
+   "clearly_V2": 0.31,
+   "MIP": 0.21,
+   "-": 0.21
+  },
+  "V6A": {
+   "MIP": 0.26,
+   "area_7m": 0.15,
+   "PEc/PEci": 0.15
+  },
+  "VIP": {
+   "VIP": 0.83,
+   "-": 0.14,
+   "LIPv": 0.03
+  }
+ },
+ "areas_after_warp": 91,
+ "transforms": [
+  "M132_to_nmt_syn_1Warp.nii.gz",
+  "M132_to_nmt_affine_0GenericAffine.mat"
+ ],
+ "inverse_transforms": [
+  "M132_to_nmt_affine_0GenericAffine.mat",
+  "M132_to_nmt_syn_1InverseWarp.nii.gz"
+ ],
+ "inverse_whichtoinvert": [
+  true,
+  false
+ ],
+ "note": null
+}

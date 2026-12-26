@@ -1,6 +1,6 @@
 # Anchor pairs for the label fit of FV91 (Felleman and Van Essen 1991, as drawn on the Yerkes19 surface:
 # R.FV91.vol.nii.gz, 0.5 mm ribbon) to NMT v2 sym, through YRK_to_NMTv2.0-sym_CompositeWarp. FV91=TARGET, unions
-# with +, in sections [CHARM] and [SARM]. Run register_m132_labels.py with --tag FV91 --names FV91_itksnap.txt.
+# with +, in sections [CHARM] and [SARM]. Run tools/fit_label_volume.py with --tag FV91 --names FV91_itksnap.txt.
 # FV91 names as the script reads them: the _FV91 suffix dropped and its M132 spellings applied (7a, 7b read as 7A, 7B).
 # Draft of 17 Dec 2026. A pair is used only where two independent sources agree:
 #   (1) the name, or a stated CoCoMac relation, links the FV91 area to the CHARM target, and

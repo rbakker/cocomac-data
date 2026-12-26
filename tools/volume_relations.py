@@ -3,8 +3,9 @@
 volumes in NMT v2 sym (PDC_Relation V). Writes atlases/CHARM_volume_relations.csv and SARM_volume_relations.csv;
 tools/make_atlas_papers.py --stated-only puts them in the CHARM and SARM documents.
 
-    python tools/volume_relations.py . --charm <fit>/CHARM_SARM_in_NMTv2sym.nii.gz \\
-        --pht00 <fit>/PHT00_labels_in_NMTv2sym_left.nii.gz \\
+    python tools/charm_sarm_volume.py <NMT_v2.0_sym folder> <out>
+    python tools/volume_relations.py . --charm <out>/CHARM_SARM_in_NMTv2sym.nii.gz \\
+        --pht00 atlases/CBCetal15/PHT00_labels_in_NMTv2sym_left.nii.gz \\
         --m132 atlases/M132/M132_labels_in_NMTv2sym_left.nii.gz --m132-lut atlases/M132/M132_labels.txt \\
         --fv91 atlases/FV91/FV91_labels_in_NMTv2sym_left.nii.gz --fv91-lut atlases/FV91/FV91_labels.txt
 
@@ -43,7 +44,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from atlas_names import (NO_COUNTERPART, SITE2CIVM, civm_lookup, fv91_values, itksnap_labels,  # noqa: E402
+from atlas_names import (NO_COUNTERPART, SITE2LABELS, label_lookup, fv91_values, itksnap_labels,  # noqa: E402
                          m132_names, m132_norm, norm, volume_skip)
 from make_atlas_papers import key_table  # noqa: E402
 
@@ -89,12 +90,12 @@ def main():
     vols = {"PHT00": load(a.pht00, keep_left=True), "M132": load(a.m132), "FV91": load(a.fv91)}
     src = {}
     i2a = {int(k): v for k, v in json.load(open(os.path.join(atl, "CBCetal15", "index2acr.json"))).items()}
-    a2i, look, skip = {v: k for k, v in i2a.items()}, civm_lookup(i2a), volume_skip("PHT00")
+    a2i, look, skip = {v: k for k, v in i2a.items()}, label_lookup(i2a), volume_skip("PHT00")
     for st in site_list("PHT00"):
         if st in NO_COUNTERPART:
             continue
         tail = st.split("-", 1)[1]
-        labs = SITE2CIVM.get(st) or ([look[norm(tail)]] if look.get(norm(tail)) else [])
+        labs = SITE2LABELS.get(st) or ([look[norm(tail)]] if look.get(norm(tail)) else [])
         if labs and not set(labs) & skip and all(x in a2i for x in labs):
             src[st] = ("PHT00", [a2i[x] for x in labs])
     _, mlook = m132_names(os.path.join(atl, "M132_labels.json"))

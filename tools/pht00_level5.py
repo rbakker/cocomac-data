@@ -18,7 +18,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from atlas_names import NO_COUNTERPART, SITE2CIVM, civm_lookup, norm  # noqa: E402
+from atlas_names import NO_COUNTERPART, SITE2LABELS, label_lookup, norm  # noqa: E402
 
 
 def main():
@@ -29,7 +29,7 @@ def main():
     i2a = {int(k): v for k, v in json.load(open(os.path.join(atl, "CBCetal15", "index2acr.json"))).items()}
     # by label index: the table names a parent's undivided rest "10(remainder)", the volume "10"
     leaf_group = {i2a[int(r["index"])]: r["parent"] for r in H if r["index"]}
-    look = civm_lookup(i2a)
+    look = label_lookup(i2a)
     doc = json.load(open(os.path.join(root, "papers", "PHT00.json"), encoding="utf-8"))
     sites = [s["BrainSite"] for s in doc["BrainMap"]["BrainSites"]]
     kids = {}                                     # site -> the sites inside it, within PHT00
@@ -46,7 +46,7 @@ def main():
             labs = []
         else:
             tail = st.split("-", 1)[1]
-            labs = SITE2CIVM.get(st) or ([look[norm(tail)]] if look.get(norm(tail)) else [])
+            labs = SITE2LABELS.get(st) or ([look[norm(tail)]] if look.get(norm(tail)) else [])
         if not labs:
             unlabelled.append(st)
             continue

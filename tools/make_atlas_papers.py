@@ -51,7 +51,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import canon  # noqa: E402
-from atlas_names import KEY_RX, SITE2CIVM, civm_lookup, norm  # noqa: E402
+from atlas_names import KEY_RX, SITE2LABELS, label_lookup, norm  # noqa: E402
 
 ALLO = ("entorhinal", "piriform", "olfactory", "tenia", "taenia", "hippocamp", "subicul", "dentate",
         "cornu ammonis", "ca1", "ca2", "ca3", "induseum", "indusium")
@@ -85,9 +85,9 @@ PAPERS = {
                "recurs on several levels is one site.",
     },
 }
-REG = {"PHT00": ("PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (civm_rhesus_v1_labels), "
-                 "workbench/atlasing/register_civm_labels.py, civm_pht00_anchor_pairs.txt"),
-       "MERetal14": ("M132 (MERetal14) label volume, workbench/atlasing/register_m132_labels.py, m132_anchor_pairs.txt")}
+REG = {"PHT00": ("PHT00 (Paxinos et al. 2000) as the Calabrese et al. 2015 label volume (CBCetal15), "
+                 "tools/fit_label_volume.py, atlases/CBCetal15/pht00_anchor_pairs.txt"),
+       "MERetal14": ("M132 (MERetal14) label volume, tools/fit_label_volume.py, atlases/M132/m132_anchor_pairs.txt")}
 
 
 def key_table(path):
@@ -249,12 +249,12 @@ def main():
 
     # source sites in CoCoMac
     i2a = {int(k): v for k, v in json.load(open(os.path.join(atl, "CBCetal15", "index2acr.json"))).items()}
-    look = civm_lookup(i2a)
+    look = label_lookup(i2a)
     pht = [s["BrainSite"] for s in json.load(open(os.path.join(root, "papers", "PHT00.json")))["BrainMap"]["BrainSites"]]
     civ2site = C.defaultdict(list)
     for st in pht:
         tail = st.split("-", 1)[1]
-        for acr in (SITE2CIVM.get(st) or ([look[norm(tail)]] if look.get(norm(tail)) else [])):
+        for acr in (SITE2LABELS.get(st) or ([look[norm(tail)]] if look.get(norm(tail)) else [])):
             civ2site[acr].append(st)
 
     def pht_site(acr):

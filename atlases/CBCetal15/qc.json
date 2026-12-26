@@ -1,0 +1,329 @@
+{
+ "settings": {
+  "source": "civm_rhesus_v1_labels.nii.gz",
+  "nmt_dir": "NMT_v2.0_sym",
+  "out_dir": "atlases/CBCetal15",
+  "tag": "PHT00",
+  "names": "atlases/CBCetal15",
+  "pairs": "atlases/CBCetal15/pht00_anchor_pairs.txt",
+  "cortex_labels": "77,84-239",
+  "src_midline": -0.075,
+  "mask": null,
+  "check_every": 0,
+  "max_ratio": 1.5,
+  "ratio_ref": "cortex",
+  "res": 0.5,
+  "channel": "distance",
+  "pull": 2.0,
+  "anchor_weight": 3.0,
+  "syn_step": 0.2,
+  "flow_sigma": 3.0,
+  "edges": true,
+  "contacts": "areas",
+  "enclosed": 0.8,
+  "target_inner": "segmentation",
+  "affine": "mri",
+  "init_warp": null,
+  "src_mri": "civm_rhesus_v1_b0.nii.gz",
+  "mri_weight": 1.0,
+  "seed": null,
+  "save_channels": true,
+  "compare_level": 6,
+  "seg": null,
+  "cortex": null,
+  "brainmask": null,
+  "charm": null,
+  "sarm": null,
+  "charm_table": null,
+  "sarm_table": null,
+  "pairs_only": false,
+  "maps_only": false,
+  "quick": false
+ },
+ "dice_brain_vs_NMT_brainmask": 0.952,
+ "dice_cortex_vs_NMT_cortex_mask": 0.926,
+ "median_dice_anchors": 0.687,
+ "median_dice_held_out": null,
+ "far_apart": {},
+ "dice_per_pair": {
+  "Cd = SARM Cd": {
+   "kind": "anchor",
+   "dice": 0.901,
+   "centroid_distance_mm": 0.5
+  },
+  "Pu = SARM Pu": {
+   "kind": "anchor",
+   "dice": 0.937,
+   "centroid_distance_mm": 0.3
+  },
+  "Acb+AcbC+AcbSh = SARM Acb": {
+   "kind": "anchor",
+   "dice": 0.794,
+   "centroid_distance_mm": 0.4
+  },
+  "EGP = SARM EGP": {
+   "kind": "anchor",
+   "dice": 0.868,
+   "centroid_distance_mm": 0.3
+  },
+  "IGP = SARM IGP": {
+   "kind": "anchor",
+   "dice": 0.893,
+   "centroid_distance_mm": 0.1
+  },
+  "VP = SARM VP": {
+   "kind": "anchor",
+   "dice": 0.543,
+   "centroid_distance_mm": 0.3
+  },
+  "LGN = SARM DLG": {
+   "kind": "anchor",
+   "dice": 0.867,
+   "centroid_distance_mm": 0.3
+  },
+  "Ipul = SARM IPul": {
+   "kind": "anchor",
+   "dice": 0.718,
+   "centroid_distance_mm": 0.4
+  },
+  "MPul = SARM MPul": {
+   "kind": "anchor",
+   "dice": 0.718,
+   "centroid_distance_mm": 1.2
+  },
+  "R = SARM Rt": {
+   "kind": "anchor",
+   "dice": 0.493,
+   "centroid_distance_mm": 2.1
+  },
+  "La = SARM La": {
+   "kind": "anchor",
+   "dice": 0.64,
+   "centroid_distance_mm": 0.6
+  },
+  "BL+BLD+BLI+BLV+BLVL+BLVM = SARM BL": {
+   "kind": "anchor",
+   "dice": 0.653,
+   "centroid_distance_mm": 0.8
+  },
+  "BM = SARM BM": {
+   "kind": "anchor",
+   "dice": 0.674,
+   "centroid_distance_mm": 0.7
+  },
+  "CeL+Cem = SARM Ce": {
+   "kind": "anchor",
+   "dice": 0.597,
+   "centroid_distance_mm": 0.3
+  },
+  "AA = SARM AA": {
+   "kind": "anchor",
+   "dice": 0.424,
+   "centroid_distance_mm": 1.4
+  },
+  "APir = SARM APir": {
+   "kind": "anchor",
+   "dice": 0.584,
+   "centroid_distance_mm": 0.7
+  },
+  "VCo = SARM VCo": {
+   "kind": "anchor",
+   "dice": 0.768,
+   "centroid_distance_mm": 0.5
+  },
+  "Hy = SARM Hy": {
+   "kind": "anchor",
+   "dice": 0.625,
+   "centroid_distance_mm": 2.0
+  },
+  "Hip = SARM Hi": {
+   "kind": "anchor",
+   "dice": 0.877,
+   "centroid_distance_mm": 0.4
+  },
+  "S+ProS+PrS+PaS = SARM S": {
+   "kind": "anchor",
+   "dice": 0.697,
+   "centroid_distance_mm": 0.4
+  },
+  "V1 = CHARM V1": {
+   "kind": "anchor",
+   "dice": 0.874,
+   "centroid_distance_mm": 0.2
+  },
+  "V2 = CHARM clearly_V2+possibly_V2": {
+   "kind": "anchor",
+   "dice": 0.705,
+   "centroid_distance_mm": 1.1
+  },
+  "V3D = CHARM V3d": {
+   "kind": "anchor",
+   "dice": 0.451,
+   "centroid_distance_mm": 3.7
+  },
+  "V3V = CHARM V3v": {
+   "kind": "anchor",
+   "dice": 0.573,
+   "centroid_distance_mm": 1.0
+  },
+  "V3A = CHARM V3A": {
+   "kind": "anchor",
+   "dice": 0.589,
+   "centroid_distance_mm": 0.3
+  },
+  "V4D = CHARM V4d": {
+   "kind": "anchor",
+   "dice": 0.644,
+   "centroid_distance_mm": 3.6
+  },
+  "V4V = CHARM V4v": {
+   "kind": "anchor",
+   "dice": 0.784,
+   "centroid_distance_mm": 0.4
+  },
+  "MST = CHARM MST": {
+   "kind": "anchor",
+   "dice": 0.43,
+   "centroid_distance_mm": 2.5
+  },
+  "TEO = CHARM TEO": {
+   "kind": "anchor",
+   "dice": 0.469,
+   "centroid_distance_mm": 3.7
+  },
+  "TAa = CHARM TAa": {
+   "kind": "anchor",
+   "dice": 0.647,
+   "centroid_distance_mm": 3.2
+  },
+  "35 = CHARM area_35": {
+   "kind": "anchor",
+   "dice": 0.547,
+   "centroid_distance_mm": 0.2
+  },
+  "4 = CHARM M1": {
+   "kind": "anchor",
+   "dice": 0.781,
+   "centroid_distance_mm": 1.0
+  },
+  "6DC(F2)+6DR(F7) = CHARM PMdc+PMdr": {
+   "kind": "anchor",
+   "dice": 0.803,
+   "centroid_distance_mm": 0.2
+  },
+  "6VC(F4) = CHARM F4": {
+   "kind": "anchor",
+   "dice": 0.696,
+   "centroid_distance_mm": 1.8
+  },
+  "1+2+2/1 = CHARM areas_1-2": {
+   "kind": "anchor",
+   "dice": 0.674,
+   "centroid_distance_mm": 1.2
+  },
+  "S2+S2E+S2I = CHARM SII": {
+   "kind": "anchor",
+   "dice": 0.683,
+   "centroid_distance_mm": 2.5
+  },
+  "45A = CHARM area_45a": {
+   "kind": "anchor",
+   "dice": 0.792,
+   "centroid_distance_mm": 0.4
+  },
+  "45B = CHARM area_45b": {
+   "kind": "anchor",
+   "dice": 0.709,
+   "centroid_distance_mm": 0.7
+  },
+  "46D+9/46D = CHARM area_46d": {
+   "kind": "anchor",
+   "dice": 0.731,
+   "centroid_distance_mm": 0.9
+  },
+  "46V+9/46V = CHARM area_46v": {
+   "kind": "anchor",
+   "dice": 0.747,
+   "centroid_distance_mm": 1.3
+  },
+  "11+11L+11m = CHARM area_11m+area_11l": {
+   "kind": "anchor",
+   "dice": 0.681,
+   "centroid_distance_mm": 2.1
+  },
+  "47(12)+47(12)L+47(12)O = CHARM area_12l+area_12o+area_12r+area_12m": {
+   "kind": "anchor",
+   "dice": 0.81,
+   "centroid_distance_mm": 0.9
+  },
+  "32 = CHARM area_32": {
+   "kind": "anchor",
+   "dice": 0.573,
+   "centroid_distance_mm": 2.6
+  },
+  "Gu = CHARM G": {
+   "kind": "anchor",
+   "dice": 0.365,
+   "centroid_distance_mm": 2.8
+  },
+  "24b+24/23b = CHARM area_24b+area_24b_prime": {
+   "kind": "anchor",
+   "dice": 0.637,
+   "centroid_distance_mm": 0.8
+  },
+  "24c+24d+24/23c = CHARM area_24c+area_24c_prime": {
+   "kind": "anchor",
+   "dice": 0.67,
+   "centroid_distance_mm": 3.8
+  },
+  "23a = CHARM area_23a": {
+   "kind": "anchor",
+   "dice": 0.719,
+   "centroid_distance_mm": 0.4
+  },
+  "23c+31 = CHARM area_23c": {
+   "kind": "anchor",
+   "dice": 0.638,
+   "centroid_distance_mm": 1.8
+  },
+  "29a+29a-c+29d = CHARM area_29": {
+   "kind": "anchor",
+   "dice": 0.497,
+   "centroid_distance_mm": 2.9
+  },
+  "PGM/31 = CHARM area_31+area_7m": {
+   "kind": "anchor",
+   "dice": 0.792,
+   "centroid_distance_mm": 0.2
+  },
+  "PE = CHARM PE": {
+   "kind": "anchor",
+   "dice": 0.746,
+   "centroid_distance_mm": 1.7
+  },
+  "PEC = CHARM PEc/PEci": {
+   "kind": "anchor",
+   "dice": 0.742,
+   "centroid_distance_mm": 0.3
+  },
+  "PG+OPt = CHARM area_7a": {
+   "kind": "anchor",
+   "dice": 0.687,
+   "centroid_distance_mm": 1.1
+  }
+ },
+ "labels_after_warp": 241,
+ "transforms": [
+  "PHT00_to_nmt_syn_1Warp.nii.gz",
+  "PHT00_to_nmt_affine_0GenericAffine.mat"
+ ],
+ "inverse_transforms": [
+  "PHT00_to_nmt_affine_0GenericAffine.mat",
+  "PHT00_to_nmt_syn_1InverseWarp.nii.gz"
+ ],
+ "inverse_whichtoinvert": [
+  true,
+  false
+ ],
+ "note": "fitted on 15 Dec 2026 with the predecessor of tools/fit_label_volume.py, which had no fixed ANTs seed and sampled 20% of the voxels at random in the affine (now all, with --seed 1): a rerun with these settings comes close but is not identical"
+}

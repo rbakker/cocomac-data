@@ -12,8 +12,9 @@ schema/          paper.schema.json, the JSON Schema of a paper (generated), and 
 tools/           the tools that change the papers, and the compiler
 atlases/         the tables those tools read: brain maps of atlases and the relations stated in their publications,
                  curated relations, the relations inferred from registering atlases to NMT v2 sym, corrections;
-                 CBCetal15/ the names of the Calabrese et al. 2015 labels of PHT00, M132/ the M132 labels fitted to
-                 NMT v2 sym (for tools/place_injection.py), PHT00ctx/ its label volumes at levels 5 and 6
+                 the atlases fitted to NMT v2 sym, each with its anchor pairs, qc.json and README: CBCetal15/ (PHT00
+                 as the Calabrese et al. 2015 labels, with their name tables), M132/, FV91/; PHT00ctx/ its label
+                 volumes at levels 5 and 6
 edits/           curated one-off changes that no table-driven tool makes, each with its reason
 sources/         the three tables from core-nets.org (Kennedy lab) that tools/import_corenets.py reads
 figures/         screenshots of figures documenting curated injection coordinates
@@ -61,7 +62,7 @@ as in CHARM). Subcortex, cerebellum, white matter and ventricles are not in it.
 The `CHARM` and `SARM` documents hold relations that no publication states, each marked by its `PDC_Relation`:
 P for the anchor pairs of the registrations and the curated name relations, and **V** for relations measured as the
 overlap of fitted label volumes in NMT v2 sym (`atlases/*_volume_relations.csv`, written by
-`tools/volume_relations.py` from the volumes of the atlas fits, which are not in this repository). The sources are the
+`tools/volume_relations.py` from the atlas fits below and the CHARM + SARM volume). The sources are the
 PHT00, M132 and FV91 areas and the PHT00ctx groups; the targets the CHARM/SARM regions of levels 4 to 6. For an area A
 and a region R: identical when each holds at least 70% of the other (60% when their names match, as PHT00-46d and
 area_46d), A inside R when R holds at least 70% of A (only the deepest such region; the hierarchy relations lead from
@@ -75,6 +76,23 @@ fitted volume is not used, with the reason), `PHT00_label_names.csv` (PHT00 site
 volume), `PHT00_hierarchy.csv` (the PHT00 labels grouped like CHARM; level N ~ CHARM level 5), `PHT00_sites_level5.csv`
 (every PHT00 site with its level-5 group, `tools/pht00_level5.py`) and `CHARM_level5.csv` (the 92 level-5 regions; 88
 have voxels in the fitted volume, the hippocampal formation is SARM's there, `tools/charm_level5.py`).
+
+## Atlas fits to NMT v2 sym
+
+Three atlases are fitted to NMT v2 sym by `tools/fit_label_volume.py`, which matches the atlas's labels to the NMT
+cortex (and, for a whole hemisphere, brain) and pulls named areas onto CHARM and SARM regions (anchor pairs):
+
+| folder | atlas | source | route |
+|---|---|---|---|
+| `atlases/CBCetal15` | PHT00 as the Calabrese et al. 2015 labels | their label volume and b0 MRI | whole hemisphere, affine from the MRI |
+| `atlases/M132` | M132 (MERetal14) | its label volume (Scalable Brain Atlas) | cortex only, affine from the masks |
+| `atlases/FV91` | FV91 | its Yerkes19 version | cortex only, through the Yerkes19 warp |
+
+Each folder holds the fitted left hemisphere (`*_labels_in_NMTv2sym_left.nii.gz`, the atlas's own label values), its
+ITK-SNAP table, the anchor pairs, `qc.json` (the settings of the run, which rerun it, and its quality) and a README.
+The source volumes, NMT v2 and the Yerkes19 warp come from their publishers and are not in this repository.
+`tools/charm_sarm_volume.py` writes CHARM and SARM of an NMT v2 folder (sym or asym) as one volume (SARM + 1000), for
+the left hemisphere or both (right = left + 2000), with its ITK-SNAP table; `volume_relations.py` uses it.
 
 ## Names, not numbers
 

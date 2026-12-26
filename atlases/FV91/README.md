@@ -15,9 +15,9 @@ cortical ribbon), fitted to the NMT v2 sym cortex with the CHARM areas as guide.
 
 ## How it was made
 
-`tools/fit_surface_atlas.py`, with the settings in `qc.json`:
+`tools/fit_label_volume.py`, with the settings in `qc.json`:
 
-    python tools/fit_surface_atlas.py R.FV91.vol.nii.gz NMT_v2.0_sym atlases/FV91 --tag FV91 \
+    python tools/fit_label_volume.py R.FV91.vol.nii.gz NMT_v2.0_sym atlases/FV91 --tag FV91 \
         --names FV91_itksnap.txt --pairs atlases/FV91/fv91_anchor_pairs.txt \
         --init-warp YRK_to_NMTv2.0-sym_CompositeWarp.nii.gz --contacts none --check-every 0 --max-ratio 4
 
