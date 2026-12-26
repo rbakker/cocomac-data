@@ -55,7 +55,7 @@ themselves; every PHT00 site whose labels lie in one group is inside it (156 rel
 level 5 as they reach CHARM-5. PHT00-46, PHT00-5 and PHT00-EL span two groups and reach none. The grouping is
 `atlases/PHT00_hierarchy.csv`; `atlases/PHT00ctx_key_table.csv` lists each label of the fitted volume with its
 group; `atlases/PHT00ctx/` holds the label volumes of both levels in NMT v2 sym, both hemispheres (right = left + 2000,
-as in CHARM). Subcortex, cerebellum, white matter and ventricles are not in it.
+as in CHARM), made from the PHT00 fit by `tools/pht00ctx_volumes.py`. Subcortex, cerebellum, white matter and ventricles are not in it.
 
 ## Relations derived from the atlas volumes
 

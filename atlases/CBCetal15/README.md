@@ -38,14 +38,14 @@ all as capped signed distance maps, with the anchors together weighted 3 and the
 channel. A pair is an anchor only if its volume ratio is within 1.5 of the cortex's: 53 of the 86 pairs, 20 of them
 SARM.
 
-The fit was run on 15 Dec 2026 with the predecessor of `fit_label_volume.py`. It had no fixed ANTs seed and sampled
-a fifth of the voxels at random for the affine (the script now samples all, with `--seed 1`). A rerun with these
-settings comes close to this volume but is not identical.
+The run used ANTs seed 1 and sampled every voxel in the affine, so a rerun with these settings should give the same
+volume. (It replaced the fit of 15 Dec 2026, made with the predecessor of the script without a fixed seed: 99% of the
+labelled voxels kept their label, and five volume relations changed at the 70% threshold.)
 
 ## Quality
 
 - Dice with the NMT v2 sym brain mask 0.952, with its cortex mask 0.926.
-- Median Dice of the 53 anchors: 0.687. Highest: putamen 0.94, caudate 0.90; lowest: Gu/G 0.37, AA 0.42, MST 0.43,
+- Median Dice of the 53 anchors: 0.686. Highest: putamen 0.94, caudate 0.90; lowest: Gu/G 0.36, AA 0.43, MST 0.43,
   V3D 0.45.
 - No anchor's centre lies more than 4 mm from its target's.
 
@@ -55,7 +55,8 @@ settings comes close to this volume but is not identical.
 
 - `tools/volume_relations.py` relates the PHT00 sites to CHARM and SARM regions by overlap (PDC_Relation V).
 - `tools/make_atlas_papers.py` turns the anchor pairs into relations of the CHARM and SARM documents (PDC_Relation P).
-- `tools/pht00_level5.py` and `tools/make_pht00ctx.py` read the labels for the PHT00ctx grouping.
+- `tools/pht00_level5.py` and `tools/make_pht00ctx.py` read the labels for the PHT00ctx grouping;
+  `tools/pht00ctx_volumes.py` makes the PHT00ctx volumes (`atlases/PHT00ctx/`) from this one.
 
 `atlases/PHT00_label_names.csv` names the sites whose label is spelled differently. `atlases/volume_skip.csv` lists
 the areas whose fitted volume is not used, because Paxinos et al. draw their borders differently from Saleem and
