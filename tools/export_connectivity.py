@@ -8,9 +8,9 @@ not decisions taken here. This script only publishes what it needs, into <out> (
   relations.json     [[BrainSite_A, RelationCode, Corrected_RelationCode or null, BrainSite_B, paper, PDC_Relation], ...]:
                      every inter-map relation, as entered
   atlases.json       the maps offered for grouping, as lists of their sites, keyed CHARM-5, CHARM-6, M132, PHT00ctx-5,
-                     PHT00ctx-6, FV91, RM (cortical) and SARM-5, SARM-6, PHT00, RM (subcortical): CHARM and SARM levels 5
+                     PHT00ctx-6, FV91, RM (cortical) and SARM-5, SARM-6, PHT00sub, RM (subcortical): CHARM and SARM levels 5
                      and 6 (from the key tables in atlases/), PHT00ctx levels 5 (the map PHT00ctx) and 6 (the PHT00 sites
-                     inside its groups), M132, FV91, RM; PHT00 itself for the subcortex only (its cortex is PHT00ctx).
+                     inside its groups), M132, FV91, RM; PHT00sub, the PHT00 sites outside the PHT00ctx groups (subcortex).
                      CHARM-5 lists the regions without voxels in the fitted volume ("not_in_volume", from
                      atlases/CHARM_level5.csv)
   connectivity.json  injections by ID and their labelled sites (see export_connectivity)
@@ -126,6 +126,29 @@ def atlases(root, docs):
         path = os.path.join(root, "atlases", name)
         return list(csv.DictReader(open(path, encoding="utf-8"))) if os.path.exists(path) else []
     ctx = pht00ctx(docs, known)
+    # PHT00sub, PHT00 for the subcortex: its sites that do not overlap the PHT00ctx groups: not in a group, without a part in one
+    # (PHT00's own 'part S area' relations, at any depth: EL = ELC + ELR, ENT, 46, 5 span groups), and not isocortex
+    grouped = {r["BrainSite_A"] for d in docs if d["TextID"] == "PHT00ctx" for r in d.get("InterMapRelations") or [] if r.get("RelationCode") == "S"}
+    site_class = {s["BrainSite"]: s.get("SiteClass") for d in docs for s in (d.get("BrainMap") or {}).get("BrainSites") or []}
+    parts = defaultdict(set)
+    for d in docs:
+        for r in d.get("InterMapRelations") or []:
+            a, b = r["BrainSite_A"], r["BrainSite_B"]
+            if r.get("RelationCode") == "S" and a.startswith("PHT00-") and b.startswith("PHT00-"):
+                parts[b].add(a)
+            elif r.get("RelationCode") == "L" and a.startswith("PHT00-") and b.startswith("PHT00-"):
+                parts[a].add(b)
+
+    # a group above level 5 in PHT00_sites_level5.csv spans level-5 groups (PHT00-EL: P4_ERh = mid_ERh + rostral_ERh)
+    spans = {r["BrainSite"] for r in csv_rows("PHT00_sites_level5.csv") if r.get("group_level") and int(r["group_level"]) < 5}
+    # PHT00-ENT, the entorhinal cortex as a whole: its parts (EC, ECL, EI, ELc, ELr, EOr, ER) are all in the ERh
+    # groups, but PHT00 has no 'part S ENT' relations and the table no row for it; drop it by name until it has
+    ACROSS_GROUPS = {"PHT00-ENT"}
+
+    def overlaps(s, seen=()):
+        return (s in grouped or s in spans or s in ACROSS_GROUPS
+                or any(p not in seen and overlaps(p, seen + (s,)) for p in parts.get(s, ())))
+    pht00_rest = [s for s in sites_of.get("PHT00", []) if not overlaps(s) and site_class.get(s) != "Area_IsoCtx"]
     pht00ctx_6 = [s for g in ctx[0] for s in ctx[1] if ctx[1][s] == g] if ctx else []
     charm5 = entry("CHARM level 5 (Jung et al. 2021)", charm[5])
     charm5["not_in_volume"] = [r["BrainSite"] for r in csv_rows("CHARM_level5.csv") if r.get("in_volume") == "no"]
@@ -143,7 +166,7 @@ def atlases(root, docs):
         "subcortical": {
             "SARM-5": entry("SARM level 5 (Hartig et al. 2021)", sarm[5]),
             "SARM-6": entry("SARM level 6 (Hartig et al. 2021)", sarm[6]),
-            "PHT00": entry("Paxinos et al. 2000", sites_of.get("PHT00", [])),
+            "PHT00sub": entry("PHT00 subcortex: amygdala, striatum, claustrum and other nuclei (Paxinos et al. 2000)", pht00_rest),
             "RM": entry("Regional map (Kötter & Wanke 2005)", sites_of.get("RM", [])),
         },
     }
