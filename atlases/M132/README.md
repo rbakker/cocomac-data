@@ -43,4 +43,9 @@ ANTs seed 1 and sampled every voxel in the affine, so a rerun with these setting
 
 ## Licence
 
-<!-- to be filled in -->
+Free to use and redistribute, on condition that you cite the sources below and this repository (CoCoMac, https://github.com/rbakker/cocomac-data). For non-academic use, check the terms of the original sources.
+
+- Markov NT, Ercsey-Ravasz MM, Ribeiro Gomes AR, et al. (2014) A weighted and directed interareal connectivity matrix for macaque cerebral cortex. Cereb Cortex 24:17-36. doi:10.1093/cercor/bhs270 (the M132 areas; also at core-nets.org)
+- Bakker R, Tiesinga P, Kötter R (2015) The Scalable Brain Atlas: instant web-based access to public brain atlases and related content. Neuroinformatics 13:353-366. doi:10.1007/s12021-014-9258-x (the label volume and names)
+- Jung B, Taylor PA, Seidlitz J, et al. (2021) A comprehensive macaque fMRI pipeline and hierarchical atlas. NeuroImage 235:117997. doi:10.1016/j.neuroimage.2021.117997 (NMT v2, CHARM)
+- Seidlitz J, Sponheim C, Glen D, et al. (2018) A population MRI brain template and analysis tools for the macaque. NeuroImage 170:121-131. doi:10.1016/j.neuroimage.2017.04.063 (NMT)

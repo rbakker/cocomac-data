@@ -55,7 +55,7 @@ themselves; every PHT00 site whose labels lie in one group is inside it (156 rel
 level 5 as they reach CHARM-5. PHT00-46, PHT00-5 and PHT00-EL span two groups and reach none. The grouping is
 `atlases/PHT00_hierarchy.csv`; `atlases/PHT00ctx_key_table.csv` lists each label of the fitted volume with its
 group; `atlases/PHT00ctx/` holds the label volumes of both levels in NMT v2 sym, both hemispheres (right = left + 2000,
-as in CHARM), made from the PHT00 fit by `tools/pht00ctx_volumes.py`. Subcortex, cerebellum, white matter and ventricles are not in it.
+as in CHARM), made from the PHT00 fit by `tools/pht00ctx_volumes.py`; they fall under the licence of that fit (`atlases/CBCetal15/README.md`). Subcortex, cerebellum, white matter and ventricles are not in it.
 
 ## Relations derived from the atlas volumes
 
@@ -89,7 +89,8 @@ cortex (and, for a whole hemisphere, brain) and pulls named areas onto CHARM and
 | `atlases/FV91` | FV91 | its Yerkes19 version | cortex only, through the Yerkes19 warp |
 
 Each folder holds the fitted left hemisphere (`*_labels_in_NMTv2sym_left.nii.gz`, the atlas's own label values), its
-ITK-SNAP table, the anchor pairs, `qc.json` (the settings of the run, which rerun it, and its quality) and a README.
+ITK-SNAP table, the anchor pairs, `qc.json` (the settings of the run, which rerun it, and its quality) and a README
+with the terms of use: free to use and redistribute, citing the sources listed there.
 The source volumes, NMT v2 and the Yerkes19 warp come from their publishers and are not in this repository.
 `tools/charm_sarm_volume.py` writes CHARM and SARM of an NMT v2 folder (sym or asym) as one volume (SARM + 1000), for
 the left hemisphere or both (right = left + 2000), with its ITK-SNAP table; `volume_relations.py` uses it.

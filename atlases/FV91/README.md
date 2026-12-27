@@ -54,4 +54,10 @@ the STS fundus; VIP, which lands in LIPv; PO, MDP, PIP and FEF, which are scatte
 
 ## Licence
 
-<!-- to be filled in -->
+Free to use and redistribute, on condition that you cite the sources below and this repository (CoCoMac, https://github.com/rbakker/cocomac-data). For non-academic use, check the terms of the original sources.
+
+- Felleman DJ, Van Essen DC (1991) Distributed hierarchical processing in the primate cerebral cortex. Cereb Cortex 1:1-47. doi:10.1093/cercor/1.1.1 (the FV91 areas)
+- Van Essen DC, Glasser MF, Dierker DL, Harwell J (2012) Cortical parcellations of the macaque monkey analyzed on surface-based atlases. Cereb Cortex 22:2227-2240. doi:10.1093/cercor/bhr290 (FV91 on the atlas surface)
+- Donahue CJ, Sotiropoulos SN, Jbabdi S, et al. (2016) Using diffusion tractography to predict cortical connection strength and distance: a quantitative comparison with tracers in the monkey. J Neurosci 36:6758-6770. doi:10.1523/JNEUROSCI.0493-16.2016 (the Yerkes19 atlas; original source: BALSA, https://balsa.wustl.edu/reference/976nz)
+- Jung B, Taylor PA, Seidlitz J, et al. (2021) A comprehensive macaque fMRI pipeline and hierarchical atlas. NeuroImage 235:117997. doi:10.1016/j.neuroimage.2021.117997 (NMT v2, CHARM)
+- Seidlitz J, Sponheim C, Glen D, et al. (2018) A population MRI brain template and analysis tools for the macaque. NeuroImage 170:121-131. doi:10.1016/j.neuroimage.2017.04.063 (NMT)
