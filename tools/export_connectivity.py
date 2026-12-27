@@ -158,15 +158,15 @@ def atlases(root, docs):
             "CHARM-5": charm5,
             "CHARM-6": entry("CHARM level 6 (Jung et al. 2021)", charm[6]),
             "M132": entry("M132 (Markov et al. 2014)", sites_of.get("MERetal14", [])),
-            "PHT00ctx-5": entry("PHT00ctx level 5 (Paxinos et al. 2000 cortex, grouped like CHARM level 5)", sites_of.get("PHT00ctx", [])),
-            "PHT00ctx-6": entry("PHT00ctx level 6 (the Paxinos et al. 2000 areas in those groups)", pht00ctx_6),
+            "PHT00ctx-5": entry("PHT00ctx level 5 (Paxinos et al. 2000 cortex)", sites_of.get("PHT00ctx", [])),
+            "PHT00ctx-6": entry("PHT00ctx level 6 (Paxinos et al. 2000 cortical areas)", pht00ctx_6),
             "FV91": entry("Felleman & Van Essen 1991", sites_of.get("FV91", [])),
             "RM": entry("Regional map (Kötter & Wanke 2005)", sites_of.get("RM", [])),
         },
         "subcortical": {
             "SARM-5": entry("SARM level 5 (Hartig et al. 2021)", sarm[5]),
             "SARM-6": entry("SARM level 6 (Hartig et al. 2021)", sarm[6]),
-            "PHT00sub": entry("PHT00 subcortex: amygdala, striatum, claustrum and other nuclei (Paxinos et al. 2000)", pht00_rest),
+            "PHT00sub": entry("PHT00sub (Paxinos et al. 2000 subcortex: amygdala and other nuclei)", pht00_rest),
             "RM": entry("Regional map (Kötter & Wanke 2005)", sites_of.get("RM", [])),
         },
     }
