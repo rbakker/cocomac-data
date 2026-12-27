@@ -11,10 +11,11 @@ fi
 rm -rf "$OUT"; mkdir -p "$OUT/build"
 cp -r schema vocabulary papers figures "$OUT/"
 cp -r build/cocomac-db "$OUT/build/"
-# the atlas tables (key tables, curated, registration and volume relations, the PHT00 and CHARM level-5 lists);
-# not the fitted volumes
+# the atlas tables (key tables, curated, registration and volume relations, the PHT00 and CHARM level-5 lists),
+# the fitted label volumes, their meshes and the NMT template (webm): the data packages for tractogram.observer that
+# cocomac.org builds in the browser fetch them from here
 mkdir -p "$OUT/atlases"
-find atlases -type f \( -name "*.csv" -o -name "*.json" -o -name "*.txt" \) | while read -r f; do
+find atlases -type f \( -name "*.csv" -o -name "*.json" -o -name "*.txt" -o -name "*.nii.gz" -o -name "*.webm" -o -name "*.glb" \) | while read -r f; do
   mkdir -p "$OUT/$(dirname "$f")"; cp "$f" "$OUT/$f"
 done
 # static hosts have no directory listing: readers use papers/index.json
@@ -60,7 +61,7 @@ and the services of <a href="https://cocomac.org/">cocomac.org</a>.</p>
 <ul><li><a href="papers/index.json">papers/</a>: one JSON document per publication</li>
 <li><a href="schema/paper.schema.json">schema/paper.schema.json</a></li>
 <li>vocabulary/, figures/</li>
-<li>atlases/: the atlas tables (key tables, curated, registration and volume relations, CHARM_level5.csv, PHT00_hierarchy.csv, PHT00_sites_level5.csv), not the volumes</li>
+<li>atlases/: the atlas tables (key tables, curated, registration and volume relations, CHARM_level5.csv, PHT00_hierarchy.csv, PHT00_sites_level5.csv), the fitted label volumes in NMT v2 sym and the template</li>
 <li><a href="build/catalog.json">build/catalog.json</a>: TextID, title, year and authors of every paper</li>
 <li><a href="build/injections.json">build/injections.json</a>: every injection by its ID (&lt;paper&gt;-&lt;Case&gt;, spaces as one _), with site, tracer and SameAs</li>
 <li>build/connectivity/: every inter-map relation (relations.json), the atlases offered for grouping (atlases.json), injections and labelled sites by name (connectivity.json); see tools/export_connectivity.py</li>
