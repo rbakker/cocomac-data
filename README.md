@@ -40,6 +40,7 @@ by a tool in `tools/` (reading its input from `atlases/` or `edits/`) or in the 
 | SA03 | `make_sa03.py` | Suzuki & Amaral 2003 |
 | bibliography | `apply_bibliography.py` | DOIs, PMIDs, ISBNs and corrected details (`edits/bibliography_2026-12.csv`) |
 | corrections | `correct_relations.py` | relations corrected by a curator (`atlases/relation_corrections_2026-12.csv`) |
+| SP06 | `make_sp06.py` | Schmahmann & Pandya 2006, *Fiber Pathways of the Brain*: 33 isotope cases with terminations and the fibre pathway of each, and the sources of its areas |
 | PHT00 hierarchy | `add_pht00_hierarchy.py` | Paxinos et al.: undivided remainders and subdivisions inside their parent |
 | spaces | `rename_spaced_acronyms.py` | no spaces in site names and acronyms |
 | one-off edits | `apply_edits.py` | `edits/*.json`, each with its description |
